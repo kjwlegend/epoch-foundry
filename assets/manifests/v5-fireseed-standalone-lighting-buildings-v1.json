@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-fireseed-standalone-lighting-buildings-v1",
+  "familyId": "v5-fireseed-standalone-lighting-buildings-v1",
+  "atlasSetId": "atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1",
+  "status": "published-current-buildings-awaiting-runtime-wiring",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "productPacket": {
+    "path": "docs/game-design/v5/data/fireseed-six-resources-lighting-world-v1.json",
+    "sha256": "73623a6d72af682b64b11a38c3d8f878624e245b08c387f66b1c732b365ab74a"
+  },
+  "currentExecutableTechnologyPacket": {
+    "path": "docs/game-design/v5/data/technology-path-current-executable-v2.json",
+    "sha256": "2d82aee6b54cbeda35d6c5463faed5757856d7f80c0d85eec599b67ce0ae43d2"
+  },
+  "records": [
+    {
+      "buildingId": "building.fireseed.torch",
+      "nameZh": "火把",
+      "assetSetId": "asset.building.fireseed.torch",
+      "profileId": "lighting-profile.fireseed-torch",
+      "footprint": [
+        1,
+        1
+      ],
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "pivot": [
+        32.0,
+        58.88
+      ],
+      "logicalSize": [
+        64,
+        64
+      ],
+      "visibleTarget": [
+        36,
+        58
+      ],
+      "temperatureKelvin": 2400,
+      "rangeCells": 4,
+      "clarityPermille": 550,
+      "technologyId": "technology.fireseed.build.03-timber-structure",
+      "sourceAuthority": {
+        "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/sources/imagegen-scale-correction-v2/building.fireseed.torch.compact-identity.raw.png",
+        "sha256": "f4f9d21082087ff058493d9950e959295f10b7c03b2f0954b1f170a228103f85",
+        "tool": "built-in-imagegen-edit"
+      },
+      "normalizedAuthority": {
+        "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/sources/imagegen-final-authority/building.fireseed.torch.accepted-identity-1024.png",
+        "sha256": "f25b27bdbd55bb16247d55f97fb81ebbe2f764bfd5a4cda16f57c55f5cdc3c9c",
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      "supersededScaleEvidence": {
+        "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/sources/imagegen-final-authority/building.fireseed.torch.accepted-identity-1024.png",
+        "sha256": "e6d3759ff710eb15e74bae432c9f1f3e87ac5374862a4ce6d740639b56d8f608",
+        "active": false
+      },
+      "layerAnchors": {
+        "identity": [
+          0.5,
+          0.92
+        ],
+        "contact-shadow": [
+          0.5,
+          0.92
+        ],
+        "flame": [
+          0.5,
+          0.92
+        ],
+        "emissive-mask": [
+          0.5,
+          0.92
+        ],
+        "local-light-mask": [
+          0.5,
+          0.5
+        ]
+      },
+      "productionMasters": {
+        "identity": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/identity/asset.building.fireseed.torch.identity.master-1024.png",
+          "sha256": "e59490016f4db1b897b98e8006e2893e8276c868a80b320b65f2e7671ba43db1"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/contact-shadow/asset.building.fireseed.torch.contact-shadow.master-1024.png",
+          "sha256": "0407b2d8dcd3cfbef415c791c33e10d247a8754ee3911110b12d863c9cf5d6fa"
+        },
+        "emissive-mask": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/emissive-mask/asset.building.fireseed.torch.emissive-mask.master-1024.png",
+          "sha256": "ec34a75b0b0cc11b09e3d6d760ab0551dc7e7abf8f509f19abe8286082eaaf71"
+        },
+        "local-light-mask": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/local-light-mask/asset.building.fireseed.torch.local-light-mask.master-1024.png",
+          "sha256": "b640c28f3ce2e3a975dd0354bed78d6508eafbf61f66507f2f8d1d728c53242e"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/catalog-thumbnail/asset.building.fireseed.torch.catalog-thumbnail.master-1024.png",
+          "sha256": "c865bdc711c6c689f702387b542b861d1509d9d31c41570e58a5db2224a85399"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/compact-icon/asset.building.fireseed.torch.compact-icon.master-1024.png",
+          "sha256": "bd03779a641d262cbc1646039e54e8c8bbf53d65856d1b33cbea9d9c44764613"
+        }
+      },
+      "flameFrames": [
+        {
+          "stableFrameId": "asset.building.fireseed.torch.flame.frame-00",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.torch.flame.frame-00.master-1024.png",
+          "sha256": "1339417b61aecdc3bd3ced4ef143b4d65a5ebdc797bcbd78fbf90af66b4ba9f6"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.torch.flame.frame-01",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.torch.flame.frame-01.master-1024.png",
+          "sha256": "9dfbde39e9b8c8f8b68b576442b4d96f6cf0aaea19653558152e23e1b3c85da2"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.torch.flame.frame-02",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.torch.flame.frame-02.master-1024.png",
+          "sha256": "f054689ebebed58f8cc5868b5a4e1d96ff533789ce2d8f7f71ac45e8e9382180"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.torch.flame.frame-03",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.torch.flame.frame-03.master-1024.png",
+          "sha256": "1d7d2fccfb59a2c0397a719d2699ed21317c67224edcdaac631a985ccd109557"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.torch.flame.frame-04",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.torch.flame.frame-04.master-1024.png",
+          "sha256": "4b4cbb8ac33978307709e5fd6063b6c63a6e7ff92955186405b7196399f79396"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.torch.flame.frame-05",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.torch.flame.frame-05.master-1024.png",
+          "sha256": "9c743a32e879d651ca55224fcbcccad48a413eea30a49b7654243d42e5636578"
+        }
+      ]
+    },
+    {
+      "buildingId": "building.fireseed.campfire",
+      "nameZh": "篝火",
+      "assetSetId": "asset.building.fireseed.campfire",
+      "profileId": "lighting-profile.fireseed-campfire",
+      "footprint": [
+        2,
+        2
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        32.0,
+        32.0
+      ],
+      "logicalSize": [
+        64,
+        64
+      ],
+      "visibleTarget": [
+        47,
+        48
+      ],
+      "temperatureKelvin": 2000,
+      "rangeCells": 7,
+      "clarityPermille": 780,
+      "technologyId": "technology.fireseed.build.03-timber-structure",
+      "sourceAuthority": {
+        "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/sources/imagegen-scale-correction-v2/building.fireseed.campfire.compact-identity.raw.png",
+        "sha256": "c0bab59af7edc3cf737dc8dc2f16df68b1706d9e1809da454edd0ffa37156708",
+        "tool": "built-in-imagegen-edit"
+      },
+      "normalizedAuthority": {
+        "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/sources/imagegen-final-authority/building.fireseed.campfire.accepted-identity-1024.png",
+        "sha256": "06fb158bf234df68e70260336386739241a997d2f3e9850214751dc80d8363bc",
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      "supersededScaleEvidence": {
+        "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/sources/imagegen-final-authority/building.fireseed.campfire.accepted-identity-1024.png",
+        "sha256": "89b813693bf95b2015d7b7021f34224f02ff3f8143865dc107b2752f77eca97c",
+        "active": false
+      },
+      "layerAnchors": {
+        "identity": [
+          0.5,
+          0.5
+        ],
+        "contact-shadow": [
+          0.5,
+          0.5
+        ],
+        "flame": [
+          0.5,
+          0.5
+        ],
+        "emissive-mask": [
+          0.5,
+          0.5
+        ],
+        "local-light-mask": [
+          0.5,
+          0.5
+        ]
+      },
+      "productionMasters": {
+        "identity": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/identity/asset.building.fireseed.campfire.identity.master-1024.png",
+          "sha256": "c7116352483fd2c3f0588291e8517a71fa71928a71737f27f886f67c52d60278"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/contact-shadow/asset.building.fireseed.campfire.contact-shadow.master-1024.png",
+          "sha256": "9da7fbd6d255f9927b2b7522f23cfc5dfcef2815667b078a9bca65c6800c6b9a"
+        },
+        "emissive-mask": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/emissive-mask/asset.building.fireseed.campfire.emissive-mask.master-1024.png",
+          "sha256": "cbce4166067c28024a6319ed807e7305b21f245e13b1320a77e30fd9c2fe6648"
+        },
+        "local-light-mask": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/local-light-mask/asset.building.fireseed.campfire.local-light-mask.master-1024.png",
+          "sha256": "553923072a4081a22ca90e9018fc05b1709ca11a7ed84ee2d422f2e8fcd6fdcb"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/catalog-thumbnail/asset.building.fireseed.campfire.catalog-thumbnail.master-1024.png",
+          "sha256": "74efd9e5795081acec9c4a2e4d78f8ac01713e5f80902d57171c146bdf6bc8c3"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/compact-icon/asset.building.fireseed.campfire.compact-icon.master-1024.png",
+          "sha256": "0b427902d6e33b7be21cb8250856101d32613843fb20aee285feb8601c4a229c"
+        }
+      },
+      "flameFrames": [
+        {
+          "stableFrameId": "asset.building.fireseed.campfire.flame.frame-00",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.campfire.flame.frame-00.master-1024.png",
+          "sha256": "9747ca8a6238eb4ecd6c315436560bc5de9ddd135a543ae01b4c1020a591a9b6"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.campfire.flame.frame-01",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.campfire.flame.frame-01.master-1024.png",
+          "sha256": "1093e9f166b01f0768ef3a729e571d13fe507561467e5865f656946c76a15c0f"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.campfire.flame.frame-02",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.campfire.flame.frame-02.master-1024.png",
+          "sha256": "a37f954b72b26c8d186f2bfeec600d8ba1d360662c33fc95ddb3ebb80eb99fde"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.campfire.flame.frame-03",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.campfire.flame.frame-03.master-1024.png",
+          "sha256": "a88f41b0bebd0d4c395bc535ce9067704abd3b0a188435fbfd274a3cb25b6649"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.campfire.flame.frame-04",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.campfire.flame.frame-04.master-1024.png",
+          "sha256": "4027da72ff32b7bc1c13fa6e7eadd57ab1b64e4f2c9257e14e70b17e8869fcff"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.campfire.flame.frame-05",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.campfire.flame.frame-05.master-1024.png",
+          "sha256": "4610216f06d4540f0a1b21a23cdd658c7364da0d2f21d1ed01ac7c5d7e8e0bea"
+        }
+      ]
+    }
+  ],
+  "frameData": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/frame-data.json",
+    "sha256": "f676f446f32dc6b14210028fe0fbd7436a6d25eff5dd991bf8a61fec8d6e27c4"
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/qa-report.json",
+    "sha256": "e73e05427db5ced52edf851caafb3430678e510b7f8d5a98fff7c436585d9d42"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/hash-ledger.json",
+    "sha256": "17747b50282a66525e1ab63de2d09e8df1ceb6c20943083cc8a8a2e86c24d623"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-fireseed-standalone-lighting-buildings-v1/provenance.json",
+    "sha256": "26584c346fab512a3574209ca01976808f180382b8e7e6d405dcf5e13eea2ffb"
+  },
+  "contactSheet": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/qa/fireseed-standalone-lighting-production-contact-sheet-1920x1080.png",
+    "sha256": "07b0754be12cdd16648e5118d445f434c88201ed8f62f73d4443bac49900faa9",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "worldScaleEvidence": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/qa/fireseed-standalone-lighting-scale-and-mask-validation-1920x1080.png",
+    "sha256": "e9cddbec32c21fa2b7ec0c899462b61e2992624e4ccfb4fa9276e9a6011afb3f",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "scaleCorrection": {
+    "revision": 2,
+    "worldCellSize": 56,
+    "identityLogicalSize": [
+      64,
+      64
+    ],
+    "torchVisibleMaximum": [
+      37,
+      59
+    ],
+    "campfireVisibleMaximum": [
+      51,
+      49
+    ],
+    "catalogAndCompactIconScaleUnchanged": true
+  },
+  "functionalOverlayPolicy": "range and placement overlay are code-rendered; identity contains no light circle; local-light mask is a separate centered normalized presentation layer scaled by Runtime to 4/7 cell radius",
+  "renderLayerContract": {
+    "localLightMaskPlacement": "above-ground-below-all-world-identities",
+    "fixedRenderStackBottomToTop": [
+      "terrain-surface",
+      "local-light-mask",
+      "contact-shadow",
+      "building-identity",
+      "emissive-mask",
+      "flame",
+      "functional-overlays"
+    ],
+    "runtimeRule": "local-light-mask must use a fixed ground-lighting layer; it must not share the building identity container or participate in building y-sort"
+  }
+}

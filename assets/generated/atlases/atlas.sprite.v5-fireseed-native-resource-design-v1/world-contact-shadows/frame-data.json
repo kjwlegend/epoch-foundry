@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-fireseed-native-resource-design-v1",
+  "role": "world-contact-shadows",
+  "status": "production-consumable",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.world.resource-node.forest.contact-shadow",
+    "asset.world.resource-node.fireseed.fiber-grass.contact-shadow",
+    "asset.world.resource-node.fireseed.river-clay.contact-shadow",
+    "asset.world.resource-node.fireseed.flint.contact-shadow",
+    "asset.world.resource-node.fireseed.moss-gel.contact-shadow",
+    "asset.world.resource-node.fireseed.salt-crystal.contact-shadow"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/body@1x.png",
+        "sha256": "b3d2372adc4ee18d28f3de778185e6ea057257f48ddc3e2f31ab4679bb994816",
+        "size": [
+          720,
+          120
+        ]
+      },
+      "logicalFrameSize": [
+        112,
+        112
+      ],
+      "densityScale": 1,
+      "padding": 4,
+      "cellSize": [
+        120,
+        120
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.world.resource-node.forest.contact-shadow",
+          "resourceNodeId": "resource-node.forest",
+          "itemId": "item.wood",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.forest.contact-shadow@1x.png",
+          "sha256": "41014def94fb98c2b332f82401c7e46d8fa245de3d0e3383e10a0a8a40f01004",
+          "densityScale": 1,
+          "rect": [
+            4,
+            4,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.fireseed.fiber-grass.contact-shadow",
+          "resourceNodeId": "resource-node.fireseed.fiber-grass",
+          "itemId": "item.fireseed.fiber-grass",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.fireseed.fiber-grass.contact-shadow@1x.png",
+          "sha256": "f800baf910549c998d9d67613b2cdbe1b352c4a160f5ba789ac29ac4d5c19dad",
+          "densityScale": 1,
+          "rect": [
+            124,
+            4,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.fireseed.river-clay.contact-shadow",
+          "resourceNodeId": "resource-node.fireseed.river-clay",
+          "itemId": "item.fireseed.river-clay",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.fireseed.river-clay.contact-shadow@1x.png",
+          "sha256": "9819a36d6058eddcf1fb5e679fbad8d72bf7294259b18ea92c976288d881ca53",
+          "densityScale": 1,
+          "rect": [
+            244,
+            4,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.fireseed.flint.contact-shadow",
+          "resourceNodeId": "resource-node.fireseed.flint",
+          "itemId": "item.fireseed.flint",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.fireseed.flint.contact-shadow@1x.png",
+          "sha256": "d072ce797bc6f39771a6084d322a3e79d203a632602f0383b6fbc188fb7bb0a6",
+          "densityScale": 1,
+          "rect": [
+            364,
+            4,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.fireseed.moss-gel.contact-shadow",
+          "resourceNodeId": "resource-node.fireseed.moss-gel",
+          "itemId": "item.fireseed.moss-gel",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.fireseed.moss-gel.contact-shadow@1x.png",
+          "sha256": "4a030e7860d052dd3175ed1b91127a6b82a5fe6bcc4cea451a8a55a31fd82697",
+          "densityScale": 1,
+          "rect": [
+            484,
+            4,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.fireseed.salt-crystal.contact-shadow",
+          "resourceNodeId": "resource-node.fireseed.salt-crystal",
+          "itemId": "item.fireseed.salt-crystal",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.fireseed.salt-crystal.contact-shadow@1x.png",
+          "sha256": "ead222b36e3c6fc13e2b66df177cf01f01e5d5b454e5e41e3c9deb2b24bb103b",
+          "densityScale": 1,
+          "rect": [
+            604,
+            4,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/body@2x.png",
+        "sha256": "f659f3140dd35f88c9b04f3849ac7aa760c0584b5cbba7acf9e017205fbd06f3",
+        "size": [
+          1440,
+          240
+        ]
+      },
+      "logicalFrameSize": [
+        112,
+        112
+      ],
+      "densityScale": 2,
+      "padding": 8,
+      "cellSize": [
+        240,
+        240
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.world.resource-node.forest.contact-shadow",
+          "resourceNodeId": "resource-node.forest",
+          "itemId": "item.wood",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.forest.contact-shadow@2x.png",
+          "sha256": "9ba1d1ba666a4af8ec002a6ea157b6b602f6a6538b6ee85e0838e69bcc88b6f9",
+          "densityScale": 2,
+          "rect": [
+            8,
+            8,
+            224,
+            224
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.fireseed.fiber-grass.contact-shadow",
+          "resourceNodeId": "resource-node.fireseed.fiber-grass",
+          "itemId": "item.fireseed.fiber-grass",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.fireseed.fiber-grass.contact-shadow@2x.png",
+          "sha256": "b55c62d8dbd2c1fe941b96ce0fd3db961e4a4d681f1b7923a59e644cfef08d54",
+          "densityScale": 2,
+          "rect": [
+            248,
+            8,
+            224,
+            224
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.fireseed.river-clay.contact-shadow",
+          "resourceNodeId": "resource-node.fireseed.river-clay",
+          "itemId": "item.fireseed.river-clay",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.fireseed.river-clay.contact-shadow@2x.png",
+          "sha256": "b06978bf0b3048267d6cc182fb07e9291f97493ad301218a836f9f4cbfc6174d",
+          "densityScale": 2,
+          "rect": [
+            488,
+            8,
+            224,
+            224
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.fireseed.flint.contact-shadow",
+          "resourceNodeId": "resource-node.fireseed.flint",
+          "itemId": "item.fireseed.flint",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.fireseed.flint.contact-shadow@2x.png",
+          "sha256": "b543888ad519e14f1b962eb461692a95eb984378e2570d2611cd1f0c00089b68",
+          "densityScale": 2,
+          "rect": [
+            728,
+            8,
+            224,
+            224
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.fireseed.moss-gel.contact-shadow",
+          "resourceNodeId": "resource-node.fireseed.moss-gel",
+          "itemId": "item.fireseed.moss-gel",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.fireseed.moss-gel.contact-shadow@2x.png",
+          "sha256": "512d81381fc9d92f1855577c543554107e6842ec32e585314afb3bc3a7763f1b",
+          "densityScale": 2,
+          "rect": [
+            968,
+            8,
+            224,
+            224
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.fireseed.salt-crystal.contact-shadow",
+          "resourceNodeId": "resource-node.fireseed.salt-crystal",
+          "itemId": "item.fireseed.salt-crystal",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.fireseed.salt-crystal.contact-shadow@2x.png",
+          "sha256": "297a09c1fb4323719b7d535fba8f000b8accc0e681f2fd4c4ddb62ad02970117",
+          "densityScale": 2,
+          "rect": [
+            1208,
+            8,
+            224,
+            224
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  }
+}

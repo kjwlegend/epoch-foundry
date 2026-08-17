@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-planetary-native-resource-nodes-v1",
+  "atlasSetId": "atlas.sprite.v5-planetary-native-resource-nodes-v1",
+  "status": "production-ready-planetary-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "singleAuthority": true,
+  "authority": {
+    "path": "docs/game-design/v5/data/planetary-current-executable-v1.json",
+    "sha256": "196feee3d360663f57ce085823d2797f159e6ffbe39647e95aed8a3e13524148",
+    "status": "ACCEPTED-PRODUCT-FREEZE"
+  },
+  "versionContract": {
+    "contentVersion": "materials.7.0.0-fireseed-frontier-steam-electric-automation-planetary",
+    "rulesetVersion": "materials.7.0.0-fireseed-frontier-steam-electric-automation-planetary",
+    "scenarioId": "scenario.mvp.fireseed-frontier-steam-electric-automation-planetary-100x100",
+    "scenarioVersion": 7,
+    "worldGenerationVersion": 10,
+    "technologyCatalogVersion": "technology-path.current-executable.fireseed-frontier-steam-electric-automation-planetary-v1",
+    "saveSchemaTarget": "SaveGameV12",
+    "assetManifestIds": [
+      "v5-planetary-native-resource-nodes-v1",
+      "v5-planetary-material-items-v1",
+      "v5-planetary-building-identities-v1"
+    ],
+    "exactTupleRequired": true,
+    "mismatchedTuplePolicy": "reject-fail-closed-preserve-raw"
+  },
+  "currentCoverageCount": 6,
+  "holdPublishedCount": 0,
+  "records": [
+    {
+      "resourceNodeId": "resource-node.planetary.algae-biomass",
+      "labels": {
+        "zh-CN": "藻类生物质群落",
+        "en": "Algae biomass bed"
+      },
+      "outputItemId": "item.planetary.algae-biomass",
+      "behavior": "source.continuous",
+      "extractionGroupId": "extraction-group.planetary.algae-biomass",
+      "extractorBuildingId": "building.planetary.biosampler",
+      "extractionProfile": {
+        "intervalTicks": 200,
+        "outputAmount": 1,
+        "coverageMode": "all-authoritative-occupied-anchor-cells-must-match-resource"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "cluster": {
+        "kind": "seeded-algae-biomass-bed",
+        "minimumContiguousCells": 2,
+        "maximumContiguousCells": 6
+      },
+      "fixedGuarantee": {
+        "positions": [
+          {
+            "x": -35,
+            "y": -20
+          },
+          {
+            "x": -34,
+            "y": -20
+          }
+        ]
+      },
+      "revealTechnologyId": null,
+      "unlockTechnologyId": "technology.planetary.gather.01-remote-survey",
+      "bootstrapPolicy": "revealed-after-automation-to-planetary-transition-commit; extraction-locked-until-technology",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assets": {
+        "assetSetId": "asset.world.resource-node.planetary.algae-biomass",
+        "bodyAssetId": "asset.world.resource-node.planetary.algae-biomass.body",
+        "contactShadowAssetId": "asset.world.resource-node.planetary.algae-biomass.contact-shadow",
+        "compactIconAssetId": "asset.world.resource-node.planetary.algae-biomass.compact-icon",
+        "itemWorldAssetId": "asset.item.planetary.algae-biomass.world",
+        "itemIconAssetId": "asset.item.planetary.algae-biomass.icon"
+      },
+      "assetSetId": "asset.world.resource-node.planetary.algae-biomass",
+      "bodyAssetId": "asset.world.resource-node.planetary.algae-biomass.body",
+      "contactShadowAssetId": "asset.world.resource-node.planetary.algae-biomass.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.planetary.algae-biomass.compact-icon",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.algae-biomass.body.master-1024.png",
+        "sha256": "f2d1a2f6aca4836cf91262a9f3b3e27beb03a7d784e1952ca8e2fd4f4a7a8c6a"
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.algae-biomass.contact-shadow.master-1024.png",
+        "sha256": "a9903cf0001c7c5df3f0ff02317537831c0d31fa312cdd4a6319c8d41e2e1141"
+      },
+      "compactIconMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.algae-biomass.compact-icon.master-1024.png",
+        "sha256": "af1d095d7de2751178762f1773cc1859c1cbc2bcc47bf0231762878e26cb4f2d"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/imagegen/item.planetary.algae-biomass.review-source.png",
+        "sha256": "0f818cdecbfdc9c0bb271d50a8cad07b6f41bff9765ad28047ec264af2cc46ce",
+        "extractedPath": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/extracted/item.planetary.algae-biomass.extracted.png",
+        "extractedSha256": "24d7581afb861877a2146f2ac4824a29b00d3f2d76c26de07286e51eb09b37ec",
+        "imagegenFinalAuthority": true
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.planetary.basalt-fiber",
+      "labels": {
+        "zh-CN": "玄武岩纤维脉",
+        "en": "Basalt-fiber seam"
+      },
+      "outputItemId": "item.planetary.basalt-fiber",
+      "behavior": "source.continuous",
+      "extractionGroupId": "extraction-group.planetary.basalt-fiber",
+      "extractorBuildingId": "building.planetary.biosampler",
+      "extractionProfile": {
+        "intervalTicks": 220,
+        "outputAmount": 1,
+        "coverageMode": "all-authoritative-occupied-anchor-cells-must-match-resource"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "cluster": {
+        "kind": "seeded-basalt-fiber-seam",
+        "minimumContiguousCells": 2,
+        "maximumContiguousCells": 6
+      },
+      "fixedGuarantee": {
+        "positions": [
+          {
+            "x": -27,
+            "y": -20
+          },
+          {
+            "x": -26,
+            "y": -20
+          }
+        ]
+      },
+      "revealTechnologyId": null,
+      "unlockTechnologyId": "technology.planetary.gather.01-remote-survey",
+      "bootstrapPolicy": "revealed-after-automation-to-planetary-transition-commit; extraction-locked-until-technology",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assets": {
+        "assetSetId": "asset.world.resource-node.planetary.basalt-fiber",
+        "bodyAssetId": "asset.world.resource-node.planetary.basalt-fiber.body",
+        "contactShadowAssetId": "asset.world.resource-node.planetary.basalt-fiber.contact-shadow",
+        "compactIconAssetId": "asset.world.resource-node.planetary.basalt-fiber.compact-icon",
+        "itemWorldAssetId": "asset.item.planetary.basalt-fiber.world",
+        "itemIconAssetId": "asset.item.planetary.basalt-fiber.icon"
+      },
+      "assetSetId": "asset.world.resource-node.planetary.basalt-fiber",
+      "bodyAssetId": "asset.world.resource-node.planetary.basalt-fiber.body",
+      "contactShadowAssetId": "asset.world.resource-node.planetary.basalt-fiber.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.planetary.basalt-fiber.compact-icon",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.basalt-fiber.body.master-1024.png",
+        "sha256": "dad6b89a52fbdb67c29936dc8abd45d52bfe187ded8bf721d8b60cc231858df4"
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.basalt-fiber.contact-shadow.master-1024.png",
+        "sha256": "b49f018b1f76b1af435bdff9fba9f170cea87b4aef1a8f61cbfb9eb8ab0974ef"
+      },
+      "compactIconMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.basalt-fiber.compact-icon.master-1024.png",
+        "sha256": "9c95aa866a2bfbb6ed83af352ed9d2a1c9b7062eec7d6df53848c8480590f5d5"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/imagegen/item.planetary.basalt-fiber.review-source.png",
+        "sha256": "c786d24a9c6ac513cc62cc29496fa5dede5013484ca60fbd2a5a494aaa6e5c2e",
+        "extractedPath": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/extracted/item.planetary.basalt-fiber.extracted.png",
+        "extractedSha256": "67300cfe5a69a12c9f5522872f5bce3722e32aec70892b0f9d159445cb5e8031",
+        "imagegenFinalAuthority": true
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.planetary.titanium-sand",
+      "labels": {
+        "zh-CN": "钛砂矿床",
+        "en": "Titanium-sand deposit"
+      },
+      "outputItemId": "item.planetary.titanium-sand",
+      "behavior": "source.continuous",
+      "extractionGroupId": "extraction-group.planetary.titanium-sand",
+      "extractorBuildingId": "building.planetary.extractor-titanium-sand",
+      "extractionProfile": {
+        "intervalTicks": 240,
+        "outputAmount": 1,
+        "coverageMode": "all-authoritative-occupied-anchor-cells-must-match-resource"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "cluster": {
+        "kind": "seeded-titanium-sand-deposit",
+        "minimumContiguousCells": 1,
+        "maximumContiguousCells": 4
+      },
+      "fixedGuarantee": {
+        "positions": [
+          {
+            "x": -35,
+            "y": -12
+          }
+        ]
+      },
+      "revealTechnologyId": "technology.planetary.gather.02-biological-extraction",
+      "unlockTechnologyId": "technology.planetary.gather.02-biological-extraction",
+      "bootstrapPolicy": "hidden-until-reveal-and-extraction-technology",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assets": {
+        "assetSetId": "asset.world.resource-node.planetary.titanium-sand",
+        "bodyAssetId": "asset.world.resource-node.planetary.titanium-sand.body",
+        "contactShadowAssetId": "asset.world.resource-node.planetary.titanium-sand.contact-shadow",
+        "compactIconAssetId": "asset.world.resource-node.planetary.titanium-sand.compact-icon",
+        "itemWorldAssetId": "asset.item.planetary.titanium-sand.world",
+        "itemIconAssetId": "asset.item.planetary.titanium-sand.icon"
+      },
+      "assetSetId": "asset.world.resource-node.planetary.titanium-sand",
+      "bodyAssetId": "asset.world.resource-node.planetary.titanium-sand.body",
+      "contactShadowAssetId": "asset.world.resource-node.planetary.titanium-sand.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.planetary.titanium-sand.compact-icon",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.titanium-sand.body.master-1024.png",
+        "sha256": "7f322f6b4675358161e3220ce9345ff0cfafab64aff2704dce6c1eeedcb2848c"
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.titanium-sand.contact-shadow.master-1024.png",
+        "sha256": "f47897c3f792f8c541160a4f625e19db74db26a5f2f766b6f1c02a27e850a8e3"
+      },
+      "compactIconMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.titanium-sand.compact-icon.master-1024.png",
+        "sha256": "d5a6f5340e16663ef5d7ba641c914700f472ab6176cad8dbe27464946749dd15"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/imagegen/item.planetary.titanium-sand.review-source.png",
+        "sha256": "4ba42e2226c543d2213895f3737660a0e43cc07f33c4fb0c701277e05c281a27",
+        "extractedPath": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/extracted/item.planetary.titanium-sand.extracted.png",
+        "extractedSha256": "d7a6d446caf2b5629b0a12c5f4f767293e76ce6ac4f8369fadd52cb5478112ac",
+        "imagegenFinalAuthority": true
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.planetary.atmospheric-nitrogen",
+      "labels": {
+        "zh-CN": "富氮气涌",
+        "en": "Nitrogen-rich vent"
+      },
+      "outputItemId": "item.planetary.atmospheric-nitrogen",
+      "behavior": "source.continuous",
+      "extractionGroupId": "extraction-group.planetary.atmospheric-nitrogen",
+      "extractorBuildingId": "building.planetary.extractor-atmospheric-nitrogen",
+      "extractionProfile": {
+        "intervalTicks": 260,
+        "outputAmount": 1,
+        "coverageMode": "all-authoritative-occupied-anchor-cells-must-match-resource"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "cluster": {
+        "kind": "seeded-nitrogen-rich-vent",
+        "minimumContiguousCells": 2,
+        "maximumContiguousCells": 6
+      },
+      "fixedGuarantee": {
+        "positions": [
+          {
+            "x": -28,
+            "y": -12
+          },
+          {
+            "x": -28,
+            "y": -11
+          }
+        ]
+      },
+      "revealTechnologyId": "technology.planetary.gather.03-atmospheric-harvesting",
+      "unlockTechnologyId": "technology.planetary.gather.03-atmospheric-harvesting",
+      "bootstrapPolicy": "hidden-until-reveal-and-extraction-technology",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assets": {
+        "assetSetId": "asset.world.resource-node.planetary.atmospheric-nitrogen",
+        "bodyAssetId": "asset.world.resource-node.planetary.atmospheric-nitrogen.body",
+        "contactShadowAssetId": "asset.world.resource-node.planetary.atmospheric-nitrogen.contact-shadow",
+        "compactIconAssetId": "asset.world.resource-node.planetary.atmospheric-nitrogen.compact-icon",
+        "itemWorldAssetId": "asset.item.planetary.atmospheric-nitrogen.world",
+        "itemIconAssetId": "asset.item.planetary.atmospheric-nitrogen.icon"
+      },
+      "assetSetId": "asset.world.resource-node.planetary.atmospheric-nitrogen",
+      "bodyAssetId": "asset.world.resource-node.planetary.atmospheric-nitrogen.body",
+      "contactShadowAssetId": "asset.world.resource-node.planetary.atmospheric-nitrogen.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.planetary.atmospheric-nitrogen.compact-icon",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.atmospheric-nitrogen.body.master-1024.png",
+        "sha256": "6c0e389796505e75d5df12debd6381a8bd0b8c4efe5fb111e9fb605ddc11a054"
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.atmospheric-nitrogen.contact-shadow.master-1024.png",
+        "sha256": "dff95f40a7d05db4c9480427c9ad1d92173e04d9b1f2a8ad237dfdc4027cd3cb"
+      },
+      "compactIconMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.atmospheric-nitrogen.compact-icon.master-1024.png",
+        "sha256": "a5fa6bdb9d03da4363edc5fa044abfbb02493a77280136f920d9df07ebc124e7"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/imagegen/item.planetary.atmospheric-nitrogen.review-source.png",
+        "sha256": "05786182cceb5dd3738d606c36cac5df6f874662b3c281ced673e7d09ceb27af",
+        "extractedPath": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/extracted/item.planetary.atmospheric-nitrogen.extracted.png",
+        "extractedSha256": "0909c7ee9be33d11c384f8f2537485601e5ee07c6cd35707183582de895c4e6d",
+        "imagegenFinalAuthority": true
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.planetary.saline-water",
+      "labels": {
+        "zh-CN": "盐水池",
+        "en": "Saline-water pool"
+      },
+      "outputItemId": "item.planetary.saline-water",
+      "behavior": "source.continuous",
+      "extractionGroupId": "extraction-group.planetary.saline-water",
+      "extractorBuildingId": "building.planetary.extractor-saline-water",
+      "extractionProfile": {
+        "intervalTicks": 280,
+        "outputAmount": 1,
+        "coverageMode": "all-authoritative-occupied-anchor-cells-must-match-resource"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "cluster": {
+        "kind": "seeded-saline-water-pool",
+        "minimumContiguousCells": 2,
+        "maximumContiguousCells": 6
+      },
+      "fixedGuarantee": {
+        "positions": [
+          {
+            "x": -35,
+            "y": -4
+          },
+          {
+            "x": -35,
+            "y": -3
+          }
+        ]
+      },
+      "revealTechnologyId": "technology.planetary.gather.04-titanium-mining",
+      "unlockTechnologyId": "technology.planetary.gather.04-titanium-mining",
+      "bootstrapPolicy": "hidden-until-reveal-and-extraction-technology",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assets": {
+        "assetSetId": "asset.world.resource-node.planetary.saline-water",
+        "bodyAssetId": "asset.world.resource-node.planetary.saline-water.body",
+        "contactShadowAssetId": "asset.world.resource-node.planetary.saline-water.contact-shadow",
+        "compactIconAssetId": "asset.world.resource-node.planetary.saline-water.compact-icon",
+        "itemWorldAssetId": "asset.item.planetary.saline-water.world",
+        "itemIconAssetId": "asset.item.planetary.saline-water.icon"
+      },
+      "assetSetId": "asset.world.resource-node.planetary.saline-water",
+      "bodyAssetId": "asset.world.resource-node.planetary.saline-water.body",
+      "contactShadowAssetId": "asset.world.resource-node.planetary.saline-water.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.planetary.saline-water.compact-icon",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.saline-water.body.master-1024.png",
+        "sha256": "1dcfb85519e7d7fc7eac4d75213c4ee33f1ab8d0a5cf2c4e84853ec49af70ddd"
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.saline-water.contact-shadow.master-1024.png",
+        "sha256": "45f886d2c5b0d74bdb590341a90ec76440b177277eda3cc63c1fb5d4ce59eb17"
+      },
+      "compactIconMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.saline-water.compact-icon.master-1024.png",
+        "sha256": "e7d7549639dae57468f1cb8da7ab9e76ccaf9aeb56f0ad8d252d8f4af4f2c5e7"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/imagegen/item.planetary.saline-water.review-source.png",
+        "sha256": "8c308e3fa937d2bbe52b5f0a16b1cb1ddb77b2a1c590a4ac55885affee5ab72e",
+        "extractedPath": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/extracted/item.planetary.saline-water.extracted.png",
+        "extractedSha256": "88d64f991b2a94d9d9ce2860493347000733e599e1232a4671f01f4776c34b43",
+        "imagegenFinalAuthority": true
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.planetary.microbial-culture",
+      "labels": {
+        "zh-CN": "微生物菌床",
+        "en": "Microbial-culture bed"
+      },
+      "outputItemId": "item.planetary.microbial-culture",
+      "behavior": "source.continuous",
+      "extractionGroupId": "extraction-group.planetary.microbial-culture",
+      "extractorBuildingId": "building.planetary.extractor-microbial-culture",
+      "extractionProfile": {
+        "intervalTicks": 300,
+        "outputAmount": 1,
+        "coverageMode": "all-authoritative-occupied-anchor-cells-must-match-resource"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "cluster": {
+        "kind": "seeded-microbial-culture-bed",
+        "minimumContiguousCells": 4,
+        "maximumContiguousCells": 9
+      },
+      "fixedGuarantee": {
+        "positions": [
+          {
+            "x": -27,
+            "y": -4
+          },
+          {
+            "x": -26,
+            "y": -4
+          },
+          {
+            "x": -27,
+            "y": -3
+          },
+          {
+            "x": -26,
+            "y": -3
+          }
+        ]
+      },
+      "revealTechnologyId": "technology.planetary.gather.05-saline-pumping",
+      "unlockTechnologyId": "technology.planetary.gather.05-saline-pumping",
+      "bootstrapPolicy": "hidden-until-reveal-and-extraction-technology",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assets": {
+        "assetSetId": "asset.world.resource-node.planetary.microbial-culture",
+        "bodyAssetId": "asset.world.resource-node.planetary.microbial-culture.body",
+        "contactShadowAssetId": "asset.world.resource-node.planetary.microbial-culture.contact-shadow",
+        "compactIconAssetId": "asset.world.resource-node.planetary.microbial-culture.compact-icon",
+        "itemWorldAssetId": "asset.item.planetary.microbial-culture.world",
+        "itemIconAssetId": "asset.item.planetary.microbial-culture.icon"
+      },
+      "assetSetId": "asset.world.resource-node.planetary.microbial-culture",
+      "bodyAssetId": "asset.world.resource-node.planetary.microbial-culture.body",
+      "contactShadowAssetId": "asset.world.resource-node.planetary.microbial-culture.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.planetary.microbial-culture.compact-icon",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.microbial-culture.body.master-1024.png",
+        "sha256": "234c2b8f357389e9afd990f3d1fd47a8ff0613e1c07f8f39ad5ebf700f2a5b50"
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.microbial-culture.contact-shadow.master-1024.png",
+        "sha256": "89f79f58f4a27bd9d3269031592c9ff8c48fa4357db6bcd3c49e7d98cb28d7ad"
+      },
+      "compactIconMaster": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/masters/asset.world.resource-node.planetary.microbial-culture.compact-icon.master-1024.png",
+        "sha256": "29c80b4aa0cf17cad97596b571093be2077c62aec6586f09bffe2f24baf5e7f7"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/imagegen/item.planetary.microbial-culture.review-source.png",
+        "sha256": "9cfc1b6a540808c9ee954df6c865a6e868f4ef9289496a3614b85154fbfe237a",
+        "extractedPath": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/extracted/item.planetary.microbial-culture.extracted.png",
+        "extractedSha256": "cf10f0b414a476d07bf3b7454ddaa73cb06c7fb028780992a6774fa35b2574d6",
+        "imagegenFinalAuthority": true
+      }
+    }
+  ],
+  "frameData": {
+    "body": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/frame-data.json",
+      "sha256": "f8ec169c3c194cc484c42351d140b0c634c02c64f0f162044a27fd7a241a1945"
+    },
+    "contact-shadow": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/contact-shadow/frame-data.json",
+      "sha256": "4330a8c8d4f8a4b874ea2e2c0b1185ca7e1eff313e0f95577eba93b87eb2db65"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/compact-icons/frame-data.json",
+      "sha256": "ef52a2aef39fad6d7809eef10266826e9f2b00400b6f81955478fad388a8a7b8"
+    }
+  },
+  "evidence": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/qa/planetary-native-resource-nodes-contact-sheet-1920x1080.png",
+      "sha256": "5bbaee29ff1bbd3e1925101eb32f52ba491e835db91e1f0014370c609dd10096",
+      "kind": "production-contact-sheet"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/qa/planetary-native-resource-nodes-world-scale-1920x1080.png",
+      "sha256": "f7f195c4d1c11166012d45b39d066d77d88d01242795029ee05c0da51eff2072",
+      "kind": "1920x1080-world-scale"
+    }
+  ],
+  "provenance": {
+    "path": "assets/licenses/v5-planetary-native-resource-nodes-v1/provenance.json",
+    "sha256": "ab01e1d4be162b61bd028d3be004c9ab55b674f4932c7915ca7bae46fe99799d"
+  },
+  "publicationBoundary": "asset publication is CURRENT-only and fail-closed; Runtime wiring waits for AG-03 exact tuple and AG-05 integration",
+  "nonGoals": [
+    "item-family-publication",
+    "building-family-publication",
+    "HOLD-publication",
+    "filename-inference",
+    "generic-fallback",
+    "alias"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-fireseed-building-expansion-v1",
+  "classification": "imagegen-final-authority-production-library",
+  "sourceProvider": "OpenAI built-in ImageGen",
+  "author": "AG-06 visual art direction and OpenAI ImageGen",
+  "generatedAt": "2026-08-14",
+  "license": "project-generated; external redistribution terms are not asserted by this manifest",
+  "promptRecord": {
+    "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/prompts/fireseed-building-expansion-prompts.md",
+    "sha256": "01b149b95557f9915437aa25c838e3a537523f7ad4a35c71c2bbc85b1a173e57"
+  },
+  "authority": {
+    "path": "outputs/v5-tech-tree-master-20260812/V5-全量材料科技建筑与配方总表.xlsx",
+    "sha256": "b6b2b96412c54133506716dd08c7452a27f5e54d66b66acbf2537020c86b548d"
+  },
+  "runtimeEvidence": {
+    "path": ".tmp/runtime-evidence/current-main-play-1920x1080-20260811T0225+0800.png",
+    "sha256": "205c1a11023d2c853638e639ca754e89c4d7b4844817fde0659ff9ba55d16051",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "visualDirection": "Fireseed continuity: hand-hewn timber, stone, fired clay, woven reeds, rope and resin; no Frontier-era dressed iron or industrial workshop language.",
+  "productionMethod": "Eight independent built-in ImageGen calls, workspace-preserved chroma originals, official remove_chroma_key extraction, deterministic identity/shadow/catalog/icon split and direct 1x/2x renders.",
+  "sourceRecords": [
+    {
+      "buildingId": "building.fireseed.fiber-vat",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/imagegen/fiber-vat-chroma.png",
+        "sha256": "11a2236946175458382923ade46b67be3c7ff695114d4eee653296b6d6c5512d"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/extracted/fiber-vat.png",
+        "sha256": "b270c46ca20ba7ec4c1386c8d98876806ebb4f04e4230df0cce8b642e5427cc2"
+      }
+    },
+    {
+      "buildingId": "building.fireseed.clay-kiln",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/imagegen/clay-kiln-chroma.png",
+        "sha256": "db344962966a0e7c559bb2206f88ac73bdde96ecfe0dc96e36802f2f20e7fbf1"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/extracted/clay-kiln.png",
+        "sha256": "62eaf7da0e0e07de636b4227a2a6f1003123976adf450e85a03f4a21d0468c78"
+      }
+    },
+    {
+      "buildingId": "building.fireseed.stone-mill",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/imagegen/stone-mill-chroma.png",
+        "sha256": "8214786051896953698cbd0b4a028cf5e31ab1d1fb7c411b1621938b13608a97"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/extracted/stone-mill.png",
+        "sha256": "42ad2c45aa9df2d3c926245e0985c04eea43c16d8e0ff25f70d7c7d549b3c540"
+      }
+    },
+    {
+      "buildingId": "building.fireseed.basic-assembler",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/imagegen/basic-assembler-chroma.png",
+        "sha256": "b9b281e8c30ef6089a957ce4b2eb36b08a24637e7fc105a819d20deb0f65cc13"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/extracted/basic-assembler.png",
+        "sha256": "0f9d8dfaed32bfa2438d137e2004158172bcaacf313d1aa11173a90a62a417a8"
+      }
+    },
+    {
+      "buildingId": "building.fireseed.mechanism-bench",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/imagegen/mechanism-bench-chroma.png",
+        "sha256": "eb8326d317a4a996476993a832f5c1bd9c293fe0611385814453b789f3ab778a"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/extracted/mechanism-bench.png",
+        "sha256": "f0ad8429cd99fde0b30cbb46a459a0f8f230c39702138fb530a31c34af5d1e56"
+      }
+    },
+    {
+      "buildingId": "building.fireseed.supply-workbench",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/imagegen/supply-workbench-chroma.png",
+        "sha256": "81440e3d5f6ccad8c67455b95b7e56f323f0454a5aa0347a1248bb91c35f3c27"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/extracted/supply-workbench.png",
+        "sha256": "ce6b2a48f69ae4ccce4f968298550e741a9628708447fdc41bf80ba25c55e58f"
+      }
+    },
+    {
+      "buildingId": "building.fireseed.research-hearth",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/imagegen/research-hearth-chroma.png",
+        "sha256": "a78c979abd8e6cc587711cb6ea1433851f6ac5b619d0615c0f665ed7d160d359"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/extracted/research-hearth.png",
+        "sha256": "7bbd7ecb1fe723ca626a25e8d39fb0e7099d94309a4e7fb0bb22788d46c555fa"
+      }
+    },
+    {
+      "buildingId": "building.fireseed.camp-depot",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/imagegen/camp-depot-chroma.png",
+        "sha256": "b80820e20fb58910476ce26b3c706c13cd558809a020d90350d2b0436221eecf"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/sources/extracted/camp-depot.png",
+        "sha256": "270c0fa0a6e851ab4872de41037fc458a3c263bd4c356b7e1b00b113e8ac5ec3"
+      }
+    }
+  ],
+  "publicationPolicy": "All eight workbook proposal buildings remain visual-library HOLD assets. No buildability or Runtime publication is claimed."
+}

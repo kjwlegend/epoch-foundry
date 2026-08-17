@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-frontier-building-identities-v1",
+  "classification": "imagegen-final-authority-production-current-with-hold-library-record",
+  "styleEvolution": "Fireseed visual continuity evolved through dressed stone, measured hardwood, fired clay, wrought iron, cool mineral accents, glassmaking and organized survey/civic craft; no steam/electric/modern-industry leap",
+  "authorities": {
+    "currentExecutablePacket": {
+      "path": "docs/game-design/v5/data/fireseed-frontier-current-executable-v1.json",
+      "sha256": "cf030b880d87a0f5326a4d8ce4c1ef92b15c7b7f61993ad5f70ade7ff24600f8"
+    },
+    "workbook": {
+      "path": "outputs/v5-tech-tree-master-20260812/V5-全量材料科技建筑与配方总表.xlsx",
+      "sha256": "90aa5471d4246db21a938e89c939e8087495ebc58700fd8cabc9ee14cd8a7957"
+    }
+  },
+  "sourceRecords": [
+    {
+      "buildingId": "building.extractor.surface-mine",
+      "mode": "accepted-existing-masters",
+      "world": {
+        "path": "assets/source/sprites/v5-fireseed-building-identities-v1/masters/asset.building.extractor.surface-mine.body.png",
+        "sha256": "1ef46c5edb1b6dc30bae907b9e709a13e11728b976adc4cbea9c40161b6ec3e6"
+      },
+      "catalog": {
+        "path": "assets/source/sprites/v5-current-build-catalog-v1/masters/asset.building.extractor.surface-mine.catalog-art.png",
+        "sha256": "06365485e408563180c2e28238c198ff78218ffe94eb0a0daa35604d1dcd28d6"
+      }
+    },
+    {
+      "buildingId": "building.frontier.frontier-quarry",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/frontier_quarry-chroma.png",
+        "sha256": "d0b1d7eb508d48bfd33fac4f57468f4df391c4732fe116c8b4275977d131461b"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/frontier_quarry.png",
+        "sha256": "5277e4c994849d64209bb9ff536a3a127add6126227aa092bfe8ba4f8707431b"
+      },
+      "dividerColumn": 1029
+    },
+    {
+      "buildingId": "building.frontier.ore-smelter",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/ore_smelter-chroma.png",
+        "sha256": "5dccf5e741e00b716e7844cacd6f1b69c5be391f17c83f852105b60153d40101"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/ore_smelter.png",
+        "sha256": "93796030297dc86e8f89b70bb308cc6e5d428cb081a1512687dcbe4ca56940f0"
+      },
+      "dividerColumn": 984
+    },
+    {
+      "buildingId": "building.frontier.lime-kiln",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/lime_kiln-chroma.png",
+        "sha256": "c9fbe6766ee6afd8501950cf203ed6e196822a738326f07e1c249bbfdeb86532"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/lime_kiln.png",
+        "sha256": "dcece9baee2639b13e84ea8a679099c310689f87dc6854dc56a42af36781783b"
+      },
+      "dividerColumn": 957
+    },
+    {
+      "buildingId": "building.frontier.glassworks",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/glassworks-chroma.png",
+        "sha256": "7dc65b66a3c0a960b1dfa3bf79a41f9b2bc17c1721e484706025a6f127db6013"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/glassworks.png",
+        "sha256": "dbd3d672411aa23bbe8369ae2cee82aa9127faf6c3caa1002cac2d6321441032"
+      },
+      "dividerColumn": 802
+    },
+    {
+      "buildingId": "building.frontier.fiber-loom",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/fiber_loom-chroma.png",
+        "sha256": "c2410645e22ffb8c1588865e46eb6a25bb250a5e5b6b52d4582a1e87f91fe85c"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/fiber_loom.png",
+        "sha256": "68b358e1457ccaeae36d419a70a5c5679fbe64a6866c2252367ecdaa9fa64156"
+      },
+      "dividerColumn": 787
+    },
+    {
+      "buildingId": "building.frontier.frame-assembler",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/frame_assembler-chroma.png",
+        "sha256": "893594a5f48ddef364ec4f2ee501fb56ff3bfa50d768d300b12b8c0f4f96b99d"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/frame_assembler.png",
+        "sha256": "90843661667c6cd8e067a87f094610df84010175a192c486373f03eea07b328b"
+      },
+      "dividerColumn": 1020
+    },
+    {
+      "buildingId": "building.frontier.mechanical-workshop",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/mechanical_workshop-chroma.png",
+        "sha256": "2e8cdc205dce2958ce04eb0f3f989e13ead50a94f56d6648452822a0bdb0fad1"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/mechanical_workshop.png",
+        "sha256": "009c64801757eca92584c83d9e1b22d2f4d9136b6b8c06e2ac6fb6c37087323f"
+      },
+      "dividerColumn": 811
+    },
+    {
+      "buildingId": "building.frontier.precision-bench",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/precision_bench-chroma.png",
+        "sha256": "ca4c762443d2c0c3fd9782b9d5c7884f33f133886b6f94c2f39faa024182ba85"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/precision_bench.png",
+        "sha256": "7af8f1f4ce0135fb250329ef7f4674aa9e3d171372f3edece1aef2adfb566660"
+      },
+      "dividerColumn": 1041
+    },
+    {
+      "buildingId": "building.frontier.frontier-laboratory",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/frontier_laboratory-chroma.png",
+        "sha256": "bd7819f88ad119beab7ab7ee5d109a37429626b8677fcf6e256668d41f545192"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/frontier_laboratory.png",
+        "sha256": "7a157eed1671c70d13cb2e8c4a2c5009b85bdb9720b19e008ddbcc4999903394"
+      },
+      "dividerColumn": 1035
+    },
+    {
+      "buildingId": "building.frontier.settlement-depot",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/settlement_depot-chroma.png",
+        "sha256": "bb3002ecd1ca88eae5a7e72bb7e07f2df804d9aa55fb80beb832618ea1a2f594"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/settlement_depot.png",
+        "sha256": "71a3bca729b9cfb3db6d625cfe21501e47c36964b7ce60aaf689bdb6b70c065d"
+      },
+      "dividerColumn": 984
+    },
+    {
+      "buildingId": "building.frontier.roadworks-yard",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/roadworks_yard-chroma.png",
+        "sha256": "57305622bb566719693541efd07a10b08bf429aa9de405d301335185f0ca3ccb"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/roadworks_yard.png",
+        "sha256": "984cf3c335fb52ae54db4ff5b7407e26a619eadfc8a6d6dbc218b4cda7e0b46b"
+      },
+      "dividerColumn": 1034
+    },
+    {
+      "buildingId": "building.frontier.frontier-civic-hall",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/frontier_civic_hall-chroma.png",
+        "sha256": "8e8a945b20c0d68a98226c4bad19449ed93f5b1fa0d796d91645cb20d9ba401e"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/frontier_civic_hall.png",
+        "sha256": "7a8e486284ffd42ccd1e4972b0ca34690804df9e177007c35061385fbbb1bd85"
+      },
+      "dividerColumn": 999
+    },
+    {
+      "buildingId": "building.frontier.extractor-quartz-sand",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/extractor_quartz_sand-chroma.png",
+        "sha256": "7b8c2afaf69952ae59b87dfc0e556ab95d606b56e32dec1ed04c762378401f3e"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/extractor_quartz_sand.png",
+        "sha256": "4a6e9fa187c47a9acbdfc8ecfacd159887d3f07a009b23820a15b80d6222239b"
+      },
+      "dividerColumn": 984
+    },
+    {
+      "buildingId": "building.frontier.extractor-sulfur-clay",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/extractor_sulfur_clay-chroma.png",
+        "sha256": "83a6d7132c5fc01a0d0b841d2ac57958f288ef0e9b766b6de0300fac97e6ccbd"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/extractor_sulfur_clay.png",
+        "sha256": "c2303c417fdc11cf5bcc3429534f5cbc99d2ae53e7b4ad0ea75ded4b23ae9334"
+      },
+      "dividerColumn": 915
+    },
+    {
+      "buildingId": "building.frontier.extractor-hardwood",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/extractor_hardwood-chroma.png",
+        "sha256": "28d7d7959117bc12f5d107a960b7e68a7a1d82a6f52a817fc4164fa8d595aeac"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/extractor_hardwood.png",
+        "sha256": "0162fdd2f118f5bbdaa0def674b2876456a925ed82748ec59fbd5e76a1d38f71"
+      },
+      "dividerColumn": 971
+    },
+    {
+      "buildingId": "building.frontier.extractor-mineral-fiber",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/extractor_mineral_fiber-chroma.png",
+        "sha256": "54b77940445d7581fb2437ee83e3c01a95d287f8e0702febcf80e136c405d54b"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/extractor_mineral_fiber.png",
+        "sha256": "a40372166aebf6c3d02b33b015f09f8e6c0a8b1f57e0cc0b2531657c5363363a"
+      },
+      "dividerColumn": 816
+    },
+    {
+      "buildingId": "building.frontier.enclosed-lantern",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/imagegen/enclosed_lantern-chroma.png",
+        "sha256": "bc26e1a2950e16084f501db3a6a1fcc59570dfd0743cbaab9a195c5d1bc5b96b"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-building-identities-v1/sources/extracted/enclosed_lantern.png",
+        "sha256": "386c16661c3bcc8de7cbdfdaa8a048361e99dff29041d200ed71c592ba6d6b4f"
+      },
+      "dividerColumn": 912
+    }
+  ],
+  "productionMethod": "17 independent built-in ImageGen calls plus one accepted surface-mine reuse; official chroma removal; deterministic role split, shadows, emissive, direct 1x/2x",
+  "publicationPolicy": "publish exactly 17 CURRENT building records; settlement-depot stays library-only HOLD"
+}

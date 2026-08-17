@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-fireseed-world-resource-nodes-v1",
+  "scopeClassification": "later-era-four-forest-superseded",
+  "catalogAuthority": {
+    "path": "docs/game-design/v5/31-world-resource-node-catalog.md",
+    "sha256": "afe5eea492095d02b4be63c7b27b058980166b1b412abf936b96ddf749d1a14d"
+  },
+  "workbookAuthority": {
+    "path": "outputs/v5-tech-tree-master-20260812/V5-全量材料科技建筑与配方总表.xlsx",
+    "sha256": "b8bc03fc0061818bafc5f0c083e01c0d896a5a1271c899a0b200b760f06cc0b5"
+  },
+  "classification": "repo-owned built-in ImageGen final authority",
+  "worldBodyDecision": "reuse byte-identical accepted independent world masters after visual review",
+  "worldSourceFamily": "v5-current-resource-presentation-v1",
+  "compactIconDecision": "five independently generated built-in ImageGen outputs use each accepted world body only as identity reference; official chroma-key extraction; not a world-body crop or resize",
+  "compactIconImageGenCalls": 5,
+  "officialRemoveChromaKeyHelper": "imagegen/remove_chroma_key.py",
+  "helperArguments": [
+    "--auto-key",
+    "border",
+    "--soft-matte",
+    "--transparent-threshold",
+    "12",
+    "--opaque-threshold",
+    "220",
+    "--despill"
+  ],
+  "helperRetries": 0,
+  "fallbackCliUsed": false,
+  "promptRecord": {
+    "path": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/prompts/compact-node-icons.md",
+    "sha256": "d06b32b227c4453505c07a0758f5cff9d5a8a2443470879dada0774adb23e9fb"
+  },
+  "lineage": [
+    {
+      "stableAssetId": "asset.world.resource-node.coal-layer",
+      "resourceNodeId": "resource-node.coal-layer",
+      "outputItemId": "item.coal",
+      "worldBody": {
+        "sourceChroma": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/sources/chroma/asset.world.resource-node.coal-layer.chroma.png",
+        "bodyMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.coal-layer.body.png",
+        "bodyMasterSha256": "4f4c06d900a7a36fa5cc1a4271fa0087d7f19ee18761dea7f55ae346ed5ec748",
+        "contactShadowMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.coal-layer.contact-shadow.png",
+        "contactShadowMasterSha256": "94beb966e6973551b46e422218f44296274463287d13d92158cc6233a2070f96"
+      },
+      "compactIcon": {
+        "stableAssetId": "asset.world.resource-node.coal-layer.compact-icon",
+        "independentImageGenCall": true,
+        "imageGenOutputCopiedByteIdenticalIntoWorkspace": true,
+        "workspaceChromaSource": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/sources/chroma-icons/asset.world.resource-node.coal-layer.compact-icon.chroma.png",
+        "workspaceChromaSourceSha256": "535653f4e07136719d2a9886ae692fae447f028fc06bc861617d692670e763d3",
+        "helperOutput": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.coal-layer.compact-icon.helper-output.png",
+        "helperOutputSha256": "abee58da643e54783410f516dc86644ff89e114270d3dafa2ab2923be86daa7f",
+        "master": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.coal-layer.compact-icon.body.png",
+        "masterSha256": "0506f1192bec510a4831828425c46c84762eee408addf0b8c5f2dfd92038b71c",
+        "worldBodyUsedAsIdentityReferenceOnly": true
+      }
+    },
+    {
+      "stableAssetId": "asset.world.resource-node.iron-surface",
+      "resourceNodeId": "resource-node.iron-surface",
+      "outputItemId": "item.iron-ore",
+      "worldBody": {
+        "sourceChroma": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/sources/chroma/asset.world.resource-node.iron-surface.chroma.png",
+        "bodyMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.iron-surface.body.png",
+        "bodyMasterSha256": "8789f2e772cfafd89243c53af1957fd3e746b4a3ca8825a58b6656b0a171c87f",
+        "contactShadowMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.iron-surface.contact-shadow.png",
+        "contactShadowMasterSha256": "5a4d7dd2d7d760a7b9fd296523ece14cb1e032b344980c66f762a68b12dfee86"
+      },
+      "compactIcon": {
+        "stableAssetId": "asset.world.resource-node.iron-surface.compact-icon",
+        "independentImageGenCall": true,
+        "imageGenOutputCopiedByteIdenticalIntoWorkspace": true,
+        "workspaceChromaSource": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/sources/chroma-icons/asset.world.resource-node.iron-surface.compact-icon.chroma.png",
+        "workspaceChromaSourceSha256": "4fe69bd144ec2dd678ec82e022ee7303d2205b3ad579b4e38225a330e6daa340",
+        "helperOutput": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.iron-surface.compact-icon.helper-output.png",
+        "helperOutputSha256": "be1d849abb1762cf72c38a509107710b6b2a289e9df8e10735d06d79afc40125",
+        "master": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.iron-surface.compact-icon.body.png",
+        "masterSha256": "8e66857855cd116ce4e0c1448b2bcb489ce29fd37e457178d8c561659871c01b",
+        "worldBodyUsedAsIdentityReferenceOnly": true
+      }
+    },
+    {
+      "stableAssetId": "asset.world.resource-node.copper-vein",
+      "resourceNodeId": "resource-node.copper-vein",
+      "outputItemId": "item.copper-ore",
+      "worldBody": {
+        "sourceChroma": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/sources/chroma/asset.world.resource-node.copper-vein.chroma.png",
+        "bodyMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.copper-vein.body.png",
+        "bodyMasterSha256": "e23b99fa030c133c2b755ef406d44a3e76fd255d30ae1c7ec57c8fffbd0c1417",
+        "contactShadowMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.copper-vein.contact-shadow.png",
+        "contactShadowMasterSha256": "2bd974bd30a24b124fcf3caf14cdbf309b47b277b49969d34a36c1eb57039d30"
+      },
+      "compactIcon": {
+        "stableAssetId": "asset.world.resource-node.copper-vein.compact-icon",
+        "independentImageGenCall": true,
+        "imageGenOutputCopiedByteIdenticalIntoWorkspace": true,
+        "workspaceChromaSource": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/sources/chroma-icons/asset.world.resource-node.copper-vein.compact-icon.chroma.png",
+        "workspaceChromaSourceSha256": "05a9b85eb3435cab31fcac2432403b575c63a2a7ba735da278bdea51d4cb72c5",
+        "helperOutput": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.copper-vein.compact-icon.helper-output.png",
+        "helperOutputSha256": "b7b464543d95c6cad34fbc8dee7139774105784edd613ff8df96b67784d02055",
+        "master": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.copper-vein.compact-icon.body.png",
+        "masterSha256": "172114a5626d78e115384e45d6fc91e8112cba70aff891040b01b28b196b4f2b",
+        "worldBodyUsedAsIdentityReferenceOnly": true
+      }
+    },
+    {
+      "stableAssetId": "asset.world.resource-node.gold-surface",
+      "resourceNodeId": "resource-node.gold-surface",
+      "outputItemId": "item.gold-ore",
+      "worldBody": {
+        "sourceChroma": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/sources/chroma/asset.world.resource-node.gold-surface.chroma.png",
+        "bodyMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.gold-surface.body.png",
+        "bodyMasterSha256": "0b10eed1488bd588d87eea97b84f788e0bec225f2af985d3e20d7cfd2a61f783",
+        "contactShadowMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.gold-surface.contact-shadow.png",
+        "contactShadowMasterSha256": "d35e873b8ab41770ffffb0985c99c9c18a98d5f125e891692b4cf1782f44a0cd"
+      },
+      "compactIcon": {
+        "stableAssetId": "asset.world.resource-node.gold-surface.compact-icon",
+        "independentImageGenCall": true,
+        "imageGenOutputCopiedByteIdenticalIntoWorkspace": true,
+        "workspaceChromaSource": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/sources/chroma-icons/asset.world.resource-node.gold-surface.compact-icon.chroma.png",
+        "workspaceChromaSourceSha256": "98be346490ddee80da64a39744a91fba27cd35506696088257b23d3785ef5f17",
+        "helperOutput": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.gold-surface.compact-icon.helper-output.png",
+        "helperOutputSha256": "fb307f809b9f678a187f254f5c03ca31828ebbb90df7a10817a207d8a5d4f36d",
+        "master": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.gold-surface.compact-icon.body.png",
+        "masterSha256": "f506678ca845fe2fcfa77be2d3f47730b3155379f64e1493814c3103fdf6dee1",
+        "worldBodyUsedAsIdentityReferenceOnly": true
+      }
+    }
+  ]
+}

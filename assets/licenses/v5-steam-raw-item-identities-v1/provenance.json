@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-steam-raw-item-identities-v1",
+  "status": "production-library",
+  "generator": "built-in OpenAI ImageGen",
+  "generatedOn": "2026-08-15",
+  "promptSet": "assets/source/sprites/v5-steam-raw-item-identities-v1/prompts/steam-raw-item-prompts.md",
+  "sourceRecords": [
+    {
+      "itemId": "item.steam.tar-sand",
+      "role": "world",
+      "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/sources/imagegen/tar-sand-world.png",
+      "sha256": "29d7259e30ebb192ea70314d6e60f6f50f6d40aa247c4262e6f112b2d51d2dac",
+      "generator": "built-in OpenAI ImageGen",
+      "master": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.tar-sand.world.master-1024.png"
+    },
+    {
+      "itemId": "item.steam.tar-sand",
+      "role": "icon",
+      "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/sources/imagegen/tar-sand-icon.png",
+      "sha256": "046f03c40000e7065a7e88a225490a94f0fd59cd087073dbaabb7da9d977fed9",
+      "generator": "built-in OpenAI ImageGen",
+      "master": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.tar-sand.icon.master-1024.png"
+    },
+    {
+      "itemId": "item.steam.graphite",
+      "role": "world",
+      "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/sources/imagegen/graphite-world.png",
+      "sha256": "f3e68379e0387697b6ed0a43a9acb82fae40a2725422bef09af4fea39345229e",
+      "generator": "built-in OpenAI ImageGen",
+      "master": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.graphite.world.master-1024.png"
+    },
+    {
+      "itemId": "item.steam.graphite",
+      "role": "icon",
+      "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/sources/imagegen/graphite-icon.png",
+      "sha256": "c7d9420fa632ea2054245687d991ecc542e9cf3330ff3a2b3d2e69f0062bcf62",
+      "generator": "built-in OpenAI ImageGen",
+      "master": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.graphite.icon.master-1024.png"
+    },
+    {
+      "itemId": "item.steam.sulfur-crystal",
+      "role": "world",
+      "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/sources/imagegen/sulfur-crystal-world.png",
+      "sha256": "61c0dbcb3e0a798a9d265cd86cb479b5aa9a6c7f25b8390269186fecaf8e476a",
+      "generator": "built-in OpenAI ImageGen",
+      "master": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.sulfur-crystal.world.master-1024.png"
+    },
+    {
+      "itemId": "item.steam.sulfur-crystal",
+      "role": "icon",
+      "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/sources/imagegen/sulfur-crystal-icon.png",
+      "sha256": "4586fea2c0d4a5e298ffb4781c5d8ce42d921a60516b33d27746d3e55aca9a78",
+      "generator": "built-in OpenAI ImageGen",
+      "master": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.sulfur-crystal.icon.master-1024.png"
+    },
+    {
+      "itemId": "item.steam.hot-spring-brine",
+      "role": "world",
+      "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/sources/imagegen/hot-spring-brine-world.png",
+      "sha256": "75f0f07892ad3b268b0b94ea4dc1eff32d703c7b09e8c30bf34c19dfe0fd2507",
+      "generator": "built-in OpenAI ImageGen",
+      "master": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.hot-spring-brine.world.master-1024.png"
+    },
+    {
+      "itemId": "item.steam.hot-spring-brine",
+      "role": "icon",
+      "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/sources/imagegen/hot-spring-brine-icon.png",
+      "sha256": "0a670d23fada99f43558d8cdcd526005ffbd1daa9bb694cec2971b7e5379dcd8",
+      "generator": "built-in OpenAI ImageGen",
+      "master": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.hot-spring-brine.icon.master-1024.png"
+    },
+    {
+      "itemId": "item.steam.iron-rich-clay",
+      "role": "world",
+      "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/sources/imagegen/iron-rich-clay-world.png",
+      "sha256": "a7e151b83878590608668db5738abd4ce5105d07f37fd26c6ebed375360cba76",
+      "generator": "built-in OpenAI ImageGen",
+      "master": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.iron-rich-clay.world.master-1024.png"
+    },
+    {
+      "itemId": "item.steam.iron-rich-clay",
+      "role": "icon",
+      "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/sources/imagegen/iron-rich-clay-icon.png",
+      "sha256": "89a297392be3d752fbcb4f2d0b7e637e2ee40c6af1e8a76f9adcdfc748d4c940",
+      "generator": "built-in OpenAI ImageGen",
+      "master": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.iron-rich-clay.icon.master-1024.png"
+    }
+  ],
+  "modificationChain": [
+    "independent transparent ImageGen output per item and consumer role",
+    "alpha<=3 cleanup with transparent RGB zero",
+    "subject-only downscale into 1024 transparent master; no source enlargement",
+    "direct 1024 master to 1x and 2x Lanczos frames",
+    "deterministic RGBA atlas alpha composite with 4px/8px gutter"
+  ],
+  "runtimeUse": "CURRENT raw item world and compact-icon publication; resource-node bodies are a separate family"
+}

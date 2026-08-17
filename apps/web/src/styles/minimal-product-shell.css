@@ -1,0 +1,557 @@
+.minimal-product-shell {
+  --home-ink: #16243a;
+  --home-muted: #657080;
+  --home-paper: rgba(255, 250, 239, 0.93);
+  --home-paper-solid: #fffaf0;
+  --home-line: rgba(64, 61, 52, 0.2);
+  --home-amber: #f4a51c;
+  --home-cyan: #009fc3;
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+  box-sizing: border-box;
+  overflow-x: clip;
+  color: var(--home-ink);
+  background: #ede4d1;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+}
+
+.minimal-product-shell,
+.minimal-product-shell * {
+  box-sizing: border-box;
+}
+
+.minimal-product-shell h1,
+.minimal-product-shell p {
+  margin-block: 0;
+}
+
+.minimal-product-shell__world,
+.minimal-product-shell__world-shade {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100svh;
+}
+
+.minimal-product-shell__world,
+.minimal-product-shell__world img {
+  width: 100%;
+  height: 100%;
+}
+
+.minimal-product-shell__world img {
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+.minimal-product-shell__world-shade {
+  z-index: -1;
+  background:
+    radial-gradient(circle at center, rgba(54, 35, 17, 0.08), rgba(38, 25, 14, 0.28)),
+    linear-gradient(180deg, rgba(22, 29, 35, 0.04), rgba(22, 29, 35, 0.18));
+}
+
+.minimal-product-shell__first-screen {
+  display: grid;
+  width: 100%;
+  min-height: 100svh;
+  place-items: center;
+  padding: clamp(1rem, 3.2vw, 2.5rem);
+}
+
+.minimal-product-shell__panel {
+  position: relative;
+  width: min(100%, 40rem);
+  min-width: 0;
+  padding: clamp(1.25rem, 3.5vw, 2.25rem);
+  border: 1px solid rgba(255, 255, 255, 0.76);
+  border-radius: 1.5rem;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.42), transparent 42%),
+    var(--home-paper);
+  box-shadow:
+    0 0 0 1px rgba(79, 55, 29, 0.16),
+    0 1.7rem 4.8rem rgba(40, 25, 13, 0.35),
+    inset 0 1px rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px) saturate(0.88);
+}
+
+.minimal-product-shell__panel::before {
+  position: absolute;
+  inset: 0.4rem 0.4rem auto;
+  height: 0.18rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, var(--home-amber), var(--home-cyan), transparent);
+  content: "";
+  opacity: 0.84;
+}
+
+.minimal-product-shell__hero {
+  text-align: center;
+}
+
+.minimal-product-shell__brand-lockup {
+  width: 100%;
+}
+
+.minimal-product-shell__brand-heading {
+  width: 100%;
+}
+
+.minimal-product-shell__brand-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.minimal-product-shell__tagline {
+  margin-top: 0.85rem;
+  font-size: clamp(1.05rem, 2.8vw, 1.35rem);
+  font-weight: 740;
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+}
+
+.minimal-product-shell__intro {
+  max-width: 31rem;
+  margin: 0.5rem auto 0;
+  color: var(--home-muted);
+  font-size: clamp(0.9rem, 2.3vw, 1rem);
+  line-height: 1.55;
+}
+
+.minimal-product-shell__actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin-top: 1.15rem;
+}
+
+.minimal-product-shell__action {
+  display: inline-flex;
+  min-width: 0;
+  min-height: 3rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0.72rem 1rem;
+  border: 1px solid var(--home-ink);
+  border-radius: 0.72rem;
+  color: var(--home-ink);
+  background: rgba(255, 255, 255, 0.54);
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 760;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+}
+
+.minimal-product-shell__action--primary {
+  border-color: #ad6d0b;
+  color: #fffdf5;
+  background: linear-gradient(135deg, #d9820b, #aa5c00);
+  box-shadow: 0 0.55rem 1rem rgba(173, 100, 0, 0.21);
+}
+
+.minimal-product-shell__action:hover {
+  transform: translateY(-1px);
+  background: var(--home-paper-solid);
+}
+
+.minimal-product-shell__action--primary:hover {
+  background: linear-gradient(135deg, #ec991c, #b96802);
+}
+
+.minimal-product-shell__community {
+  scroll-margin-top: 1rem;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--home-line);
+}
+
+.minimal-product-shell__social-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.minimal-product-shell__social-link {
+  display: flex;
+  min-width: 0;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.42rem;
+  padding: 0.5rem;
+  border: 1px solid rgba(45, 56, 69, 0.2);
+  border-radius: 0.65rem;
+  color: #4d5968;
+  background: rgba(255, 255, 255, 0.36);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: not-allowed;
+}
+
+.minimal-product-shell__social-link svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: 0 0 auto;
+  fill: currentColor;
+}
+
+.minimal-product-shell__social-link[aria-disabled="true"] {
+  opacity: 0.72;
+}
+
+.minimal-product-shell__release {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  color: var(--home-muted);
+  font-family: "Azeret Mono", ui-monospace, monospace;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.minimal-product-shell__music-control {
+  display: inline-flex;
+  min-height: 2rem;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid rgba(45, 56, 69, 0.24);
+  border-radius: 999px;
+  color: var(--home-ink);
+  background: rgba(255, 255, 255, 0.44);
+  font: inherit;
+  cursor: pointer;
+}
+
+.minimal-product-shell__music-control svg {
+  width: 0.9rem;
+  height: 0.9rem;
+  fill: currentColor;
+}
+
+.minimal-product-shell__release-screen {
+  position: relative;
+  display: grid;
+  min-height: 100svh;
+  align-items: center;
+  padding: clamp(3rem, 7vw, 6.5rem) clamp(1rem, 5vw, 5.5rem);
+  border-top: 1px solid rgba(56, 50, 39, 0.22);
+  background:
+    radial-gradient(circle at 15% 12%, rgba(244, 165, 28, 0.2), transparent 25rem),
+    radial-gradient(circle at 88% 88%, rgba(0, 159, 195, 0.14), transparent 28rem),
+    linear-gradient(145deg, #f7f0e2 0%, #e7dbc4 56%, #d8c7ab 100%);
+}
+
+.minimal-product-shell__release-screen::before,
+.minimal-product-shell__release-screen::after {
+  position: absolute;
+  pointer-events: none;
+  content: "";
+}
+
+.minimal-product-shell__release-screen::before {
+  inset: clamp(1rem, 2.5vw, 2.25rem);
+  border: 1px solid rgba(49, 52, 51, 0.16);
+  border-radius: 1.5rem;
+}
+
+.minimal-product-shell__release-screen::after {
+  top: clamp(1.7rem, 3.5vw, 3.2rem);
+  right: clamp(2rem, 6vw, 7rem);
+  left: clamp(2rem, 6vw, 7rem);
+  height: 0.18rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, var(--home-amber), var(--home-cyan), transparent);
+  opacity: 0.8;
+}
+
+.minimal-product-shell__release-panel {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 78rem);
+  margin-inline: auto;
+}
+
+.minimal-product-shell__release-header {
+  max-width: 64rem;
+}
+
+.minimal-product-shell__release-eyebrow {
+  color: #8a5a12;
+  font-family: "Azeret Mono", ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 760;
+  letter-spacing: 0.13em;
+}
+
+.minimal-product-shell__release-header h2 {
+  max-width: 17ch;
+  margin: 0.75rem 0 0;
+  font-size: clamp(2.25rem, 4.4vw, 4.6rem);
+  font-weight: 780;
+  line-height: 1.02;
+  letter-spacing: -0.055em;
+}
+
+.minimal-product-shell__release-introduction {
+  max-width: 61rem;
+  color: #45515c;
+  font-size: clamp(0.98rem, 1.35vw, 1.16rem);
+  line-height: 1.72;
+}
+
+.minimal-product-shell__release-introduction {
+  margin-top: 1.35rem;
+}
+
+.minimal-product-shell__update-block {
+  margin-top: clamp(1.75rem, 3vw, 2.7rem);
+}
+
+.minimal-product-shell__update-block h3 {
+  margin: 0;
+  font-family: "Azeret Mono", ui-monospace, monospace;
+  font-size: 0.78rem;
+  font-weight: 780;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.minimal-product-shell__changelog {
+  display: grid;
+  gap: clamp(1.6rem, 3vw, 2.6rem);
+  margin-top: 1rem;
+}
+
+.minimal-product-shell__release-entry {
+  position: relative;
+  min-width: 0;
+}
+
+.minimal-product-shell__release-entry[data-current="true"] {
+  padding: clamp(1rem, 2.2vw, 1.6rem);
+  border: 1px solid rgba(165, 104, 14, 0.3);
+  border-radius: 1.2rem;
+  background: rgba(255, 250, 239, 0.42);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.8);
+}
+
+.minimal-product-shell__release-entry-header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.minimal-product-shell__release-entry-header h4 {
+  margin: 0.3rem 0 0;
+  font-size: clamp(1.25rem, 2vw, 1.7rem);
+  line-height: 1.15;
+}
+
+.minimal-product-shell__release-version {
+  color: #8a5a12;
+  font-family: "Azeret Mono", ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 780;
+  letter-spacing: 0.08em;
+}
+
+.minimal-product-shell__release-status {
+  flex: 0 0 auto;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid rgba(138, 90, 18, 0.28);
+  border-radius: 999px;
+  color: #6c4a17;
+  background: rgba(255, 250, 239, 0.56);
+  font-size: 0.72rem;
+  font-weight: 720;
+  line-height: 1.25;
+}
+
+.minimal-product-shell__release-entry-introduction {
+  max-width: 68rem;
+  margin: 0.85rem 0 0;
+  color: #3d4852;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.minimal-product-shell__release-separator {
+  height: 1px;
+  margin-top: clamp(1.5rem, 3vw, 2.4rem);
+  background: linear-gradient(90deg, rgba(57, 58, 53, 0.28), transparent);
+}
+
+.minimal-product-shell__feature-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11.5rem), 1fr));
+  gap: 0.75rem;
+  margin: 0.85rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.minimal-product-shell__feature-list li {
+  display: grid;
+  min-width: 0;
+  min-height: 9.5rem;
+  align-content: start;
+  gap: 0.48rem;
+  padding: 1rem;
+  border: 1px solid rgba(57, 58, 53, 0.2);
+  border-radius: 0.95rem;
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.62), rgba(255, 250, 239, 0.32)),
+    rgba(255, 250, 239, 0.58);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.8);
+}
+
+.minimal-product-shell__feature-index {
+  color: #a5680e;
+  font-family: "Azeret Mono", ui-monospace, monospace;
+  font-size: 0.68rem;
+  font-weight: 760;
+}
+
+.minimal-product-shell__feature-list strong {
+  font-size: 1rem;
+  line-height: 1.25;
+}
+
+.minimal-product-shell__feature-list li > span:last-child {
+  color: #56606a;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+.minimal-product-shell__release-footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 2rem;
+  margin-top: clamp(1.5rem, 2.8vw, 2.5rem);
+  padding-top: 1.15rem;
+  border-top: 1px solid rgba(57, 58, 53, 0.2);
+}
+
+.minimal-product-shell__release-footer p {
+  max-width: 62rem;
+  color: #5b5c59;
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.minimal-product-shell__release-cta {
+  min-width: 10.5rem;
+  white-space: nowrap;
+}
+
+.minimal-product-shell__action:focus-visible,
+.minimal-product-shell__social-link:focus-visible,
+.minimal-product-shell__music-control:focus-visible {
+  outline: 3px solid #06a9cc;
+  outline-offset: 3px;
+}
+
+@media (max-width: 719px) {
+  .minimal-product-shell__first-screen {
+    padding: 0.75rem;
+  }
+
+  .minimal-product-shell__world img {
+    object-position: center top;
+  }
+
+  .minimal-product-shell__panel {
+    padding: 1.15rem;
+    border-radius: 1.1rem;
+    backdrop-filter: blur(10px) saturate(0.86);
+  }
+
+  .minimal-product-shell__release-screen {
+    padding: 3.5rem 1.2rem;
+  }
+
+  .minimal-product-shell__release-screen::before {
+    inset: 0.7rem;
+  }
+
+  .minimal-product-shell__feature-list {
+    grid-template-columns: 1fr;
+  }
+
+  .minimal-product-shell__release-entry-header {
+    display: grid;
+  }
+
+  .minimal-product-shell__release-status {
+    justify-self: start;
+  }
+
+  .minimal-product-shell__feature-list li {
+    min-height: 0;
+  }
+
+  .minimal-product-shell__release-footer {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .minimal-product-shell__release-cta {
+    width: 100%;
+  }
+}
+
+@media (min-width: 720px) and (max-width: 1100px) {
+  .minimal-product-shell__feature-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 24rem) {
+  .minimal-product-shell__actions {
+    grid-template-columns: 1fr;
+  }
+
+  .minimal-product-shell__social-links {
+    gap: 0.4rem;
+  }
+
+  .minimal-product-shell__social-link {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+}
+
+@media (max-width: 20rem) {
+  .minimal-product-shell__social-links {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .minimal-product-shell__action {
+    scroll-behavior: auto;
+    transition: none;
+  }
+
+  .minimal-product-shell__action:hover {
+    transform: none;
+  }
+}

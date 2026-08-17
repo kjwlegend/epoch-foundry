@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-fireseed-material-items-v1",
+  "atlasSetId": "atlas.sprite.v5-fireseed-material-items-v1",
+  "status": "production-ready-fireseed-material-library-runtime-held",
+  "productionCutout": true,
+  "ag05Consumable": false,
+  "runtimePublication": false,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "recordCount": 27,
+  "records": [
+    {
+      "itemId": "item.fireseed.wood-pulp",
+      "nameZh": "木浆",
+      "tier": "一级加工",
+      "worldAssetId": "asset.item.fireseed.wood-pulp.world",
+      "iconAssetId": "asset.item.fireseed.wood-pulp.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.wood-pulp.world.master-1024.png",
+          "sha256": "7b20bb2881ed974d65fd316f03891eb7bc9c1cfb7199581b8819b8732cb18909"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.wood-pulp.icon.master-1024.png",
+          "sha256": "ef44cfec173c7b2072059024f103d747d6463116aa3f4d92b74680feedf79109"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.fired-ceramic",
+      "nameZh": "烧结陶片",
+      "tier": "一级加工",
+      "worldAssetId": "asset.item.fireseed.fired-ceramic.world",
+      "iconAssetId": "asset.item.fireseed.fired-ceramic.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.fired-ceramic.world.master-1024.png",
+          "sha256": "4412d7d649f7e17c2308eb40b5e297f4a18205f6eb1c3c1beba02b0086d4d57d"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.fired-ceramic.icon.master-1024.png",
+          "sha256": "7bd5b94e5cd80932634f7e936be73b2975eb28d7caff2aee3603b6a4e32271e2"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.stone-powder",
+      "nameZh": "石粉",
+      "tier": "一级加工",
+      "worldAssetId": "asset.item.fireseed.stone-powder.world",
+      "iconAssetId": "asset.item.fireseed.stone-powder.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.stone-powder.world.master-1024.png",
+          "sha256": "e9d6f638d715b65a0d95780ce6530a8fc328b0c42e74bac3eed9d5e8ca7e5d8f"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.stone-powder.icon.master-1024.png",
+          "sha256": "079f99cf0e3b11232343eb10fe04f6cdba7202e276802991795af215b80f85ec"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.plant-resin",
+      "nameZh": "植物树脂",
+      "tier": "一级加工",
+      "worldAssetId": "asset.item.fireseed.plant-resin.world",
+      "iconAssetId": "asset.item.fireseed.plant-resin.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.plant-resin.world.master-1024.png",
+          "sha256": "41b264228321aa4df10c8cbf4dd91cf1657af5982a198c5ee63bc22a03a102ca"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.plant-resin.icon.master-1024.png",
+          "sha256": "f250ebabb0af296d07a3a0985f16321f968e51abeb44da9cef946dea81be2b7d"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.brine",
+      "nameZh": "盐水",
+      "tier": "一级加工",
+      "worldAssetId": "asset.item.fireseed.brine.world",
+      "iconAssetId": "asset.item.fireseed.brine.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.brine.world.master-1024.png",
+          "sha256": "f1961b7ed17b71e8c350d7094244489937faaa5f296dcfe727e41f6c1d759ac0"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.brine.icon.master-1024.png",
+          "sha256": "cb3e6a83546f1fd590c9ec0df3787736272ef51856176cc46d829723f6d676da"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.timber-beam",
+      "nameZh": "木梁",
+      "tier": "二级部件",
+      "worldAssetId": "asset.item.fireseed.timber-beam.world",
+      "iconAssetId": "asset.item.fireseed.timber-beam.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.timber-beam.world.master-1024.png",
+          "sha256": "1b128f431e8dea873fde6f21561943998b456d68ed9f6ea3e75ce5eff33caa1d"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.timber-beam.icon.master-1024.png",
+          "sha256": "a4d9d959058cf8dc8bae5413af34ac8c0fd97ab27bae270cf73b53b49b421c33"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.braided-rope",
+      "nameZh": "编织绳",
+      "tier": "二级部件",
+      "worldAssetId": "asset.item.fireseed.braided-rope.world",
+      "iconAssetId": "asset.item.fireseed.braided-rope.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.braided-rope.world.master-1024.png",
+          "sha256": "b4aa6ae8b0a3d98712185cff802d23edb280b2a285fac629df5bedceb39bbbb9"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.braided-rope.icon.master-1024.png",
+          "sha256": "95b77514104330d2ed10ea661b913a44f750474d0cc975c896f9b1e8f41b0cc5"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.ceramic-pipe",
+      "nameZh": "陶管",
+      "tier": "二级部件",
+      "worldAssetId": "asset.item.fireseed.ceramic-pipe.world",
+      "iconAssetId": "asset.item.fireseed.ceramic-pipe.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.ceramic-pipe.world.master-1024.png",
+          "sha256": "ce242f78fa63f6d0bb43a5d76452a5d30b548cfe486b35f9a4518816fc1f4c5d"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.ceramic-pipe.icon.master-1024.png",
+          "sha256": "d0d5a04fb717ad13ee20d09334669213d13a0eb500e90cd49af78d09b45565ef"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.flint-blade",
+      "nameZh": "燧石刃",
+      "tier": "二级部件",
+      "worldAssetId": "asset.item.fireseed.flint-blade.world",
+      "iconAssetId": "asset.item.fireseed.flint-blade.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.flint-blade.world.master-1024.png",
+          "sha256": "ed7e7613a6a3565787eedd4dc271a2cb761d3c99de9b15a1568a25f22cc221cc"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.flint-blade.icon.master-1024.png",
+          "sha256": "3c409004a419984c47503ec845b7b1b9c89d569e96a63f4d144f410ebca3cf9b"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.sealing-mud",
+      "nameZh": "密封泥",
+      "tier": "二级部件",
+      "worldAssetId": "asset.item.fireseed.sealing-mud.world",
+      "iconAssetId": "asset.item.fireseed.sealing-mud.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.sealing-mud.world.master-1024.png",
+          "sha256": "30fee2f029c88ac7cac99e9fa30730c8d36b0e761f8c8e475d4b739700002698"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.sealing-mud.icon.master-1024.png",
+          "sha256": "cb5f2fa1c8f94f81a9c5e24967e927176cc83c096feb38a3af6b79fcdc6bf96c"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.filter-mat",
+      "nameZh": "过滤层",
+      "tier": "二级部件",
+      "worldAssetId": "asset.item.fireseed.filter-mat.world",
+      "iconAssetId": "asset.item.fireseed.filter-mat.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.filter-mat.world.master-1024.png",
+          "sha256": "fe4575b0df829537e5bf1110abafcd0f8633b8956ce52d500db93db70f4c7806"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.filter-mat.icon.master-1024.png",
+          "sha256": "8e3ab34a804eb693a8e42afd26dcf80bb3c892f0e6c3b36da4517d05b02e5b31"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.crank-shaft",
+      "nameZh": "手摇轴",
+      "tier": "功能组件",
+      "worldAssetId": "asset.item.fireseed.crank-shaft.world",
+      "iconAssetId": "asset.item.fireseed.crank-shaft.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.crank-shaft.world.master-1024.png",
+          "sha256": "5db538b46bed3e8f2095c661ccbcc76503874a2a0dbbae458b4389cabde27522"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.crank-shaft.icon.master-1024.png",
+          "sha256": "3da7c39f19ffa099098832fa91d48e835a461486f14667ab7c60e9e7916667bf"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.simple-valve",
+      "nameZh": "简易阀",
+      "tier": "功能组件",
+      "worldAssetId": "asset.item.fireseed.simple-valve.world",
+      "iconAssetId": "asset.item.fireseed.simple-valve.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.simple-valve.world.master-1024.png",
+          "sha256": "6ba2ad1417c7f08563adedbeda37a61db30a03ae53d75fa671030a1a6bcb2ab5"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.simple-valve.icon.master-1024.png",
+          "sha256": "b3b6f084f922e67cf78faa72c9c946857bd9b9a02c32828354b72a4c7127825c"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.fireseed-filter",
+      "nameZh": "火种滤芯",
+      "tier": "功能组件",
+      "worldAssetId": "asset.item.fireseed.fireseed-filter.world",
+      "iconAssetId": "asset.item.fireseed.fireseed-filter.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.fireseed-filter.world.master-1024.png",
+          "sha256": "8ea6719319b28bd23dcea62dd47b53a148a6fb63f9b43e36b3c2611f98a6483e"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.fireseed-filter.icon.master-1024.png",
+          "sha256": "3eab173cd89c9ea3e3bfcd1dbd922a0ebbf5bb3da148e2c424dca0b791228277"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.feed-tray",
+      "nameZh": "供料托盘",
+      "tier": "功能组件",
+      "worldAssetId": "asset.item.fireseed.feed-tray.world",
+      "iconAssetId": "asset.item.fireseed.feed-tray.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.feed-tray.world.master-1024.png",
+          "sha256": "d9887c91aaf21a1335a4b54ea8146214d1ed6706180a866d7323592789e5bdb8"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.feed-tray.icon.master-1024.png",
+          "sha256": "e48cccfa3640cafdbfc4c54f4b5f3d1b9d30c6dc3c46e13782d31d3e08fde877"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.sample-cassette",
+      "nameZh": "研究样本匣",
+      "tier": "功能组件",
+      "worldAssetId": "asset.item.fireseed.sample-cassette.world",
+      "iconAssetId": "asset.item.fireseed.sample-cassette.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.sample-cassette.world.master-1024.png",
+          "sha256": "5b78d94915a057cb2926314b9a9c31ffbce43a000313b773e9f96742bfcce09d"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.sample-cassette.icon.master-1024.png",
+          "sha256": "00d7a3ad588f215aeab442eed0a2ff94cdaf13d12e4a5f8b20fd51ce669da66e"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.fire-lining",
+      "nameZh": "防火衬层",
+      "tier": "功能组件",
+      "worldAssetId": "asset.item.fireseed.fire-lining.world",
+      "iconAssetId": "asset.item.fireseed.fire-lining.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.fire-lining.world.master-1024.png",
+          "sha256": "4bc6b0c2c548083a989c8d152c6924c79efaf0f1d7795db62c49f866e26ccfae"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.fire-lining.icon.master-1024.png",
+          "sha256": "4431d295b8781e0adc0c9ee92e700de07197aba2a62db330a1d34d531457fc60"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.camp-frame",
+      "nameZh": "营地构件",
+      "tier": "工程材料",
+      "worldAssetId": "asset.item.fireseed.camp-frame.world",
+      "iconAssetId": "asset.item.fireseed.camp-frame.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.camp-frame.world.master-1024.png",
+          "sha256": "9448174b938d4c09dc7d8e4ae844e39f1b2866cd6b27a86ae5488f243549522e"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.camp-frame.icon.master-1024.png",
+          "sha256": "d05a007e13d5f8eb582c754b887b904370c393233a5f517faa86915d2b067f3e"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.outpost-foundation",
+      "nameZh": "前哨地基",
+      "tier": "工程材料",
+      "worldAssetId": "asset.item.fireseed.outpost-foundation.world",
+      "iconAssetId": "asset.item.fireseed.outpost-foundation.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.outpost-foundation.world.master-1024.png",
+          "sha256": "26f381a85c53e2d2fb0098960ad0866f6f16a4d67dd1d4a14c21d25a693293f8"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.outpost-foundation.icon.master-1024.png",
+          "sha256": "b2aee67fdacd1747d905ac91ebda207ad1131547a64d0fc41019652f14ecbfa9"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.fireseed-thermal-core",
+      "nameZh": "火种热芯",
+      "tier": "工程材料",
+      "worldAssetId": "asset.item.fireseed.fireseed-thermal-core.world",
+      "iconAssetId": "asset.item.fireseed.fireseed-thermal-core.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.fireseed-thermal-core.world.master-1024.png",
+          "sha256": "714f95c3310f29c4f38598e68b96e30522e00c653180ab67921a48cae73b012a"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.fireseed-thermal-core.icon.master-1024.png",
+          "sha256": "ecbaee97f5a63dfc473e3ff72d348b10554ff0f63013c5fdad90b2bda39e1b1b"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.water-pouch-module",
+      "nameZh": "水囊组件",
+      "tier": "工程材料",
+      "worldAssetId": "asset.item.fireseed.water-pouch-module.world",
+      "iconAssetId": "asset.item.fireseed.water-pouch-module.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.water-pouch-module.world.master-1024.png",
+          "sha256": "2784d11f5a3634bfcaeae183e7e80a335de0e03012df377557f8d96434d9424e"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.water-pouch-module.icon.master-1024.png",
+          "sha256": "d8df79467371b707369384c9bc080c2c9a969057e791ec5a9c8ceec8ba5b3649"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.storage-chest-shell",
+      "nameZh": "储料箱体",
+      "tier": "工程材料",
+      "worldAssetId": "asset.item.fireseed.storage-chest-shell.world",
+      "iconAssetId": "asset.item.fireseed.storage-chest-shell.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.storage-chest-shell.world.master-1024.png",
+          "sha256": "b4e2cad2373054b3fc0016caa7aefcde76f4fe56237e540601a18ed1926d57e7"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.storage-chest-shell.icon.master-1024.png",
+          "sha256": "eef906c42bc74336a6c4760c1daea04753b03730498c6c53d12ebebae332b61d"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.fireseed-core-shell",
+      "nameZh": "火种核心壳",
+      "tier": "文明载体",
+      "worldAssetId": "asset.item.fireseed.fireseed-core-shell.world",
+      "iconAssetId": "asset.item.fireseed.fireseed-core-shell.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.fireseed-core-shell.world.master-1024.png",
+          "sha256": "d14243576c5ec07abc2297f36fe9f39231db85893a423dcfb27334f429deab80"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.fireseed-core-shell.icon.master-1024.png",
+          "sha256": "8065a96fc2846c55a5eb3bfd6f0667835ec416bbbb86e5a5c0e89bfcea34eeaf"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.frontier-chart",
+      "nameZh": "拓荒图谱",
+      "tier": "文明载体",
+      "worldAssetId": "asset.item.fireseed.frontier-chart.world",
+      "iconAssetId": "asset.item.fireseed.frontier-chart.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.frontier-chart.world.master-1024.png",
+          "sha256": "bdffd3517cf0e62738c53cd94a0f3d8d260ff756a3d108034f03ae736de1705f"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.frontier-chart.icon.master-1024.png",
+          "sha256": "acf1df86a0352fa8774daae98635d80563c5006128b919c6534db9d8e5d76b65"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.memory-shard",
+      "nameZh": "文明记忆片",
+      "tier": "文明载体",
+      "worldAssetId": "asset.item.fireseed.memory-shard.world",
+      "iconAssetId": "asset.item.fireseed.memory-shard.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.memory-shard.world.master-1024.png",
+          "sha256": "25fe748c0bd81aa2de5b10e3388a0cb62031e3a6246f27f76ad7aa3aa8635537"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.memory-shard.icon.master-1024.png",
+          "sha256": "3c9673a358e4f233bb2c5ef1c5d3afa2c79091832aa28495a61f1b21fd94cf09"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.basic-repair-kit",
+      "nameZh": "初级修复包",
+      "tier": "文明载体",
+      "worldAssetId": "asset.item.fireseed.basic-repair-kit.world",
+      "iconAssetId": "asset.item.fireseed.basic-repair-kit.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.basic-repair-kit.world.master-1024.png",
+          "sha256": "67bb9c7773c86300577adb003ff84d0b1bccded8704686f8f6476ac5d333b4cc"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.basic-repair-kit.icon.master-1024.png",
+          "sha256": "7c8674042b9d13dc232aac6fcc5fcd1cfa241936b4eb3ecd061741ec76f5f776"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    },
+    {
+      "itemId": "item.fireseed.settlement-token",
+      "nameZh": "聚落凭证",
+      "tier": "文明载体",
+      "worldAssetId": "asset.item.fireseed.settlement-token.world",
+      "iconAssetId": "asset.item.fireseed.settlement-token.icon",
+      "masters": {
+        "world": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.settlement-token.world.master-1024.png",
+          "sha256": "d2c2228acbf4c30c79da37aa55e74fcefba79b9466ec1442d6c8291f5d2252c4"
+        },
+        "icon": {
+          "path": "assets/source/sprites/v5-fireseed-material-items-v1/masters/item.fireseed.settlement-token.icon.master-1024.png",
+          "sha256": "533b11235f44ff0b7a7518110fe70fe8fa657bb3aea15ce74e7377fba592da91"
+        }
+      },
+      "status": "proposal-visual-library",
+      "runtimePublication": false
+    }
+  ],
+  "frameData": {
+    "world-items": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-material-items-v1/world-items/frame-data.json",
+      "sha256": "7a994ad0e4fb9deed698cf5f11d058779673ac070008e1b29752d6aa5421f912"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-material-items-v1/compact-icons/frame-data.json",
+      "sha256": "33fd539c59e2a1c8978fc69130bdbc7e8d9f99091d7ea8ea4273a1ca1fd504da"
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-material-items-v1/qa-report.json",
+    "sha256": "32cd383f8ca41e7855ebf6429d4b37d861d69a768e9d140009c78f012c1d49b9"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-material-items-v1/hash-ledger.json",
+    "sha256": "526efd5fc9b3dddd5a6d5ccc8235d99b4d61abbdaba06650dbe320b1b4096cdb"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-fireseed-material-items-v1/provenance.json",
+    "sha256": "fee9c63ca6b183e61bdaa73828122e586b995169a4efa4564bffa235037fea7e"
+  },
+  "contactSheets": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-material-items-v1/qa/fireseed-material-items-contact-sheet-01-1920x1080.png",
+      "sha256": "b6f94947a2215e9ef705a423f703b08c5581246a0591fa5a8f521c3e3b1a1fff",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-material-items-v1/qa/fireseed-material-items-contact-sheet-02-1920x1080.png",
+      "sha256": "5f426ca5cc12d15ba5d228ced59b8e93fa0d454766b8196fd0b6af6dc50ed194",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-material-items-v1/qa/fireseed-material-items-contact-sheet-03-1920x1080.png",
+      "sha256": "099c74181954840e90739d652ff51ed9fb6c71e612d8b2ca136a69748cdccd99",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-material-items-v1/qa/fireseed-material-items-contact-sheet-04-1920x1080.png",
+      "sha256": "2ddaee92875c4d12ef0291d0686ff018242e97375a8f2cc608444ee40ee7f916",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "noGenericFallback": true,
+  "noInventedRuntimePublication": true
+}

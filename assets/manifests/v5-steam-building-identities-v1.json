@@ -1,0 +1,785 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-steam-building-identities-v1",
+  "atlasSetId": "atlas.sprite.v5-steam-building-identities-v1",
+  "status": "production-ready-steam-buildings-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimePublicationScope": "14-current-executable-records-only",
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "authority": {
+    "path": "docs/game-design/v5/data/steam-current-executable-v1.json",
+    "sha256": "1353569f3b4ef532c38429381d163026ca09842b1b027171c5ecc8ef97d0bea5",
+    "status": "accepted-current-executable-target"
+  },
+  "recordCount": 14,
+  "currentExecutableCount": 14,
+  "holdExcludedCount": 4,
+  "holdExcludedBuildingIds": [
+    "building.steam.batch-warehouse",
+    "building.steam.brine-pump",
+    "building.steam.pressure-lamp",
+    "building.steam.safety-station"
+  ],
+  "runtimeBindingEligibleCount": 14,
+  "records": [
+    {
+      "buildingId": "building.steam.heavy-extractor",
+      "nameZh": "重型采掘机",
+      "footprint": [
+        1,
+        1
+      ],
+      "bodyAssetId": "asset.building.steam.heavy-extractor",
+      "shadowAssetId": "asset.building.steam.heavy-extractor.contact-shadow",
+      "emissiveAssetId": "asset.building.steam.heavy-extractor.emissive",
+      "catalogAssetId": "asset.building.steam.heavy-extractor.catalog-thumbnail",
+      "iconAssetId": "asset.building.steam.heavy-extractor.compact-icon",
+      "assetSetId": "asset.building.steam.heavy-extractor",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.heavy-extractor.body.master-1024.png",
+          "sha256": "c4e60f1ad1b55840053efd63f92addaff5127a209b815efaf4966408ed60570f"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.heavy-extractor.contact-shadow.master-1024.png",
+          "sha256": "1d4714f7461b31c4b2888a08bc46cdea50e2662685e8e41a2d09cc10c948e805"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.heavy-extractor.emissive.master-1024.png",
+          "sha256": "08bc1ea0dc5765c1519fa75022c36805d3c858e278d529af422843a74b90644a"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.heavy-extractor.catalog-thumbnail.master-1024.png",
+          "sha256": "06ddff05b3205143d708b61667331993f9d971f759efbbb063b6b39c28c9526e"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.heavy-extractor.compact-icon.master-1024.png",
+          "sha256": "06ddff05b3205143d708b61667331993f9d971f759efbbb063b6b39c28c9526e"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        28
+      ]
+    },
+    {
+      "buildingId": "building.steam.coking-oven",
+      "nameZh": "焦化炉",
+      "footprint": [
+        1,
+        2
+      ],
+      "bodyAssetId": "asset.building.steam.coking-oven",
+      "shadowAssetId": "asset.building.steam.coking-oven.contact-shadow",
+      "emissiveAssetId": "asset.building.steam.coking-oven.emissive",
+      "catalogAssetId": "asset.building.steam.coking-oven.catalog-thumbnail",
+      "iconAssetId": "asset.building.steam.coking-oven.compact-icon",
+      "assetSetId": "asset.building.steam.coking-oven",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.coking-oven.body.master-1024.png",
+          "sha256": "b4961298551128dd7c44ee188a2b1cbe338266ebfb15178128d1544e722ad001"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.coking-oven.contact-shadow.master-1024.png",
+          "sha256": "303fb00b493f4f318241a96f0ffc5d5eda48e94259afa290e158b7d6b9a867a1"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.coking-oven.emissive.master-1024.png",
+          "sha256": "2b4c44da25273e3cbd52f49e8c54454dea0614efdbd780f61ddacb3cc44819d7"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.coking-oven.catalog-thumbnail.master-1024.png",
+          "sha256": "61ccee96b86c60db7e53adeb423534a8a378c95d87d5ad4807822c1530b5e00f"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.coking-oven.compact-icon.master-1024.png",
+          "sha256": "61ccee96b86c60db7e53adeb423534a8a378c95d87d5ad4807822c1530b5e00f"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.steam.enzyme-vat",
+      "nameZh": "酶培养槽",
+      "footprint": [
+        2,
+        2
+      ],
+      "bodyAssetId": "asset.building.steam.enzyme-vat",
+      "shadowAssetId": "asset.building.steam.enzyme-vat.contact-shadow",
+      "emissiveAssetId": "asset.building.steam.enzyme-vat.emissive",
+      "catalogAssetId": "asset.building.steam.enzyme-vat.catalog-thumbnail",
+      "iconAssetId": "asset.building.steam.enzyme-vat.compact-icon",
+      "assetSetId": "asset.building.steam.enzyme-vat",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.enzyme-vat.body.master-1024.png",
+          "sha256": "243e775089dce0f907daf42c49cce11414d4c3630fb88db0386bc06dec47263f"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.enzyme-vat.contact-shadow.master-1024.png",
+          "sha256": "31a5ee6d93e32b2a8a6bb9cda45e89d7ff075f9ff0253c24cd8a13b2fc0b5d2d"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.enzyme-vat.emissive.master-1024.png",
+          "sha256": "dfab8a789c5a796ff0ded54164cc9538dfb7d2280f5445e76e41a40f3457f960"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.enzyme-vat.catalog-thumbnail.master-1024.png",
+          "sha256": "8eb96f108932c7e1eac02077e4536b4836d21a9ae82156220eaa5e44482bfd90"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.enzyme-vat.compact-icon.master-1024.png",
+          "sha256": "8eb96f108932c7e1eac02077e4536b4836d21a9ae82156220eaa5e44482bfd90"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.steam.catalytic-carbonizer",
+      "nameZh": "催化碳化炉",
+      "footprint": [
+        2,
+        2
+      ],
+      "bodyAssetId": "asset.building.steam.catalytic-carbonizer",
+      "shadowAssetId": "asset.building.steam.catalytic-carbonizer.contact-shadow",
+      "emissiveAssetId": "asset.building.steam.catalytic-carbonizer.emissive",
+      "catalogAssetId": "asset.building.steam.catalytic-carbonizer.catalog-thumbnail",
+      "iconAssetId": "asset.building.steam.catalytic-carbonizer.compact-icon",
+      "assetSetId": "asset.building.steam.catalytic-carbonizer",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.catalytic-carbonizer.body.master-1024.png",
+          "sha256": "98c672e63c07fa003605e6648a2d937d467105d68aa4018ca85536cd22f33ecd"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.catalytic-carbonizer.contact-shadow.master-1024.png",
+          "sha256": "3b952fadc79c38cd6e579687f78459e4ef96944dea4a92eaf72ae40d458704cc"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.catalytic-carbonizer.emissive.master-1024.png",
+          "sha256": "f72081966a6f9e0afe5ea138a02f2e152578c2c333b07ae51c9a7eea57412d1f"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.catalytic-carbonizer.catalog-thumbnail.master-1024.png",
+          "sha256": "de39bbe19673aa591ffc4a82a91f5094ae2a8014d279e15428c115287fbd7c96"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.catalytic-carbonizer.compact-icon.master-1024.png",
+          "sha256": "de39bbe19673aa591ffc4a82a91f5094ae2a8014d279e15428c115287fbd7c96"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.steam.refractory-kiln",
+      "nameZh": "耐火材料窑",
+      "footprint": [
+        2,
+        2
+      ],
+      "bodyAssetId": "asset.building.steam.refractory-kiln",
+      "shadowAssetId": "asset.building.steam.refractory-kiln.contact-shadow",
+      "emissiveAssetId": "asset.building.steam.refractory-kiln.emissive",
+      "catalogAssetId": "asset.building.steam.refractory-kiln.catalog-thumbnail",
+      "iconAssetId": "asset.building.steam.refractory-kiln.compact-icon",
+      "assetSetId": "asset.building.steam.refractory-kiln",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.refractory-kiln.body.master-1024.png",
+          "sha256": "2ca81139697466f5e025f6dd53ab3b0c77f54da4bb26954ce9341fabff47c3dc"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.refractory-kiln.contact-shadow.master-1024.png",
+          "sha256": "0c00276e1c60a335f161eabbbb29af1b8e951bbf972b0299bcfd3ccdd58c895c"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.refractory-kiln.emissive.master-1024.png",
+          "sha256": "5d527929ceac6a8613a974de7aadaf423da586ce93aa531ae1e1f7b154cc70e6"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.refractory-kiln.catalog-thumbnail.master-1024.png",
+          "sha256": "9a8c81df9e8fc423351f0966fd8f2d5b6abd95a26d4d01e3d26782e787227a66"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.refractory-kiln.compact-icon.master-1024.png",
+          "sha256": "9a8c81df9e8fc423351f0966fd8f2d5b6abd95a26d4d01e3d26782e787227a66"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.steam.heavy-press",
+      "nameZh": "重型压机",
+      "footprint": [
+        2,
+        2
+      ],
+      "bodyAssetId": "asset.building.steam.heavy-press",
+      "shadowAssetId": "asset.building.steam.heavy-press.contact-shadow",
+      "emissiveAssetId": "asset.building.steam.heavy-press.emissive",
+      "catalogAssetId": "asset.building.steam.heavy-press.catalog-thumbnail",
+      "iconAssetId": "asset.building.steam.heavy-press.compact-icon",
+      "assetSetId": "asset.building.steam.heavy-press",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.heavy-press.body.master-1024.png",
+          "sha256": "070495190e5e1536b31fa412ec7abf2d5e3ce39c70d0f50e6ec523008665f1ff"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.heavy-press.contact-shadow.master-1024.png",
+          "sha256": "86418c6bffb667b91dd16bac461960dd89028a3c9966684e6915ad18ba8a0e11"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.heavy-press.emissive.master-1024.png",
+          "sha256": "d8d2dd95784ebf82fac4a2663a0225bd72618cd77e0e8de3df6e6eb89d5436b8"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.heavy-press.catalog-thumbnail.master-1024.png",
+          "sha256": "c286b572ba3f3a1a5fabbfbf43764aea6f12f9e6e931c3e167fcffbe3241ea37"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.heavy-press.compact-icon.master-1024.png",
+          "sha256": "c286b572ba3f3a1a5fabbfbf43764aea6f12f9e6e931c3e167fcffbe3241ea37"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.steam.boiler-works",
+      "nameZh": "锅炉工坊",
+      "footprint": [
+        2,
+        2
+      ],
+      "bodyAssetId": "asset.building.steam.boiler-works",
+      "shadowAssetId": "asset.building.steam.boiler-works.contact-shadow",
+      "emissiveAssetId": "asset.building.steam.boiler-works.emissive",
+      "catalogAssetId": "asset.building.steam.boiler-works.catalog-thumbnail",
+      "iconAssetId": "asset.building.steam.boiler-works.compact-icon",
+      "assetSetId": "asset.building.steam.boiler-works",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.boiler-works.body.master-1024.png",
+          "sha256": "bad2566f066c9272991edcbf53051fecbac35dba08dffa3c970afd1f1e884069"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.boiler-works.contact-shadow.master-1024.png",
+          "sha256": "a842697399979febbd3d636d7dd12ad10cee45857b853bbe3c1878f444ba0328"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.boiler-works.emissive.master-1024.png",
+          "sha256": "1176e196cd25b9055684fd2f31020f9e5fee268ff9a641bd954368545a7cb6d1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.boiler-works.catalog-thumbnail.master-1024.png",
+          "sha256": "d27560bea2bbb38cbc87616887755fbd028b4715b9a68ec2b893023413e22258"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.boiler-works.compact-icon.master-1024.png",
+          "sha256": "d27560bea2bbb38cbc87616887755fbd028b4715b9a68ec2b893023413e22258"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.steam.turbine-shop",
+      "nameZh": "涡轮工坊",
+      "footprint": [
+        3,
+        3
+      ],
+      "bodyAssetId": "asset.building.steam.turbine-shop",
+      "shadowAssetId": "asset.building.steam.turbine-shop.contact-shadow",
+      "emissiveAssetId": "asset.building.steam.turbine-shop.emissive",
+      "catalogAssetId": "asset.building.steam.turbine-shop.catalog-thumbnail",
+      "iconAssetId": "asset.building.steam.turbine-shop.compact-icon",
+      "assetSetId": "asset.building.steam.turbine-shop",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.turbine-shop.body.master-1024.png",
+          "sha256": "a6dd54d63dd6d7f952c8c557c043fadefb78fa19804a605bf6756d2ff3c568b9"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.turbine-shop.contact-shadow.master-1024.png",
+          "sha256": "1573155a09df50093270f3ce252d70fce14db1d98bda0b26c9874408b1001c09"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.turbine-shop.emissive.master-1024.png",
+          "sha256": "e6fca49c9f9c62212b5c40a9702afdd32ce92ae332ceff04d529f9f4fa4eec35"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.turbine-shop.catalog-thumbnail.master-1024.png",
+          "sha256": "9c97a88172814b64989b23472ffbc625fcb0add32000efa5cbcca5a905f19a43"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.turbine-shop.compact-icon.master-1024.png",
+          "sha256": "9c97a88172814b64989b23472ffbc625fcb0add32000efa5cbcca5a905f19a43"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ]
+    },
+    {
+      "buildingId": "building.steam.thermal-institute",
+      "nameZh": "热工研究院",
+      "footprint": [
+        3,
+        3
+      ],
+      "bodyAssetId": "asset.building.steam.thermal-institute",
+      "shadowAssetId": "asset.building.steam.thermal-institute.contact-shadow",
+      "emissiveAssetId": "asset.building.steam.thermal-institute.emissive",
+      "catalogAssetId": "asset.building.steam.thermal-institute.catalog-thumbnail",
+      "iconAssetId": "asset.building.steam.thermal-institute.compact-icon",
+      "assetSetId": "asset.building.steam.thermal-institute",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.thermal-institute.body.master-1024.png",
+          "sha256": "900371a4ae741489d392d80f90b04fd9bb33db03f32f5c140f16596d954f7486"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.thermal-institute.contact-shadow.master-1024.png",
+          "sha256": "fa68a2dbebb7de9238f27fdf205e556e8980b0ca5ceee6ffa60105ff39f13c78"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.thermal-institute.emissive.master-1024.png",
+          "sha256": "e1d94b02118924c663430db5fd106ef47f404d01900cee73a2be249ded2b7471"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.thermal-institute.catalog-thumbnail.master-1024.png",
+          "sha256": "ae96798a12a460edf447a89dd37b8a3d43833069674dad9525826ed81a9b92d0"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.thermal-institute.compact-icon.master-1024.png",
+          "sha256": "ae96798a12a460edf447a89dd37b8a3d43833069674dad9525826ed81a9b92d0"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ]
+    },
+    {
+      "buildingId": "building.steam.steam-power-house",
+      "nameZh": "蒸汽动力厅",
+      "footprint": [
+        3,
+        3
+      ],
+      "bodyAssetId": "asset.building.steam.steam-power-house",
+      "shadowAssetId": "asset.building.steam.steam-power-house.contact-shadow",
+      "emissiveAssetId": "asset.building.steam.steam-power-house.emissive",
+      "catalogAssetId": "asset.building.steam.steam-power-house.catalog-thumbnail",
+      "iconAssetId": "asset.building.steam.steam-power-house.compact-icon",
+      "assetSetId": "asset.building.steam.steam-power-house",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.steam-power-house.body.master-1024.png",
+          "sha256": "62cc813be42b27d7068d485ad4a576d5d6a6891699861a7f2a7653d4a615b92e"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.steam-power-house.contact-shadow.master-1024.png",
+          "sha256": "2e88dc5e221818dd473a02d7c6f96f6606c0eb33d04338eee53d629666e7aeb8"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.steam-power-house.emissive.master-1024.png",
+          "sha256": "78dfde585f8d8aa0ffacb85d396f65cdfadef4ad1877edba9e17fef4ce2cce35"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.steam-power-house.catalog-thumbnail.master-1024.png",
+          "sha256": "1bbe7098f061f2a97360e55f68819dda57c884c59571566fc1b625d1b01ed2f9"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.steam-power-house.compact-icon.master-1024.png",
+          "sha256": "1bbe7098f061f2a97360e55f68819dda57c884c59571566fc1b625d1b01ed2f9"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ]
+    },
+    {
+      "buildingId": "building.steam.extractor-graphite",
+      "nameZh": "石墨专用采集站",
+      "footprint": [
+        1,
+        1
+      ],
+      "bodyAssetId": "asset.building.steam.extractor-graphite",
+      "shadowAssetId": "asset.building.steam.extractor-graphite.contact-shadow",
+      "emissiveAssetId": "asset.building.steam.extractor-graphite.emissive",
+      "catalogAssetId": "asset.building.steam.extractor-graphite.catalog-thumbnail",
+      "iconAssetId": "asset.building.steam.extractor-graphite.compact-icon",
+      "assetSetId": "asset.building.steam.extractor-graphite",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-graphite.body.master-1024.png",
+          "sha256": "32e0a50cd3d8521cadf8b278ad822bbda8afb4839f9d5f2893e51da234ab3622"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-graphite.contact-shadow.master-1024.png",
+          "sha256": "19e1cd876f88cdfb79334fbe99cb1d3fc85d427a1b1958daf7870e397cc549a8"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-graphite.emissive.master-1024.png",
+          "sha256": "aa01641390e49e83d6d2f73521aaeeaa7a6ec715804c72db7ae7231e1ff3dc65"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-graphite.catalog-thumbnail.master-1024.png",
+          "sha256": "e64fac0b1969abdec1089d0a4007da5ecf816944596840b54f0ae33e6bcdc459"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-graphite.compact-icon.master-1024.png",
+          "sha256": "e64fac0b1969abdec1089d0a4007da5ecf816944596840b54f0ae33e6bcdc459"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        28
+      ]
+    },
+    {
+      "buildingId": "building.steam.extractor-sulfur-crystal",
+      "nameZh": "硫晶专用采集站",
+      "footprint": [
+        1,
+        2
+      ],
+      "bodyAssetId": "asset.building.steam.extractor-sulfur-crystal",
+      "shadowAssetId": "asset.building.steam.extractor-sulfur-crystal.contact-shadow",
+      "emissiveAssetId": "asset.building.steam.extractor-sulfur-crystal.emissive",
+      "catalogAssetId": "asset.building.steam.extractor-sulfur-crystal.catalog-thumbnail",
+      "iconAssetId": "asset.building.steam.extractor-sulfur-crystal.compact-icon",
+      "assetSetId": "asset.building.steam.extractor-sulfur-crystal",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-sulfur-crystal.body.master-1024.png",
+          "sha256": "bfc4bc423ce7a1e3a6f5c21c14fe8f13da2a124f4c1c8a258a35cd7f473390b5"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-sulfur-crystal.contact-shadow.master-1024.png",
+          "sha256": "90bcefd734109ae183300f7ff39d0de8141bb18138c558a151b3a1cff28e624a"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-sulfur-crystal.emissive.master-1024.png",
+          "sha256": "8dc39c2f4f286e16f070fb9c8401adb16f152e7d533d60f6f822ad05c2eeb857"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-sulfur-crystal.catalog-thumbnail.master-1024.png",
+          "sha256": "3fb1ae89cf87e9a0ea449ded6bd14acf718f01eb5595785162f7086c229f76fe"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-sulfur-crystal.compact-icon.master-1024.png",
+          "sha256": "3fb1ae89cf87e9a0ea449ded6bd14acf718f01eb5595785162f7086c229f76fe"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.steam.extractor-hot-spring-brine",
+      "nameZh": "热泉盐水专用采集站",
+      "footprint": [
+        1,
+        2
+      ],
+      "bodyAssetId": "asset.building.steam.extractor-hot-spring-brine",
+      "shadowAssetId": "asset.building.steam.extractor-hot-spring-brine.contact-shadow",
+      "emissiveAssetId": "asset.building.steam.extractor-hot-spring-brine.emissive",
+      "catalogAssetId": "asset.building.steam.extractor-hot-spring-brine.catalog-thumbnail",
+      "iconAssetId": "asset.building.steam.extractor-hot-spring-brine.compact-icon",
+      "assetSetId": "asset.building.steam.extractor-hot-spring-brine",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-hot-spring-brine.body.master-1024.png",
+          "sha256": "2222af757e4f591e3b88d222f0575444e0f0aa2b103c901b81f84e5bc8efe6ea"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-hot-spring-brine.contact-shadow.master-1024.png",
+          "sha256": "d96d1f54369fe269ad359f83737b93bd39e11e6d4aabaa5459c20632493de96d"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-hot-spring-brine.emissive.master-1024.png",
+          "sha256": "2221b745280979f49c471314c22d353feb5df9a9044140bdda51bddbeba79fe5"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-hot-spring-brine.catalog-thumbnail.master-1024.png",
+          "sha256": "7db47d86fea90592b75f799723f42da58557bab95a54b5ac55b093e85f90345c"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-hot-spring-brine.compact-icon.master-1024.png",
+          "sha256": "7db47d86fea90592b75f799723f42da58557bab95a54b5ac55b093e85f90345c"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.steam.extractor-iron-rich-clay",
+      "nameZh": "富铁黏土专用采集站",
+      "footprint": [
+        2,
+        2
+      ],
+      "bodyAssetId": "asset.building.steam.extractor-iron-rich-clay",
+      "shadowAssetId": "asset.building.steam.extractor-iron-rich-clay.contact-shadow",
+      "emissiveAssetId": "asset.building.steam.extractor-iron-rich-clay.emissive",
+      "catalogAssetId": "asset.building.steam.extractor-iron-rich-clay.catalog-thumbnail",
+      "iconAssetId": "asset.building.steam.extractor-iron-rich-clay.compact-icon",
+      "assetSetId": "asset.building.steam.extractor-iron-rich-clay",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-iron-rich-clay.body.master-1024.png",
+          "sha256": "be40d1621733942f18e651eec5938c5e880275b00fed92c359452a2f6fb627ee"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-iron-rich-clay.contact-shadow.master-1024.png",
+          "sha256": "f9013ea36947fad69470d0aac21b725d623c6fac193546ff9526ef4a8b034341"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-iron-rich-clay.emissive.master-1024.png",
+          "sha256": "ff78aa706f950e6dedb59d6a0b913dd9550fd250009c2eb2adf5a685c593dac2"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-iron-rich-clay.catalog-thumbnail.master-1024.png",
+          "sha256": "e43ff3bd021be52ff19089699b5192fca4397067aff9d24741137d04f6af009e"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-steam-building-identities-v1/masters/asset.building.steam.extractor-iron-rich-clay.compact-icon.master-1024.png",
+          "sha256": "e43ff3bd021be52ff19089699b5192fca4397067aff9d24741137d04f6af009e"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    }
+  ],
+  "frameData": {
+    "world-body": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/world-body/frame-data.json",
+      "sha256": "aa51725a9744ea0bdd8c6a8a60a288d285925b8c8e8f5a7b84c1e16242696ee3"
+    },
+    "world-contact-shadow": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/world-contact-shadow/frame-data.json",
+      "sha256": "fb08cfa329f61c643e81e7af2e65567e0c35fd51d3888a8ace434892d476b8d0"
+    },
+    "world-emissive": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/world-emissive/frame-data.json",
+      "sha256": "262a31b5d0638f4225b854335b3b928da16e0bc5fee297611e90d353233a878e"
+    },
+    "catalog-thumbnails": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frame-data.json",
+      "sha256": "6bf5ff248548f64e4713ea0ec882698adf97397d46f167e07049d4237284c576"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/compact-icons/frame-data.json",
+      "sha256": "684b20639ec9d03329110ea73eb8d9fac362d6220b8fe572f976c811a7562078"
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/qa-report.json",
+    "sha256": "a0b852e42ad1192dbf5fce3f3c0c8ae67a3c306ecc3b011d2643f9e05c41ceac"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/hash-ledger.json",
+    "sha256": "42ab115e150413dd7cedc65bc66a1f1aef86ae6c60ba75c18ca4b431d06f6a45"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-steam-building-identities-v1/provenance.json",
+    "sha256": "fdcd95a25df00de7f279fa2c8738f8576f0c8463987adaa8dbaf2ba83ebb27e2"
+  },
+  "contactSheets": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/qa/steam-building-contact-sheet-01-1920x1080.png",
+      "sha256": "a85e23a9c7ff3d2c1a30f6c5ab6705fc4ee7c887684b2245fad3d0d0c1ec939a",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/qa/steam-building-contact-sheet-02-1920x1080.png",
+      "sha256": "65ef724c938acb0cf241720cdfc61c182ac8a5e331c2faabefb8f7ca2b341279",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/qa/steam-building-contact-sheet-03-1920x1080.png",
+      "sha256": "30a016ee7d8f66969923b8108beeeffd0fa624faf8a02d58de49a9186964792a",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "worldScaleEvidence": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/qa/steam-building-world-scale-1920x1080.png",
+    "sha256": "0d07bc0c3b722f7d62aefce4066bd96e6c8221080b9a55003d5e0c4f520518af",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "noGenericFallback": true,
+  "noInventedRuntimePublication": true
+}

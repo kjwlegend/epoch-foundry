@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-electric-native-resource-design-v1",
+  "status": "production-current-runtime-publication",
+  "generator": "built-in OpenAI ImageGen",
+  "generatedOn": "2026-08-15",
+  "promptSet": "assets/source/sprites/v5-electric-native-resource-design-v1/prompts/electric-native-resource-node-prompts.md",
+  "sourceRecords": [
+    {
+      "resourceNodeId": "resource-node.electric.zinc-ore",
+      "role": "body",
+      "path": "assets/source/sprites/v5-electric-native-resource-design-v1/sources/imagegen/zinc-ore-node.png",
+      "sha256": "166d9a51e758ae7dd5fb6c85b728f8be1ac5f6929e729d38382154f0008b3b59"
+    },
+    {
+      "resourceNodeId": "resource-node.electric.zinc-ore",
+      "role": "compact-icon",
+      "path": "assets/source/sprites/v5-electric-native-resource-design-v1/sources/imagegen/zinc-ore-icon.png",
+      "sha256": "c2d5004fce307398b6ca0860c4ff012a665f41e160f50ae7271faf59a068e465"
+    },
+    {
+      "resourceNodeId": "resource-node.electric.nickel-ore",
+      "role": "body",
+      "path": "assets/source/sprites/v5-electric-native-resource-design-v1/sources/imagegen/nickel-ore-node.png",
+      "sha256": "696a52e7dab4ba1d259ce288ace28acd83006787c23239947f89fcb875652dd6"
+    },
+    {
+      "resourceNodeId": "resource-node.electric.nickel-ore",
+      "role": "compact-icon",
+      "path": "assets/source/sprites/v5-electric-native-resource-design-v1/sources/imagegen/nickel-ore-icon.png",
+      "sha256": "5f776c4dcd77cca5ca4379c00a7c1121460d251025e4911e92bac1b598e6e084"
+    },
+    {
+      "resourceNodeId": "resource-node.electric.mica",
+      "role": "body",
+      "path": "assets/source/sprites/v5-electric-native-resource-design-v1/sources/imagegen/mica-node.png",
+      "sha256": "ba28f40599cf7eceb21db609a51cd1d72df984a91a251c9e1b14e7721ac0deee"
+    },
+    {
+      "resourceNodeId": "resource-node.electric.mica",
+      "role": "compact-icon",
+      "path": "assets/source/sprites/v5-electric-native-resource-design-v1/sources/imagegen/mica-icon.png",
+      "sha256": "ce5be2c3c24fe8e551a7d8a6f99cc8fd4405bbacd38b39acc666225cc15a843d"
+    },
+    {
+      "resourceNodeId": "resource-node.electric.silver-sand",
+      "role": "body",
+      "path": "assets/source/sprites/v5-electric-native-resource-design-v1/sources/imagegen/silver-sand-node.png",
+      "sha256": "6046a01064ba40eff41c4922f9fd38f9bfb66f710f1769b3db7a80e9b4dafd27"
+    },
+    {
+      "resourceNodeId": "resource-node.electric.silver-sand",
+      "role": "compact-icon",
+      "path": "assets/source/sprites/v5-electric-native-resource-design-v1/sources/imagegen/silver-sand-icon.png",
+      "sha256": "6ba316ff60c590b88b6f4b380d19cf7011a1d82a7b1b98341a9283f2b50d4bcc"
+    },
+    {
+      "resourceNodeId": "resource-node.electric.quartz-crystal",
+      "role": "body",
+      "path": "assets/source/sprites/v5-electric-native-resource-design-v1/sources/imagegen/quartz-crystal-node.png",
+      "sha256": "a25930e570ab9eab90963ef1c040d49b668ad925420902f4e9cdbb7878120351"
+    },
+    {
+      "resourceNodeId": "resource-node.electric.quartz-crystal",
+      "role": "compact-icon",
+      "path": "assets/source/sprites/v5-electric-native-resource-design-v1/sources/imagegen/quartz-crystal-icon.png",
+      "sha256": "21028fc9a8e9780303c0a65be7b1d2a8253bbf185eed4cb1219703aa7c515a1a"
+    }
+  ],
+  "modificationChain": [
+    "independent transparent ImageGen body and compact-icon per ResourceNode",
+    "alpha<=3 cleanup and transparent RGB zero",
+    "subject-only downscale into 1024 master; no enlargement",
+    "separate deterministic contact-shadow master derived from body footprint at max alpha 64",
+    "direct master to true 1x/2x Lanczos frames and deterministic atlas"
+  ]
+}

@@ -1,0 +1,2428 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-civilization-chronicle-asset-module-v1",
+  "stableFrameOrder": [
+    "ui.asset.frame.modal",
+    "ui.asset.frame.section",
+    "ui.asset.frame.toolbar",
+    "ui.asset.frame.footer",
+    "ui.asset.frame.control",
+    "ui.asset.frame.search",
+    "ui.asset.frame.tab",
+    "ui.asset.mask.tab-active",
+    "ui.asset.frame.chip",
+    "ui.asset.mask.chip-active",
+    "ui.asset.frame.button",
+    "ui.asset.mask.button-primary",
+    "ui.asset.frame.table",
+    "ui.asset.row.base",
+    "ui.asset.row.alternate",
+    "ui.asset.mask.row-hover",
+    "ui.asset.mask.row-selected",
+    "ui.asset.mask.row-locked",
+    "ui.asset.mask.row-diagnostic",
+    "ui.asset.pattern.unavailable",
+    "ui.asset.card.base",
+    "ui.asset.mask.card-hover",
+    "ui.asset.mask.card-selected",
+    "ui.asset.mask.card-locked",
+    "ui.asset.frame.badge",
+    "ui.asset.mask.status-dot",
+    "ui.asset.divider.x",
+    "ui.asset.divider.y",
+    "ui.asset.scrollbar.track",
+    "ui.asset.scrollbar.thumb",
+    "ui.asset.tree.track-y",
+    "ui.asset.tree.elbow",
+    "ui.asset.frame.trend",
+    "ui.asset.mask.focus-ring",
+    "ui.asset.icon.search",
+    "ui.asset.icon.filter",
+    "ui.asset.icon.close",
+    "ui.asset.icon.list",
+    "ui.asset.icon.grid",
+    "ui.asset.icon.chevron-right",
+    "ui.asset.icon.chevron-down",
+    "ui.asset.icon.pin",
+    "ui.asset.icon.locate",
+    "ui.asset.icon.recipe",
+    "ui.asset.icon.lock",
+    "ui.asset.icon.unavailable",
+    "ui.asset.icon.refresh",
+    "ui.asset.icon.flow-arrow",
+    "ui.asset.icon.diagnostic",
+    "ui.asset.icon.empty"
+  ],
+  "atlas": {
+    "1x": {
+      "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/body@1x.png",
+      "sha256": "e4cdbbe6673fb166bd3eb83c79d76e12d401edc1c8c6edb20526022c05d6ba32",
+      "size": [
+        1024,
+        448
+      ],
+      "padding": 4,
+      "extrusion": 4
+    },
+    "2x": {
+      "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/body@2x.png",
+      "sha256": "c5411a9a410c71725cb9d82137e0680ece85ff62bfd54a445698e45986fa197b",
+      "size": [
+        2048,
+        896
+      ],
+      "padding": 8,
+      "extrusion": 8
+    }
+  },
+  "frames": [
+    {
+      "id": "ui.asset.frame.modal",
+      "logicalSize": [
+        96,
+        96
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "contentInsets": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "minimumSize": [
+        320,
+        240
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-modal@1x.png",
+          "sha256": "4844c27900bd0320a9faaeb14d7c5bdca7a3d0becaf5dcaa566a9ba7998d8362",
+          "pixelSize": [
+            96,
+            96
+          ],
+          "atlasRect": [
+            4,
+            4,
+            96,
+            96
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-modal@2x.png",
+          "sha256": "da1bc922f1c2dd4b1d7bf7f13c1e6daf58a8a2267c6e2aed8a3afb78b64e9b8d",
+          "pixelSize": [
+            192,
+            192
+          ],
+          "atlasRect": [
+            8,
+            8,
+            192,
+            192
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.frame.section",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "contentInsets": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "minimumSize": [
+        44,
+        44
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-section@1x.png",
+          "sha256": "39af116bf402c339441f0c749e8183b64f5d67c2654f4e13101d59bb5ab1a082",
+          "pixelSize": [
+            64,
+            64
+          ],
+          "atlasRect": [
+            108,
+            4,
+            64,
+            64
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-section@2x.png",
+          "sha256": "cce56e7997e1fa2fa2de2a3b72875445547ac8154fac42260db8cbdc60be6bab",
+          "pixelSize": [
+            128,
+            128
+          ],
+          "atlasRect": [
+            216,
+            8,
+            128,
+            128
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.frame.toolbar",
+      "logicalSize": [
+        64,
+        56
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "contentInsets": [
+        12,
+        8,
+        12,
+        8
+      ],
+      "minimumSize": [
+        64,
+        44
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-toolbar@1x.png",
+          "sha256": "75fd04a6dbb21180766b25f5d2f123a9b613d9dfe7b70c818169e0b83ef2e7da",
+          "pixelSize": [
+            64,
+            56
+          ],
+          "atlasRect": [
+            180,
+            4,
+            64,
+            56
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-toolbar@2x.png",
+          "sha256": "3e1d822595800d88e59d0e3ca82cf7dc5f2ac68aaf75c280ace14dcfcf86d7dc",
+          "pixelSize": [
+            128,
+            112
+          ],
+          "atlasRect": [
+            360,
+            8,
+            128,
+            112
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.frame.footer",
+      "logicalSize": [
+        64,
+        56
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "contentInsets": [
+        12,
+        8,
+        12,
+        8
+      ],
+      "minimumSize": [
+        64,
+        44
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-footer@1x.png",
+          "sha256": "4e48f39ac6cefd02e8f7f2d5aa9ec523cf11d493a6c1a88401511c2af1fb9057",
+          "pixelSize": [
+            64,
+            56
+          ],
+          "atlasRect": [
+            252,
+            4,
+            64,
+            56
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-footer@2x.png",
+          "sha256": "78474f5e4c9674e534ac9b748689e493d890d6c4c391ac376917fc62bceb7729",
+          "pixelSize": [
+            128,
+            112
+          ],
+          "atlasRect": [
+            504,
+            8,
+            128,
+            112
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.frame.control",
+      "logicalSize": [
+        48,
+        44
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "contentInsets": [
+        10,
+        8,
+        10,
+        8
+      ],
+      "minimumSize": [
+        44,
+        44
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-control@1x.png",
+          "sha256": "2921270c33130b0986addeca578d3cdbb895610e499d5c8d2ba262a0b5ad60ac",
+          "pixelSize": [
+            48,
+            44
+          ],
+          "atlasRect": [
+            324,
+            4,
+            48,
+            44
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-control@2x.png",
+          "sha256": "fcd8f10c400acf9cf908da5897aabe0ea34070274ab5bb953778f899d0f60871",
+          "pixelSize": [
+            96,
+            88
+          ],
+          "atlasRect": [
+            648,
+            8,
+            96,
+            88
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.frame.search",
+      "logicalSize": [
+        96,
+        44
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "contentInsets": [
+        38,
+        8,
+        12,
+        8
+      ],
+      "minimumSize": [
+        160,
+        44
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-search@1x.png",
+          "sha256": "a74e1bf30df3720c9187de1ab7f08b253af7fe444b860e164c500891e914e3bd",
+          "pixelSize": [
+            96,
+            44
+          ],
+          "atlasRect": [
+            380,
+            4,
+            96,
+            44
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-search@2x.png",
+          "sha256": "aa3c4b6824891fe7803c3f5479798e3add558d4ece71eb49d54667eb8b381546",
+          "pixelSize": [
+            192,
+            88
+          ],
+          "atlasRect": [
+            760,
+            8,
+            192,
+            88
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.frame.tab",
+      "logicalSize": [
+        96,
+        44
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "contentInsets": [
+        16,
+        8,
+        16,
+        8
+      ],
+      "minimumSize": [
+        88,
+        44
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-tab@1x.png",
+          "sha256": "a74e1bf30df3720c9187de1ab7f08b253af7fe444b860e164c500891e914e3bd",
+          "pixelSize": [
+            96,
+            44
+          ],
+          "atlasRect": [
+            484,
+            4,
+            96,
+            44
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-tab@2x.png",
+          "sha256": "aa3c4b6824891fe7803c3f5479798e3add558d4ece71eb49d54667eb8b381546",
+          "pixelSize": [
+            192,
+            88
+          ],
+          "atlasRect": [
+            968,
+            8,
+            192,
+            88
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.mask.tab-active",
+      "logicalSize": [
+        96,
+        44
+      ],
+      "composition": "tintable-nine-slice",
+      "tintable": true,
+      "sliceInsets": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-tab-active@1x.png",
+          "sha256": "7b4941590a645538e4cd2d665e6734d8a165e94c69fb5ca50903a49701f846b3",
+          "pixelSize": [
+            96,
+            44
+          ],
+          "atlasRect": [
+            588,
+            4,
+            96,
+            44
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-tab-active@2x.png",
+          "sha256": "966d64353281b5b8ac22aac725f96917aaf69cdca3016c38c0414d1298ece7b4",
+          "pixelSize": [
+            192,
+            88
+          ],
+          "atlasRect": [
+            1176,
+            8,
+            192,
+            88
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.frame.chip",
+      "logicalSize": [
+        64,
+        32
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        10,
+        8,
+        10,
+        8
+      ],
+      "contentInsets": [
+        12,
+        6,
+        12,
+        6
+      ],
+      "minimumSize": [
+        44,
+        32
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-chip@1x.png",
+          "sha256": "4f20fc6c88f05b57adf5a167fbff378933b3a8c52710245d0a687b65c5d9ede7",
+          "pixelSize": [
+            64,
+            32
+          ],
+          "atlasRect": [
+            692,
+            4,
+            64,
+            32
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-chip@2x.png",
+          "sha256": "e62acfe736d192678471cb9481fa2700ce76e45274a48fb1e34c91a2c240fbba",
+          "pixelSize": [
+            128,
+            64
+          ],
+          "atlasRect": [
+            1384,
+            8,
+            128,
+            64
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.mask.chip-active",
+      "logicalSize": [
+        64,
+        32
+      ],
+      "composition": "tintable-nine-slice",
+      "tintable": true,
+      "sliceInsets": [
+        10,
+        8,
+        10,
+        8
+      ],
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-chip-active@1x.png",
+          "sha256": "78f27fd263deae2f72d2cc811a65770a3556e2b6701b2ff5810f12f4d230a5fd",
+          "pixelSize": [
+            64,
+            32
+          ],
+          "atlasRect": [
+            764,
+            4,
+            64,
+            32
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-chip-active@2x.png",
+          "sha256": "fc920e11e325313e6008d405e5bdb18aa73bc1086004049149f4d1cf4b1ae1fd",
+          "pixelSize": [
+            128,
+            64
+          ],
+          "atlasRect": [
+            1528,
+            8,
+            128,
+            64
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.frame.button",
+      "logicalSize": [
+        72,
+        44
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "contentInsets": [
+        12,
+        8,
+        12,
+        8
+      ],
+      "minimumSize": [
+        44,
+        44
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-button@1x.png",
+          "sha256": "e3addf9a093653b802cd88afd8350f844ed2f0dab2a549f1572a31fea7458666",
+          "pixelSize": [
+            72,
+            44
+          ],
+          "atlasRect": [
+            836,
+            4,
+            72,
+            44
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-button@2x.png",
+          "sha256": "8bf5459045b23e5f89ed6e8f067d906e510ae5f0f20e6d751b1d967be982ad2a",
+          "pixelSize": [
+            144,
+            88
+          ],
+          "atlasRect": [
+            1672,
+            8,
+            144,
+            88
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.mask.button-primary",
+      "logicalSize": [
+        72,
+        44
+      ],
+      "composition": "tintable-nine-slice",
+      "tintable": true,
+      "sliceInsets": [
+        12,
+        10,
+        12,
+        10
+      ],
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-button-primary@1x.png",
+          "sha256": "ee27136423b9862e004a871036d3be98f0a024ee6a1cd208edf8f62dcb24364d",
+          "pixelSize": [
+            72,
+            44
+          ],
+          "atlasRect": [
+            916,
+            4,
+            72,
+            44
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-button-primary@2x.png",
+          "sha256": "172a82eed67aad7e9d8dc6d63dbe7784c5b584641838b823346f116f1243ee1a",
+          "pixelSize": [
+            144,
+            88
+          ],
+          "atlasRect": [
+            1832,
+            8,
+            144,
+            88
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.frame.table",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "contentInsets": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "minimumSize": [
+        160,
+        132
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-table@1x.png",
+          "sha256": "4ee897d9fa4114be4057d6a141dc7b39ede77d16f6130695f41aea2ddf048339",
+          "pixelSize": [
+            64,
+            64
+          ],
+          "atlasRect": [
+            4,
+            108,
+            64,
+            64
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-table@2x.png",
+          "sha256": "929ddab1f7835297c137bd8371625ef42f0784343620d62930bc872268e82206",
+          "pixelSize": [
+            128,
+            128
+          ],
+          "atlasRect": [
+            8,
+            216,
+            128,
+            128
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.row.base",
+      "logicalSize": [
+        96,
+        44
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "contentInsets": null,
+      "minimumSize": [
+        96,
+        44
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-row-base@1x.png",
+          "sha256": "2cf2ae0f1bdaa640f267a4b2c25040c94222f1b674ab214724c4f6f79646c1eb",
+          "pixelSize": [
+            96,
+            44
+          ],
+          "atlasRect": [
+            76,
+            108,
+            96,
+            44
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-row-base@2x.png",
+          "sha256": "beab169c0f4d17b0154d4e914c498e8c88bca2092ea0885ec8e7fd968ebd2b98",
+          "pixelSize": [
+            192,
+            88
+          ],
+          "atlasRect": [
+            152,
+            216,
+            192,
+            88
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.row.alternate",
+      "logicalSize": [
+        96,
+        44
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "contentInsets": null,
+      "minimumSize": [
+        96,
+        44
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-row-alternate@1x.png",
+          "sha256": "1c235c9e877534cd19643efd33963285e4a669b71e0a2af7cd89934e658dde87",
+          "pixelSize": [
+            96,
+            44
+          ],
+          "atlasRect": [
+            180,
+            108,
+            96,
+            44
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-row-alternate@2x.png",
+          "sha256": "cfc3c901aab150209463cac83517d1ca9784047122c7ff1f7523f9bd696e3ecf",
+          "pixelSize": [
+            192,
+            88
+          ],
+          "atlasRect": [
+            360,
+            216,
+            192,
+            88
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.mask.row-hover",
+      "logicalSize": [
+        96,
+        44
+      ],
+      "composition": "tintable-nine-slice",
+      "tintable": true,
+      "sliceInsets": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-row-hover@1x.png",
+          "sha256": "f0939de004fa246c5d2eaac579d178f7df563de42674cc60d4b3a97bc64bf80c",
+          "pixelSize": [
+            96,
+            44
+          ],
+          "atlasRect": [
+            284,
+            108,
+            96,
+            44
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-row-hover@2x.png",
+          "sha256": "72934d692f0b45f1693de94c341ff82b7bd3d7021122a6a4302a22a3fde5a26a",
+          "pixelSize": [
+            192,
+            88
+          ],
+          "atlasRect": [
+            568,
+            216,
+            192,
+            88
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.mask.row-selected",
+      "logicalSize": [
+        96,
+        44
+      ],
+      "composition": "tintable-nine-slice",
+      "tintable": true,
+      "sliceInsets": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-row-selected@1x.png",
+          "sha256": "f647a71020c079dbbb730b6e9701d213aa67a5ba7be49ea258b774947a41af28",
+          "pixelSize": [
+            96,
+            44
+          ],
+          "atlasRect": [
+            388,
+            108,
+            96,
+            44
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-row-selected@2x.png",
+          "sha256": "0c698ab8579887fb4e1336cc930d4a896bd4f2ed8377ad5d90b3c24709bb0d07",
+          "pixelSize": [
+            192,
+            88
+          ],
+          "atlasRect": [
+            776,
+            216,
+            192,
+            88
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.mask.row-locked",
+      "logicalSize": [
+        96,
+        44
+      ],
+      "composition": "tintable-nine-slice",
+      "tintable": true,
+      "sliceInsets": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-row-locked@1x.png",
+          "sha256": "459eea06291142e770f83fb1bb29e0775f83e4ee5096fd2be2242cb04aefa281",
+          "pixelSize": [
+            96,
+            44
+          ],
+          "atlasRect": [
+            492,
+            108,
+            96,
+            44
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-row-locked@2x.png",
+          "sha256": "3185b09d2f5440158b830c2b14dfdfbf8a0d1772c6dabd9d59bd80a710dad6ed",
+          "pixelSize": [
+            192,
+            88
+          ],
+          "atlasRect": [
+            984,
+            216,
+            192,
+            88
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.mask.row-diagnostic",
+      "logicalSize": [
+        96,
+        44
+      ],
+      "composition": "tintable-nine-slice",
+      "tintable": true,
+      "sliceInsets": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-row-diagnostic@1x.png",
+          "sha256": "2a422444b9741f90990ab8f047df82986ac103dfb3987b69e477a5cb06b25c17",
+          "pixelSize": [
+            96,
+            44
+          ],
+          "atlasRect": [
+            596,
+            108,
+            96,
+            44
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-row-diagnostic@2x.png",
+          "sha256": "1288d7b8e29a2ca6048f8a5020e7928cdb83c9f9c940bf8b8d70fd14b111ea77",
+          "pixelSize": [
+            192,
+            88
+          ],
+          "atlasRect": [
+            1192,
+            216,
+            192,
+            88
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.pattern.unavailable",
+      "logicalSize": [
+        12,
+        12
+      ],
+      "composition": "tile-xy",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-pattern-unavailable@1x.png",
+          "sha256": "31f2493daa56d1e56f16f6bd2339ae32d244ef0c6e972e5c1e6fdaa06cff27ca",
+          "pixelSize": [
+            12,
+            12
+          ],
+          "atlasRect": [
+            700,
+            108,
+            12,
+            12
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-pattern-unavailable@2x.png",
+          "sha256": "8248fad2f3a06e77b472bf7b5c89b048540941f723c0fb561ec2748d46652470",
+          "pixelSize": [
+            24,
+            24
+          ],
+          "atlasRect": [
+            1400,
+            216,
+            24,
+            24
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.card.base",
+      "logicalSize": [
+        160,
+        136
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "contentInsets": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "minimumSize": [
+        160,
+        136
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-card-base@1x.png",
+          "sha256": "6aeaec484c993ef9a5379595323dfe907943b360a4e87005c8b12e5d8d67f1c4",
+          "pixelSize": [
+            160,
+            136
+          ],
+          "atlasRect": [
+            720,
+            108,
+            160,
+            136
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-card-base@2x.png",
+          "sha256": "596b2ef91771583ce008bac4ae83548b1feccc13493e360252bc2391cf626102",
+          "pixelSize": [
+            320,
+            272
+          ],
+          "atlasRect": [
+            1440,
+            216,
+            320,
+            272
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.mask.card-hover",
+      "logicalSize": [
+        160,
+        136
+      ],
+      "composition": "tintable-nine-slice",
+      "tintable": true,
+      "sliceInsets": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-card-hover@1x.png",
+          "sha256": "1ece21f11bcd0e1be0b27bec65a4f74fa19b50a9dc044ebcdb50035d71fd737a",
+          "pixelSize": [
+            160,
+            136
+          ],
+          "atlasRect": [
+            4,
+            252,
+            160,
+            136
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-card-hover@2x.png",
+          "sha256": "305ec0a5b1499df28bc404965c9a8d47de79e2e9b3eeb272ac77dd7a68399ce6",
+          "pixelSize": [
+            320,
+            272
+          ],
+          "atlasRect": [
+            8,
+            504,
+            320,
+            272
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.mask.card-selected",
+      "logicalSize": [
+        160,
+        136
+      ],
+      "composition": "tintable-nine-slice",
+      "tintable": true,
+      "sliceInsets": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-card-selected@1x.png",
+          "sha256": "1ece21f11bcd0e1be0b27bec65a4f74fa19b50a9dc044ebcdb50035d71fd737a",
+          "pixelSize": [
+            160,
+            136
+          ],
+          "atlasRect": [
+            172,
+            252,
+            160,
+            136
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-card-selected@2x.png",
+          "sha256": "305ec0a5b1499df28bc404965c9a8d47de79e2e9b3eeb272ac77dd7a68399ce6",
+          "pixelSize": [
+            320,
+            272
+          ],
+          "atlasRect": [
+            344,
+            504,
+            320,
+            272
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.mask.card-locked",
+      "logicalSize": [
+        160,
+        136
+      ],
+      "composition": "tintable-nine-slice",
+      "tintable": true,
+      "sliceInsets": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-card-locked@1x.png",
+          "sha256": "cb2759ddeded0dff16af91e8ae29e858aca919351cd38cfa4d27bbd7de74f7ac",
+          "pixelSize": [
+            160,
+            136
+          ],
+          "atlasRect": [
+            340,
+            252,
+            160,
+            136
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-card-locked@2x.png",
+          "sha256": "ed92206d056b874f77a470175b7615150d0951ba93bc2bcbb16951c0bf2b4a5e",
+          "pixelSize": [
+            320,
+            272
+          ],
+          "atlasRect": [
+            680,
+            504,
+            320,
+            272
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.frame.badge",
+      "logicalSize": [
+        64,
+        24
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        8,
+        6,
+        8,
+        6
+      ],
+      "contentInsets": [
+        14,
+        4,
+        8,
+        4
+      ],
+      "minimumSize": [
+        32,
+        24
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-badge@1x.png",
+          "sha256": "231a96722932bc143c12a532076d4f90e746911a79d0cb10b79959130d11fde2",
+          "pixelSize": [
+            64,
+            24
+          ],
+          "atlasRect": [
+            508,
+            252,
+            64,
+            24
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-badge@2x.png",
+          "sha256": "98654d9d79f6a00c511db0ef87f08efc80827b1557621daf0a81453826a2881d",
+          "pixelSize": [
+            128,
+            48
+          ],
+          "atlasRect": [
+            1016,
+            504,
+            128,
+            48
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.mask.status-dot",
+      "logicalSize": [
+        12,
+        12
+      ],
+      "composition": "tintable-mask",
+      "tintable": true,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-status-dot@1x.png",
+          "sha256": "528c881b9c33ba72a8472cbd06a29f099a9849f590aa64f33c8d5048dc0186dc",
+          "pixelSize": [
+            12,
+            12
+          ],
+          "atlasRect": [
+            580,
+            252,
+            12,
+            12
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-status-dot@2x.png",
+          "sha256": "8d18600c223a766fa032d148c5f2cde9024612c0c98d72f3e90d051d0ccccb00",
+          "pixelSize": [
+            24,
+            24
+          ],
+          "atlasRect": [
+            1160,
+            504,
+            24,
+            24
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.divider.x",
+      "logicalSize": [
+        16,
+        2
+      ],
+      "composition": "tile-x",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-divider-x@1x.png",
+          "sha256": "1865c45d4c752c4da5e710421f9fc2723c684386ca7d169547e632e9a5a14f55",
+          "pixelSize": [
+            16,
+            2
+          ],
+          "atlasRect": [
+            600,
+            252,
+            16,
+            2
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-divider-x@2x.png",
+          "sha256": "201840926d620dfa066a761ddb4c286cd091cd8866406066f646ad08bb13ffaf",
+          "pixelSize": [
+            32,
+            4
+          ],
+          "atlasRect": [
+            1200,
+            504,
+            32,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.divider.y",
+      "logicalSize": [
+        2,
+        16
+      ],
+      "composition": "tile-y",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-divider-y@1x.png",
+          "sha256": "5db51b4b2b9c24225f1e71f326460410def9443b18dfc02820271d233ff7a89f",
+          "pixelSize": [
+            2,
+            16
+          ],
+          "atlasRect": [
+            624,
+            252,
+            2,
+            16
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-divider-y@2x.png",
+          "sha256": "237a108b8551a5afc196b1ddb817713a82ceccd3902dcd8ba873f1ea0ed6d8eb",
+          "pixelSize": [
+            4,
+            32
+          ],
+          "atlasRect": [
+            1248,
+            504,
+            4,
+            32
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.scrollbar.track",
+      "logicalSize": [
+        8,
+        32
+      ],
+      "composition": "tile-y",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-scrollbar-track@1x.png",
+          "sha256": "660764b6030906c277b8c2149fb5d2736e94a2778805125d00cf75251dfafc30",
+          "pixelSize": [
+            8,
+            32
+          ],
+          "atlasRect": [
+            634,
+            252,
+            8,
+            32
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-scrollbar-track@2x.png",
+          "sha256": "762b5fc7b3328ab9e39792ed0ece186c05d5a8c913cc035eb781ea12691ce014",
+          "pixelSize": [
+            16,
+            64
+          ],
+          "atlasRect": [
+            1268,
+            504,
+            16,
+            64
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.scrollbar.thumb",
+      "logicalSize": [
+        8,
+        32
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        3,
+        8,
+        3,
+        8
+      ],
+      "contentInsets": null,
+      "minimumSize": [
+        8,
+        24
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-scrollbar-thumb@1x.png",
+          "sha256": "0e93bc7b9bc6102ea19a4f54c39cb4da6a4e8ed85af9742539d61c39df37eb16",
+          "pixelSize": [
+            8,
+            32
+          ],
+          "atlasRect": [
+            650,
+            252,
+            8,
+            32
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-scrollbar-thumb@2x.png",
+          "sha256": "803e796e3702a035c8d07c4e80a370e664ac090e867a2b8fff011d4f714ef541",
+          "pixelSize": [
+            16,
+            64
+          ],
+          "atlasRect": [
+            1300,
+            504,
+            16,
+            64
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.tree.track-y",
+      "logicalSize": [
+        4,
+        16
+      ],
+      "composition": "tile-y",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-tree-track-y@1x.png",
+          "sha256": "c20419978e42caad651b0dbd1bdf127e9bcdcc572b2f4fb7b4719db25471cf7f",
+          "pixelSize": [
+            4,
+            16
+          ],
+          "atlasRect": [
+            666,
+            252,
+            4,
+            16
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-tree-track-y@2x.png",
+          "sha256": "6dd223c5754f234e0355e1c803d19ca669bf0b2c5f5f7a6becb7b175dde59d3c",
+          "pixelSize": [
+            8,
+            32
+          ],
+          "atlasRect": [
+            1332,
+            504,
+            8,
+            32
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.tree.elbow",
+      "logicalSize": [
+        16,
+        16
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-tree-elbow@1x.png",
+          "sha256": "16893d3f29c86dc15882ac7fcf042d363fefc0c331ad6fe9b765b1c683af3ced",
+          "pixelSize": [
+            16,
+            16
+          ],
+          "atlasRect": [
+            678,
+            252,
+            16,
+            16
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-tree-elbow@2x.png",
+          "sha256": "6af357fb929fe1f1527a93c1622ddae28f4789ecfd432cb11be414dc2aea17b1",
+          "pixelSize": [
+            32,
+            32
+          ],
+          "atlasRect": [
+            1356,
+            504,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.frame.trend",
+      "logicalSize": [
+        96,
+        64
+      ],
+      "composition": "nine-slice",
+      "tintable": false,
+      "sliceInsets": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "contentInsets": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "minimumSize": [
+        96,
+        64
+      ],
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-trend@1x.png",
+          "sha256": "55e2bcdc9e548b89ca0ff1586c150f02a7218988fe8574b18ed998fb628484b7",
+          "pixelSize": [
+            96,
+            64
+          ],
+          "atlasRect": [
+            702,
+            252,
+            96,
+            64
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-frame-trend@2x.png",
+          "sha256": "e99d98f69577dd2ca0603f894b8667ae7893bbf890f46f7e7fdb7804077396dd",
+          "pixelSize": [
+            192,
+            128
+          ],
+          "atlasRect": [
+            1404,
+            504,
+            192,
+            128
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.mask.focus-ring",
+      "logicalSize": [
+        48,
+        48
+      ],
+      "composition": "tintable-nine-slice",
+      "tintable": true,
+      "sliceInsets": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-focus-ring@1x.png",
+          "sha256": "933956a9f2f0b2cf43ff424b87ed781ca83750f1968480d09e5dbb32c1c326bf",
+          "pixelSize": [
+            48,
+            48
+          ],
+          "atlasRect": [
+            806,
+            252,
+            48,
+            48
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-mask-focus-ring@2x.png",
+          "sha256": "2546b3b77871ee2402fd59466799ea2cb0e8bb69e60de182e71b4d4b22cedb65",
+          "pixelSize": [
+            96,
+            96
+          ],
+          "atlasRect": [
+            1612,
+            504,
+            96,
+            96
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.search",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-search@1x.png",
+          "sha256": "619778f139859e82cdfb91c7423e5ae3b850b8f158395a3b8c995c96700d03ce",
+          "pixelSize": [
+            24,
+            24
+          ],
+          "atlasRect": [
+            862,
+            252,
+            24,
+            24
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-search@2x.png",
+          "sha256": "42407a3b5c8dee5c58fef996561be95c28b6362bf6a78ba86ab44d9dbc04393f",
+          "pixelSize": [
+            48,
+            48
+          ],
+          "atlasRect": [
+            1724,
+            504,
+            48,
+            48
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.filter",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-filter@1x.png",
+          "sha256": "fc1b80070d9f9b7e65939382bd68fba39e1b289fdd8ef89253754841e82849d4",
+          "pixelSize": [
+            24,
+            24
+          ],
+          "atlasRect": [
+            894,
+            252,
+            24,
+            24
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-filter@2x.png",
+          "sha256": "f3c3ccd3bc7a30edbfe8e153d25de640165493c2c9ff54baca2e6171f434c905",
+          "pixelSize": [
+            48,
+            48
+          ],
+          "atlasRect": [
+            1788,
+            504,
+            48,
+            48
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.close",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-close@1x.png",
+          "sha256": "9810d8535c299054ab1ad4866bb7f86ebb67562ece1f1f3bc1fb43b0fb2b8b0b",
+          "pixelSize": [
+            24,
+            24
+          ],
+          "atlasRect": [
+            926,
+            252,
+            24,
+            24
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-close@2x.png",
+          "sha256": "5d82613a648f33f9d2659b07e1e617f94f1907bf90f0cb15492ba7419374a1db",
+          "pixelSize": [
+            48,
+            48
+          ],
+          "atlasRect": [
+            1852,
+            504,
+            48,
+            48
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.list",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-list@1x.png",
+          "sha256": "35f76106691f74ff39f61535a0921689a64131c9dbf1f05ada9fba38cc0d2ce2",
+          "pixelSize": [
+            24,
+            24
+          ],
+          "atlasRect": [
+            958,
+            252,
+            24,
+            24
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-list@2x.png",
+          "sha256": "27880bd2af94f816c997c62aacdd04c34244e70a35b34cecec760ad884ce1f35",
+          "pixelSize": [
+            48,
+            48
+          ],
+          "atlasRect": [
+            1916,
+            504,
+            48,
+            48
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.grid",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-grid@1x.png",
+          "sha256": "c06e8057b743a8e3c7d4b9ce3ff3ca319dec9a2f0a925a526e9119193296328c",
+          "pixelSize": [
+            24,
+            24
+          ],
+          "atlasRect": [
+            990,
+            252,
+            24,
+            24
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-grid@2x.png",
+          "sha256": "43db32690c6ca832b48c5006076eaa3b6c3de461bc288c42e1dbe6ba5f7d532e",
+          "pixelSize": [
+            48,
+            48
+          ],
+          "atlasRect": [
+            1980,
+            504,
+            48,
+            48
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.chevron-right",
+      "logicalSize": [
+        16,
+        16
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-chevron-right@1x.png",
+          "sha256": "8dd33158dbedfbf57e833a4d51a60d77b2d1a5f459ff3339420d029e91d376a1",
+          "pixelSize": [
+            16,
+            16
+          ],
+          "atlasRect": [
+            4,
+            396,
+            16,
+            16
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-chevron-right@2x.png",
+          "sha256": "f723c3b1b5b514a4a73e7d5ecdd2bb0db968c5c5993cb8000b716fa469bd1969",
+          "pixelSize": [
+            32,
+            32
+          ],
+          "atlasRect": [
+            8,
+            792,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.chevron-down",
+      "logicalSize": [
+        16,
+        16
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-chevron-down@1x.png",
+          "sha256": "08ef3c790c71cb25b012e25f2e95c20eb4f73f0a5ef4bccea575aadfedce5e73",
+          "pixelSize": [
+            16,
+            16
+          ],
+          "atlasRect": [
+            28,
+            396,
+            16,
+            16
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-chevron-down@2x.png",
+          "sha256": "38843174a3af7a8671b56edd31ff15c2ea07650532cac802609c25203aa54b24",
+          "pixelSize": [
+            32,
+            32
+          ],
+          "atlasRect": [
+            56,
+            792,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.pin",
+      "logicalSize": [
+        20,
+        20
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-pin@1x.png",
+          "sha256": "2b90a4083400f4f598f3a85bcfdf26723c3f48b9458f2d0501a751303f58ae11",
+          "pixelSize": [
+            20,
+            20
+          ],
+          "atlasRect": [
+            52,
+            396,
+            20,
+            20
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-pin@2x.png",
+          "sha256": "4cb6e331c44b0130cc0ebc032cf8c3cc4ec191ce84263458dd3d452ea567550a",
+          "pixelSize": [
+            40,
+            40
+          ],
+          "atlasRect": [
+            104,
+            792,
+            40,
+            40
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.locate",
+      "logicalSize": [
+        20,
+        20
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-locate@1x.png",
+          "sha256": "bb90151eef595972036531ed7d161f44aed0f4ed8ab55edf382a767bdb0e36f7",
+          "pixelSize": [
+            20,
+            20
+          ],
+          "atlasRect": [
+            80,
+            396,
+            20,
+            20
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-locate@2x.png",
+          "sha256": "d7215093528557c7feee204d4ade54cc462bf2d92c0ad47417a893c5d2024b5d",
+          "pixelSize": [
+            40,
+            40
+          ],
+          "atlasRect": [
+            160,
+            792,
+            40,
+            40
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.recipe",
+      "logicalSize": [
+        20,
+        20
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-recipe@1x.png",
+          "sha256": "750141ab073b30e08859407288e9d79ecd39994e042cfffd30850ed4fce700a3",
+          "pixelSize": [
+            20,
+            20
+          ],
+          "atlasRect": [
+            108,
+            396,
+            20,
+            20
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-recipe@2x.png",
+          "sha256": "5c049bbeebc0c03f108fc65bc3c0dd4a0eca2918faa40951a9f7f586e0942d5d",
+          "pixelSize": [
+            40,
+            40
+          ],
+          "atlasRect": [
+            216,
+            792,
+            40,
+            40
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.lock",
+      "logicalSize": [
+        18,
+        18
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-lock@1x.png",
+          "sha256": "a797fe34ffb92f070008d24fa4751b5b3729b315f7462ec405d41b7f4c476e9b",
+          "pixelSize": [
+            18,
+            18
+          ],
+          "atlasRect": [
+            136,
+            396,
+            18,
+            18
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-lock@2x.png",
+          "sha256": "d7d6b97281db2ecf34cc041b8fe2f44cb43e0232759f47a6f28bb1020104dc9d",
+          "pixelSize": [
+            36,
+            36
+          ],
+          "atlasRect": [
+            272,
+            792,
+            36,
+            36
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.unavailable",
+      "logicalSize": [
+        18,
+        18
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-unavailable@1x.png",
+          "sha256": "eb455a397b7e46db9361b7170510ef97fe2c644565082359c825361e05a2fc40",
+          "pixelSize": [
+            18,
+            18
+          ],
+          "atlasRect": [
+            162,
+            396,
+            18,
+            18
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-unavailable@2x.png",
+          "sha256": "cf506fa3e13af785ecdd91c44bdbcf17287fe84d6f2360c3d37333d4ebdaa317",
+          "pixelSize": [
+            36,
+            36
+          ],
+          "atlasRect": [
+            324,
+            792,
+            36,
+            36
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.refresh",
+      "logicalSize": [
+        18,
+        18
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-refresh@1x.png",
+          "sha256": "289d9ea63f8afcb5caae868e410149200bedcd34ee1d75db5957e1101e8704dc",
+          "pixelSize": [
+            18,
+            18
+          ],
+          "atlasRect": [
+            188,
+            396,
+            18,
+            18
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-refresh@2x.png",
+          "sha256": "b590b9e1428badcc7682c767b403db2b5cdb6cb52b9c5c46a7636a7b0b9cb1ed",
+          "pixelSize": [
+            36,
+            36
+          ],
+          "atlasRect": [
+            376,
+            792,
+            36,
+            36
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.flow-arrow",
+      "logicalSize": [
+        20,
+        12
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-flow-arrow@1x.png",
+          "sha256": "751bab5e7bc96bfdf12bcc2ae227a5bd2c312279d20c72efe2a2cbcad08839c8",
+          "pixelSize": [
+            20,
+            12
+          ],
+          "atlasRect": [
+            214,
+            396,
+            20,
+            12
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-flow-arrow@2x.png",
+          "sha256": "6266de357f5128915fcdd2b37da93a37758ae762da127466c667b1fc420a3958",
+          "pixelSize": [
+            40,
+            24
+          ],
+          "atlasRect": [
+            428,
+            792,
+            40,
+            24
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.diagnostic",
+      "logicalSize": [
+        18,
+        18
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-diagnostic@1x.png",
+          "sha256": "8827ac67dd7d0644b32641ac470315b3519eabd52af9a8d7abbcb518c556f800",
+          "pixelSize": [
+            18,
+            18
+          ],
+          "atlasRect": [
+            242,
+            396,
+            18,
+            18
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-diagnostic@2x.png",
+          "sha256": "08f6884e480e5a0c7e04c6628b9d369b322c18d9b783ab07dba64f9fe5658797",
+          "pixelSize": [
+            36,
+            36
+          ],
+          "atlasRect": [
+            484,
+            792,
+            36,
+            36
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.asset.icon.empty",
+      "logicalSize": [
+        48,
+        48
+      ],
+      "composition": "fixed",
+      "tintable": false,
+      "sliceInsets": null,
+      "contentInsets": null,
+      "minimumSize": null,
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-empty@1x.png",
+          "sha256": "abac7df8435de2644a9bec4d92578805cc9017b334a06c843741786388a97aee",
+          "pixelSize": [
+            48,
+            48
+          ],
+          "atlasRect": [
+            268,
+            396,
+            48,
+            48
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frames/ui-asset-icon-empty@2x.png",
+          "sha256": "5a43434dbe7e85d695ee9f0d04f4a4770d74190ab63b4b25c2d18024231f8c0f",
+          "pixelSize": [
+            96,
+            96
+          ],
+          "atlasRect": [
+            536,
+            792,
+            96,
+            96
+          ]
+        }
+      }
+    }
+  ]
+}

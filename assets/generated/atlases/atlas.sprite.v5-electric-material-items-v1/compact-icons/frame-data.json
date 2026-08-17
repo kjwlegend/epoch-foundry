@@ -1,0 +1,1366 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-electric-material-items-v1",
+  "role": "compact-icons",
+  "status": "production-current-runtime-publication",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.item.electric.zinc-ore.icon",
+    "asset.item.electric.nickel-ore.icon",
+    "asset.item.electric.mica.icon",
+    "asset.item.electric.silver-sand.icon",
+    "asset.item.electric.quartz-crystal.icon",
+    "asset.item.electric.copper-wire.icon",
+    "asset.item.electric.zinc-plate.icon",
+    "asset.item.electric.nickel-ingot.icon",
+    "asset.item.electric.mica-sheet.icon",
+    "asset.item.electric.silver-contact.icon",
+    "asset.item.electric.silicon-wafer.icon",
+    "asset.item.electric.copper-coil.icon",
+    "asset.item.electric.capacitor-cell.icon",
+    "asset.item.electric.resistor-pack.icon",
+    "asset.item.electric.insulated-cable.icon",
+    "asset.item.electric.relay-core.icon",
+    "asset.item.electric.rectifier-plate.icon",
+    "asset.item.electric.power-unit.icon",
+    "asset.item.electric.motor-stator.icon",
+    "asset.item.electric.transformer-core.icon",
+    "asset.item.electric.switchgear-module.icon",
+    "asset.item.electric.sensor-probe.icon",
+    "asset.item.electric.grid-meter.icon",
+    "asset.item.electric.power-conduit.icon",
+    "asset.item.electric.battery-rack.icon",
+    "asset.item.electric.substation-busbar.icon",
+    "asset.item.electric.circuit-textbook.icon",
+    "asset.item.electric.city-signal-beacon.icon",
+    "asset.item.electric.electrification-charter.icon"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/body@1x.png",
+        "sha256": "04f7bc96dd97c41c6ddd94996e4b858b84c0ae23a000395aa88b19d1c964b03b",
+        "size": [
+          560,
+          168
+        ]
+      },
+      "densityScale": 1,
+      "logicalFrameSize": [
+        48,
+        48
+      ],
+      "padding": 4,
+      "cellSize": [
+        56,
+        56
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.item.electric.zinc-ore.icon",
+          "publicationAssetId": "asset.item.electric.zinc-ore.icon",
+          "itemId": "item.electric.zinc-ore",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.zinc-ore.icon@1x.png",
+          "sha256": "41983acfe1723405c2b2bcd8ea463c8353a7592ba6d05582e5b4f07ff22423f7",
+          "rect": [
+            4,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.nickel-ore.icon",
+          "publicationAssetId": "asset.item.electric.nickel-ore.icon",
+          "itemId": "item.electric.nickel-ore",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.nickel-ore.icon@1x.png",
+          "sha256": "864a9be455e43ce0aa32c6bd87d8ec961c002af8c5399e80bf6678f2fa597835",
+          "rect": [
+            60,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.mica.icon",
+          "publicationAssetId": "asset.item.electric.mica.icon",
+          "itemId": "item.electric.mica",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.mica.icon@1x.png",
+          "sha256": "42d6d14fe1750fd2138cf93a9758e0e6c7357a5b8ec4ec74fbec13ac45465fd0",
+          "rect": [
+            116,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.silver-sand.icon",
+          "publicationAssetId": "asset.item.electric.silver-sand.icon",
+          "itemId": "item.electric.silver-sand",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.silver-sand.icon@1x.png",
+          "sha256": "2050dae42d210092e16be5f5719cf9c0b144b34001751cd9efba995a0d7566c9",
+          "rect": [
+            172,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.quartz-crystal.icon",
+          "publicationAssetId": "asset.item.electric.quartz-crystal.icon",
+          "itemId": "item.electric.quartz-crystal",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.quartz-crystal.icon@1x.png",
+          "sha256": "4c83339a5de5635b3f5cc70d94a043bb8c6a891a25b537b6bd04781a8a58930f",
+          "rect": [
+            228,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.copper-wire.icon",
+          "publicationAssetId": "asset.item.electric.copper-wire.icon",
+          "itemId": "item.electric.copper-wire",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.copper-wire.icon@1x.png",
+          "sha256": "9f50a2ca95f8a2c3779982d63e5cbc7208c4476b7eda96c3da6495c30694404d",
+          "rect": [
+            284,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.zinc-plate.icon",
+          "publicationAssetId": "asset.item.electric.zinc-plate.icon",
+          "itemId": "item.electric.zinc-plate",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.zinc-plate.icon@1x.png",
+          "sha256": "2416cf15e340d1e98eb42ac9e022af72b0509264e86266fe2eaac7fb8cc41186",
+          "rect": [
+            340,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.nickel-ingot.icon",
+          "publicationAssetId": "asset.item.electric.nickel-ingot.icon",
+          "itemId": "item.electric.nickel-ingot",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.nickel-ingot.icon@1x.png",
+          "sha256": "55cbee06322d5ec5b5b797b5af35638c5ed0521f1d221453b605195bc924682a",
+          "rect": [
+            396,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.mica-sheet.icon",
+          "publicationAssetId": "asset.item.electric.mica-sheet.icon",
+          "itemId": "item.electric.mica-sheet",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.mica-sheet.icon@1x.png",
+          "sha256": "e6ee691303ed668472f4ef9ec6511afbbf09fa5dd15405104f777c23a7456b60",
+          "rect": [
+            452,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.silver-contact.icon",
+          "publicationAssetId": "asset.item.electric.silver-contact.icon",
+          "itemId": "item.electric.silver-contact",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.silver-contact.icon@1x.png",
+          "sha256": "026daa472fbca69e5ed368da415423be2e696d111be421fc350744b05a055438",
+          "rect": [
+            508,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.silicon-wafer.icon",
+          "publicationAssetId": "asset.item.electric.silicon-wafer.icon",
+          "itemId": "item.electric.silicon-wafer",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.silicon-wafer.icon@1x.png",
+          "sha256": "75423b79bfa49d6357684d76f045f89f22604ca695e81351c017e1a47e66c01c",
+          "rect": [
+            4,
+            60,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.copper-coil.icon",
+          "publicationAssetId": "asset.item.electric.copper-coil.icon",
+          "itemId": "item.electric.copper-coil",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.copper-coil.icon@1x.png",
+          "sha256": "a9a86b97055ba781eb506373150e32992c5a71fd423c1048c219839b97609460",
+          "rect": [
+            60,
+            60,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.capacitor-cell.icon",
+          "publicationAssetId": "asset.item.electric.capacitor-cell.icon",
+          "itemId": "item.electric.capacitor-cell",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.capacitor-cell.icon@1x.png",
+          "sha256": "0a079a3dbf8bdc5b3d2ede41174e8dfc5d4ff65377a14042f76d70537b1ae263",
+          "rect": [
+            116,
+            60,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.resistor-pack.icon",
+          "publicationAssetId": "asset.item.electric.resistor-pack.icon",
+          "itemId": "item.electric.resistor-pack",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.resistor-pack.icon@1x.png",
+          "sha256": "077fe325892d5835fd1f1bd7582fc506362b1d003af34038ac15bd596d067aa0",
+          "rect": [
+            172,
+            60,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.insulated-cable.icon",
+          "publicationAssetId": "asset.item.electric.insulated-cable.icon",
+          "itemId": "item.electric.insulated-cable",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.insulated-cable.icon@1x.png",
+          "sha256": "85db4a0098928232c05297e8bc64ce8ee434e903b02b4081082120d24abecaab",
+          "rect": [
+            228,
+            60,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.relay-core.icon",
+          "publicationAssetId": "asset.item.electric.relay-core.icon",
+          "itemId": "item.electric.relay-core",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.relay-core.icon@1x.png",
+          "sha256": "8fae4791acc1231600b80adc02ed60a0317cfe9cfe509743815be2ebf311cd53",
+          "rect": [
+            284,
+            60,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.rectifier-plate.icon",
+          "publicationAssetId": "asset.item.electric.rectifier-plate.icon",
+          "itemId": "item.electric.rectifier-plate",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.rectifier-plate.icon@1x.png",
+          "sha256": "e979ccba8cc3538b5c64f33074357e9f0a7b3b5c20e4baa715933d03a4126c08",
+          "rect": [
+            340,
+            60,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.power-unit.icon",
+          "publicationAssetId": "asset.item.electric.power-unit.icon",
+          "itemId": "item.electric.power-unit",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.power-unit.icon@1x.png",
+          "sha256": "02bcee9b57f72d9c8792dbf4507b7f8f4b5cdaabfdf57a1ff56c80ce0cc07fbc",
+          "rect": [
+            396,
+            60,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.motor-stator.icon",
+          "publicationAssetId": "asset.item.electric.motor-stator.icon",
+          "itemId": "item.electric.motor-stator",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.motor-stator.icon@1x.png",
+          "sha256": "46fae1bb303ec64d8c60da9f400806a5acb9de050229a33acb3d82a3b25b8a48",
+          "rect": [
+            452,
+            60,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.transformer-core.icon",
+          "publicationAssetId": "asset.item.electric.transformer-core.icon",
+          "itemId": "item.electric.transformer-core",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.transformer-core.icon@1x.png",
+          "sha256": "3f76758335c27d1fd3c7705ea1d79900d5442ad4274cdda9a035261d62d73719",
+          "rect": [
+            508,
+            60,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.switchgear-module.icon",
+          "publicationAssetId": "asset.item.electric.switchgear-module.icon",
+          "itemId": "item.electric.switchgear-module",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.switchgear-module.icon@1x.png",
+          "sha256": "15f907ee4bd619c4453eb63894a46d6a599a4380978eb654e476357070dcdec8",
+          "rect": [
+            4,
+            116,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.sensor-probe.icon",
+          "publicationAssetId": "asset.item.electric.sensor-probe.icon",
+          "itemId": "item.electric.sensor-probe",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.sensor-probe.icon@1x.png",
+          "sha256": "719d45a0002acee7066502f23d84aec4f31c2f68a7a0777e2a2eb8dd4d6e79ec",
+          "rect": [
+            60,
+            116,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.grid-meter.icon",
+          "publicationAssetId": "asset.item.electric.grid-meter.icon",
+          "itemId": "item.electric.grid-meter",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.grid-meter.icon@1x.png",
+          "sha256": "4020e05cdcf655169eeaa45242f38cd6af2c8665bb7148dc559aeb2ccee3a8a4",
+          "rect": [
+            116,
+            116,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.power-conduit.icon",
+          "publicationAssetId": "asset.item.electric.power-conduit.icon",
+          "itemId": "item.electric.power-conduit",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.power-conduit.icon@1x.png",
+          "sha256": "58c7283beb09e202e6614839d4bc8b174c5b27a3724be100292b02552889d098",
+          "rect": [
+            172,
+            116,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.battery-rack.icon",
+          "publicationAssetId": "asset.item.electric.battery-rack.icon",
+          "itemId": "item.electric.battery-rack",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.battery-rack.icon@1x.png",
+          "sha256": "2a8ef84b141ee278bbae9dd3548393319630c6dd4c6d9c9188c6c5fef4737c4d",
+          "rect": [
+            228,
+            116,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.substation-busbar.icon",
+          "publicationAssetId": "asset.item.electric.substation-busbar.icon",
+          "itemId": "item.electric.substation-busbar",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.substation-busbar.icon@1x.png",
+          "sha256": "e7e708ff38c964fd18a3955c3edb09a7539680934aee95790df12dec350cf65f",
+          "rect": [
+            284,
+            116,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.circuit-textbook.icon",
+          "publicationAssetId": "asset.item.electric.circuit-textbook.icon",
+          "itemId": "item.electric.circuit-textbook",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.circuit-textbook.icon@1x.png",
+          "sha256": "5f40f57188c9bc2d0527a0d698733a6dfa35c4bb9322ab322f20f668af32c1ca",
+          "rect": [
+            340,
+            116,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.city-signal-beacon.icon",
+          "publicationAssetId": "asset.item.electric.city-signal-beacon.icon",
+          "itemId": "item.electric.city-signal-beacon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.city-signal-beacon.icon@1x.png",
+          "sha256": "f1aa7b49ca60d9beae1f648e00b00999c5106aff4dc4f5b5cdd25c90c1bbd9cc",
+          "rect": [
+            396,
+            116,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.electrification-charter.icon",
+          "publicationAssetId": "asset.item.electric.electrification-charter.icon",
+          "itemId": "item.electric.electrification-charter",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.electrification-charter.icon@1x.png",
+          "sha256": "c268f5c25f47e8df3bc87227813bec3c16faa785b691729328b7145125c38890",
+          "rect": [
+            452,
+            116,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/body@2x.png",
+        "sha256": "9ea7596fc3f344685f98a1234d5a1182e3e8001e832097a563bb72e6a6e3316a",
+        "size": [
+          1120,
+          336
+        ]
+      },
+      "densityScale": 2,
+      "logicalFrameSize": [
+        48,
+        48
+      ],
+      "padding": 8,
+      "cellSize": [
+        112,
+        112
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.item.electric.zinc-ore.icon",
+          "publicationAssetId": "asset.item.electric.zinc-ore.icon",
+          "itemId": "item.electric.zinc-ore",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.zinc-ore.icon@2x.png",
+          "sha256": "c0861d639d6917f938b19f5a72c8c47f1419d980a5ad28af02e7aee264c99d7a",
+          "rect": [
+            8,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.nickel-ore.icon",
+          "publicationAssetId": "asset.item.electric.nickel-ore.icon",
+          "itemId": "item.electric.nickel-ore",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.nickel-ore.icon@2x.png",
+          "sha256": "b9f642a28bb46c24bc1bf62192df5c19eba6a9a3379c6428bb9c425de00415e5",
+          "rect": [
+            120,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.mica.icon",
+          "publicationAssetId": "asset.item.electric.mica.icon",
+          "itemId": "item.electric.mica",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.mica.icon@2x.png",
+          "sha256": "b474afe283afac8b1b8cb65554a0b9f292ff15d806320a6cde683b049d8992eb",
+          "rect": [
+            232,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.silver-sand.icon",
+          "publicationAssetId": "asset.item.electric.silver-sand.icon",
+          "itemId": "item.electric.silver-sand",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.silver-sand.icon@2x.png",
+          "sha256": "56f6bec545b0aa942ecbce5b3e82ad7304ef5d7b694cd0df51ba2a615329f004",
+          "rect": [
+            344,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.quartz-crystal.icon",
+          "publicationAssetId": "asset.item.electric.quartz-crystal.icon",
+          "itemId": "item.electric.quartz-crystal",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.quartz-crystal.icon@2x.png",
+          "sha256": "da64383c31a1751bf36c6bce8e645ffec49322e957f7dbdc1f2ff7d96743681e",
+          "rect": [
+            456,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.copper-wire.icon",
+          "publicationAssetId": "asset.item.electric.copper-wire.icon",
+          "itemId": "item.electric.copper-wire",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.copper-wire.icon@2x.png",
+          "sha256": "2fdb508420bd92b52ff264c07fb649bf1eb3953019291fd78e0710022b4b28ca",
+          "rect": [
+            568,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.zinc-plate.icon",
+          "publicationAssetId": "asset.item.electric.zinc-plate.icon",
+          "itemId": "item.electric.zinc-plate",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.zinc-plate.icon@2x.png",
+          "sha256": "fe4b37d264311ec650052b16de88a41c1d358aada23a3a29a7214519fe5e56dd",
+          "rect": [
+            680,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.nickel-ingot.icon",
+          "publicationAssetId": "asset.item.electric.nickel-ingot.icon",
+          "itemId": "item.electric.nickel-ingot",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.nickel-ingot.icon@2x.png",
+          "sha256": "a80cbf4b83b3cc89634e8e8969db7e802f0b18d1158b810a3db88bcd881189e3",
+          "rect": [
+            792,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.mica-sheet.icon",
+          "publicationAssetId": "asset.item.electric.mica-sheet.icon",
+          "itemId": "item.electric.mica-sheet",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.mica-sheet.icon@2x.png",
+          "sha256": "d98e3649f385096fef3d5530a64bb4ebe70e79bb95e2edc28a9985e8639b82ea",
+          "rect": [
+            904,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.silver-contact.icon",
+          "publicationAssetId": "asset.item.electric.silver-contact.icon",
+          "itemId": "item.electric.silver-contact",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.silver-contact.icon@2x.png",
+          "sha256": "67a7b3fca5078f849b4c9026ab312ce167d6931c758e8e25e9ac384d662c0d61",
+          "rect": [
+            1016,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.silicon-wafer.icon",
+          "publicationAssetId": "asset.item.electric.silicon-wafer.icon",
+          "itemId": "item.electric.silicon-wafer",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.silicon-wafer.icon@2x.png",
+          "sha256": "c88e25ec808b3e21ebc31767989362d13799ef9036aead8ded85486435442075",
+          "rect": [
+            8,
+            120,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.copper-coil.icon",
+          "publicationAssetId": "asset.item.electric.copper-coil.icon",
+          "itemId": "item.electric.copper-coil",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.copper-coil.icon@2x.png",
+          "sha256": "8924ff72da3384813db41bb7bd128d68fa9d12fdac3849fb3aa5bccfedb4d81e",
+          "rect": [
+            120,
+            120,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.capacitor-cell.icon",
+          "publicationAssetId": "asset.item.electric.capacitor-cell.icon",
+          "itemId": "item.electric.capacitor-cell",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.capacitor-cell.icon@2x.png",
+          "sha256": "96e8e256cb0943b23523785f77bd4c77bf069459591e048fd48616419af01494",
+          "rect": [
+            232,
+            120,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.resistor-pack.icon",
+          "publicationAssetId": "asset.item.electric.resistor-pack.icon",
+          "itemId": "item.electric.resistor-pack",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.resistor-pack.icon@2x.png",
+          "sha256": "25e26cc2e3191c2f9dc696c055f3151733f01e430c23bdd013559f0277134550",
+          "rect": [
+            344,
+            120,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.insulated-cable.icon",
+          "publicationAssetId": "asset.item.electric.insulated-cable.icon",
+          "itemId": "item.electric.insulated-cable",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.insulated-cable.icon@2x.png",
+          "sha256": "a5a4ca4b5afc723e1e99c353aba4d51d4380bcf9eab5401603bacc6009e0b7f6",
+          "rect": [
+            456,
+            120,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.relay-core.icon",
+          "publicationAssetId": "asset.item.electric.relay-core.icon",
+          "itemId": "item.electric.relay-core",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.relay-core.icon@2x.png",
+          "sha256": "ca5ed35f5d788c5b413f48158cd6315299c3c6e236b7bc90790c34b8f215b57c",
+          "rect": [
+            568,
+            120,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.rectifier-plate.icon",
+          "publicationAssetId": "asset.item.electric.rectifier-plate.icon",
+          "itemId": "item.electric.rectifier-plate",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.rectifier-plate.icon@2x.png",
+          "sha256": "ac2354dc6a4e71516fd0d489a30cea026529d7fab27ae14606ab9dd11ea4f5df",
+          "rect": [
+            680,
+            120,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.power-unit.icon",
+          "publicationAssetId": "asset.item.electric.power-unit.icon",
+          "itemId": "item.electric.power-unit",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.power-unit.icon@2x.png",
+          "sha256": "8ebad930ee23af515e1b7cedd2d5ef8849e3e65c8b07c657f7255ea44e095efa",
+          "rect": [
+            792,
+            120,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.motor-stator.icon",
+          "publicationAssetId": "asset.item.electric.motor-stator.icon",
+          "itemId": "item.electric.motor-stator",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.motor-stator.icon@2x.png",
+          "sha256": "0823a6334f8ece08dfa59fcbc77e8846a97289961e9b7f4e6bf235919b14a9d2",
+          "rect": [
+            904,
+            120,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.transformer-core.icon",
+          "publicationAssetId": "asset.item.electric.transformer-core.icon",
+          "itemId": "item.electric.transformer-core",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.transformer-core.icon@2x.png",
+          "sha256": "04a26cd61abdbf0d566f6810c8cafb8fad3d921f5ea260f6b3e74697813f55c4",
+          "rect": [
+            1016,
+            120,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.switchgear-module.icon",
+          "publicationAssetId": "asset.item.electric.switchgear-module.icon",
+          "itemId": "item.electric.switchgear-module",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.switchgear-module.icon@2x.png",
+          "sha256": "0322678cb6d14b25ecade6c43e01b020186053cb0a6fb317f6db63c23f13a094",
+          "rect": [
+            8,
+            232,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.sensor-probe.icon",
+          "publicationAssetId": "asset.item.electric.sensor-probe.icon",
+          "itemId": "item.electric.sensor-probe",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.sensor-probe.icon@2x.png",
+          "sha256": "4e4aa3351fb6cb621d71dc58960f04399c1591ad2b91b8d25a2a90993a5675a5",
+          "rect": [
+            120,
+            232,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.grid-meter.icon",
+          "publicationAssetId": "asset.item.electric.grid-meter.icon",
+          "itemId": "item.electric.grid-meter",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.grid-meter.icon@2x.png",
+          "sha256": "17df83bf8b4e3aa36b108f4ba08e2611b4df053667419be31e1700d19b62b711",
+          "rect": [
+            232,
+            232,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.power-conduit.icon",
+          "publicationAssetId": "asset.item.electric.power-conduit.icon",
+          "itemId": "item.electric.power-conduit",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.power-conduit.icon@2x.png",
+          "sha256": "f42508c4fb6c89b0f6e4b06a9405763a87f8858823806fe176812e541e3a1e76",
+          "rect": [
+            344,
+            232,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.battery-rack.icon",
+          "publicationAssetId": "asset.item.electric.battery-rack.icon",
+          "itemId": "item.electric.battery-rack",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.battery-rack.icon@2x.png",
+          "sha256": "aeb1dd6c2067b2dda49910d2e571225c1bbbea062eb9c0b94fd77237c85ef62b",
+          "rect": [
+            456,
+            232,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.substation-busbar.icon",
+          "publicationAssetId": "asset.item.electric.substation-busbar.icon",
+          "itemId": "item.electric.substation-busbar",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.substation-busbar.icon@2x.png",
+          "sha256": "09af14e15550b86ad18d79544bad772a792a67548cb618a81b49e4c2bc42839b",
+          "rect": [
+            568,
+            232,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.circuit-textbook.icon",
+          "publicationAssetId": "asset.item.electric.circuit-textbook.icon",
+          "itemId": "item.electric.circuit-textbook",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.circuit-textbook.icon@2x.png",
+          "sha256": "2322a826a60993f93c896b0e17a3f27e38202ae9ea1b06ebc556beaa9f313357",
+          "rect": [
+            680,
+            232,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.city-signal-beacon.icon",
+          "publicationAssetId": "asset.item.electric.city-signal-beacon.icon",
+          "itemId": "item.electric.city-signal-beacon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.city-signal-beacon.icon@2x.png",
+          "sha256": "8cfef12c8936a4c01654a352cd3a221cf2b20efa5121d64a936b5b50ecb1c0e5",
+          "rect": [
+            792,
+            232,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.electric.electrification-charter.icon",
+          "publicationAssetId": "asset.item.electric.electrification-charter.icon",
+          "itemId": "item.electric.electrification-charter",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frames/asset.item.electric.electrification-charter.icon@2x.png",
+          "sha256": "e5a4ce099e326f73317c2b12f2db10f10d006eeb73a6c525f837752c49cc8ad5",
+          "rect": [
+            904,
+            232,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  }
+}

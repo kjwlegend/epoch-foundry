@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-fireseed-specialized-extractors-v1",
+  "classification": "repo-owned built-in ImageGen final Runtime authority",
+  "generationMode": "one independent built-in ImageGen call per building identity",
+  "fallbackCliUsed": false,
+  "chromaRemoval": {
+    "helper": "${CODEX_HOME}/skills/.system/imagegen/scripts/remove_chroma_key.py",
+    "arguments": [
+      "--auto-key",
+      "border",
+      "--soft-matte",
+      "--transparent-threshold",
+      "12",
+      "--opaque-threshold",
+      "220",
+      "--despill"
+    ]
+  },
+  "productPacket": {
+    "path": "docs/game-design/v5/data/fireseed-six-resources-lighting-world-v1.json",
+    "sha256": "73623a6d72af682b64b11a38c3d8f878624e245b08c387f66b1c732b365ab74a"
+  },
+  "sources": [
+    {
+      "buildingId": "building.fireseed.extractor-river-clay",
+      "sourceChroma": {
+        "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/sources/chroma/building.fireseed.extractor-river-clay.chroma.png",
+        "sha256": "dd3fb882c04832a4cb30af96e76d1bfd7eb25618b37f2841977ae1788e5d088d"
+      },
+      "helperOutput": {
+        "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/masters/helper-output/building.fireseed.extractor-river-clay.extracted.png",
+        "sha256": "3a415a73904329bb98245bb1da03b30503f4bf6e77a0c91feba3bddf1837810c"
+      },
+      "productionMasters": {
+        "body": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/identity/asset.building.fireseed.extractor-river-clay.identity.master-1024.png",
+          "sha256": "bc14f824a0867f0b4f0e7799f165efb6de4f63bb27e5d196854880c579cc7a9d"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/contact-shadow/asset.building.fireseed.extractor-river-clay.contact-shadow.master-1024.png",
+          "sha256": "89f524121d7ab74a312acedb77017672e42521449c8dcafc12c7daab1f2940f7"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/catalog-thumbnail/asset.building.fireseed.extractor-river-clay.catalog-thumbnail.master-1024.png",
+          "sha256": "8ff755409755d7c6b3aa6150ce6701ab42acb47c00c4156f080e1234c3d550b4"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/compact-icon/asset.building.fireseed.extractor-river-clay.compact-icon.master-1024.png",
+          "sha256": "75286f0d8248df7d13d732b77c2fe40a17dfdf53f168b253d56ffc1cb3dd117c"
+        }
+      }
+    },
+    {
+      "buildingId": "building.fireseed.extractor-flint",
+      "sourceChroma": {
+        "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/sources/chroma/building.fireseed.extractor-flint.chroma.png",
+        "sha256": "6d4a9166676573e3931d71247ef6744bb55cb61051d3cc3b5dd7ce0d50c12818"
+      },
+      "helperOutput": {
+        "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/masters/helper-output/building.fireseed.extractor-flint.extracted.png",
+        "sha256": "49ecfb1bb21b59219d579f212019ef09e7e931d9429cfd3ee03b1c9551a8ebf5"
+      },
+      "productionMasters": {
+        "body": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/identity/asset.building.fireseed.extractor-flint.identity.master-1024.png",
+          "sha256": "dcb4cec6459a9061bda335f9405f2fedb40231c2eea5ae10db6f7f18d2fd7246"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/contact-shadow/asset.building.fireseed.extractor-flint.contact-shadow.master-1024.png",
+          "sha256": "113ed919768fff8de0b39d97bcc9ba9b513b60746f8918af70e94bd033c72526"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/catalog-thumbnail/asset.building.fireseed.extractor-flint.catalog-thumbnail.master-1024.png",
+          "sha256": "0bd9639fb3625a2293ed145fc5ec8535f0e6c3fb8f55689e1ec9a76f5628ea3d"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/compact-icon/asset.building.fireseed.extractor-flint.compact-icon.master-1024.png",
+          "sha256": "634aa84f36a1a4a1cbf98f4608fa5f856d9fba3d8deae56a23ececc0f571cd45"
+        }
+      }
+    },
+    {
+      "buildingId": "building.fireseed.extractor-moss-gel",
+      "sourceChroma": {
+        "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/sources/chroma/building.fireseed.extractor-moss-gel.chroma.png",
+        "sha256": "5fd76969abbccb5e2149493a805c12b36ed95471bd0d7fac91e545d074b454d0"
+      },
+      "helperOutput": {
+        "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/masters/helper-output/building.fireseed.extractor-moss-gel.extracted.png",
+        "sha256": "f96fdcf3c886faa72ae6a7cd9a63052509d4cd9ecd88634ed0cacd39fad46f23"
+      },
+      "productionMasters": {
+        "body": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/identity/asset.building.fireseed.extractor-moss-gel.identity.master-1024.png",
+          "sha256": "4edcf35b10018837779f8fb06c3d398b716d829fca19d93bb78d551bdc0d5d18"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/contact-shadow/asset.building.fireseed.extractor-moss-gel.contact-shadow.master-1024.png",
+          "sha256": "385b446f85021e73d2fdc04a5a70ab7bedf401b16230ae18c13da6a73dd2f807"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/catalog-thumbnail/asset.building.fireseed.extractor-moss-gel.catalog-thumbnail.master-1024.png",
+          "sha256": "3fd806c8cf611cdd2005db15d4d34dec8da52b68bdd29f1a3a715417f7d3bc6b"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/compact-icon/asset.building.fireseed.extractor-moss-gel.compact-icon.master-1024.png",
+          "sha256": "90a3fe4d034b20d49e94f0dee636c9ce98220681b7350abaa123606ab51d8cfa"
+        }
+      }
+    },
+    {
+      "buildingId": "building.fireseed.extractor-salt-crystal",
+      "sourceChroma": {
+        "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/sources/chroma/building.fireseed.extractor-salt-crystal.chroma.png",
+        "sha256": "5f431a5dfc1def5c58967dbe5d5b4cb56efb7e23f7cc0b9dafac01098329e9aa"
+      },
+      "helperOutput": {
+        "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/masters/helper-output/building.fireseed.extractor-salt-crystal.extracted.png",
+        "sha256": "c5487fb15186b79f31a8dbba929f7de44ee8349c04180b775a8e97f4ffa4b370"
+      },
+      "productionMasters": {
+        "body": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/identity/asset.building.fireseed.extractor-salt-crystal.identity.master-1024.png",
+          "sha256": "e6f806929552aa5774cbc4576b46fb61d4b1b80a77e7ad9c8ff3073a775bbfd1"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/contact-shadow/asset.building.fireseed.extractor-salt-crystal.contact-shadow.master-1024.png",
+          "sha256": "4c7e56525c74b7a88b6059645aa187b5037bb4e2e358cfa36178a5e0bc501e15"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/catalog-thumbnail/asset.building.fireseed.extractor-salt-crystal.catalog-thumbnail.master-1024.png",
+          "sha256": "02a0d8c334a998b74373334215704b78a66bb421c6417fb4e41f1780c211997b"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-specialized-extractors-v1/production-masters/compact-icon/asset.building.fireseed.extractor-salt-crystal.compact-icon.master-1024.png",
+          "sha256": "96590e6c46ce5eb78d33446a5e16b3e66ca6e4cd21505236b7e417ad0575c430"
+        }
+      }
+    }
+  ],
+  "visualLanguage": "Fireseed early-civilization timber, rope, stone, terracotta, woven fiber, restrained hammered copper; fixed north-up pseudo-isometric projection and upper-left light",
+  "functionalPixelsExcluded": [
+    "cargo",
+    "resource outputs",
+    "ports",
+    "arrows",
+    "status",
+    "selection",
+    "text",
+    "ground tile"
+  ]
+}

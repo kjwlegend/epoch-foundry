@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-frontier-material-items-v1",
+  "atlasSetId": "atlas.sprite.v5-frontier-material-items-v1",
+  "status": "production-ready-frontier-materials-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "runtimePublicationScope": "all-28-current-executable-records",
+  "authority": {
+    "path": "docs/game-design/v5/data/fireseed-frontier-current-executable-v1.json",
+    "sha256": "cf030b880d87a0f5326a4d8ce4c1ef92b15c7b7f61993ad5f70ade7ff24600f8",
+    "status": "accepted-current-executable-target"
+  },
+  "recordCount": 28,
+  "currentExecutableCount": 28,
+  "styleEvolution": "Fireseed continuity with measured joinery, straighter craft geometry, cool mineral accents and early standardization; deliberately stops before steam/industrial visual language",
+  "records": [
+    {
+      "itemId": "item.frontier.iron-plate",
+      "nameZh": "铁板",
+      "worldAssetId": "asset.item.frontier.iron-plate.world",
+      "iconAssetId": "asset.item.frontier.iron-plate.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.iron-plate.world.master-1024.png",
+        "sha256": "94b3f9bfda3e5ebd6d153b97c6f04208fcdaa80a796f2a6f964a2fda1267311f"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.iron-plate.icon.master-1024.png",
+        "sha256": "7ace38297890934ad64bd45bbeab13fd5a4dbafa2fd12119d1fb72b1cae5eb3b"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.quicklime",
+      "nameZh": "生石灰",
+      "worldAssetId": "asset.item.frontier.quicklime.world",
+      "iconAssetId": "asset.item.frontier.quicklime.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.quicklime.world.master-1024.png",
+        "sha256": "839d872e08096ee0f9d831446b29508ff8e0dd2ad1fa733a1e6b85c8de7e7b82"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.quicklime.icon.master-1024.png",
+        "sha256": "485778f3f00e85bfe5d901cc1bde3ceabbe9e7b1c29a7b4f0c25de3ad912cbc2"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.glass-blank",
+      "nameZh": "玻璃坯",
+      "worldAssetId": "asset.item.frontier.glass-blank.world",
+      "iconAssetId": "asset.item.frontier.glass-blank.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.glass-blank.world.master-1024.png",
+        "sha256": "da00a45e4ea7f0d323086e470bac4ea38aec338ed6a70347a6e8c8e2444343ab"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.glass-blank.icon.master-1024.png",
+        "sha256": "6b5e47718c03c1ad27ac7b83bd1816f4d90de4843076676f40cfcab9001afebe"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.sulfur-compound",
+      "nameZh": "硫化合物",
+      "worldAssetId": "asset.item.frontier.sulfur-compound.world",
+      "iconAssetId": "asset.item.frontier.sulfur-compound.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.sulfur-compound.world.master-1024.png",
+        "sha256": "d1f328062a4cec2ae34db47e105b9a5b8a5461301a061a553d700ba6851d027e"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.sulfur-compound.icon.master-1024.png",
+        "sha256": "74d8de19b780821158ae87d05ba75bb05afffefa7a8679b1f5aea4a141bed8f5"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.hardwood-plank",
+      "nameZh": "硬木板",
+      "worldAssetId": "asset.item.frontier.hardwood-plank.world",
+      "iconAssetId": "asset.item.frontier.hardwood-plank.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.hardwood-plank.world.master-1024.png",
+        "sha256": "0b9faefab6e52083f8d704757b645b7dd91eddac2a7b136223e6530f3c979d5f"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.hardwood-plank.icon.master-1024.png",
+        "sha256": "7cc5acb7385b77de815307f968c06a6d950eb95682c213cc2c01c3aeda8f9c44"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.woven-mineral-cloth",
+      "nameZh": "矿物织布",
+      "worldAssetId": "asset.item.frontier.woven-mineral-cloth.world",
+      "iconAssetId": "asset.item.frontier.woven-mineral-cloth.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.woven-mineral-cloth.world.master-1024.png",
+        "sha256": "a6c463298128f98ccf3fd47d45c6af1fe32aa13ece23330b30ce6d685d0e6098"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.woven-mineral-cloth.icon.master-1024.png",
+        "sha256": "de58faa901cc19fb741e5c7a074dcbfd54e92bd39e7423aae3f3337f11062526"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.structural-frame",
+      "nameZh": "结构框架",
+      "worldAssetId": "asset.item.frontier.structural-frame.world",
+      "iconAssetId": "asset.item.frontier.structural-frame.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.structural-frame.world.master-1024.png",
+        "sha256": "61ae55e1a586d55b2f43fb1f2ea2e560499aed50efb99433f9bd20e4d0c15c5b"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.structural-frame.icon.master-1024.png",
+        "sha256": "9f3561b07d514b0dab43ec97fa15c07fe99bb52daead324bf0609ecbb8221a5a"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.mechanical-part",
+      "nameZh": "机械部件",
+      "worldAssetId": "asset.item.frontier.mechanical-part.world",
+      "iconAssetId": "asset.item.frontier.mechanical-part.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.mechanical-part.world.master-1024.png",
+        "sha256": "17efb1f6d9c7acc0816f600352581b99b82310da7596b18a122c1d701e37cae6"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.mechanical-part.icon.master-1024.png",
+        "sha256": "f8f6cd434fc66ce910ccb9ddcbb2ad20e187a5d110bacd7a137612a2ede21936"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.glass-tube",
+      "nameZh": "玻璃管",
+      "worldAssetId": "asset.item.frontier.glass-tube.world",
+      "iconAssetId": "asset.item.frontier.glass-tube.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.glass-tube.world.master-1024.png",
+        "sha256": "8e8e2d44f807865c28db680ab5c4b0ebb2fd533be46a71a5d649fc9956acd102"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.glass-tube.icon.master-1024.png",
+        "sha256": "261dce1e2d379639e889610ff8c45f075c9ea4566ef30f1d69d357c12b1741d6"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.bearing-set",
+      "nameZh": "轴承组",
+      "worldAssetId": "asset.item.frontier.bearing-set.world",
+      "iconAssetId": "asset.item.frontier.bearing-set.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.bearing-set.world.master-1024.png",
+        "sha256": "13f7d39f035ce26df1fa629caddf9abdabf7a7322a45bdc8791ba9ffad28aacb"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.bearing-set.icon.master-1024.png",
+        "sha256": "5823b79d02f066927980c2493a21149b96e91d5c196a1a16459d7a3f432dd1f6"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.fastener-set",
+      "nameZh": "紧固件组",
+      "worldAssetId": "asset.item.frontier.fastener-set.world",
+      "iconAssetId": "asset.item.frontier.fastener-set.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.fastener-set.world.master-1024.png",
+        "sha256": "05f6fe696dfccb91cb02c3af06ce89aee2a8a9552d640ad6cca8a15ea88a7db2"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.fastener-set.icon.master-1024.png",
+        "sha256": "0d46d6d9b4e50d640d05110a2cf02776571d100315dd7921f70b2b1481fc1d3a"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.reinforced-panel",
+      "nameZh": "加固面板",
+      "worldAssetId": "asset.item.frontier.reinforced-panel.world",
+      "iconAssetId": "asset.item.frontier.reinforced-panel.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.reinforced-panel.world.master-1024.png",
+        "sha256": "79d492a1317ddd6c9c98e16d34012aed895ac5eeb40b363e666137c3d61462de"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.reinforced-panel.icon.master-1024.png",
+        "sha256": "1cdf2442cd9b7da91e5f71740948f40fbd3614c014cf4c86146346e075915fe5"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.pump-core",
+      "nameZh": "泵芯",
+      "worldAssetId": "asset.item.frontier.pump-core.world",
+      "iconAssetId": "asset.item.frontier.pump-core.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.pump-core.world.master-1024.png",
+        "sha256": "f6c6d1d5acd85474160368b6852f641483c09464150e1e47f52a35e48419e695"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.pump-core.icon.master-1024.png",
+        "sha256": "0744ce7a399145dd0615761eaf2b5765306f37843c1d04ca9270520557d014a8"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.gear-train",
+      "nameZh": "齿轮组",
+      "worldAssetId": "asset.item.frontier.gear-train.world",
+      "iconAssetId": "asset.item.frontier.gear-train.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.gear-train.world.master-1024.png",
+        "sha256": "94389507ac78db72c59504161a7950d4bcb1ea282cd3403fa7c6798e5115df2d"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.gear-train.icon.master-1024.png",
+        "sha256": "d4ceacbc793a194ed4f51dd0ae96fe40bb0d62915e81180882bf0ab0fc8bc1ca"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.pressure-seal",
+      "nameZh": "压力密封件",
+      "worldAssetId": "asset.item.frontier.pressure-seal.world",
+      "iconAssetId": "asset.item.frontier.pressure-seal.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.pressure-seal.world.master-1024.png",
+        "sha256": "79f805cf0a81793a0e07b37dba2169b5e7abea202d35db8fdb9fc4bbd3e54dc4"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.pressure-seal.icon.master-1024.png",
+        "sha256": "9b162acd48c876893e6a94552803db30d64fd51659610336ec1f204ab1fd0d72"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.survey-lens",
+      "nameZh": "勘测镜组",
+      "worldAssetId": "asset.item.frontier.survey-lens.world",
+      "iconAssetId": "asset.item.frontier.survey-lens.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.survey-lens.world.master-1024.png",
+        "sha256": "32ac0b901c718944696cfbdd4123e0ec3f4f2e7cf022fd8bc5174a33ee7099ce"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.survey-lens.icon.master-1024.png",
+        "sha256": "7488f1982d360fb3ab09d5ee8bddc62bf9748fe7487acee7ca90738e5f128a2c"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.buffer-cassette",
+      "nameZh": "缓冲匣",
+      "worldAssetId": "asset.item.frontier.buffer-cassette.world",
+      "iconAssetId": "asset.item.frontier.buffer-cassette.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.buffer-cassette.world.master-1024.png",
+        "sha256": "b04563af3007e15731aaaae0d887f67f64c068edfaec046a14afbb978fd48c94"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.buffer-cassette.icon.master-1024.png",
+        "sha256": "3f98658282abd944398a171b4e1a7a0e422bd59e5234aede4e9e55885e6c6171"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.outpost-service-kit",
+      "nameZh": "前哨服务包",
+      "worldAssetId": "asset.item.frontier.outpost-service-kit.world",
+      "iconAssetId": "asset.item.frontier.outpost-service-kit.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.outpost-service-kit.world.master-1024.png",
+        "sha256": "327fc4406d7443afe3d37fc3eb1db5b3c4860ae2a2460b9584f4ae519a142927"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.outpost-service-kit.icon.master-1024.png",
+        "sha256": "f5c7c089095f1977736e16d47259a95435a79e116aea8afabd6390fdb644f643"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.settlement-beam",
+      "nameZh": "聚居地梁架",
+      "worldAssetId": "asset.item.frontier.settlement-beam.world",
+      "iconAssetId": "asset.item.frontier.settlement-beam.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.settlement-beam.world.master-1024.png",
+        "sha256": "f501f343edf550993366be58e5bb311f1b6d3ead77bb27a644c03d67d9a1800d"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.settlement-beam.icon.master-1024.png",
+        "sha256": "0f1dc54990e41be6cdf4532a4d6273a222283e7ffdb3ae4813b06f178868ee82"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.service-conduit",
+      "nameZh": "服务管线",
+      "worldAssetId": "asset.item.frontier.service-conduit.world",
+      "iconAssetId": "asset.item.frontier.service-conduit.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.service-conduit.world.master-1024.png",
+        "sha256": "ca3fc0af42fd8cb9b35d25e5d26b3574d3303b45245b8c6a53fcfb6fb7bbfa7f"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.service-conduit.icon.master-1024.png",
+        "sha256": "72d41edc47d5552466bc45fa2c69b11e8cf0894aba5477d96302273ca43ebc38"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.water-tank",
+      "nameZh": "蓄水罐",
+      "worldAssetId": "asset.item.frontier.water-tank.world",
+      "iconAssetId": "asset.item.frontier.water-tank.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.water-tank.world.master-1024.png",
+        "sha256": "6468c7a5997a6f52949a48117c08c9de845c27b8fc6d60009146b46aad5c647b"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.water-tank.icon.master-1024.png",
+        "sha256": "01d5da8000f9ef91f136d07ed1f4e9509e6620ce706f8e5d06e027c6ddc6c97d"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.roadbed-slab",
+      "nameZh": "路基层板",
+      "worldAssetId": "asset.item.frontier.roadbed-slab.world",
+      "iconAssetId": "asset.item.frontier.roadbed-slab.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.roadbed-slab.world.master-1024.png",
+        "sha256": "f83390e2a807e03ebab8e6d7a557f7904b6b2a17e3bf619f8695acd2fcf8c4ca"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.roadbed-slab.icon.master-1024.png",
+        "sha256": "c31c3d67ef06108a3b191dc1a059a1c4e945c06f9e9316bc0691d38adc109907"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.repair-crate",
+      "nameZh": "维修物资箱",
+      "worldAssetId": "asset.item.frontier.repair-crate.world",
+      "iconAssetId": "asset.item.frontier.repair-crate.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.repair-crate.world.master-1024.png",
+        "sha256": "61f7e584cfb3b9b208de061a680ea309915cabecaf84a4c250d8a363d611d894"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.repair-crate.icon.master-1024.png",
+        "sha256": "cd20bcd9c3d3a010e1a914a8ab081005e2a4670cab5c6f226e43e2da5629d745"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.frontier-charter",
+      "nameZh": "拓荒宪章",
+      "worldAssetId": "asset.item.frontier.frontier-charter.world",
+      "iconAssetId": "asset.item.frontier.frontier-charter.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.frontier-charter.world.master-1024.png",
+        "sha256": "ea4acf3289d1ee7ecc61d23b90f679c8f0a5553fae1148f8824b954a82d6da7c"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.frontier-charter.icon.master-1024.png",
+        "sha256": "421265e70b601a5e8af48bd4a88e43d4fc569c462e06916353d112ca74049276"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.land-survey-map",
+      "nameZh": "土地勘测图",
+      "worldAssetId": "asset.item.frontier.land-survey-map.world",
+      "iconAssetId": "asset.item.frontier.land-survey-map.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.land-survey-map.world.master-1024.png",
+        "sha256": "520ecb092806ffafa604e5693e736c4d8d5fde4877a0b170fb76dd63f6473d39"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.land-survey-map.icon.master-1024.png",
+        "sha256": "96a681fc224706d5d622358ef90231fe9f4e9a289d12acdd36c8165fb6fc9fad"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.workshop-permit",
+      "nameZh": "工坊许可",
+      "worldAssetId": "asset.item.frontier.workshop-permit.world",
+      "iconAssetId": "asset.item.frontier.workshop-permit.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.workshop-permit.world.master-1024.png",
+        "sha256": "03e8bf88f7170b3c83b9afa26d8cae1210177d4c1639ee9e547981827f298837"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.workshop-permit.icon.master-1024.png",
+        "sha256": "240b944f7834a879761b6e703a10a38c3b783feacf288048aea1339f7c8938fd"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.field-medicine-kit",
+      "nameZh": "野外医疗包",
+      "worldAssetId": "asset.item.frontier.field-medicine-kit.world",
+      "iconAssetId": "asset.item.frontier.field-medicine-kit.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.field-medicine-kit.world.master-1024.png",
+        "sha256": "679e6f21548bc6ad1eaf18291a90dd30de44ff4c4ee3c6ed91b89a8dfc9111e7"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.field-medicine-kit.icon.master-1024.png",
+        "sha256": "c94c400121ce8cb7fa480618eeebbd3c1b4659a14ac7390372d6855b6577202d"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    },
+    {
+      "itemId": "item.frontier.settlement-archive",
+      "nameZh": "聚居地档案",
+      "worldAssetId": "asset.item.frontier.settlement-archive.world",
+      "iconAssetId": "asset.item.frontier.settlement-archive.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.settlement-archive.world.master-1024.png",
+        "sha256": "4d22c538c1de29eae5f97bbf0d221e5874fbb2c76e8b556b62cee11829b8d1d7"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/masters/item.frontier.settlement-archive.icon.master-1024.png",
+        "sha256": "4826249b011e4e8f01455e422e708056f08e24a3990cc36fda4730d2db458925"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "publicationReason": "Exact item and asset IDs are frozen by the accepted Frontier current-executable packet"
+    }
+  ],
+  "frameData": {
+    "world-items": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frame-data.json",
+      "sha256": "845ab200ab5a9bace1d16003cea846ed84c930c3e8806c7bf82dec90398624ec"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/compact-icons/frame-data.json",
+      "sha256": "6a04d82c15395f253c3fe859da0b1de6cbb9db79d7b83e385440509664e0276b"
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/qa-report.json",
+    "sha256": "b7fa84d1e9d1d1cb76c3383cc38307d7b7f9552f762d488a32b38989c0e6e74d"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/hash-ledger.json",
+    "sha256": "8ac15ccce97ed0d25cb9186c15151af779937db7a6c6e977da226893b6a96c30"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-frontier-material-items-v1/provenance.json",
+    "sha256": "a709296275aae657d6b0b43872ffaa6edfe9558cd0738e758d0d06108d20410a"
+  },
+  "contactSheets": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/qa/frontier-material-items-contact-sheet-01-1920x1080.png",
+      "sha256": "09fcd576fc57a39b66ad41a00518ef9e6dc9de43578b794997ef940fd8dabb21",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/qa/frontier-material-items-contact-sheet-02-1920x1080.png",
+      "sha256": "2087da7ea6b1403af423ddda54d3c800a1ac92f24d9b3747212242c1fa803a7c",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/qa/frontier-material-items-contact-sheet-03-1920x1080.png",
+      "sha256": "a834df92d4bbe52f7f7fc303cf30845c413ee2d5ef0bf8eac3b9b32ce1efa8f1",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/qa/frontier-material-items-contact-sheet-04-1920x1080.png",
+      "sha256": "8dc0ad39df7772dc03dc421e6cbf0f4b73656c3e2020576fc757ec5daa9e841c",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "noGenericFallback": true,
+  "noInventedCurrentRuntimeAuthority": true
+}

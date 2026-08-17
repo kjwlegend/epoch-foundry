@@ -1,0 +1,688 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-planetary-building-identities-v1",
+  "atlasSetId": "atlas.sprite.v5-planetary-building-identities-v1",
+  "status": "production-ready-planetary-buildings-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "authority": {
+    "path": "docs/game-design/v5/data/planetary-current-executable-v1.json",
+    "sha256": "196feee3d360663f57ce085823d2797f159e6ffbe39647e95aed8a3e13524148",
+    "status": "ACCEPTED-PRODUCT-FREEZE"
+  },
+  "versionContract": {
+    "contentVersion": "materials.7.0.0-fireseed-frontier-steam-electric-automation-planetary",
+    "rulesetVersion": "materials.7.0.0-fireseed-frontier-steam-electric-automation-planetary",
+    "scenarioId": "scenario.mvp.fireseed-frontier-steam-electric-automation-planetary-100x100",
+    "scenarioVersion": 7,
+    "worldGenerationVersion": 10,
+    "technologyCatalogVersion": "technology-path.current-executable.fireseed-frontier-steam-electric-automation-planetary-v1",
+    "saveSchemaTarget": "SaveGameV12",
+    "assetManifestIds": [
+      "v5-planetary-native-resource-nodes-v1",
+      "v5-planetary-material-items-v1",
+      "v5-planetary-building-identities-v1"
+    ],
+    "exactTupleRequired": true,
+    "mismatchedTuplePolicy": "reject-fail-closed-preserve-raw"
+  },
+  "currentExecutableCount": 14,
+  "holdExcludedBuildingIds": [
+    "building.planetary.atmospheric-harvester",
+    "building.planetary.interregional-terminal",
+    "building.planetary.planetary-relay-station",
+    "building.planetary.regional-dispatch-tower",
+    "building.planetary.atmosphere-regulator",
+    "building.planetary.ecology-balancer"
+  ],
+  "records": [
+    {
+      "buildingId": "building.planetary.biosampler",
+      "labels": {
+        "zh-CN": "生物采样器",
+        "en": "Biosampler",
+        "localizationKey": "content.building.planetary.biosampler.name"
+      },
+      "buildingType": "采集器",
+      "categoryId": "build-category.gathering",
+      "footprint": [
+        1,
+        1
+      ],
+      "assetSetId": "asset.building.planetary.biosampler",
+      "bodyAssetId": "asset.building.planetary.biosampler.body",
+      "contactShadowAssetId": "asset.building.planetary.biosampler.contact-shadow",
+      "catalogAssetId": "asset.building.planetary.biosampler.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.planetary.biosampler.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.biosampler.body.master-1024.png",
+        "sha256": "3f434b9c62dc00561e575ec926f6ec23b3f719571d8c869ce6d8062530990e13"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.biosampler.contact-shadow.master-1024.png",
+        "sha256": "4bf90808c2d8384fb46a0fdc59bc096e84d07b96865171406445c0ba44b018f8"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.biosampler.catalog-thumbnail.master-1024.png",
+        "sha256": "180e2d4196dda497501ea6d60897a5be116aeeded06768e788c387475830fa78"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        28
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.planetary.bioreactor",
+      "labels": {
+        "zh-CN": "生物反应器",
+        "en": "Bioreactor",
+        "localizationKey": "content.building.planetary.bioreactor.name"
+      },
+      "buildingType": "一级加工",
+      "categoryId": "build-category.production",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.planetary.bioreactor",
+      "bodyAssetId": "asset.building.planetary.bioreactor.body",
+      "contactShadowAssetId": "asset.building.planetary.bioreactor.contact-shadow",
+      "catalogAssetId": "asset.building.planetary.bioreactor.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.planetary.bioreactor.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.bioreactor.body.master-1024.png",
+        "sha256": "5dd90a7616ac162f6be364c91126cca93ad20c090e13c6f2cf3391110ba381c0"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.bioreactor.contact-shadow.master-1024.png",
+        "sha256": "4156ca97a882ce08d28b0df1805ffad17b827c84a4c05fbae48ed23f399b5f1a"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.bioreactor.catalog-thumbnail.master-1024.png",
+        "sha256": "f06a48efe35fb01bd443851eb602177bfab329e99005c81f5ab8347d70d234de"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.planetary.titanium-smelter",
+      "labels": {
+        "zh-CN": "钛冶炼炉",
+        "en": "Titanium smelter",
+        "localizationKey": "content.building.planetary.titanium-smelter.name"
+      },
+      "buildingType": "一级加工",
+      "categoryId": "build-category.production",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.planetary.titanium-smelter",
+      "bodyAssetId": "asset.building.planetary.titanium-smelter.body",
+      "contactShadowAssetId": "asset.building.planetary.titanium-smelter.contact-shadow",
+      "catalogAssetId": "asset.building.planetary.titanium-smelter.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.planetary.titanium-smelter.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.titanium-smelter.body.master-1024.png",
+        "sha256": "f7acc5586466f3e7a9b9a1effa9d3db6c48ae067cec098985c3fc9156f9439fc"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.titanium-smelter.contact-shadow.master-1024.png",
+        "sha256": "e687e7d53dafea0c9012ecb4c87548e812c2f56b996b47d2995b16f66f2eb244"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.titanium-smelter.catalog-thumbnail.master-1024.png",
+        "sha256": "729166837d34d41bf30b8bb25681c80b77af1f5ad7a6da7031e67992318cff4b"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.planetary.water-purifier",
+      "labels": {
+        "zh-CN": "水纯化站",
+        "en": "Water purification plant",
+        "localizationKey": "content.building.planetary.water-purifier.name"
+      },
+      "buildingType": "专用加工",
+      "categoryId": "build-category.production",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.planetary.water-purifier",
+      "bodyAssetId": "asset.building.planetary.water-purifier.body",
+      "contactShadowAssetId": "asset.building.planetary.water-purifier.contact-shadow",
+      "catalogAssetId": "asset.building.planetary.water-purifier.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.planetary.water-purifier.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.water-purifier.body.master-1024.png",
+        "sha256": "2f97dcea4cdb958d95c1cd74f400f1e852bba5f0e36fb8768e09a02838ee6e01"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.water-purifier.contact-shadow.master-1024.png",
+        "sha256": "9b96d7f8442fe4a66a6ab4390b17b104c2368ccfbedb4f5165dfa998a3ee8f9d"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.water-purifier.catalog-thumbnail.master-1024.png",
+        "sha256": "0fb8c6eaf82436c860b2572b9f0210d78ba157574d55cf11b3bef49ef81a68ab"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.planetary.nutrient-cultivator",
+      "labels": {
+        "zh-CN": "营养培养槽",
+        "en": "Nutrient cultivator",
+        "localizationKey": "content.building.planetary.nutrient-cultivator.name"
+      },
+      "buildingType": "专用加工",
+      "categoryId": "build-category.production",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.planetary.nutrient-cultivator",
+      "bodyAssetId": "asset.building.planetary.nutrient-cultivator.body",
+      "contactShadowAssetId": "asset.building.planetary.nutrient-cultivator.contact-shadow",
+      "catalogAssetId": "asset.building.planetary.nutrient-cultivator.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.planetary.nutrient-cultivator.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.nutrient-cultivator.body.master-1024.png",
+        "sha256": "6bc6b555971e6fe5fb2399ccb71e9dce09674c036be79ce2a95f0a377c328792"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.nutrient-cultivator.contact-shadow.master-1024.png",
+        "sha256": "52d0fbfdf3cbe05b9ee6ea7ee83103759e762159d8346e42d522897c953a86bd"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.nutrient-cultivator.catalog-thumbnail.master-1024.png",
+        "sha256": "ac22f2d7ed7a8d6551e6735c3cfdfe23c36291ab670088361ce55e56254c8e9e"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.planetary.composite-press",
+      "labels": {
+        "zh-CN": "复合材料压机",
+        "en": "Composite press",
+        "localizationKey": "content.building.planetary.composite-press.name"
+      },
+      "buildingType": "基础组装",
+      "categoryId": "build-category.construction",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.planetary.composite-press",
+      "bodyAssetId": "asset.building.planetary.composite-press.body",
+      "contactShadowAssetId": "asset.building.planetary.composite-press.contact-shadow",
+      "catalogAssetId": "asset.building.planetary.composite-press.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.planetary.composite-press.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.composite-press.body.master-1024.png",
+        "sha256": "c20e9f95bc7d6ffdeca3d04f1ec9d67d2cdeeeff8e1b8a0666ed83f43064eb58"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.composite-press.contact-shadow.master-1024.png",
+        "sha256": "da7616b6946b108bb83f6ca292f36468d25275b891e9d5c8c89d92500015af8b"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.composite-press.catalog-thumbnail.master-1024.png",
+        "sha256": "0d13a16db234a358c6d0b2c6dc855ec7a9595bdbe0b4cdd3cb7452c5d9fe54f0"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.planetary.life-support-assembler",
+      "labels": {
+        "zh-CN": "生命维持组装机",
+        "en": "Life-support assembler",
+        "localizationKey": "content.building.planetary.life-support-assembler.name"
+      },
+      "buildingType": "精密组装",
+      "categoryId": "build-category.construction",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.planetary.life-support-assembler",
+      "bodyAssetId": "asset.building.planetary.life-support-assembler.body",
+      "contactShadowAssetId": "asset.building.planetary.life-support-assembler.contact-shadow",
+      "catalogAssetId": "asset.building.planetary.life-support-assembler.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.planetary.life-support-assembler.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.life-support-assembler.body.master-1024.png",
+        "sha256": "f5fa917d1ff7fcbdbcc4b765820b67f1fbf585f682d5bf4cd782e2ca83fa4820"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.life-support-assembler.contact-shadow.master-1024.png",
+        "sha256": "58e65cab6c44a957ba5f711e36af2430819ce354f803ef34c40afd9316ab7863"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.life-support-assembler.catalog-thumbnail.master-1024.png",
+        "sha256": "47e96e0aa0f9d06b1b4415bf28f45bacaf97eab235021fc2428aaef8b67ab793"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.planetary.orbital-fabricator",
+      "labels": {
+        "zh-CN": "轨道制造台",
+        "en": "Orbital fabricator",
+        "localizationKey": "content.building.planetary.orbital-fabricator.name"
+      },
+      "buildingType": "复杂组装",
+      "categoryId": "build-category.construction",
+      "footprint": [
+        3,
+        3
+      ],
+      "assetSetId": "asset.building.planetary.orbital-fabricator",
+      "bodyAssetId": "asset.building.planetary.orbital-fabricator.body",
+      "contactShadowAssetId": "asset.building.planetary.orbital-fabricator.contact-shadow",
+      "catalogAssetId": "asset.building.planetary.orbital-fabricator.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.planetary.orbital-fabricator.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.orbital-fabricator.body.master-1024.png",
+        "sha256": "3fcac15695f44eb198ac99139f88264d18a1d1a4a9d357bcb6897fe01bb513de"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.orbital-fabricator.contact-shadow.master-1024.png",
+        "sha256": "2e623366b4953ca98a371710e9233f1bd7571aa1e22eb464b49ef17ff917a5ef"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.orbital-fabricator.catalog-thumbnail.master-1024.png",
+        "sha256": "34d8bb628b643d15b1146526e3b0ff59674a4f8858c39028b133dbb05b773558"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.planetary.ecological-institute",
+      "labels": {
+        "zh-CN": "生态研究院",
+        "en": "Ecological institute",
+        "localizationKey": "content.building.planetary.ecological-institute.name"
+      },
+      "buildingType": "研究设施",
+      "categoryId": "build-category.research",
+      "footprint": [
+        3,
+        3
+      ],
+      "assetSetId": "asset.building.planetary.ecological-institute",
+      "bodyAssetId": "asset.building.planetary.ecological-institute.body",
+      "contactShadowAssetId": "asset.building.planetary.ecological-institute.contact-shadow",
+      "catalogAssetId": "asset.building.planetary.ecological-institute.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.planetary.ecological-institute.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.ecological-institute.body.master-1024.png",
+        "sha256": "95a54da0ffef4bc2aa725537dcf9b94fcae65455d4becd525fa667a721510b40"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.ecological-institute.contact-shadow.master-1024.png",
+        "sha256": "a003f4d9184c6d80d68b744202606c33191a7030e69e545f68afb1ab17ff7961"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.ecological-institute.catalog-thumbnail.master-1024.png",
+        "sha256": "01daedb66e6c18897091c83c9fb5b5bd109a190758ff285a8b9f7ae5bda20dd7"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.planetary.orbital-yard",
+      "labels": {
+        "zh-CN": "轨道工场",
+        "en": "Orbital yard",
+        "localizationKey": "content.building.planetary.orbital-yard.name"
+      },
+      "buildingType": "时代工程",
+      "categoryId": "build-category.construction",
+      "footprint": [
+        3,
+        3
+      ],
+      "assetSetId": "asset.building.planetary.orbital-yard",
+      "bodyAssetId": "asset.building.planetary.orbital-yard.body",
+      "contactShadowAssetId": "asset.building.planetary.orbital-yard.contact-shadow",
+      "catalogAssetId": "asset.building.planetary.orbital-yard.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.planetary.orbital-yard.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.orbital-yard.body.master-1024.png",
+        "sha256": "ee68ac531525bd22a9f7486b0454d40aae87014ab43fea8115de3389527a2dcd"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.orbital-yard.contact-shadow.master-1024.png",
+        "sha256": "a81b3e860a951143e278ca033d88f407469a375dd491ecc518ff5a9a2ec2129d"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.orbital-yard.catalog-thumbnail.master-1024.png",
+        "sha256": "d262517a0d9813772073dec87c90cc05841712e4acdd99921ca0a81f9c4b125e"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.planetary.extractor-titanium-sand",
+      "labels": {
+        "zh-CN": "钛砂专用采集站",
+        "en": "Titanium-sand extractor",
+        "localizationKey": "content.building.planetary.extractor-titanium-sand.name"
+      },
+      "buildingType": "专用采集器",
+      "categoryId": "build-category.gathering",
+      "footprint": [
+        1,
+        1
+      ],
+      "assetSetId": "asset.building.planetary.extractor-titanium-sand",
+      "bodyAssetId": "asset.building.planetary.extractor-titanium-sand.body",
+      "contactShadowAssetId": "asset.building.planetary.extractor-titanium-sand.contact-shadow",
+      "catalogAssetId": "asset.building.planetary.extractor-titanium-sand.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.planetary.extractor-titanium-sand.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.extractor-titanium-sand.body.master-1024.png",
+        "sha256": "35c2fe0fff06341ea6bbe6892186278893c577b80f44d09da39b09ae8757540b"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.extractor-titanium-sand.contact-shadow.master-1024.png",
+        "sha256": "47163a5add660ebc2d5b68e587e51b4b8e69e0ee49e630ea5cffd12c90e2a3a2"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.extractor-titanium-sand.catalog-thumbnail.master-1024.png",
+        "sha256": "0203b1f284cacbd69a9c1d76f3a810bb8731ad28b4400aa8a6fc49309108bc52"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        28
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.planetary.extractor-atmospheric-nitrogen",
+      "labels": {
+        "zh-CN": "大气氮专用采集站",
+        "en": "Atmospheric-nitrogen extractor",
+        "localizationKey": "content.building.planetary.extractor-atmospheric-nitrogen.name"
+      },
+      "buildingType": "专用采集器",
+      "categoryId": "build-category.gathering",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.planetary.extractor-atmospheric-nitrogen",
+      "bodyAssetId": "asset.building.planetary.extractor-atmospheric-nitrogen.body",
+      "contactShadowAssetId": "asset.building.planetary.extractor-atmospheric-nitrogen.contact-shadow",
+      "catalogAssetId": "asset.building.planetary.extractor-atmospheric-nitrogen.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.planetary.extractor-atmospheric-nitrogen.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.extractor-atmospheric-nitrogen.body.master-1024.png",
+        "sha256": "b628200527538f7671c9ac02d791d16f7144accf625ce32c63a70b582e5a0ab7"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.extractor-atmospheric-nitrogen.contact-shadow.master-1024.png",
+        "sha256": "95bd9ebe6a3e2e9b267a175299be8ca2b9ad908338ec39ee4a64926976254a18"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.extractor-atmospheric-nitrogen.catalog-thumbnail.master-1024.png",
+        "sha256": "abd1eb4fc3ee9e73bd0ce346cbd99ee4c3a423bebb862e63ab840c182b486556"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.planetary.extractor-saline-water",
+      "labels": {
+        "zh-CN": "盐水专用采集站",
+        "en": "Saline-water extractor",
+        "localizationKey": "content.building.planetary.extractor-saline-water.name"
+      },
+      "buildingType": "专用采集器",
+      "categoryId": "build-category.gathering",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.planetary.extractor-saline-water",
+      "bodyAssetId": "asset.building.planetary.extractor-saline-water.body",
+      "contactShadowAssetId": "asset.building.planetary.extractor-saline-water.contact-shadow",
+      "catalogAssetId": "asset.building.planetary.extractor-saline-water.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.planetary.extractor-saline-water.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.extractor-saline-water.body.master-1024.png",
+        "sha256": "e8af8171ae75f01037b334f4e977a9aa55e962def209f66118c1bc6b41535732"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.extractor-saline-water.contact-shadow.master-1024.png",
+        "sha256": "8c904be341f9bb0ff5838b95fb878ab0030aad28981e87250b301a6449ac6f3f"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.extractor-saline-water.catalog-thumbnail.master-1024.png",
+        "sha256": "67562a33d3f5c0380ab149b4955e5b042d546a57f0558664ec9013ef77d43f6f"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.planetary.extractor-microbial-culture",
+      "labels": {
+        "zh-CN": "微生物培养物专用采集站",
+        "en": "Microbial-culture extractor",
+        "localizationKey": "content.building.planetary.extractor-microbial-culture.name"
+      },
+      "buildingType": "专用采集器",
+      "categoryId": "build-category.gathering",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.planetary.extractor-microbial-culture",
+      "bodyAssetId": "asset.building.planetary.extractor-microbial-culture.body",
+      "contactShadowAssetId": "asset.building.planetary.extractor-microbial-culture.contact-shadow",
+      "catalogAssetId": "asset.building.planetary.extractor-microbial-culture.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.planetary.extractor-microbial-culture.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.extractor-microbial-culture.body.master-1024.png",
+        "sha256": "8596ac05316c6a17a188b1d0233477ea16c1ed96b6aefaec45e712f5f41a48c8"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.extractor-microbial-culture.contact-shadow.master-1024.png",
+        "sha256": "402f66049e7b013c8e6d58e21b0aa4e49b30e42adb08d3c85c474da076008a0f"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/masters/asset.building.planetary.extractor-microbial-culture.catalog-thumbnail.master-1024.png",
+        "sha256": "02062093efc97879a5f0e7a075db26f5de9cd688df7795ccb68b71777d7ac331"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    }
+  ],
+  "frameData": {
+    "world-body": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-body/frame-data.json",
+      "sha256": "735e220986919f9c96a9e980c4a225ab62c4e54310de7ca0a5e95a20c3037574"
+    },
+    "world-contact-shadow": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frame-data.json",
+      "sha256": "f519aac92c6b64865d1dd86ed6c8c4c9a44839ee74dc49991d6c9ce01e654dec"
+    },
+    "catalog-thumbnails": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/catalog-thumbnails/frame-data.json",
+      "sha256": "e10e003a855c10757031156d030b2745c5658f3961b7cc816bee85d313ff194b"
+    }
+  },
+  "contactSheets": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/qa/planetary-building-contact-sheet-01-1920x1080.png",
+      "sha256": "849b5bc0e382e08357a703fff5e22a25dd2190def76b84c16d6d89b7bc0d00ab",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/qa/planetary-building-contact-sheet-02-1920x1080.png",
+      "sha256": "fd7766718bdd682f049aae9079c59f3d7f9af6e81a562a0fbfa13aed9a26d136",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "worldScaleEvidence": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/qa/planetary-building-world-scale-1920x1080.png",
+    "sha256": "df2fbf8e9e762d72ddb8feaccebbf454a40d5e9d451a6a3185cee6618fc1afba",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-planetary-building-identities-v1/provenance.json",
+    "sha256": "06adf2407a5d953a1d956a1b45cfde67edd9bbc1e4626b8edf485dae3fd2a04e"
+  },
+  "qaReportPath": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/qa-report.json",
+  "catalogRolePolicy": "packet freezes one catalogAssetId per building; that exact identity serves catalog thumbnail and compact building icon without inventing a second stable ID",
+  "nonGoals": [
+    "HOLD-publication",
+    "power-grid-state",
+    "regional-simulation",
+    "orbital-operations",
+    "combat",
+    "functional-port-pixels",
+    "filename-inference",
+    "alias",
+    "generic-fallback"
+  ]
+}

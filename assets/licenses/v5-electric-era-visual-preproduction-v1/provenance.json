@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-electric-era-visual-preproduction-v1",
+  "generator": "OpenAI built-in ImageGen",
+  "generationDate": "2026-08-16",
+  "usageClass": "review-only-visual-preproduction",
+  "normalizedBrief": "assets/source/concepts/v5-electric-era-visual-preproduction-v1/prompts/normalized-production-brief.md",
+  "originalAndChromaSourcesRetained": true,
+  "finalCandidateMasters": [
+    {
+      "path": "assets/source/concepts/v5-electric-era-visual-preproduction-v1/masters/candidate-natural-node-item-electric-mica.png",
+      "sha256": "ba28f40599cf7eceb21db609a51cd1d72df984a91a251c9e1b14e7721ac0deee"
+    },
+    {
+      "path": "assets/source/concepts/v5-electric-era-visual-preproduction-v1/masters/candidate-item-electric-copper-coil.png",
+      "sha256": "90abb722018055cbdda60999090cfb61ab3586d19ebb2955924fb2acd97a7fe0"
+    },
+    {
+      "path": "assets/source/concepts/v5-electric-era-visual-preproduction-v1/masters/candidate-building-electric-wire-mill.png",
+      "sha256": "e221d38dddf84df48e91100951eed0e717277979ee76d3fca07b1c028709f44a"
+    }
+  ],
+  "license": "project-generated; subject to repository asset publication review",
+  "restrictions": [
+    "Do not publish as Runtime authority.",
+    "Do not infer gameplay IDs or topology from pixels.",
+    "Do not use review boards as atlas sources."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "classification": "imagegen-final-authority-production-current-only",
+  "authority": {
+    "path": "docs/game-design/v5/data/automation-current-executable-v1.json",
+    "sha256": "ef9846b559e81372b84db548e960e80e7f1e3c0754c4b245684b9c2821c2f971",
+    "status": "ACCEPTED-PRODUCT-FREEZE"
+  },
+  "styleEvolution": "Electric craft evolves into Automation through cleaner ivory ceramic shells, graphite structure, precise warm-copper joints and restrained amethyst optics; era continuity remains visible and no held filter, quota, signal, blueprint, remote or combat behavior is implied.",
+  "extraction": {
+    "helper": "imagegen/remove_chroma_key.py",
+    "autoKey": "border",
+    "softMatte": true,
+    "transparentThreshold": 14,
+    "opaqueThreshold": 210,
+    "despill": true
+  },
+  "familyId": "v5-automation-native-resource-design-v1",
+  "externalReuse": {
+    "manifest": "assets/manifests/v5-fireseed-world-resource-nodes-v1.json",
+    "body": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.gold-surface.body.png",
+    "shadow": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.gold-surface.contact-shadow.png",
+    "icon": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.gold-surface.compact-icon.body.png"
+  },
+  "sourceRecords": [
+    {
+      "path": "assets/source/sprites/v5-automation-native-resource-design-v1/sources/imagegen/automation-resource-node-rare-earth-chroma.png",
+      "sourceLayout": "single",
+      "sourceIndex": 0
+    },
+    {
+      "path": "assets/source/sprites/v5-automation-native-resource-design-v1/sources/imagegen/automation-resource-nodes-cobalt-lithium-optical-polymer-chroma.png",
+      "sourceLayout": "quad",
+      "sourceIndex": 0
+    },
+    {
+      "path": "assets/source/sprites/v5-automation-native-resource-design-v1/sources/imagegen/automation-resource-nodes-cobalt-lithium-optical-polymer-chroma.png",
+      "sourceLayout": "quad",
+      "sourceIndex": 1
+    },
+    {
+      "path": "assets/source/sprites/v5-automation-native-resource-design-v1/sources/imagegen/automation-resource-nodes-cobalt-lithium-optical-polymer-chroma.png",
+      "sourceLayout": "quad",
+      "sourceIndex": 2
+    },
+    {
+      "path": "assets/source/sprites/v5-automation-native-resource-design-v1/sources/imagegen/automation-resource-nodes-cobalt-lithium-optical-polymer-chroma.png",
+      "sourceLayout": "quad",
+      "sourceIndex": 3
+    }
+  ]
+}

@@ -1,0 +1,2516 @@
+{
+  "schemaVersion": "v5-imagegen-asset-library-v1",
+  "assetLibraryId": "atlas.sprite.v5-imagegen-asset-library-v1",
+  "status": "asset-library-current-runtime-freeze",
+  "publicationPhase": "phase-1-current-runtime-freeze",
+  "runtimePublication": false,
+  "runtimeIntegration": false,
+  "consumerStatus": {
+    "ag05": "consumable",
+    "runtime": "not-integrated"
+  },
+  "generatedBy": "tools/asset-pipeline/v5-imagegen-asset-library-v1",
+  "branch": "codex/v5-imagegen-asset-library-v1",
+  "masterCanvas": [
+    1024,
+    1024
+  ],
+  "categorical": true,
+  "categoricalAtlases": [
+    {
+      "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.resource-nodes",
+      "category": "resource-nodes",
+      "currentRuntimePublication": true,
+      "purpose": "six current map resource deposits only; resource IDs never alias extractor buildings",
+      "eligibleStableIds": [
+        "asset.world.resource-node.forest",
+        "asset.world.resource-node.coal-layer",
+        "asset.world.resource-node.iron-surface",
+        "asset.world.resource-node.copper-vein",
+        "asset.world.resource-node.gold-surface",
+        "asset.world.resource-node.gold-deep"
+      ],
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "runtimeFrameSize": [
+        112,
+        112
+      ],
+      "cell": 128,
+      "padding": 8,
+      "extrusion": 0,
+      "maxCapacity": 64,
+      "reservedSlots": 58,
+      "pivot": "visual ground center / bottom center",
+      "bodyShadowPairing": "paired",
+      "body": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/resource-nodes/body@1x.png",
+      "contactShadow": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/resource-nodes/contact-shadow@1x.png",
+      "frameData": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/resource-nodes/frame-data.json",
+      "hashLedger": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/resource-nodes/hash-ledger.json",
+      "runtimeFrameSizeByDensity": {
+        "1x": [
+          112,
+          112
+        ],
+        "2x": [
+          224,
+          224
+        ]
+      },
+      "cellByDensity": {
+        "1x": 128,
+        "2x": 256
+      },
+      "paddingByDensity": {
+        "1x": 8,
+        "2x": 16
+      },
+      "body2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/resource-nodes/body@2x.png",
+      "contactShadow2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/resource-nodes/contact-shadow@2x.png",
+      "frameData2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/resource-nodes/frame-data@2x.json",
+      "hashLedger2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/resource-nodes/hash-ledger@2x.json",
+      "qaReport2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/resource-nodes/qa-report@2x.json",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterTo2x": true,
+      "upscaleFrom1x": false,
+      "actualLogicalFrameSizeByDensity": {
+        "1x": [
+          112,
+          112
+        ],
+        "2x": [
+          112,
+          112
+        ]
+      },
+      "actualPhysicalFrameSizeByDensity": {
+        "1x": [
+          112,
+          112
+        ],
+        "2x": [
+          224,
+          224
+        ]
+      }
+    },
+    {
+      "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.material-items-raw",
+      "category": "material-items-raw",
+      "currentRuntimePublication": true,
+      "purpose": "six current item icon/world pairs; processed materials are deferred",
+      "eligibleStableIds": [
+        "asset.item.wood.icon",
+        "asset.item.wood.world",
+        "asset.item.iron-ore.icon",
+        "asset.item.iron-ore.world",
+        "asset.item.copper-ore.icon",
+        "asset.item.copper-ore.world",
+        "asset.item.coal.icon",
+        "asset.item.coal.world",
+        "asset.item.gold-ore.icon",
+        "asset.item.gold-ore.world",
+        "asset.item.wood-plank.icon",
+        "asset.item.wood-plank.world"
+      ],
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "runtimeFrameSize": {
+        "icon": [
+          56,
+          56
+        ],
+        "world": [
+          112,
+          112
+        ]
+      },
+      "cell": 128,
+      "padding": 8,
+      "extrusion": 0,
+      "maxCapacity": 64,
+      "reservedSlots": 52,
+      "pivot": "icon center / cargo ground center",
+      "bodyShadowPairing": "world-only shadow pair",
+      "body": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/material-items-raw/body@1x.png",
+      "contactShadow": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/material-items-raw/contact-shadow@1x.png",
+      "frameData": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/material-items-raw/frame-data.json",
+      "hashLedger": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/material-items-raw/hash-ledger.json",
+      "sharedPublishedFamily": "item.material.raw",
+      "iconWorldSeparation": "icon and world/cargo are distinct frames; neither is baked into building identity",
+      "canonicalCargoDisplayLogicalPx": [
+        20,
+        24
+      ],
+      "canonicalHudIconLogicalPx": [
+        16,
+        20,
+        24,
+        32
+      ],
+      "runtimeFrameSizeByDensity": {
+        "1x": {
+          "icon": [
+            56,
+            56
+          ],
+          "world": [
+            112,
+            112
+          ]
+        },
+        "2x": {
+          "icon": [
+            112,
+            112
+          ],
+          "world": [
+            224,
+            224
+          ]
+        }
+      },
+      "cellByDensity": {
+        "1x": 128,
+        "2x": 256
+      },
+      "paddingByDensity": {
+        "1x": 8,
+        "2x": 16
+      },
+      "body2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/material-items-raw/body@2x.png",
+      "contactShadow2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/material-items-raw/contact-shadow@2x.png",
+      "frameData2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/material-items-raw/frame-data@2x.json",
+      "hashLedger2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/material-items-raw/hash-ledger@2x.json",
+      "qaReport2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/material-items-raw/qa-report@2x.json",
+      "dpr2SourceContract": {
+        "sourceMasterSize": [
+          1024,
+          1024
+        ],
+        "algorithm": "Lanczos",
+        "sourceMasterTo2x": true,
+        "upscaleFrom1x": false,
+        "alphaBoundsConvention": "xyxy",
+        "runtimePublication": false,
+        "runtimeIntegration": false
+      }
+    },
+    {
+      "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.extraction-buildings",
+      "category": "extraction-buildings",
+      "currentRuntimePublication": true,
+      "purpose": "four current extractor building variants",
+      "eligibleStableIds": [
+        "asset.building.extractor",
+        "asset.building.extractor.forestry",
+        "asset.building.extractor.surface-mine",
+        "asset.building.extractor.deep-mine"
+      ],
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "runtimeFrameSize": [
+        112,
+        112
+      ],
+      "cell": 128,
+      "padding": 8,
+      "extrusion": 0,
+      "maxCapacity": 64,
+      "reservedSlots": 60,
+      "pivot": "footprint center / bottom center",
+      "bodyShadowPairing": "paired",
+      "body": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/body@1x.png",
+      "contactShadow": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/contact-shadow@1x.png",
+      "frameData": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/frame-data.json",
+      "hashLedger": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/hash-ledger.json",
+      "runtimeFrameSizeByDensity": {
+        "1x": [
+          112,
+          112
+        ],
+        "2x": [
+          224,
+          224
+        ]
+      },
+      "cellByDensity": {
+        "1x": 128,
+        "2x": 256
+      },
+      "paddingByDensity": {
+        "1x": 8,
+        "2x": 16
+      },
+      "body2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/body@2x.png",
+      "contactShadow2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/contact-shadow@2x.png",
+      "frameData2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/frame-data@2x.json",
+      "hashLedger2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/hash-ledger@2x.json",
+      "qaReport2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/qa-report@2x.json"
+    },
+    {
+      "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.logistics",
+      "category": "logistics",
+      "currentRuntimePublication": true,
+      "purpose": "current belt straight/corner/merge/opposed topology variants only",
+      "eligibleStableIds": [
+        "asset.building.transport-belt.straight",
+        "asset.building.transport-belt.corner",
+        "asset.building.transport-belt.merge",
+        "asset.building.transport-belt.opposed"
+      ],
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "runtimeFrameSize": [
+        112,
+        112
+      ],
+      "cell": 128,
+      "padding": 8,
+      "extrusion": 0,
+      "maxCapacity": 64,
+      "reservedSlots": 60,
+      "pivot": "footprint center",
+      "bodyShadowPairing": "paired",
+      "body": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/logistics/body@1x.png",
+      "contactShadow": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/logistics/contact-shadow@1x.png",
+      "frameData": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/logistics/frame-data.json",
+      "hashLedger": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/logistics/hash-ledger.json",
+      "runtimeFrameSizeByDensity": {
+        "1x": [
+          112,
+          112
+        ],
+        "2x": [
+          224,
+          224
+        ]
+      },
+      "cellByDensity": {
+        "1x": 128,
+        "2x": 256
+      },
+      "paddingByDensity": {
+        "1x": 8,
+        "2x": 16
+      },
+      "body2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/logistics/body@2x.png",
+      "contactShadow2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/logistics/contact-shadow@2x.png",
+      "frameData2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/logistics/frame-data@2x.json",
+      "hashLedger2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/logistics/hash-ledger@2x.json",
+      "qaReport2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/logistics/qa-report@2x.json"
+    },
+    {
+      "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.facilities",
+      "category": "facilities",
+      "currentRuntimePublication": true,
+      "purpose": "current processor, hub alias and outpost facilities",
+      "eligibleStableIds": [
+        "asset.building.processor.material-converter",
+        "asset.building.hub",
+        "asset.settlement.mvp.outpost-01"
+      ],
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "runtimeFrameSize": [
+        112,
+        112
+      ],
+      "cell": 128,
+      "padding": 8,
+      "extrusion": 0,
+      "maxCapacity": 64,
+      "reservedSlots": 61,
+      "pivot": "footprint center / bottom center",
+      "bodyShadowPairing": "paired",
+      "body": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/body@1x.png",
+      "contactShadow": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/contact-shadow@1x.png",
+      "frameData": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/frame-data.json",
+      "hashLedger": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/hash-ledger.json",
+      "runtimeFrameSizeByDensity": {
+        "1x": [
+          112,
+          112
+        ],
+        "2x": [
+          224,
+          224
+        ]
+      },
+      "cellByDensity": {
+        "1x": 128,
+        "2x": 256
+      },
+      "paddingByDensity": {
+        "1x": 8,
+        "2x": 16
+      },
+      "body2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/body@2x.png",
+      "contactShadow2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/contact-shadow@2x.png",
+      "frameData2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/frame-data@2x.json",
+      "hashLedger2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/hash-ledger@2x.json",
+      "qaReport2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/qa-report@2x.json"
+    },
+    {
+      "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.surface-world",
+      "category": "surface-world",
+      "currentRuntimePublication": true,
+      "purpose": "accepted current presentation ground/path components; no domain grid authority",
+      "eligibleStableIds": [
+        "asset.surface.warm-ground-base",
+        "asset.surface.warm-ground-wear",
+        "asset.surface.shoreline",
+        "asset.surface.dirt-path-straight",
+        "asset.surface.dirt-path-corner",
+        "asset.surface.dirt-path-end",
+        "asset.surface.dirt-path-tee",
+        "asset.surface.dirt-path-cross",
+        "asset.surface.dry-grass-small",
+        "asset.surface.stone-chip",
+        "asset.surface.soil-fracture"
+      ],
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "runtimeFrameSize": [
+        112,
+        112
+      ],
+      "cell": 128,
+      "padding": 8,
+      "extrusion": 0,
+      "maxCapacity": 64,
+      "reservedSlots": 53,
+      "pivot": "tile center; no domain grid authority",
+      "bodyShadowPairing": "partial; only separately authored props have shadows",
+      "body": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/surface-world/body@1x.png",
+      "contactShadow": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/surface-world/contact-shadow@1x.png",
+      "frameData": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/surface-world/frame-data.json",
+      "hashLedger": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/surface-world/hash-ledger.json",
+      "runtimeFrameSizeByDensity": {
+        "runtimeFrameSizeByDensity": {
+          "1x": [
+            112,
+            112
+          ],
+          "2x": [
+            224,
+            224
+          ]
+        }
+      },
+      "cellByDensity": {
+        "1x": 128,
+        "2x": 256
+      },
+      "paddingByDensity": {
+        "1x": 8,
+        "2x": 16
+      },
+      "body2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/surface-world/body@2x.png",
+      "contactShadow2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/surface-world/contact-shadow@2x.png",
+      "frameData2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/surface-world/frame-data@2x.json",
+      "hashLedger2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/surface-world/hash-ledger@2x.json",
+      "qaReport2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/surface-world/qa-report@2x.json",
+      "dpr2SourceContract": {
+        "sourceMasterSize": [
+          1024,
+          1024
+        ],
+        "algorithm": "Lanczos",
+        "sourceMasterTo2x": true,
+        "upscaleFrom1x": false,
+        "alphaBoundsConvention": "xyxy",
+        "runtimePublication": false,
+        "runtimeIntegration": false
+      }
+    }
+  ],
+  "supersededMixedGlobalAtlas": {
+    "status": "superseded-excluded",
+    "evidenceDir": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/superseded-mixed-global",
+    "activeManifestReferences": false,
+    "note": "Old mixed global bytes retained as disk evidence; no current family consumes them."
+  },
+  "publicIdScope": {
+    "resourceNodes": [
+      "resource-node.coal-layer",
+      "resource-node.copper-vein",
+      "resource-node.forest",
+      "resource-node.gold-deep",
+      "resource-node.gold-surface",
+      "resource-node.iron-surface"
+    ],
+    "materialItemsRaw": [
+      "item.coal",
+      "item.copper-ore",
+      "item.gold-ore",
+      "item.iron-ore",
+      "item.wood",
+      "item.wood-plank"
+    ],
+    "extractionBuildings": [
+      "building.extractor",
+      "building.extractor.deep-mine",
+      "building.extractor.forestry",
+      "building.extractor.surface-mine"
+    ],
+    "logistics": {
+      "canonicalId": "building.belt",
+      "contentAssetSetId": "asset.building.transport-belt",
+      "visualVariants": [
+        "corner",
+        "merge",
+        "opposed",
+        "straight"
+      ]
+    },
+    "facilities": [
+      "building.hub",
+      "building.processor.material-converter",
+      "settlement.mvp.outpost-01"
+    ],
+    "surfacePresentationOnly": [
+      "asset.surface.dirt-path-corner",
+      "asset.surface.dirt-path-cross",
+      "asset.surface.dirt-path-end",
+      "asset.surface.dirt-path-straight",
+      "asset.surface.dirt-path-tee",
+      "asset.surface.dry-grass-small",
+      "asset.surface.shoreline",
+      "asset.surface.soil-fracture",
+      "asset.surface.stone-chip",
+      "asset.surface.warm-ground-base",
+      "asset.surface.warm-ground-wear"
+    ],
+    "headquarters": {
+      "status": "deferred",
+      "currentPublication": false,
+      "candidateVariants": [
+        "frontier",
+        "steam",
+        "electrical",
+        "automation",
+        "planetary",
+        "starseed"
+      ]
+    },
+    "functionalUi": {
+      "status": "deferred",
+      "currentPublication": false
+    }
+  },
+  "itemPresentation": {
+    "publishedFamily": "atlas.sprite.v5-imagegen-asset-library-v1.material-items-raw",
+    "sharedSourceForHudAndCargo": true,
+    "iconWorldSeparation": true,
+    "cargoDisplayLogicalPx": [
+      20,
+      24
+    ],
+    "canonicalItems": [
+      {
+        "canonicalId": "item.wood",
+        "iconStableAssetId": "asset.item.wood.icon",
+        "worldStableAssetId": "asset.item.wood.world",
+        "iconFrameId": "asset.item.wood.icon.icon",
+        "worldFrameId": "asset.item.wood.world.world"
+      },
+      {
+        "canonicalId": "item.coal",
+        "iconStableAssetId": "asset.item.coal.icon",
+        "worldStableAssetId": "asset.item.coal.world",
+        "iconFrameId": "asset.item.coal.icon.icon",
+        "worldFrameId": "asset.item.coal.world.world"
+      },
+      {
+        "canonicalId": "item.iron-ore",
+        "iconStableAssetId": "asset.item.iron-ore.icon",
+        "worldStableAssetId": "asset.item.iron-ore.world",
+        "iconFrameId": "asset.item.iron-ore.icon.icon",
+        "worldFrameId": "asset.item.iron-ore.world.world"
+      },
+      {
+        "canonicalId": "item.copper-ore",
+        "iconStableAssetId": "asset.item.copper-ore.icon",
+        "worldStableAssetId": "asset.item.copper-ore.world",
+        "iconFrameId": "asset.item.copper-ore.icon.icon",
+        "worldFrameId": "asset.item.copper-ore.world.world"
+      },
+      {
+        "canonicalId": "item.gold-ore",
+        "iconStableAssetId": "asset.item.gold-ore.icon",
+        "worldStableAssetId": "asset.item.gold-ore.world",
+        "iconFrameId": "asset.item.gold-ore.icon.icon",
+        "worldFrameId": "asset.item.gold-ore.world.world"
+      }
+    ],
+    "buildingIdentityExclusion": "item icon/world pixels are not baked into world building identity sprites"
+  },
+  "directoryCards": [
+    {
+      "buildingId": "building.extractor",
+      "stableAssetId": "asset.building.extractor",
+      "atlasCategory": "extraction-buildings",
+      "bodyFrameId": "asset.building.extractor.body",
+      "contactShadowFrameId": "asset.building.extractor.contact-shadow",
+      "frameDataByDensity": {
+        "1x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/frame-data.json",
+        "2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/frame-data@2x.json"
+      },
+      "pivot": "footprint center / bottom center",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "contactShadowCoordinateKey": "contactShadowFrameRect",
+      "authoritativeFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "buildingId": "building.extractor.forestry",
+      "stableAssetId": "asset.building.extractor.forestry",
+      "atlasCategory": "extraction-buildings",
+      "bodyFrameId": "asset.building.extractor.forestry.body",
+      "contactShadowFrameId": "asset.building.extractor.forestry.contact-shadow",
+      "frameDataByDensity": {
+        "1x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/frame-data.json",
+        "2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/frame-data@2x.json"
+      },
+      "pivot": "footprint center / bottom center",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "contactShadowCoordinateKey": "contactShadowFrameRect",
+      "authoritativeFootprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "buildingId": "building.extractor.surface-mine",
+      "stableAssetId": "asset.building.extractor.surface-mine",
+      "atlasCategory": "extraction-buildings",
+      "bodyFrameId": "asset.building.extractor.surface-mine.body",
+      "contactShadowFrameId": "asset.building.extractor.surface-mine.contact-shadow",
+      "frameDataByDensity": {
+        "1x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/frame-data.json",
+        "2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/frame-data@2x.json"
+      },
+      "pivot": "footprint center / bottom center",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "contactShadowCoordinateKey": "contactShadowFrameRect",
+      "authoritativeFootprint": [
+        1,
+        2
+      ]
+    },
+    {
+      "buildingId": "building.extractor.deep-mine",
+      "stableAssetId": "asset.building.extractor.deep-mine",
+      "atlasCategory": "extraction-buildings",
+      "bodyFrameId": "asset.building.extractor.deep-mine.body",
+      "contactShadowFrameId": "asset.building.extractor.deep-mine.contact-shadow",
+      "frameDataByDensity": {
+        "1x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/frame-data.json",
+        "2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/frame-data@2x.json"
+      },
+      "pivot": "footprint center / bottom center",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "contactShadowCoordinateKey": "contactShadowFrameRect",
+      "authoritativeFootprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "buildingId": "building.belt",
+      "stableAssetId": "asset.building.transport-belt",
+      "atlasCategory": "logistics",
+      "topologies": [
+        "straight",
+        "corner",
+        "merge",
+        "opposed"
+      ],
+      "frameDataByDensity": {
+        "1x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/logistics/frame-data.json",
+        "2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/logistics/frame-data@2x.json"
+      },
+      "pivot": "footprint center",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bodyFrameIdByTopology": {
+        "straight": "asset.building.transport-belt.straight.body",
+        "corner": "asset.building.transport-belt.corner.body",
+        "merge": "asset.building.transport-belt.merge.body",
+        "opposed": "asset.building.transport-belt.opposed.body"
+      },
+      "contactShadowFrameIdByTopology": {
+        "straight": "asset.building.transport-belt.straight.contact-shadow",
+        "corner": "asset.building.transport-belt.corner.contact-shadow",
+        "merge": "asset.building.transport-belt.merge.contact-shadow",
+        "opposed": "asset.building.transport-belt.opposed.contact-shadow"
+      },
+      "contactShadowCoordinateKey": "contactShadowFrameRect",
+      "authoritativeFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "buildingId": "building.processor.material-converter",
+      "stableAssetId": "asset.building.processor.material-converter",
+      "atlasCategory": "facilities",
+      "bodyFrameId": "asset.building.processor.material-converter.body",
+      "contactShadowFrameId": "asset.building.processor.material-converter.contact-shadow",
+      "frameDataByDensity": {
+        "1x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/frame-data.json",
+        "2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/frame-data@2x.json"
+      },
+      "pivot": "footprint center / bottom center",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "contactShadowCoordinateKey": "contactShadowFrameRect",
+      "authoritativeFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "buildingId": "building.hub",
+      "stableAssetId": "asset.building.hub",
+      "atlasCategory": "facilities",
+      "bodyFrameId": "asset.building.hub.body",
+      "contactShadowFrameId": "asset.building.hub.contact-shadow",
+      "frameDataByDensity": {
+        "1x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/frame-data.json",
+        "2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/frame-data@2x.json"
+      },
+      "pivot": "footprint center / bottom center",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "contactShadowCoordinateKey": "contactShadowFrameRect",
+      "authoritativeFootprint": [
+        3,
+        3
+      ]
+    },
+    {
+      "buildingId": "settlement.mvp.outpost-01",
+      "stableAssetId": "asset.settlement.mvp.outpost-01",
+      "atlasCategory": "facilities",
+      "bodyFrameId": "asset.settlement.mvp.outpost-01.body",
+      "contactShadowFrameId": "asset.settlement.mvp.outpost-01.contact-shadow",
+      "frameDataByDensity": {
+        "1x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/frame-data.json",
+        "2x": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/frame-data@2x.json"
+      },
+      "pivot": "footprint center / bottom center",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "contactShadowCoordinateKey": "contactShadowFrameRect",
+      "authoritativeFootprint": [
+        1,
+        1
+      ]
+    }
+  ],
+  "candidateOnly": [
+    {
+      "libraryKey": "candidate.storage.warehouse-01",
+      "reason": "No current Content/Web storage authority; no building.* ID invented."
+    },
+    {
+      "libraryKey": "asset.candidate.logistics.precision-distribution-machine-v1",
+      "reason": "Precision distribution/splitter is candidate-only; no current authority."
+    },
+    {
+      "requestedIds": [
+        "item.iron-plate",
+        "item.copper-coil",
+        "item.carbon-fuel",
+        "item.gold-contact"
+      ],
+      "reason": "Future processed materials are not in current Content catalog."
+    },
+    {
+      "requestedIds": [
+        "asset.headquarters.mvp.core-01.era.frontier",
+        "asset.headquarters.mvp.core-01.era.steam",
+        "asset.headquarters.mvp.core-01.era.electrical",
+        "asset.headquarters.mvp.core-01.era.automation",
+        "asset.headquarters.mvp.core-01.era.planetary",
+        "asset.headquarters.mvp.core-01.era.starseed"
+      ],
+      "reason": "Six later HQ shells deferred to Phase 2; source candidates are not current publication."
+    }
+  ],
+  "deferredFamilies": [
+    "material-items-processed",
+    "headquarters-eras",
+    "functional-ui"
+  ],
+  "entries": [
+    {
+      "stableAssetId": "asset.world.resource-node.coal-layer",
+      "frameId": "asset.world.resource-node.coal-layer.body",
+      "canonicalId": "resource-node.coal-layer",
+      "contentAssetSetId": "asset.world.resource-node.coal-layer",
+      "category": "resource-nodes",
+      "variant": "resource-node",
+      "role": "body",
+      "kind": "resource-node",
+      "frameRect": {
+        "x": 8,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 8,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "visual ground center / bottom center",
+      "contentHash": "4f4c06d900a7a36fa5cc1a4271fa0087d7f19ee18761dea7f55ae346ed5ec748",
+      "shadowHash": "d4ce332b80f094211b9a20b1796a517c2cbad12f0b2de9b0727c2e6f0b9e2bce",
+      "packedFrameHash": "03a92e09d518fee091d04277f812fc7e9b319d9482d08e87729d3be2cd1013b2",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.coal-layer.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.coal-layer.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/asset-world-resource-node-coal-layer.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/asset-world-resource-node-coal-layer-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/asset-world-resource-node-coal-layer-56-on-ground.png",
+      "visualVariant": "resource-node",
+      "legacyAliasRelationship": "canonical resource-node assetSetId",
+      "provenance": "accepted current resource-node source bytes; six-node Content catalog mapping",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.world.resource-node.copper-vein",
+      "frameId": "asset.world.resource-node.copper-vein.body",
+      "canonicalId": "resource-node.copper-vein",
+      "contentAssetSetId": "asset.world.resource-node.copper-vein",
+      "category": "resource-nodes",
+      "variant": "resource-node",
+      "role": "body",
+      "kind": "resource-node",
+      "frameRect": {
+        "x": 136,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 128,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 136,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "visual ground center / bottom center",
+      "contentHash": "e23b99fa030c133c2b755ef406d44a3e76fd255d30ae1c7ec57c8fffbd0c1417",
+      "shadowHash": "2bd974bd30a24b124fcf3caf14cdbf309b47b277b49969d34a36c1eb57039d30",
+      "packedFrameHash": "68731155109a451741161f6fc542d9f22be1a08956b5cb28c1ccbbcaac18ea2f",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.copper-vein.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.copper-vein.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/asset-world-resource-node-copper-vein.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/asset-world-resource-node-copper-vein-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/asset-world-resource-node-copper-vein-56-on-ground.png",
+      "visualVariant": "resource-node",
+      "legacyAliasRelationship": "canonical resource-node assetSetId",
+      "provenance": "accepted current resource-node source bytes; six-node Content catalog mapping",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.world.resource-node.forest",
+      "frameId": "asset.world.resource-node.forest.body",
+      "canonicalId": "resource-node.forest",
+      "contentAssetSetId": "asset.world.resource-node.forest",
+      "category": "resource-nodes",
+      "variant": "resource-node",
+      "role": "body",
+      "kind": "resource-node",
+      "frameRect": {
+        "x": 264,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 256,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 264,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "visual ground center / bottom center",
+      "contentHash": "4a31e466c5a783a0d452cefce53ca9eb25fcc965afcf45fd563b8d415f3c89bf",
+      "shadowHash": "54e3cb27d975c9a8a045ce98051d01b4e2cfa6d1a87016af300b0db8813fd787",
+      "packedFrameHash": "845d0342575b3af86f716294e9642bac9f6c23112989444b6ea3c233d755dfce",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.forest.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.forest.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/asset-world-resource-node-forest.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/asset-world-resource-node-forest-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/asset-world-resource-node-forest-56-on-ground.png",
+      "visualVariant": "resource-node",
+      "legacyAliasRelationship": "canonical resource-node assetSetId",
+      "provenance": "accepted current resource-node source bytes; six-node Content catalog mapping",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.world.resource-node.gold-deep",
+      "frameId": "asset.world.resource-node.gold-deep.body",
+      "canonicalId": "resource-node.gold-deep",
+      "contentAssetSetId": "asset.world.resource-node.gold-deep",
+      "category": "resource-nodes",
+      "variant": "resource-node",
+      "role": "body",
+      "kind": "resource-node",
+      "frameRect": {
+        "x": 392,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 384,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 392,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "visual ground center / bottom center",
+      "contentHash": "a8a468e05a79aae1324e79e3b680d4be036f36094c62d789c14c3b33aef3d5bb",
+      "shadowHash": "25c49c84b7bee0c003d05a6a28efdfbf93fe642b513d38c355bf9bd568a80e7f",
+      "packedFrameHash": "e22ca31f6264a706266836bd8eb59b22d08d0e1632da6311cff1d9afa56e7f4c",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.gold-deep.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.gold-deep.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/asset-world-resource-node-gold-deep.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/asset-world-resource-node-gold-deep-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/asset-world-resource-node-gold-deep-56-on-ground.png",
+      "visualVariant": "resource-node",
+      "legacyAliasRelationship": "canonical resource-node assetSetId",
+      "provenance": "accepted current resource-node source bytes; six-node Content catalog mapping",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.world.resource-node.gold-surface",
+      "frameId": "asset.world.resource-node.gold-surface.body",
+      "canonicalId": "resource-node.gold-surface",
+      "contentAssetSetId": "asset.world.resource-node.gold-surface",
+      "category": "resource-nodes",
+      "variant": "resource-node",
+      "role": "body",
+      "kind": "resource-node",
+      "frameRect": {
+        "x": 520,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 512,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 520,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "visual ground center / bottom center",
+      "contentHash": "0b10eed1488bd588d87eea97b84f788e0bec225f2af985d3e20d7cfd2a61f783",
+      "shadowHash": "d35e873b8ab41770ffffb0985c99c9c18a98d5f125e891692b4cf1782f44a0cd",
+      "packedFrameHash": "759ac52733a27f5d2018a1490ca7a2abf5c7ec9bab528fffa42dd663c8d8eebb",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.gold-surface.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.gold-surface.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/asset-world-resource-node-gold-surface.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/asset-world-resource-node-gold-surface-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/asset-world-resource-node-gold-surface-56-on-ground.png",
+      "visualVariant": "resource-node",
+      "legacyAliasRelationship": "canonical resource-node assetSetId",
+      "provenance": "accepted current resource-node source bytes; six-node Content catalog mapping",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.world.resource-node.iron-surface",
+      "frameId": "asset.world.resource-node.iron-surface.body",
+      "canonicalId": "resource-node.iron-surface",
+      "contentAssetSetId": "asset.world.resource-node.iron-surface",
+      "category": "resource-nodes",
+      "variant": "resource-node",
+      "role": "body",
+      "kind": "resource-node",
+      "frameRect": {
+        "x": 648,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 640,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 648,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "visual ground center / bottom center",
+      "contentHash": "8789f2e772cfafd89243c53af1957fd3e746b4a3ca8825a58b6656b0a171c87f",
+      "shadowHash": "6476b761b296fdc6e88c8a5519bf12ff047d015ce1e3f603a7bc44ed5d1a51e3",
+      "packedFrameHash": "c51d4a460df580051a91aa559ab6ea5f918e8b1d535b0c27a9a771fe1886127d",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.iron-surface.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.iron-surface.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/asset-world-resource-node-iron-surface.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/asset-world-resource-node-iron-surface-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/asset-world-resource-node-iron-surface-56-on-ground.png",
+      "visualVariant": "resource-node",
+      "legacyAliasRelationship": "canonical resource-node assetSetId",
+      "provenance": "accepted current resource-node source bytes; six-node Content catalog mapping",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.item.coal.icon",
+      "frameId": "asset.item.coal.icon.icon",
+      "canonicalId": "item.coal",
+      "contentAssetSetId": "asset.item.coal.icon",
+      "category": "material-items-raw",
+      "variant": "icon",
+      "role": "icon",
+      "kind": "item-icon",
+      "frameRect": {
+        "x": 36,
+        "y": 36,
+        "w": 56,
+        "h": 56
+      },
+      "cellRect": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": null,
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "icon center",
+      "contentHash": "f44c5e061cbd7e0c4c30b762ae07b1c5cb8444b727a1c86b0f9663326c4c6e56",
+      "shadowHash": null,
+      "packedFrameHash": "32620c5a40404cd2dd9bdf9fd261be40df66f4877825d1a0370182ac7f721bbc",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.coal.icon.body.png",
+      "shadowMaster": null,
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/items-ui/asset.item.coal.icon.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/items-ui/asset.item.coal.icon-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/items-ui/asset.item.coal.icon-56.png",
+      "visualVariant": "icon",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.item.coal.world",
+      "frameId": "asset.item.coal.world.world",
+      "canonicalId": "item.coal",
+      "contentAssetSetId": "asset.item.coal.world",
+      "category": "material-items-raw",
+      "variant": "world",
+      "role": "world",
+      "kind": "item-world",
+      "frameRect": {
+        "x": 136,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 128,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 136,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "cargo ground center",
+      "contentHash": "2681957e38d153e8d56b13b699249a19ad107e3a3e4e62f6c958745f1aca85f1",
+      "shadowHash": "275a66c5c014d9a50d187b518f9718bacc6bef6a8c2f40c2ac53bbefd96914cf",
+      "packedFrameHash": "f46903ded58b4b4ba5049b213a008f071a6b16262e5da16cc2ab095c8a070a38",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.coal.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.coal.world.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/items-ui/asset.item.coal.world.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/items-ui/asset.item.coal.world-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/items-ui/asset.item.coal.world-56.png",
+      "visualVariant": "world",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.item.copper-ore.icon",
+      "frameId": "asset.item.copper-ore.icon.icon",
+      "canonicalId": "item.copper-ore",
+      "contentAssetSetId": "asset.item.copper-ore.icon",
+      "category": "material-items-raw",
+      "variant": "icon",
+      "role": "icon",
+      "kind": "item-icon",
+      "frameRect": {
+        "x": 292,
+        "y": 36,
+        "w": 56,
+        "h": 56
+      },
+      "cellRect": {
+        "x": 256,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": null,
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "icon center",
+      "contentHash": "840e8bbe3d201206e7e0bdc0ccf020c6e3ba4b882d2b32d72cb8284195eda029",
+      "shadowHash": null,
+      "packedFrameHash": "cbcc5ea9485602727b5ade9ed69fbdeec1714eccb0cacd245fdf3069d8a6cb94",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.copper-ore.icon.body.png",
+      "shadowMaster": null,
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/items-ui/asset.item.copper-ore.icon.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/items-ui/asset.item.copper-ore.icon-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/items-ui/asset.item.copper-ore.icon-56.png",
+      "visualVariant": "icon",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.item.copper-ore.world",
+      "frameId": "asset.item.copper-ore.world.world",
+      "canonicalId": "item.copper-ore",
+      "contentAssetSetId": "asset.item.copper-ore.world",
+      "category": "material-items-raw",
+      "variant": "world",
+      "role": "world",
+      "kind": "item-world",
+      "frameRect": {
+        "x": 392,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 384,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 392,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "cargo ground center",
+      "contentHash": "4cc81e35f50e22ae2d501c601c63f858ea2750ea23e1298032d7f1b1be4f926f",
+      "shadowHash": "73d55046bb55015d3b39f7ebce8034b1c2854338637e4d908528b456e25f838b",
+      "packedFrameHash": "af8e4a2ff9b4d8baec1ff4f57f57e3d0e4557ac4387bd2aa8bda9a2ee763e128",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.copper-ore.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.copper-ore.world.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/items-ui/asset.item.copper-ore.world.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/items-ui/asset.item.copper-ore.world-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/items-ui/asset.item.copper-ore.world-56.png",
+      "visualVariant": "world",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.item.gold-ore.icon",
+      "frameId": "asset.item.gold-ore.icon.icon",
+      "canonicalId": "item.gold-ore",
+      "contentAssetSetId": "asset.item.gold-ore.icon",
+      "category": "material-items-raw",
+      "variant": "icon",
+      "role": "icon",
+      "kind": "item-icon",
+      "frameRect": {
+        "x": 548,
+        "y": 36,
+        "w": 56,
+        "h": 56
+      },
+      "cellRect": {
+        "x": 512,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": null,
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "icon center",
+      "contentHash": "5241ec943574cc3bb8c85c7c30669772d8cf5ba5aeb9ba890895b6204bf414b7",
+      "shadowHash": null,
+      "packedFrameHash": "b7200497bbc55d15ce652d900d5f87e6053949209760dfce0082d07d86ac4df4",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.gold-ore.icon.body.png",
+      "shadowMaster": null,
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/items-ui/asset.item.gold-ore.icon.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/items-ui/asset.item.gold-ore.icon-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/items-ui/asset.item.gold-ore.icon-56.png",
+      "visualVariant": "icon",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.item.gold-ore.world",
+      "frameId": "asset.item.gold-ore.world.world",
+      "canonicalId": "item.gold-ore",
+      "contentAssetSetId": "asset.item.gold-ore.world",
+      "category": "material-items-raw",
+      "variant": "world",
+      "role": "world",
+      "kind": "item-world",
+      "frameRect": {
+        "x": 648,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 640,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 648,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "cargo ground center",
+      "contentHash": "b7cbe6935a8f27ab04c3811c32496c625f95069f9510475dbf713a56715fdcd3",
+      "shadowHash": "c2c251ed5f64e7cb1a61aaafb3f8ca08679db47b87828f7b579a4a766d74864f",
+      "packedFrameHash": "96c57b5f003349e6332af67fa3e6cf18f5d6c71b8e82b455adbfec71b3a44de0",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.gold-ore.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.gold-ore.world.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/items-ui/asset.item.gold-ore.world.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/items-ui/asset.item.gold-ore.world-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/items-ui/asset.item.gold-ore.world-56.png",
+      "visualVariant": "world",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.item.iron-ore.icon",
+      "frameId": "asset.item.iron-ore.icon.icon",
+      "canonicalId": "item.iron-ore",
+      "contentAssetSetId": "asset.item.iron-ore.icon",
+      "category": "material-items-raw",
+      "variant": "icon",
+      "role": "icon",
+      "kind": "item-icon",
+      "frameRect": {
+        "x": 804,
+        "y": 36,
+        "w": 56,
+        "h": 56
+      },
+      "cellRect": {
+        "x": 768,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": null,
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "icon center",
+      "contentHash": "24d915562b99200dbce5e09b57802f39f14590d1353f2e618e811d22c6c68a3e",
+      "shadowHash": null,
+      "packedFrameHash": "f20d9be7032b8f5752677ba7b20cdfc8541ecdb96b0cf8d909ab65a45186c53f",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.iron-ore.icon.body.png",
+      "shadowMaster": null,
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/items-ui/asset.item.iron-ore.icon.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/items-ui/asset.item.iron-ore.icon-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/items-ui/asset.item.iron-ore.icon-56.png",
+      "visualVariant": "icon",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.item.iron-ore.world",
+      "frameId": "asset.item.iron-ore.world.world",
+      "canonicalId": "item.iron-ore",
+      "contentAssetSetId": "asset.item.iron-ore.world",
+      "category": "material-items-raw",
+      "variant": "world",
+      "role": "world",
+      "kind": "item-world",
+      "frameRect": {
+        "x": 904,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 896,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 904,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "cargo ground center",
+      "contentHash": "260c222e916f360c4c258b056f54518243bc23090cd9809dbd9416efe801a931",
+      "shadowHash": "dac5be518a6d2916023f6ec50cbf1e712c62657a4a2403b5193244f9bf051e2c",
+      "packedFrameHash": "7b422e7cff30b64c6e063c6b140d41f2fe32a1646c2b7cd737dc54b7a3ebcbdb",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.iron-ore.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.iron-ore.world.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/items-ui/asset.item.iron-ore.world.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/items-ui/asset.item.iron-ore.world-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/items-ui/asset.item.iron-ore.world-56.png",
+      "visualVariant": "world",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.item.wood-plank.icon",
+      "frameId": "asset.item.wood-plank.icon.icon",
+      "canonicalId": "item.wood-plank",
+      "contentAssetSetId": "asset.item.wood-plank.icon",
+      "category": "material-items-raw",
+      "variant": "icon",
+      "role": "icon",
+      "kind": "item-icon",
+      "frameRect": {
+        "x": 36,
+        "y": 164,
+        "w": 56,
+        "h": 56
+      },
+      "cellRect": {
+        "x": 0,
+        "y": 128,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": null,
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "icon center",
+      "contentHash": "14e8c392898fd4248fbd3186a3909a60afbdbc19d4f0d1a4f9aa02080505cee2",
+      "shadowHash": null,
+      "packedFrameHash": "a27bb2028e8313221b2ba3d20d1c7a8dca93cfca219cdefc4aebf36652634340",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood-plank.icon.body.png",
+      "shadowMaster": null,
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/items-ui/asset.item.wood-plank.icon.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/items-ui/asset.item.wood-plank.icon-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/items-ui/asset.item.wood-plank.icon-56.png",
+      "visualVariant": "icon",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.item.wood-plank.world",
+      "frameId": "asset.item.wood-plank.world.world",
+      "canonicalId": "item.wood-plank",
+      "contentAssetSetId": "asset.item.wood-plank.world",
+      "category": "material-items-raw",
+      "variant": "world",
+      "role": "world",
+      "kind": "item-world",
+      "frameRect": {
+        "x": 136,
+        "y": 136,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 128,
+        "y": 128,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 136,
+        "y": 136,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "cargo ground center",
+      "contentHash": "46aeb3797e345a4f720bc013b677e24d7ba04abe27c4636cd1b02168542d07cb",
+      "shadowHash": "93dda973538ec4ef5e62168a4d5efb4f448a705e14b4f209ee8183b4d737be3d",
+      "packedFrameHash": "152c46d640023cd77913422cdfac5deba8a1213cda31a1852f11e9833e15c331",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood-plank.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood-plank.world.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/items-ui/asset.item.wood-plank.world.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/items-ui/asset.item.wood-plank.world-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/items-ui/asset.item.wood-plank.world-56.png",
+      "visualVariant": "world",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.item.wood.icon",
+      "frameId": "asset.item.wood.icon.icon",
+      "canonicalId": "item.wood",
+      "contentAssetSetId": "asset.item.wood.icon",
+      "category": "material-items-raw",
+      "variant": "icon",
+      "role": "icon",
+      "kind": "item-icon",
+      "frameRect": {
+        "x": 292,
+        "y": 164,
+        "w": 56,
+        "h": 56
+      },
+      "cellRect": {
+        "x": 256,
+        "y": 128,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": null,
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "icon center",
+      "contentHash": "911c18cff3913339c79f85e9454f87e15598b7540a17ce25f55786b5e62e6347",
+      "shadowHash": null,
+      "packedFrameHash": "85a161b348a38cadc1ae7cb8316cb7d5e4500087eac55cd1d0047f250439acc1",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood.icon.body.png",
+      "shadowMaster": null,
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/items-ui/asset.item.wood.icon.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/items-ui/asset.item.wood.icon-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/items-ui/asset.item.wood.icon-56.png",
+      "visualVariant": "icon",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.item.wood.world",
+      "frameId": "asset.item.wood.world.world",
+      "canonicalId": "item.wood",
+      "contentAssetSetId": "asset.item.wood.world",
+      "category": "material-items-raw",
+      "variant": "world",
+      "role": "world",
+      "kind": "item-world",
+      "frameRect": {
+        "x": 392,
+        "y": 136,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 384,
+        "y": 128,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 392,
+        "y": 136,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "cargo ground center",
+      "contentHash": "f7e5d478d7805d6bab2f2a48544e3ded6e345f9cc3d778d7592d58877da6dc4f",
+      "shadowHash": "a343a04994d12c5446460c345b6bb9e9fbc6a13b1957adc7fe2aa98ef78801ff",
+      "packedFrameHash": "408c19394441fbc99ef94188f87884e22229ad42fc10d15134618f94260d5c82",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood.world.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/items-ui/asset.item.wood.world.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/items-ui/asset.item.wood.world-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/items-ui/asset.item.wood.world-56.png",
+      "visualVariant": "world",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.building.extractor",
+      "frameId": "asset.building.extractor.body",
+      "canonicalId": "building.extractor",
+      "contentAssetSetId": "asset.building.extractor.basic",
+      "category": "extraction-buildings",
+      "variant": "extractor",
+      "role": "body",
+      "kind": "building",
+      "frameRect": {
+        "x": 8,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 8,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "footprint center / bottom center",
+      "contentHash": "f7a75e219570c7b878a754a9d4922c49a62db1e637cd6efd536d89c4a49706cb",
+      "shadowHash": "bf44d40c95315706304243cb98ef54e519713ad4dc003c325d5a63e118973bf6",
+      "packedFrameHash": "d8dfda45e7c8487bb2fa4f2cc37c3b21f588ab04a442d0cb6c8380ff42e71e92",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.building.extractor.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.building.extractor-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.building.extractor-56.png",
+      "visualVariant": "extractor",
+      "legacyAliasRelationship": "Content building.extractor assetSetId asset.building.extractor.basic; source stable ID is asset.building.extractor",
+      "provenance": "world-buildings extraction handoff; four current extractor source candidates",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.building.extractor.deep-mine",
+      "frameId": "asset.building.extractor.deep-mine.body",
+      "canonicalId": "building.extractor.deep-mine",
+      "contentAssetSetId": "asset.building.extractor.deep-mine",
+      "category": "extraction-buildings",
+      "variant": "deep-mine",
+      "role": "body",
+      "kind": "building",
+      "frameRect": {
+        "x": 136,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 128,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 136,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "footprint center / bottom center",
+      "contentHash": "e486261224abba7c56a4a127fc0f8ce2b3c05e02daa28d75d0afcd796ae7c224",
+      "shadowHash": "ffa71fe527c56e11da2d868faee30058940f7d1ea4ce3b570b8760b0ee4cc1c7",
+      "packedFrameHash": "3ca0495cf9a4a74c0df2987a6fb33ce512eeba41f3306cd5c39a3ce5ce5d9ab7",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.deep-mine.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.deep-mine.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.building.extractor.deep-mine.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.building.extractor.deep-mine-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.building.extractor.deep-mine-56.png",
+      "visualVariant": "deep-mine",
+      "legacyAliasRelationship": "Content building assetSetId",
+      "provenance": "world-buildings extraction handoff; four current extractor source candidates",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.building.extractor.forestry",
+      "frameId": "asset.building.extractor.forestry.body",
+      "canonicalId": "building.extractor.forestry",
+      "contentAssetSetId": "asset.building.extractor.forestry",
+      "category": "extraction-buildings",
+      "variant": "forestry",
+      "role": "body",
+      "kind": "building",
+      "frameRect": {
+        "x": 264,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 256,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 264,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "footprint center / bottom center",
+      "contentHash": "95784f27d1d8da34be49f52a6afd3786fb72d3e5f2666f8aa06c4dea1333e8f8",
+      "shadowHash": "2ae6bd2338585eb1b5f9cd5a79cc49cd5d73242f3d5dc6258b12d51c47a23e6d",
+      "packedFrameHash": "90e2a7557f53eed953e12a28fd6749b47cfce61c8dad92783c2cdad38572959d",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.forestry.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.forestry.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.building.extractor.forestry.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.building.extractor.forestry-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.building.extractor.forestry-56.png",
+      "visualVariant": "forestry",
+      "legacyAliasRelationship": "Content building assetSetId",
+      "provenance": "world-buildings extraction handoff; four current extractor source candidates",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.building.extractor.surface-mine",
+      "frameId": "asset.building.extractor.surface-mine.body",
+      "canonicalId": "building.extractor.surface-mine",
+      "contentAssetSetId": "asset.building.extractor.surface-mine",
+      "category": "extraction-buildings",
+      "variant": "surface-mine",
+      "role": "body",
+      "kind": "building",
+      "frameRect": {
+        "x": 392,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 384,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 392,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "footprint center / bottom center",
+      "contentHash": "06365485e408563180c2e28238c198ff78218ffe94eb0a0daa35604d1dcd28d6",
+      "shadowHash": "b387b9f12910bc3470d889223dd39723bbfdea6d51c891cd657d4db75a66237e",
+      "packedFrameHash": "56733f6b7fa28f74e0e3be20116efca052b47e97c59dcc14700f2fed5133e5e4",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.surface-mine.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.surface-mine.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.building.extractor.surface-mine.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.building.extractor.surface-mine-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.building.extractor.surface-mine-56.png",
+      "visualVariant": "surface-mine",
+      "legacyAliasRelationship": "Content building assetSetId",
+      "provenance": "world-buildings extraction handoff; four current extractor source candidates",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.corner",
+      "frameId": "asset.building.transport-belt.corner.body",
+      "canonicalId": "building.belt",
+      "contentAssetSetId": "asset.building.transport-belt",
+      "category": "logistics",
+      "variant": "corner",
+      "role": "body",
+      "kind": "building-topology",
+      "frameRect": {
+        "x": 8,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 8,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "footprint center",
+      "contentHash": "a4d7c4b5204b4bed76a7e16be0cad8fdbb21134e368effe03faba6016618e540",
+      "shadowHash": "61a28459d25ad4568ddd76b494e3c35bcf95160c2d1a3bd5acc4ee0a298ce0f9",
+      "packedFrameHash": "c2e936d1d2839967d258ea57c9cefc84953ff8bce2a078228c92bd32ab959857",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.corner.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.corner.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.building.transport-belt.corner.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.building.transport-belt.corner-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.building.transport-belt.corner-56.png",
+      "visualVariant": "corner",
+      "legacyAliasRelationship": "Content building.belt assetSetId; topology is a non-authoritative visual variant",
+      "provenance": "world-buildings logistics handoff; current belt topology only",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.merge",
+      "frameId": "asset.building.transport-belt.merge.body",
+      "canonicalId": "building.belt",
+      "contentAssetSetId": "asset.building.transport-belt",
+      "category": "logistics",
+      "variant": "merge",
+      "role": "body",
+      "kind": "building-topology",
+      "frameRect": {
+        "x": 136,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 128,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 136,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "footprint center",
+      "contentHash": "33489d6c7f6bc661a3df166df8361060d553c5c0f92cf11bab173c92dd51b1b8",
+      "shadowHash": "bea43abe26a13061290047ed0e316b79b17b147d5ee42d9134d3ee9efb8fe05d",
+      "packedFrameHash": "a68b0f124e735ab41cabb7a197382861350c715da0e405eebb49fae7117179b8",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.merge.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.merge.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.building.transport-belt.merge.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.building.transport-belt.merge-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.building.transport-belt.merge-56.png",
+      "visualVariant": "merge",
+      "legacyAliasRelationship": "Content building.belt assetSetId; topology is a non-authoritative visual variant",
+      "provenance": "world-buildings logistics handoff; current belt topology only",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.opposed",
+      "frameId": "asset.building.transport-belt.opposed.body",
+      "canonicalId": "building.belt",
+      "contentAssetSetId": "asset.building.transport-belt",
+      "category": "logistics",
+      "variant": "opposed",
+      "role": "body",
+      "kind": "building-topology",
+      "frameRect": {
+        "x": 264,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 256,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 264,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "footprint center",
+      "contentHash": "d4d9e740948cd3741349149c4d9916ea0804c3545eb539d1ea9678df596f9b13",
+      "shadowHash": "0e103c1edefda8438e4cdb3e20ee930cd708ba65a0168c04a9ea07dff20e61b9",
+      "packedFrameHash": "c30a3433424a3f396f679f9b2148bdb5f1b98f364fa609cdef7969fd66b01ce4",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.opposed.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.opposed.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.building.transport-belt.opposed.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.building.transport-belt.opposed-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.building.transport-belt.opposed-56.png",
+      "visualVariant": "opposed",
+      "legacyAliasRelationship": "Content building.belt assetSetId; topology is a non-authoritative visual variant",
+      "provenance": "world-buildings logistics handoff; current belt topology only",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.straight",
+      "frameId": "asset.building.transport-belt.straight.body",
+      "canonicalId": "building.belt",
+      "contentAssetSetId": "asset.building.transport-belt",
+      "category": "logistics",
+      "variant": "straight",
+      "role": "body",
+      "kind": "building-topology",
+      "frameRect": {
+        "x": 392,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 384,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 392,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "footprint center",
+      "contentHash": "69f307467b8e13383ed4cf17dea78ea390b756734999c0a88e20b4167d31ef4d",
+      "shadowHash": "c75a5de252a4dcb4d2ec06a33d055bcefcd5d74e875e8d05877499afe883dfa4",
+      "packedFrameHash": "5a3f76c1afec6f29f9bb39d5b9d50d4d08c0651fc9d07f1b68cfa8554733da1c",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.straight.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.straight.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.building.transport-belt.straight.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.building.transport-belt.straight-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.building.transport-belt.straight-56.png",
+      "visualVariant": "straight",
+      "legacyAliasRelationship": "Content building.belt assetSetId; topology is a non-authoritative visual variant",
+      "provenance": "world-buildings logistics handoff; current belt topology only",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.building.hub",
+      "frameId": "asset.building.hub.body",
+      "canonicalId": "building.hub",
+      "contentAssetSetId": "asset.building.facility.research-core",
+      "category": "facilities",
+      "variant": "hub-core",
+      "role": "body",
+      "kind": "facility",
+      "frameRect": {
+        "x": 8,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 8,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "footprint center / bottom center",
+      "contentHash": "af10bd357c056d9014005658ec7c582acbe2fe9b4cbb99b208ee9ce83724f85e",
+      "shadowHash": "e3c7b23ca0f16d7bb0a73bd07296d702674639749568594057b7d2bddf87e13a",
+      "packedFrameHash": "9c037e94be44c3ab479056b7470a13443d07d6c0fa50f5494b03a3b7d0c4cb3d",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.building.hub.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.building.hub.contact-shadow.png",
+      "sourceChroma": null,
+      "preview224": null,
+      "preview56": null,
+      "visualVariant": "hub-core",
+      "legacyAliasRelationship": "Content assetSetId asset.building.facility.research-core; source hub bytes are byte-identical to Fireseed continuity body/shadow; HQ family remains deferred",
+      "provenance": "current hub source alias with explicit Fireseed byte-equivalence evidence",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.building.processor.material-converter",
+      "frameId": "asset.building.processor.material-converter.body",
+      "canonicalId": "building.processor.material-converter",
+      "contentAssetSetId": "asset.building.processor.material-converter",
+      "category": "facilities",
+      "variant": "base",
+      "role": "body",
+      "kind": "facility",
+      "frameRect": {
+        "x": 136,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 128,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 136,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "footprint center / bottom center",
+      "contentHash": "68c48e8a64452c1951c688e38504a61c4596754e79d893aad30efc77432c77ee",
+      "shadowHash": "df184da3b17aaa5be569eb2a037f27ae0f7e576bf43cdf7893939cf4e7393d8d",
+      "packedFrameHash": "2949f07d931d024c0d04d0167c64fbf9666fed82f3d6b92beb961c9f49146276",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.building.processor.material-converter.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.building.processor.material-converter.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/hq-facilities/asset.building.processor.material-converter.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/hq-facilities/asset-building-processor-material-converter-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/hq-facilities/asset-building-processor-material-converter-56-on-ground.png",
+      "visualVariant": "base",
+      "legacyAliasRelationship": "Content building assetSetId",
+      "provenance": "accepted hq-facilities processor source candidate",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.settlement.mvp.outpost-01",
+      "frameId": "asset.settlement.mvp.outpost-01.body",
+      "canonicalId": "settlement.mvp.outpost-01",
+      "contentAssetSetId": null,
+      "category": "facilities",
+      "variant": "base",
+      "role": "body",
+      "kind": "facility",
+      "frameRect": {
+        "x": 264,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 256,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 264,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "footprint center / bottom center",
+      "contentHash": "8150c02a2a0ae46c2131e0014bdab70d509bb4522f9c7132785c1f270cedad20",
+      "shadowHash": "2c4eea5396b2d96c880a2732ef4b40e2f57df55235888d5f103e530584baeeaa",
+      "packedFrameHash": "39e2109c89af7e33f61e45ec478567f26212ab7141c61ff9ee2b08e7729d9628",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.settlement.mvp.outpost-01.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.settlement.mvp.outpost-01.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/hq-facilities/asset.settlement.mvp.outpost-01.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/hq-facilities/asset-settlement-mvp-outpost-01-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/hq-facilities/asset-settlement-mvp-outpost-01-56-on-ground.png",
+      "visualVariant": "base",
+      "legacyAliasRelationship": "MVP settlement ID has no Content assetSetId; presentation source key",
+      "provenance": "accepted hq-facilities outpost source candidate",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.surface.dirt-path-corner",
+      "frameId": "asset.surface.dirt-path-corner.body",
+      "canonicalId": "asset.surface.dirt-path-corner",
+      "contentAssetSetId": null,
+      "category": "surface-world",
+      "variant": "dirt-path-corner",
+      "role": "body",
+      "kind": "surface-presentation",
+      "frameRect": {
+        "x": 8,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": null,
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "tile center; no domain grid authority",
+      "contentHash": "39626f0172b9e01b6951b96fd5a14ff27bce257cccfe2476a11073a9832cd354",
+      "shadowHash": null,
+      "packedFrameHash": "2804f0331667568448f495bd5b2303a6d7e399e13150f3ec8c24f3a30be9cf53",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-corner.body.png",
+      "shadowMaster": null,
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.surface.dirt-path-corner.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.surface.dirt-path-corner-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.surface.dirt-path-corner-56.png",
+      "visualVariant": "dirt-path-corner",
+      "legacyAliasRelationship": "presentation-only source key; no Content/domain authority",
+      "provenance": "world-buildings surface handoff; accepted current presentation component",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.surface.dirt-path-cross",
+      "frameId": "asset.surface.dirt-path-cross.body",
+      "canonicalId": "asset.surface.dirt-path-cross",
+      "contentAssetSetId": null,
+      "category": "surface-world",
+      "variant": "dirt-path-cross",
+      "role": "body",
+      "kind": "surface-presentation",
+      "frameRect": {
+        "x": 136,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 128,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": null,
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "tile center; no domain grid authority",
+      "contentHash": "6c334f2a82effa0afdc95b33ffe528cede49952176e01f4551849ea6c8176761",
+      "shadowHash": null,
+      "packedFrameHash": "35bbad38dd53de07a62c0aa1883953678b922366e39c167774f73a7fbf1bc47c",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-cross.body.png",
+      "shadowMaster": null,
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.surface.dirt-path-cross.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.surface.dirt-path-cross-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.surface.dirt-path-cross-56.png",
+      "visualVariant": "dirt-path-cross",
+      "legacyAliasRelationship": "presentation-only source key; no Content/domain authority",
+      "provenance": "world-buildings surface handoff; accepted current presentation component",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.surface.dirt-path-end",
+      "frameId": "asset.surface.dirt-path-end.body",
+      "canonicalId": "asset.surface.dirt-path-end",
+      "contentAssetSetId": null,
+      "category": "surface-world",
+      "variant": "dirt-path-end",
+      "role": "body",
+      "kind": "surface-presentation",
+      "frameRect": {
+        "x": 264,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 256,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": null,
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "tile center; no domain grid authority",
+      "contentHash": "a2f6866e1814209e7f20b2aae66d7ff406dfd9da119e50167c3f94a4f68c6311",
+      "shadowHash": null,
+      "packedFrameHash": "f73220d9cd9a4a798f76444cb0929e1e18d59c7346c0d4a9db66beb0543659f8",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-end.body.png",
+      "shadowMaster": null,
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.surface.dirt-path-end.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.surface.dirt-path-end-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.surface.dirt-path-end-56.png",
+      "visualVariant": "dirt-path-end",
+      "legacyAliasRelationship": "presentation-only source key; no Content/domain authority",
+      "provenance": "world-buildings surface handoff; accepted current presentation component",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.surface.dirt-path-straight",
+      "frameId": "asset.surface.dirt-path-straight.body",
+      "canonicalId": "asset.surface.dirt-path-straight",
+      "contentAssetSetId": null,
+      "category": "surface-world",
+      "variant": "dirt-path-straight",
+      "role": "body",
+      "kind": "surface-presentation",
+      "frameRect": {
+        "x": 392,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 384,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": null,
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "tile center; no domain grid authority",
+      "contentHash": "159b67e5bc9e649481b46d2d0e3f4343a12e509c917932b0502a8c8d0a029d64",
+      "shadowHash": null,
+      "packedFrameHash": "ec5d6835a1198f8d8261ce0275549fcb83408057ba20354870b72d622348e7df",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-straight.body.png",
+      "shadowMaster": null,
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.surface.dirt-path-straight.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.surface.dirt-path-straight-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.surface.dirt-path-straight-56.png",
+      "visualVariant": "dirt-path-straight",
+      "legacyAliasRelationship": "presentation-only source key; no Content/domain authority",
+      "provenance": "world-buildings surface handoff; accepted current presentation component",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.surface.dirt-path-tee",
+      "frameId": "asset.surface.dirt-path-tee.body",
+      "canonicalId": "asset.surface.dirt-path-tee",
+      "contentAssetSetId": null,
+      "category": "surface-world",
+      "variant": "dirt-path-tee",
+      "role": "body",
+      "kind": "surface-presentation",
+      "frameRect": {
+        "x": 520,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 512,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": null,
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "tile center; no domain grid authority",
+      "contentHash": "382644c87a6e7e3af1620845ce21d5d1bc19eb7675a71fcbb20ebf24f42fc7a6",
+      "shadowHash": null,
+      "packedFrameHash": "8ff5f82b0e029b4cd8a6542009d7265adc0bf20a597007cd17f15f6f2be71f3f",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-tee.body.png",
+      "shadowMaster": null,
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.surface.dirt-path-tee.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.surface.dirt-path-tee-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.surface.dirt-path-tee-56.png",
+      "visualVariant": "dirt-path-tee",
+      "legacyAliasRelationship": "presentation-only source key; no Content/domain authority",
+      "provenance": "world-buildings surface handoff; accepted current presentation component",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.surface.dry-grass-small",
+      "frameId": "asset.surface.dry-grass-small.body",
+      "canonicalId": "asset.surface.dry-grass-small",
+      "contentAssetSetId": null,
+      "category": "surface-world",
+      "variant": "dry-grass-small",
+      "role": "body",
+      "kind": "surface-presentation",
+      "frameRect": {
+        "x": 648,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 640,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 648,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "tile center; no domain grid authority",
+      "contentHash": "9dc356e7ff063c858c0398a1202762d7353726c3f79f026e52acb2a2fa8fb5cb",
+      "shadowHash": "df9ab028f4205e486fb905435c493d10bbe92dbe422dfb544ba6eef7c5a7e956",
+      "packedFrameHash": "8032353f6179c47bc7c5278799e29376da3cd7e96eff245e115da9e397c252af",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dry-grass-small.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dry-grass-small.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.surface.dry-grass-small.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.surface.dry-grass-small-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.surface.dry-grass-small-56.png",
+      "visualVariant": "dry-grass-small",
+      "legacyAliasRelationship": "presentation-only source key; no Content/domain authority",
+      "provenance": "world-buildings surface handoff; accepted current presentation component",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.surface.shoreline",
+      "frameId": "asset.surface.shoreline.body",
+      "canonicalId": "asset.surface.shoreline",
+      "contentAssetSetId": null,
+      "category": "surface-world",
+      "variant": "shoreline",
+      "role": "body",
+      "kind": "surface-presentation",
+      "frameRect": {
+        "x": 776,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 768,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": null,
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "tile center; no domain grid authority",
+      "contentHash": "624649ffeaf68a6baa079c95d955da09f07fccae112a290950545f94d62a1335",
+      "shadowHash": null,
+      "packedFrameHash": "2878909ffb9e81f54a29362401b811722a1a0f1916e687bf260e9dcf8f44465a",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.shoreline.body.png",
+      "shadowMaster": null,
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.surface.shoreline.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.surface.shoreline-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.surface.shoreline-56.png",
+      "visualVariant": "shoreline",
+      "legacyAliasRelationship": "presentation-only source key; no Content/domain authority",
+      "provenance": "world-buildings surface handoff; accepted current presentation component",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.surface.soil-fracture",
+      "frameId": "asset.surface.soil-fracture.body",
+      "canonicalId": "asset.surface.soil-fracture",
+      "contentAssetSetId": null,
+      "category": "surface-world",
+      "variant": "soil-fracture",
+      "role": "body",
+      "kind": "surface-presentation",
+      "frameRect": {
+        "x": 904,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 896,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 904,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "tile center; no domain grid authority",
+      "contentHash": "e8123a74c394a02def828c92550c207398ee91a10e88755c9ebc81b16a01414e",
+      "shadowHash": "a9ce11e9b53b098565282d29ede2a456214d3ef7340fa125de62219992c872bd",
+      "packedFrameHash": "6c4f695cfbd5017903f9deab4e4a655fe629693dc80db1d60b061f6ab92c67f2",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.soil-fracture.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.soil-fracture.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.surface.soil-fracture.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.surface.soil-fracture-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.surface.soil-fracture-56.png",
+      "visualVariant": "soil-fracture",
+      "legacyAliasRelationship": "presentation-only source key; no Content/domain authority",
+      "provenance": "world-buildings surface handoff; accepted current presentation component",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.surface.stone-chip",
+      "frameId": "asset.surface.stone-chip.body",
+      "canonicalId": "asset.surface.stone-chip",
+      "contentAssetSetId": null,
+      "category": "surface-world",
+      "variant": "stone-chip",
+      "role": "body",
+      "kind": "surface-presentation",
+      "frameRect": {
+        "x": 8,
+        "y": 136,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 0,
+        "y": 128,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": {
+        "x": 8,
+        "y": 136,
+        "w": 112,
+        "h": 112
+      },
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "tile center; no domain grid authority",
+      "contentHash": "b1cdeec487f96e8f9cceaca33d56a54af8705cee33127392050331407a8aa8b9",
+      "shadowHash": "989e653c0a1b9501a96004810d689e911ff28701edee7f070e41f4baddd84632",
+      "packedFrameHash": "ef802cce04edbbbcc8b09da9e24e3914d3459d6a964b147490ec4bd254640ddf",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.stone-chip.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.stone-chip.contact-shadow.png",
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.surface.stone-chip.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.surface.stone-chip-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.surface.stone-chip-56.png",
+      "visualVariant": "stone-chip",
+      "legacyAliasRelationship": "presentation-only source key; no Content/domain authority",
+      "provenance": "world-buildings surface handoff; accepted current presentation component",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.surface.warm-ground-base",
+      "frameId": "asset.surface.warm-ground-base.body",
+      "canonicalId": "asset.surface.warm-ground-base",
+      "contentAssetSetId": null,
+      "category": "surface-world",
+      "variant": "warm-ground-base",
+      "role": "body",
+      "kind": "surface-presentation",
+      "frameRect": {
+        "x": 136,
+        "y": 136,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 128,
+        "y": 128,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": null,
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "tile center; no domain grid authority",
+      "contentHash": "1bf7ad5de381330b355ef727e4ba58f619ef679fd225615a91bf1f13b50a7005",
+      "shadowHash": null,
+      "packedFrameHash": "73661ec726e2012bcf116a06ad54256bc4277134f2ac82343d3b8d124d21c5f1",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.warm-ground-base.body.png",
+      "shadowMaster": null,
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.surface.warm-ground-base.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.surface.warm-ground-base-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.surface.warm-ground-base-56.png",
+      "visualVariant": "warm-ground-base",
+      "legacyAliasRelationship": "presentation-only source key; no Content/domain authority",
+      "provenance": "world-buildings surface handoff; accepted current presentation component",
+      "currentAuthority": true
+    },
+    {
+      "stableAssetId": "asset.surface.warm-ground-wear",
+      "frameId": "asset.surface.warm-ground-wear.body",
+      "canonicalId": "asset.surface.warm-ground-wear",
+      "contentAssetSetId": null,
+      "category": "surface-world",
+      "variant": "warm-ground-wear",
+      "role": "body",
+      "kind": "surface-presentation",
+      "frameRect": {
+        "x": 264,
+        "y": 136,
+        "w": 112,
+        "h": 112
+      },
+      "cellRect": {
+        "x": 256,
+        "y": 128,
+        "w": 128,
+        "h": 128
+      },
+      "contactShadowFrameRect": null,
+      "padding": 8,
+      "extrusion": 0,
+      "pivot": "tile center; no domain grid authority",
+      "contentHash": "73b5f4288883d83b06370f3cb30b455663abe13beab02ea4eb488bcb80404a73",
+      "shadowHash": null,
+      "packedFrameHash": "b17c2b5afc528109a289a37a36105af1e6c00620358c45b8825c7fbb0dbe7348",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.warm-ground-wear.body.png",
+      "shadowMaster": null,
+      "sourceChroma": "assets/source/sprites/v5-imagegen-asset-library-v1/sources/chroma/world-buildings/asset.surface.warm-ground-wear.chroma.png",
+      "preview224": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/224/world-buildings/asset.surface.warm-ground-wear-224.png",
+      "preview56": "assets/source/sprites/v5-imagegen-asset-library-v1/previews/56/world-buildings/asset.surface.warm-ground-wear-56.png",
+      "visualVariant": "warm-ground-wear",
+      "legacyAliasRelationship": "presentation-only source key; no Content/domain authority",
+      "provenance": "world-buildings surface handoff; accepted current presentation component",
+      "currentAuthority": true
+    }
+  ],
+  "qa": {
+    "currentRuntimeContactSheet": "assets/source/sprites/v5-imagegen-asset-library-v1/qa/current-runtime-contact-sheet-1920x1080.png",
+    "atlasPlan": "assets/source/sprites/v5-imagegen-asset-library-v1/reports/atlas-plan.json",
+    "currentRuntimeHandoff": "assets/source/sprites/v5-imagegen-asset-library-v1/reports/current-runtime-handoff.json",
+    "finalQa": "assets/source/sprites/v5-imagegen-asset-library-v1/qa/final-qa-report.json"
+  },
+  "notice": "Asset-library publication boundary only. Runtime/Web/Sim/Content are not changed or claimed integrated by this manifest.",
+  "contactShadowFrameContract": {
+    "idSuffix": ".contact-shadow",
+    "coordinateKey": "contactShadowFrameRect",
+    "sharedBodyShadowCanvas": true
+  },
+  "authoritativeFootprintContract": {
+    "source": "packages/content building definitions",
+    "encoding": "[width,height]",
+    "entries": {
+      "asset.building.extractor": [
+        1,
+        1
+      ],
+      "asset.building.extractor.forestry": [
+        2,
+        2
+      ],
+      "asset.building.extractor.surface-mine": [
+        1,
+        2
+      ],
+      "asset.building.extractor.deep-mine": [
+        2,
+        2
+      ],
+      "asset.building.processor.material-converter": [
+        1,
+        1
+      ],
+      "asset.building.hub": [
+        3,
+        3
+      ],
+      "asset.settlement.mvp.outpost-01": [
+        1,
+        1
+      ]
+    }
+  },
+  "density2x": {
+    "status": "generated-source-master-direct",
+    "categories": [
+      "resource-nodes",
+      "material-items-raw",
+      "surface-world"
+    ],
+    "sourceMasterSize": [
+      1024,
+      1024
+    ],
+    "algorithm": "Lanczos",
+    "sourceMasterTo2x": true,
+    "upscaleFrom1x": false,
+    "runtimePublication": false,
+    "runtimeIntegration": false,
+    "consumerStatus": {
+      "ag05": "consumable",
+      "runtime": "not-integrated-fail-closed"
+    },
+    "actualLogicalFrameSizeByCategory": {
+      "resource-nodes": [
+        112,
+        112
+      ]
+    },
+    "actualPhysicalFrameSizeByCategory": {
+      "resource-nodes": [
+        224,
+        224
+      ]
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.material-items-raw",
+  "algorithm": "sha256",
+  "bodyAtlas": "6435fc13aeb3954b9d12054216538e69b243701f2d705de4b967a418d665085c",
+  "contactShadowAtlas": "7ccc93ab145e8a95f404f3324de014afa6a363adb300936e47b6ee506ca7d14a",
+  "frames": [
+    {
+      "frameId": "asset.item.coal.icon.icon",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.coal.icon.body.png",
+      "shadowMaster": null,
+      "contentHash": "f44c5e061cbd7e0c4c30b762ae07b1c5cb8444b727a1c86b0f9663326c4c6e56",
+      "shadowHash": null,
+      "packedFrameHash": "32620c5a40404cd2dd9bdf9fd261be40df66f4877825d1a0370182ac7f721bbc"
+    },
+    {
+      "frameId": "asset.item.coal.world.world",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.coal.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.coal.world.contact-shadow.png",
+      "contentHash": "2681957e38d153e8d56b13b699249a19ad107e3a3e4e62f6c958745f1aca85f1",
+      "shadowHash": "275a66c5c014d9a50d187b518f9718bacc6bef6a8c2f40c2ac53bbefd96914cf",
+      "packedFrameHash": "f46903ded58b4b4ba5049b213a008f071a6b16262e5da16cc2ab095c8a070a38"
+    },
+    {
+      "frameId": "asset.item.copper-ore.icon.icon",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.copper-ore.icon.body.png",
+      "shadowMaster": null,
+      "contentHash": "840e8bbe3d201206e7e0bdc0ccf020c6e3ba4b882d2b32d72cb8284195eda029",
+      "shadowHash": null,
+      "packedFrameHash": "cbcc5ea9485602727b5ade9ed69fbdeec1714eccb0cacd245fdf3069d8a6cb94"
+    },
+    {
+      "frameId": "asset.item.copper-ore.world.world",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.copper-ore.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.copper-ore.world.contact-shadow.png",
+      "contentHash": "4cc81e35f50e22ae2d501c601c63f858ea2750ea23e1298032d7f1b1be4f926f",
+      "shadowHash": "73d55046bb55015d3b39f7ebce8034b1c2854338637e4d908528b456e25f838b",
+      "packedFrameHash": "af8e4a2ff9b4d8baec1ff4f57f57e3d0e4557ac4387bd2aa8bda9a2ee763e128"
+    },
+    {
+      "frameId": "asset.item.gold-ore.icon.icon",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.gold-ore.icon.body.png",
+      "shadowMaster": null,
+      "contentHash": "5241ec943574cc3bb8c85c7c30669772d8cf5ba5aeb9ba890895b6204bf414b7",
+      "shadowHash": null,
+      "packedFrameHash": "b7200497bbc55d15ce652d900d5f87e6053949209760dfce0082d07d86ac4df4"
+    },
+    {
+      "frameId": "asset.item.gold-ore.world.world",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.gold-ore.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.gold-ore.world.contact-shadow.png",
+      "contentHash": "b7cbe6935a8f27ab04c3811c32496c625f95069f9510475dbf713a56715fdcd3",
+      "shadowHash": "c2c251ed5f64e7cb1a61aaafb3f8ca08679db47b87828f7b579a4a766d74864f",
+      "packedFrameHash": "96c57b5f003349e6332af67fa3e6cf18f5d6c71b8e82b455adbfec71b3a44de0"
+    },
+    {
+      "frameId": "asset.item.iron-ore.icon.icon",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.iron-ore.icon.body.png",
+      "shadowMaster": null,
+      "contentHash": "24d915562b99200dbce5e09b57802f39f14590d1353f2e618e811d22c6c68a3e",
+      "shadowHash": null,
+      "packedFrameHash": "f20d9be7032b8f5752677ba7b20cdfc8541ecdb96b0cf8d909ab65a45186c53f"
+    },
+    {
+      "frameId": "asset.item.iron-ore.world.world",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.iron-ore.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.iron-ore.world.contact-shadow.png",
+      "contentHash": "260c222e916f360c4c258b056f54518243bc23090cd9809dbd9416efe801a931",
+      "shadowHash": "dac5be518a6d2916023f6ec50cbf1e712c62657a4a2403b5193244f9bf051e2c",
+      "packedFrameHash": "7b422e7cff30b64c6e063c6b140d41f2fe32a1646c2b7cd737dc54b7a3ebcbdb"
+    },
+    {
+      "frameId": "asset.item.wood-plank.icon.icon",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood-plank.icon.body.png",
+      "shadowMaster": null,
+      "contentHash": "14e8c392898fd4248fbd3186a3909a60afbdbc19d4f0d1a4f9aa02080505cee2",
+      "shadowHash": null,
+      "packedFrameHash": "a27bb2028e8313221b2ba3d20d1c7a8dca93cfca219cdefc4aebf36652634340"
+    },
+    {
+      "frameId": "asset.item.wood-plank.world.world",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood-plank.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood-plank.world.contact-shadow.png",
+      "contentHash": "46aeb3797e345a4f720bc013b677e24d7ba04abe27c4636cd1b02168542d07cb",
+      "shadowHash": "93dda973538ec4ef5e62168a4d5efb4f448a705e14b4f209ee8183b4d737be3d",
+      "packedFrameHash": "152c46d640023cd77913422cdfac5deba8a1213cda31a1852f11e9833e15c331"
+    },
+    {
+      "frameId": "asset.item.wood.icon.icon",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood.icon.body.png",
+      "shadowMaster": null,
+      "contentHash": "911c18cff3913339c79f85e9454f87e15598b7540a17ce25f55786b5e62e6347",
+      "shadowHash": null,
+      "packedFrameHash": "85a161b348a38cadc1ae7cb8316cb7d5e4500087eac55cd1d0047f250439acc1"
+    },
+    {
+      "frameId": "asset.item.wood.world.world",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood.world.contact-shadow.png",
+      "contentHash": "f7e5d478d7805d6bab2f2a48544e3ded6e345f9cc3d778d7592d58877da6dc4f",
+      "shadowHash": "a343a04994d12c5446460c345b6bb9e9fbc6a13b1957adc7fe2aa98ef78801ff",
+      "packedFrameHash": "408c19394441fbc99ef94188f87884e22229ad42fc10d15134618f94260d5c82"
+    }
+  ]
+}

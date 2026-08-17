@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-civilization-chronicle-asset-module-v1",
+  "familyId": "v5-civilization-chronicle-asset-module-v1",
+  "status": "ag05-runtime-integration-authorized",
+  "runtimePublication": false,
+  "integration": false,
+  "failClosed": true,
+  "ag05AssetConsumable": true,
+  "ag05RuntimeIntegrationAuthorized": true,
+  "runtimeIntegrationBlocker": null,
+  "runtimeArchitectureAuthority": {
+    "owner": "AG-03",
+    "status": "architecture-frozen-runtime-integration-authorized",
+    "source": "internal-architecture-review",
+    "requiresNewSimOrContentQuery": false,
+    "changesSaveSchema": false,
+    "inventoryOraclePngIsRuntimeAtlas": false,
+    "runtimeTextDataAndLayoutAreCodeRendered": true,
+    "truthfulUnavailableShellRequired": true
+  },
+  "designAuthority": {
+    "materials": {
+      "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-inventory-v2/reports/reference-review/civilization-chronicle-inventory-scalable-materials-v2-1920x1080.png",
+      "sha256": "45b1db28c8ab95133b19e2758a9fbe03f45d53d9c2573b8fc576f46319065165"
+    },
+    "productionLines": {
+      "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-inventory-v2/reports/reference-review/civilization-chronicle-inventory-scalable-production-lines-v2-1920x1080.png",
+      "sha256": "f244ead57e970cd05f70ba31660a633ddf283540b5d607ac1dcb2097fd03064d"
+    },
+    "reviewContract": {
+      "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-inventory-v2/reports/reference-review/civilization-chronicle-inventory-scalable-v2-review.json",
+      "sha256": "30f920ed5fa39bae610e955fd7b1519d063b3c71fe8278e0e688ddda3b899057"
+    },
+    "productAuthority": {
+      "path": "docs/game-design/v5/29-asset-module.md",
+      "sha256": "ba6bc15841d2b015f85f35c50855626ca07921a37d8cd0609de951b8f114a2ad"
+    }
+  },
+  "atlas": {
+    "1x": {
+      "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/body@1x.png",
+      "sha256": "e4cdbbe6673fb166bd3eb83c79d76e12d401edc1c8c6edb20526022c05d6ba32",
+      "size": [
+        1024,
+        448
+      ],
+      "padding": 4,
+      "extrusion": 4
+    },
+    "2x": {
+      "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/body@2x.png",
+      "sha256": "c5411a9a410c71725cb9d82137e0680ece85ff62bfd54a445698e45986fa197b",
+      "size": [
+        2048,
+        896
+      ],
+      "padding": 8,
+      "extrusion": 8
+    }
+  },
+  "frameData": {
+    "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/frame-data.json",
+    "sha256": "cca9aed40d5e99ebb5e3e81f8f070a89e2252b252fc13e3b884fb4f23a856a29"
+  },
+  "runtimeStateMatrix": {
+    "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/runtime-state-matrix.json",
+    "sha256": "963de14994d42a6df05cfe84617dae56d3cb18bcf5aeb5ab5153cf7e5acec27a"
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/qa-report.json",
+    "sha256": "52a136ccb9add2f4c7c5dc2ec98b0858a8105ac5ff1fffbb0041b12be51721a6",
+    "status": "PASS"
+  },
+  "contactSheet": {
+    "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/qa/asset-module-runtime-slices-contact-sheet-1920x1080.png",
+    "sha256": "121103d4dc88daa036a4d5c708c2b5b5b9e6b3ea10ad4501046d971b55ea2c31"
+  },
+  "stateMatrixSheet": {
+    "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-asset-module-v1/qa/asset-module-state-matrix-1920x1080.png",
+    "sha256": "6e4f0b697cf9c106b8ec8ebdea30958c1af9c83075d48ac7adbafd314c6ac8b1"
+  },
+  "dependencies": {
+    "chronicleHudManifest": "assets/manifests/v5-civilization-chronicle-hud-v1.json",
+    "resourceIconManifest": "assets/manifests/v5-fireseed-resource-topbar-v1.json"
+  },
+  "runtimeRules": {
+    "bakedText": false,
+    "bakedValues": false,
+    "bakedItemIcons": false,
+    "bakedProductionData": false,
+    "bakedStatuses": false,
+    "bakedTrend": false,
+    "bakedLayout": false,
+    "itemIcons": "Reuse ItemDefinition.iconAssetId and published item-icon manifests.",
+    "eraAccent": "Tint ui.asset.mask.* frames using the active data-driven era token.",
+    "statusTint": "Tint status and diagnostic masks from authoritative query enums; do not infer status from color or local thresholds.",
+    "fallback": "Render the truthful CSS shell and em dash fields when a non-essential image slice fails; fail closed for the family manifest."
+  },
+  "layoutAuthority": "Code renders the accepted 1600x920 modal layout from V5-29; these frames are composable visual slices, not a bitmap layout.",
+  "densitySelection": "Use 1x for DPR < 1.5 and 2x for DPR >= 1.5; never upscale 1x."
+}

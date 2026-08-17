@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-electric-material-items-v1",
+  "classification": "imagegen-final-authority-production-current-only",
+  "styleEvolution": "Steam craft evolves into Electric through cleaner copper conductors, pale porcelain, mica insulation and graphite housings while retaining hand-built silhouettes; no sci-fi blue, plastic, live power state or modern grid language",
+  "authorities": {
+    "currentExecutablePacket": {
+      "path": "docs/game-design/v5/data/electric-current-executable-v1.json",
+      "sha256": "332fb71bbc27f4c03ea585e73fe134248ad433e1c50f7e83d39e44e0bf916b95"
+    }
+  },
+  "promptSet": {
+    "path": "assets/source/sprites/v5-electric-material-items-v1/prompts/electric-material-items-prompts.md",
+    "sha256": "f54dd602183244d011a703f8990c4086742f72d1e499198b04f0f42f71286a19"
+  },
+  "sourceRecords": [
+    {
+      "itemId": "item.electric.zinc-ore",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/zinc-ore-sheet.png",
+        "sha256": "f6556f3912bde064726214807f5813e27cc4584ef0edc8e929677e5ee78f992b"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/zinc-ore-sheet.png",
+        "sha256": "f6556f3912bde064726214807f5813e27cc4584ef0edc8e929677e5ee78f992b",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1070
+    },
+    {
+      "itemId": "item.electric.nickel-ore",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/nickel-ore-sheet.png",
+        "sha256": "74e5b7a3d968119a279087504f0ecaefb14f241bd6d4ea06afbfd14a7f9667f6"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/nickel-ore-sheet.png",
+        "sha256": "74e5b7a3d968119a279087504f0ecaefb14f241bd6d4ea06afbfd14a7f9667f6",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1004
+    },
+    {
+      "itemId": "item.electric.mica",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/mica-sheet.png",
+        "sha256": "8f90b10012e0be27c7b0ce2d2c9aeff5c7400fef851eb1df95a7ce1690fe2273"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/mica-sheet.png",
+        "sha256": "8f90b10012e0be27c7b0ce2d2c9aeff5c7400fef851eb1df95a7ce1690fe2273",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1047
+    },
+    {
+      "itemId": "item.electric.silver-sand",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/silver-sand-sheet.png",
+        "sha256": "ab3ef5471619c9771476062f6c362df8e3dd283d67ea952bb390761f464e7bf5"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/silver-sand-sheet.png",
+        "sha256": "ab3ef5471619c9771476062f6c362df8e3dd283d67ea952bb390761f464e7bf5",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1017
+    },
+    {
+      "itemId": "item.electric.quartz-crystal",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/quartz-crystal-sheet.png",
+        "sha256": "5c52f9e614d23471c852d2b545953c870f6a4b6c2cd0b32497705e49e6ea41f0"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/quartz-crystal-sheet.png",
+        "sha256": "5c52f9e614d23471c852d2b545953c870f6a4b6c2cd0b32497705e49e6ea41f0",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1066
+    },
+    {
+      "itemId": "item.electric.copper-wire",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/copper-wire-sheet.png",
+        "sha256": "448f2e8beb7ff171ea5d1c89b742858a07a7fd5207b3d5bf13e4c0ad6a79cc0b"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/copper-wire-sheet.png",
+        "sha256": "448f2e8beb7ff171ea5d1c89b742858a07a7fd5207b3d5bf13e4c0ad6a79cc0b",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1061
+    },
+    {
+      "itemId": "item.electric.zinc-plate",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/zinc-plate-sheet.png",
+        "sha256": "04f9cd4f0ccc3202266a51b9a63778078b5cb12305441185fc9a719576497350"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/zinc-plate-sheet.png",
+        "sha256": "04f9cd4f0ccc3202266a51b9a63778078b5cb12305441185fc9a719576497350",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1084
+    },
+    {
+      "itemId": "item.electric.nickel-ingot",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/nickel-ingot-sheet.png",
+        "sha256": "6e42d0f46bee1d59b496a6c5571733635f8a4c07d01ade63319220bc16a7d4ed"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/nickel-ingot-sheet.png",
+        "sha256": "6e42d0f46bee1d59b496a6c5571733635f8a4c07d01ade63319220bc16a7d4ed",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 993
+    },
+    {
+      "itemId": "item.electric.mica-sheet",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/mica-sheet-material-sheet.png",
+        "sha256": "58b990ef087dbf778b708bdd3aeb3cfc74d93ac8cc46fe955feb82a56e7fa1ec"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/mica-sheet-material-sheet.png",
+        "sha256": "58b990ef087dbf778b708bdd3aeb3cfc74d93ac8cc46fe955feb82a56e7fa1ec",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1091
+    },
+    {
+      "itemId": "item.electric.silver-contact",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/silver-contact-sheet.png",
+        "sha256": "2490553b87aca1ccc98fe17efa170d6ec0ed8cd629877dcd9a4b2b39c9f7bcd2"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/silver-contact-sheet.png",
+        "sha256": "2490553b87aca1ccc98fe17efa170d6ec0ed8cd629877dcd9a4b2b39c9f7bcd2",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1036
+    },
+    {
+      "itemId": "item.electric.silicon-wafer",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/silicon-wafer-sheet.png",
+        "sha256": "f79e526cc53deff89013f0cb41949776e5ca97da877ba581f70bb798167d8e1d"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/silicon-wafer-sheet.png",
+        "sha256": "f79e526cc53deff89013f0cb41949776e5ca97da877ba581f70bb798167d8e1d",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1053
+    },
+    {
+      "itemId": "item.electric.copper-coil",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/copper-coil-sheet.png",
+        "sha256": "90abb722018055cbdda60999090cfb61ab3586d19ebb2955924fb2acd97a7fe0"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/copper-coil-sheet.png",
+        "sha256": "90abb722018055cbdda60999090cfb61ab3586d19ebb2955924fb2acd97a7fe0",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": null
+    },
+    {
+      "itemId": "item.electric.capacitor-cell",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/capacitor-cell-sheet.png",
+        "sha256": "5e677d5bd6a2cd13fd5705aa1778f00b8826d52f9ef09830c09d98511f77b298"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/capacitor-cell-sheet.png",
+        "sha256": "5e677d5bd6a2cd13fd5705aa1778f00b8826d52f9ef09830c09d98511f77b298",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 956
+    },
+    {
+      "itemId": "item.electric.resistor-pack",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/resistor-pack-sheet.png",
+        "sha256": "857f4bfeef8626fe5dde8e8bf53747e1d343f807bd3ec44ba036ebdf21496698"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/resistor-pack-sheet.png",
+        "sha256": "857f4bfeef8626fe5dde8e8bf53747e1d343f807bd3ec44ba036ebdf21496698",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 978
+    },
+    {
+      "itemId": "item.electric.insulated-cable",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/insulated-cable-sheet.png",
+        "sha256": "e6e7ea94ba872cafea319dec872ea4961681fc3046cb63bee760523ba72084aa"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/insulated-cable-sheet.png",
+        "sha256": "e6e7ea94ba872cafea319dec872ea4961681fc3046cb63bee760523ba72084aa",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1054
+    },
+    {
+      "itemId": "item.electric.relay-core",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/relay-core-sheet.png",
+        "sha256": "7c9c0192606d413bcfdd5a8ab483063ac83fa394d7d2edf254f23019b0eb847e"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/relay-core-sheet.png",
+        "sha256": "7c9c0192606d413bcfdd5a8ab483063ac83fa394d7d2edf254f23019b0eb847e",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1035
+    },
+    {
+      "itemId": "item.electric.rectifier-plate",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/rectifier-plate-sheet.png",
+        "sha256": "edd5ea5f570bb184383deef0c475eee6792b1c7d9a847c9b0ee72339a7d12eff"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/rectifier-plate-sheet.png",
+        "sha256": "edd5ea5f570bb184383deef0c475eee6792b1c7d9a847c9b0ee72339a7d12eff",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1067
+    },
+    {
+      "itemId": "item.electric.power-unit",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/power-unit-sheet.png",
+        "sha256": "c33e4aa2bab2ca669593afe539b0235291588ac0d21a1442c95380aa099cacbf"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/power-unit-sheet.png",
+        "sha256": "c33e4aa2bab2ca669593afe539b0235291588ac0d21a1442c95380aa099cacbf",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1004
+    },
+    {
+      "itemId": "item.electric.motor-stator",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/motor-stator-sheet.png",
+        "sha256": "6eacc093bebc659074c5d66bca69f548aec176c4f4912a892e1fc55ac8f858dc"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/motor-stator-sheet.png",
+        "sha256": "6eacc093bebc659074c5d66bca69f548aec176c4f4912a892e1fc55ac8f858dc",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1019
+    },
+    {
+      "itemId": "item.electric.transformer-core",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/transformer-core-sheet.png",
+        "sha256": "5e64489a2508fcbcab30f15a70555aac969609a05744a36375b79c1a2ab88d03"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/transformer-core-sheet.png",
+        "sha256": "5e64489a2508fcbcab30f15a70555aac969609a05744a36375b79c1a2ab88d03",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1078
+    },
+    {
+      "itemId": "item.electric.switchgear-module",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/switchgear-module-sheet.png",
+        "sha256": "b089f193a719730c02983b3ef0d57a27a6c48bc92bc99b0d967456098ab2133a"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/switchgear-module-sheet.png",
+        "sha256": "b089f193a719730c02983b3ef0d57a27a6c48bc92bc99b0d967456098ab2133a",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1148
+    },
+    {
+      "itemId": "item.electric.sensor-probe",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/sensor-probe-sheet.png",
+        "sha256": "c20e572bf55f095cbc684a7a40f266ac03b642e88c3101de192f8e39df355c83"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/sensor-probe-sheet.png",
+        "sha256": "c20e572bf55f095cbc684a7a40f266ac03b642e88c3101de192f8e39df355c83",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1059
+    },
+    {
+      "itemId": "item.electric.grid-meter",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/grid-meter-sheet.png",
+        "sha256": "7999140fae09e0e34eeeda86919ebd8d5c8144ac873e9b3563daeeb08ae3653c"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/grid-meter-sheet.png",
+        "sha256": "7999140fae09e0e34eeeda86919ebd8d5c8144ac873e9b3563daeeb08ae3653c",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 972
+    },
+    {
+      "itemId": "item.electric.power-conduit",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/power-conduit-sheet.png",
+        "sha256": "5f2a9839c8130bc03c38284a0353ce3c27d1eeb31d0a88be4353b2c3aabfe95b"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/power-conduit-sheet.png",
+        "sha256": "5f2a9839c8130bc03c38284a0353ce3c27d1eeb31d0a88be4353b2c3aabfe95b",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1085
+    },
+    {
+      "itemId": "item.electric.battery-rack",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/battery-rack-sheet.png",
+        "sha256": "4beaadd1cd71f15f28fa2e2eead82a3a857bcb8b6e24b4bf4a8dbd281433c4ea"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/battery-rack-sheet.png",
+        "sha256": "4beaadd1cd71f15f28fa2e2eead82a3a857bcb8b6e24b4bf4a8dbd281433c4ea",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1019
+    },
+    {
+      "itemId": "item.electric.substation-busbar",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/substation-busbar-sheet.png",
+        "sha256": "5296c166e36f1fe06490fa766a47885d1d7b9bed4164c26229301dc5a8d8304f"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/extracted/substation-busbar-sheet.png",
+        "sha256": "298e9809ab1e5878cb59cbd57c4086ae289db9c43b4af288c94e2f4f04387df6",
+        "mode": "official-remove-chroma-key"
+      },
+      "dividerColumn": 971
+    },
+    {
+      "itemId": "item.electric.circuit-textbook",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/circuit-textbook-sheet.png",
+        "sha256": "8108a9239141da50f707ea87338230f9a3c16087e521c1bfabbf8b084d03e3c2"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/extracted/circuit-textbook-sheet.png",
+        "sha256": "96296794aecba138f0cbaec5b3559bd5c09f97efc47fbf0ad91e9b706f796553",
+        "mode": "official-remove-chroma-key"
+      },
+      "dividerColumn": 952
+    },
+    {
+      "itemId": "item.electric.city-signal-beacon",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/city-signal-beacon-sheet.png",
+        "sha256": "0ebd38acb9ee9570c3fb6f7cea502d4f1aa7a73f7bc5594904c3e8814f1e2667"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/city-signal-beacon-sheet.png",
+        "sha256": "0ebd38acb9ee9570c3fb6f7cea502d4f1aa7a73f7bc5594904c3e8814f1e2667",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 983
+    },
+    {
+      "itemId": "item.electric.electrification-charter",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/electrification-charter-sheet.png",
+        "sha256": "668657f4d9bc926d6bb7487b6e89306ab80e3129783f9833a9edf4b983a1b1a1"
+      },
+      "transparentSource": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/sources/imagegen/electrification-charter-sheet.png",
+        "sha256": "668657f4d9bc926d6bb7487b6e89306ab80e3129783f9833a9edf4b983a1b1a1",
+        "mode": "built-in-alpha"
+      },
+      "dividerColumn": 1047
+    }
+  ],
+  "productionMethod": "one independent ImageGen transparent source per new item; deterministic subject split; separate 1024 world/icon masters; direct master-to-density outputs; accepted copper-coil candidate reuses one identity with distinct world/icon normalization",
+  "runtimePublicationPolicy": "publish the exact 29 new CURRENT item identities plus one external copper-ore authority; four HOLD identities are absent; no inference, alias or generic fallback"
+}

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-fireseed-world-resource-nodes-v1",
+  "familyId": "v5-fireseed-world-resource-nodes-v1",
+  "atlasSetId": "atlas.sprite.v5-fireseed-world-resource-nodes-v1",
+  "status": "ag05-consumable-later-era-four-wsi",
+  "scopeClassification": "later-era-four-forest-superseded",
+  "productCatalogCoverageKeyCount": 42,
+  "currentPublicResourceNodeCount": 4,
+  "futureProductBacklogCount": 38,
+  "fullRuntimeAssetCoverageComplete": false,
+  "catalogAuthority": {
+    "path": "docs/game-design/v5/31-world-resource-node-catalog.md",
+    "sha256": "afe5eea492095d02b4be63c7b27b058980166b1b412abf936b96ddf749d1a14d"
+  },
+  "workbookAuthority": {
+    "path": "outputs/v5-tech-tree-master-20260812/V5-全量材料科技建筑与配方总表.xlsx",
+    "sha256": "b8bc03fc0061818bafc5f0c083e01c0d896a5a1271c899a0b200b760f06cc0b5"
+  },
+  "coverage": {
+    "path": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/coverage.json",
+    "sha256": "9dc682d1ff54acb2972b2106eaa0c2787d07ac11fde77c88f04739f9e3396408"
+  },
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": false,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "genericFallback": null,
+  "stableFrameOrder": [
+    "asset.world.resource-node.coal-layer",
+    "asset.world.resource-node.iron-surface",
+    "asset.world.resource-node.copper-vein",
+    "asset.world.resource-node.gold-surface"
+  ],
+  "compactIconStableFrameOrder": [
+    "asset.world.resource-node.coal-layer.compact-icon",
+    "asset.world.resource-node.iron-surface.compact-icon",
+    "asset.world.resource-node.copper-vein.compact-icon",
+    "asset.world.resource-node.gold-surface.compact-icon"
+  ],
+  "frameData": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frame-data.json",
+    "sha256": "394b69f098cdb517a42586b6c3e6d5a49f09dd6b043c080b746821194721bdd8"
+  },
+  "compactIconFrameData": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/compact-icons/frame-data.json",
+    "sha256": "0ce1915876d867761773f9f8ece1fec105ee477ff546f94b4c72c9632f0a541b"
+  },
+  "atlases": {
+    "body@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/body@1x.png",
+      "sha256": "b3bbea6078fa2df9e0a9ef1fcce635b5d0f20d67acd10ebc54d21548ac73aa48",
+      "size": [
+        480,
+        120
+      ]
+    },
+    "contact-shadow@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/contact-shadow@1x.png",
+      "sha256": "6319ec10ee411be2d3bcb5d1ba6adb30f0637d172ce2a37391d9ede22acc466b",
+      "size": [
+        480,
+        120
+      ]
+    },
+    "body@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/body@2x.png",
+      "sha256": "33b0984c637dd1e216280d566590514605536bf8421b6e117ddf94754e06eaa0",
+      "size": [
+        960,
+        240
+      ]
+    },
+    "contact-shadow@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/contact-shadow@2x.png",
+      "sha256": "edf7d4044db05c7de7f5bfb6e380a74b04323d9458a964c84badf695273277fe",
+      "size": [
+        960,
+        240
+      ]
+    }
+  },
+  "compactIconAtlases": {
+    "body@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/compact-icons/body@1x.png",
+      "sha256": "2bb2a70cdba72c04d1511152ec4f1d923395aa94497fdcd314aefe06beb07f34",
+      "size": [
+        224,
+        56
+      ]
+    },
+    "body@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/compact-icons/body@2x.png",
+      "sha256": "00333f769d5ba1ae6e0b6155d28b601deaf5cb510b54f26d246bf769eb075200",
+      "size": [
+        448,
+        112
+      ]
+    }
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/hash-ledger.json",
+    "sha256": "9acbd7f7072e9ccf1b02d8a232e3f45a40d9b100b31a9774dccb9197cfcf854f"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-fireseed-world-resource-nodes-v1/provenance.json",
+    "sha256": "4d43f99312fda0ba2bb83032f93f7d789847b1b52a97adfa84001521700be971"
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/qa-report.json",
+    "sha256": "8ee1353ce92386e525e7947899202d190f0cc876a5d05004df225b7b9854b234"
+  },
+  "contactSheet": {
+    "path": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/qa/later-era-four-wsi-contact-sheet-1920x1080.png",
+    "sha256": "933493fcd999656242886e434a649367a70de37db2c4cccf9cafe8668dabde66"
+  },
+  "itemIconAuthorityUnaffected": true,
+  "compactNodeIconUse": "resource-node HUD/catalog contexts only; never substitute for output-item inventory icons",
+  "forestCurrentAuthorityManifest": "assets/manifests/v5-fireseed-native-resource-design-v1.json"
+}

@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.facilities",
+  "category": "facilities",
+  "density": "2x",
+  "densityScale": 2,
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "runtimeFrameSize": [
+    224,
+    224
+  ],
+  "logicalFrameSize": [
+    112,
+    112
+  ],
+  "canvas": [
+    1024,
+    1024
+  ],
+  "cell": 256,
+  "padding": 16,
+  "extrusion": 0,
+  "body": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/body@2x.png",
+  "contactShadow": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/facilities/contact-shadow@2x.png",
+  "downsample": {
+    "algorithm": "Lanczos",
+    "sourceToFrame": "1024x1024 -> 224x224",
+    "upscaleFrom1x": false,
+    "transparentFringeCleanup": "alpha < 2.55/255 set to transparent RGBA zero"
+  },
+  "frames": [
+    {
+      "frameId": "asset.building.hub.body",
+      "stableAssetId": "asset.building.hub",
+      "canonicalId": "building.hub",
+      "contentAssetSetId": "asset.building.hub",
+      "category": "facilities",
+      "variant": "hub",
+      "role": "body",
+      "kind": "building",
+      "density": "2x",
+      "cellRect": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 16,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 16,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.building.hub.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.building.hub.contact-shadow.png",
+      "sourceHash": "af10bd357c056d9014005658ec7c582acbe2fe9b4cbb99b208ee9ce83724f85e",
+      "bodyFrameHash": "bfe0a5887da95c7ba0e91ea0084d83fc5701f096f3e927492b0fc6ae3a7ac20f",
+      "contactShadowFrameHash": "f578637c88eadd2124d5b036cdac32c0aa8e8979bdaffaa9b5f49c0103fde670",
+      "framePairHash": "b95715610945fa190bca4cd856ca0df85d8868153f416c6fb9b4d5ec31109f79",
+      "shadowHash": "74c23041a7cc3b490ed9c7ec2cce391ceabd6f84917c20aa473310fa90cac76a",
+      "contactShadowFrameId": "asset.building.hub.contact-shadow",
+      "authoritativeFootprint": [
+        3,
+        3
+      ]
+    },
+    {
+      "frameId": "asset.building.processor.material-converter.body",
+      "stableAssetId": "asset.building.processor.material-converter",
+      "canonicalId": "building.processor.material-converter",
+      "contentAssetSetId": "asset.building.processor.material-converter",
+      "category": "facilities",
+      "variant": "processor",
+      "role": "body",
+      "kind": "building",
+      "density": "2x",
+      "cellRect": {
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 272,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 272,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.building.processor.material-converter.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.building.processor.material-converter.contact-shadow.png",
+      "sourceHash": "68c48e8a64452c1951c688e38504a61c4596754e79d893aad30efc77432c77ee",
+      "bodyFrameHash": "390c3374a9fcf18aff30370fdad4a80c542bd8ef380f02c49bf4b022e938e4bb",
+      "contactShadowFrameHash": "7fb42b13d339749c2b3e90fc341686aab3a3ce9df294341918ff97af342abb5f",
+      "framePairHash": "ebbc305cbda49cdff93f278cfca3f1ae218d98b76f13d6cad9e5fede2603a157",
+      "shadowHash": "c6fc04a88c69b870fc212ff64cae204ed5df39efc35b4125e48eeb7a7218726c",
+      "contactShadowFrameId": "asset.building.processor.material-converter.contact-shadow",
+      "authoritativeFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "frameId": "asset.settlement.mvp.outpost-01.body",
+      "stableAssetId": "asset.settlement.mvp.outpost-01",
+      "canonicalId": "settlement.mvp.outpost-01",
+      "contentAssetSetId": "asset.settlement.mvp.outpost-01",
+      "category": "facilities",
+      "variant": "outpost-01",
+      "role": "body",
+      "kind": "building",
+      "density": "2x",
+      "cellRect": {
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 528,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 528,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.settlement.mvp.outpost-01.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.settlement.mvp.outpost-01.contact-shadow.png",
+      "sourceHash": "8150c02a2a0ae46c2131e0014bdab70d509bb4522f9c7132785c1f270cedad20",
+      "bodyFrameHash": "188365f0ef3fd723b900adedd8213efe0680541268c61a7e97465ec21e65414b",
+      "contactShadowFrameHash": "2b79513176a6df2179e11659c9c591329b66d01ef24b6de109cb3b04372f4815",
+      "framePairHash": "e0f7195f9a5a93b2b7b209778c876ef609b007a79ee1e7f5495f52589c18f118",
+      "shadowHash": "295f2cfd4883730de1b00e54b8df12505a1fe169e237efc19e0901a66112ced1",
+      "contactShadowFrameId": "asset.settlement.mvp.outpost-01.contact-shadow",
+      "authoritativeFootprint": [
+        1,
+        1
+      ]
+    }
+  ],
+  "contactShadowFrameContract": {
+    "idSuffix": ".contact-shadow",
+    "coordinateKey": "contactShadowFrameRect",
+    "separablePass": true
+  }
+}

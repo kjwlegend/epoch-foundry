@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 3,
+  "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.extraction-buildings",
+  "category": "extraction-buildings",
+  "density": "2x",
+  "densityScale": 2,
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "runtimeFrameSize": [
+    224,
+    224
+  ],
+  "logicalFrameSize": [
+    112,
+    112
+  ],
+  "canvas": [
+    1024,
+    1024
+  ],
+  "cell": 256,
+  "padding": 16,
+  "extrusion": 0,
+  "maxCapacity": 16,
+  "reservedSlots": 12,
+  "body": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/body@2x.png",
+  "contactShadow": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/extraction-buildings/contact-shadow@2x.png",
+  "downsample": {
+    "algorithm": "Lanczos",
+    "sourceToFrame": "1024x1024 -> 224x224",
+    "sourceAuthority": "existing 1024px extraction building masters",
+    "upscaleFrom1x": false,
+    "transparentFringeCleanup": "alpha <= 1 set to transparent RGBA zero"
+  },
+  "frames": [
+    {
+      "frameId": "asset.building.extractor.body",
+      "stableAssetId": "asset.building.extractor",
+      "canonicalId": "building.extractor",
+      "contentAssetSetId": "asset.building.extractor.basic",
+      "category": "extraction-buildings",
+      "variant": "extractor",
+      "role": "body",
+      "kind": "building",
+      "density": "2x",
+      "cellRect": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 16,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 16,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.contact-shadow.png",
+      "sourceHash": "f7a75e219570c7b878a754a9d4922c49a62db1e637cd6efd536d89c4a49706cb",
+      "bodyFrameHash": "3165527b606df3db3cae22582aeb18e5b60c125f0b1a211b22bfb573565869b1",
+      "contactShadowFrameHash": "c1bf4273ef6d0088c6234c6036cb4a00ca5ac25f18b38ed00cbd192b74549aea",
+      "framePairHash": "99cb134c7baf09228dd42c80ecde2a5ac741900b5e75bcaef4ddd0a7c4c36fc7",
+      "shadowHash": "0ffbf24ca626839089fe55c79eff03e881445753f3ffd9cec2d8e84a3585fded",
+      "contactShadowFrameId": "asset.building.extractor.contact-shadow",
+      "authoritativeFootprint": [
+        1,
+        1
+      ]
+    },
+    {
+      "frameId": "asset.building.extractor.deep-mine.body",
+      "stableAssetId": "asset.building.extractor.deep-mine",
+      "canonicalId": "building.extractor.deep-mine",
+      "contentAssetSetId": "asset.building.extractor.deep-mine",
+      "category": "extraction-buildings",
+      "variant": "deep-mine",
+      "role": "body",
+      "kind": "building",
+      "density": "2x",
+      "cellRect": {
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 272,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 272,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.deep-mine.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.deep-mine.contact-shadow.png",
+      "sourceHash": "e486261224abba7c56a4a127fc0f8ce2b3c05e02daa28d75d0afcd796ae7c224",
+      "bodyFrameHash": "53a5880cea5413e4ce3fc0bfa91b2d836563f7a69b0a50d2e5cf71c7f5f2d866",
+      "contactShadowFrameHash": "9a4f783f62b3fea90eb6a34ad28d57c3e4c1722cc9c8d5f9676d34a3406d6b3f",
+      "framePairHash": "ca638aef3872bac195124a7e401e3563dee4bb6f29e4cf7b95a9c0a84614af37",
+      "shadowHash": "af78ecd656fc0226acc0c13cc45ce5e5d9a439edc648dbba08380aa89dcdf744",
+      "contactShadowFrameId": "asset.building.extractor.deep-mine.contact-shadow",
+      "authoritativeFootprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "frameId": "asset.building.extractor.forestry.body",
+      "stableAssetId": "asset.building.extractor.forestry",
+      "canonicalId": "building.extractor.forestry",
+      "contentAssetSetId": "asset.building.extractor.forestry",
+      "category": "extraction-buildings",
+      "variant": "forestry",
+      "role": "body",
+      "kind": "building",
+      "density": "2x",
+      "cellRect": {
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 528,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 528,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.forestry.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.forestry.contact-shadow.png",
+      "sourceHash": "95784f27d1d8da34be49f52a6afd3786fb72d3e5f2666f8aa06c4dea1333e8f8",
+      "bodyFrameHash": "5028f52a1ee7316fb2dc427250fd2bf2b2f57a00a4f16d0e7f1e474ba8193074",
+      "contactShadowFrameHash": "80007a73e210aeb7debf29b1bd9a719ffbecc13bf1083937fbfeb524180ac5ba",
+      "framePairHash": "6ee6a6eafd1fb8919f682e721d19f398cd60eac15088c9cae215745d36830a9f",
+      "shadowHash": "fee382ae7b472c1d389fd9c8e4cc2a680d410466b445d68b56a6ca172c62ad91",
+      "contactShadowFrameId": "asset.building.extractor.forestry.contact-shadow",
+      "authoritativeFootprint": [
+        2,
+        2
+      ]
+    },
+    {
+      "frameId": "asset.building.extractor.surface-mine.body",
+      "stableAssetId": "asset.building.extractor.surface-mine",
+      "canonicalId": "building.extractor.surface-mine",
+      "contentAssetSetId": "asset.building.extractor.surface-mine",
+      "category": "extraction-buildings",
+      "variant": "surface-mine",
+      "role": "body",
+      "kind": "building",
+      "density": "2x",
+      "cellRect": {
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 784,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 784,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.surface-mine.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.surface-mine.contact-shadow.png",
+      "sourceHash": "06365485e408563180c2e28238c198ff78218ffe94eb0a0daa35604d1dcd28d6",
+      "bodyFrameHash": "0f3f8ca8eb69fe6f1cd32a05666ddb91ab4b3d39ae499169a8de9f178498b2e7",
+      "contactShadowFrameHash": "1dc3c1a9bae3dd5c59b6841536f5819b7ec501929c85993063e8cbdc675947b8",
+      "framePairHash": "0db3931c091c6b3ca94095e67319a77e56a68dbc514f6226d365af19901dabb4",
+      "shadowHash": "ce4001ea12cfb16e05431b25d46b3f8ee4354146f249bc421b38a9a1866aa6f1",
+      "contactShadowFrameId": "asset.building.extractor.surface-mine.contact-shadow",
+      "authoritativeFootprint": [
+        1,
+        2
+      ]
+    }
+  ],
+  "contactShadowFrameContract": {
+    "idSuffix": ".contact-shadow",
+    "coordinateKey": "contactShadowFrameRect",
+    "separablePass": true
+  }
+}

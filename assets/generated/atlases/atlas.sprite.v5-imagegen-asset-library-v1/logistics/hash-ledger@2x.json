@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.logistics",
+  "category": "logistics",
+  "density": "2x",
+  "algorithm": "sha256",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "frameSize": [
+    224,
+    224
+  ],
+  "canvas": [
+    1024,
+    1024
+  ],
+  "cell": 256,
+  "padding": 16,
+  "downsample": {
+    "algorithm": "Lanczos",
+    "sourceToFrame": "1024x1024 -> 224x224",
+    "upscaleFrom1x": false,
+    "transparentFringeCleanup": "alpha < 2.55/255 set to transparent RGBA zero"
+  },
+  "bodyAtlas": "483c694e14d7fc0e5c306530f630a271b1c7b8bb4124da20de90b74acad5faa4",
+  "contactShadowAtlas": "11470c61f5bf728d5e4d42921807a5bac0eff646d1d93d739fa3854d4f1d1316",
+  "frames": [
+    {
+      "frameId": "asset.building.transport-belt.corner.body",
+      "bodyFrameHash": "e471b92216c66b4eb8570e0c4d787d4c900f811aff99bfad2097e91581aa8750",
+      "contactShadowFrameHash": "6985f64ad6efe6f7aafb9c75415755bd6325bfcc348ee611de1356a1dea2079f",
+      "framePairHash": "62859b4f8f66d163ffa63d25e75a79e1db477284f0a440810f224d6e7858d177"
+    },
+    {
+      "frameId": "asset.building.transport-belt.merge.body",
+      "bodyFrameHash": "9fba582789669587f265dd37f404abbe795ae22f467082f82366eaeaa5b53cf0",
+      "contactShadowFrameHash": "7b875d75a3dc2d417020c438c22cda54e47f43fb8d467da37adee781f657d50d",
+      "framePairHash": "807fa629e4e96b5b5d5dae3ee7e7365b96fa13b8072df02b360fbd69ef3f4c92"
+    },
+    {
+      "frameId": "asset.building.transport-belt.opposed.body",
+      "bodyFrameHash": "93ad9e98fca18ba59110667b6b6759af504e8d68dd068119ee78e9c10b79170e",
+      "contactShadowFrameHash": "5527a614545d001db61b1d2adbf5da0ae069b68c001a8d45db910f8f60b67c4a",
+      "framePairHash": "737f3c9d9a24b8096e97ebdc89ac981c33cc1fe5dea51e2844800644b5d95cdf"
+    },
+    {
+      "frameId": "asset.building.transport-belt.straight.body",
+      "bodyFrameHash": "90cbdd88ed20919dfba77679bc7ff8c364a7cfa93eec31227bafca66411520c9",
+      "contactShadowFrameHash": "5f4e6069c070e9686348e1c3dfcc857eb51373c540287adaf86ca0fedfe8aed0",
+      "framePairHash": "c9c99f3cf8d6d7e63a06efdd350700512623f10ad6242a576eb7c41881517c90"
+    }
+  ]
+}

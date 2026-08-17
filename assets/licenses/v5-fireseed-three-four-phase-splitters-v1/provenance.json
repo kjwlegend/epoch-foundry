@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-fireseed-three-four-phase-splitters-v1",
+  "classification": "repo-owned built-in ImageGen final Runtime authority",
+  "generationMode": "one independent built-in ImageGen call per splitter identity",
+  "fallbackCliUsed": false,
+  "productPacket": {
+    "path": "docs/game-design/v5/data/three-four-phase-splitters-v1.json",
+    "sha256": "64a432473106ebba78bb20844c5fbdc4350965900113adc1e2ef86164a334263"
+  },
+  "chromaRemoval": {
+    "helper": "${CODEX_HOME}/skills/.system/imagegen/scripts/remove_chroma_key.py",
+    "arguments": [
+      "--auto-key",
+      "border",
+      "--soft-matte",
+      "--transparent-threshold",
+      "12",
+      "--opaque-threshold",
+      "220",
+      "--despill"
+    ]
+  },
+  "sources": [
+    {
+      "buildingId": "building.logistics.three-phase-splitter",
+      "assetSetId": "asset.building.logistics.three-phase-splitter",
+      "sourceChroma": {
+        "path": "assets/source/sprites/v5-fireseed-three-four-phase-splitters-v1/sources/chroma/visual-role.three-phase-splitter.chroma.png",
+        "sha256": "ecdf248dc242bf00124737d9fa5662c86045cc36ad9eaf55a9d5fc7c06fc6ec4"
+      },
+      "helperOutput": {
+        "path": "assets/source/sprites/v5-fireseed-three-four-phase-splitters-v1/masters/helper-output/visual-role.three-phase-splitter.extracted.png",
+        "sha256": "d026a93edaf6d31759494bbf8d65905d56591629f394cac6b5ad36258fe166ac"
+      },
+      "productionMasters": {
+        "body": {
+          "path": "assets/source/sprites/v5-fireseed-three-four-phase-splitters-v1/production-masters/identity/asset.building.logistics.three-phase-splitter.identity.master-1024.png",
+          "sha256": "d3a47ca011ad6f9833cf05ccbd93e065bf16831f1c637d3962d282eeb5e92e31"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-three-four-phase-splitters-v1/production-masters/contact-shadow/asset.building.logistics.three-phase-splitter.contact-shadow.master-1024.png",
+          "sha256": "b5520328a786c7e894e4ecce44d9aa601de0c56175451b6b051ca63c55640f4c"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-three-four-phase-splitters-v1/production-masters/catalog-thumbnail/asset.building.logistics.three-phase-splitter.catalog-thumbnail.master-1024.png",
+          "sha256": "a6952f2c3097954984c4b1812b6113701ceb3c8df5f4e5b1f7bffac6b823f229"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-three-four-phase-splitters-v1/production-masters/compact-icon/asset.building.logistics.three-phase-splitter.compact-icon.master-1024.png",
+          "sha256": "634a2d1ec45b2cb120e582c435ded3d3aa80dc62485be085f6f0b630c257ea72"
+        }
+      }
+    },
+    {
+      "buildingId": "building.logistics.four-phase-splitter",
+      "assetSetId": "asset.building.logistics.four-phase-splitter",
+      "sourceChroma": {
+        "path": "assets/source/sprites/v5-fireseed-three-four-phase-splitters-v1/sources/chroma/visual-role.four-phase-splitter.chroma.png",
+        "sha256": "2d80256096b840c48c6c81d1b11cee31d358cfbf803db58c72ed1bb163844f02"
+      },
+      "helperOutput": {
+        "path": "assets/source/sprites/v5-fireseed-three-four-phase-splitters-v1/masters/helper-output/visual-role.four-phase-splitter.extracted.png",
+        "sha256": "955fc89a9b53b673876e50037d1f16f3ace3d77c068fbeb3cbfa7aada4a099a6"
+      },
+      "productionMasters": {
+        "body": {
+          "path": "assets/source/sprites/v5-fireseed-three-four-phase-splitters-v1/production-masters/identity/asset.building.logistics.four-phase-splitter.identity.master-1024.png",
+          "sha256": "bd9eb21f304a42dd9f252f2d316912ceef0b8a43587344fb56b9505e918998ba"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-three-four-phase-splitters-v1/production-masters/contact-shadow/asset.building.logistics.four-phase-splitter.contact-shadow.master-1024.png",
+          "sha256": "ea03c4120bfe021262d382f3763ffcaa5e7b4ff533a3b26001dc9f1d0f730da2"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-three-four-phase-splitters-v1/production-masters/catalog-thumbnail/asset.building.logistics.four-phase-splitter.catalog-thumbnail.master-1024.png",
+          "sha256": "cdaf3730cd859629a7ab3b3ffbe76601df4731b74ea203aa2080f5d598c2d04b"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-three-four-phase-splitters-v1/production-masters/compact-icon/asset.building.logistics.four-phase-splitter.compact-icon.master-1024.png",
+          "sha256": "ae5dd02a45b2d9fdd69261c1de7c1b48d0801d64137e3799a75cdca99d2700d4"
+        }
+      }
+    }
+  ],
+  "visualContract": "Fireseed blackened iron transport surfaces, timber, rope, terracotta and restrained copper; three-phase Y fork and four-phase twin-channel coupling remain identity-only",
+  "functionalPixelsExcluded": [
+    "ports",
+    "arrows",
+    "cargo",
+    "items",
+    "success",
+    "failure",
+    "selection",
+    "status"
+  ]
+}

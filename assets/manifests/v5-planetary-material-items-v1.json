@@ -1,0 +1,1176 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-planetary-material-items-v1",
+  "atlasSetId": "atlas.sprite.v5-planetary-material-items-v1",
+  "status": "production-ready-planetary-materials-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "authority": {
+    "path": "docs/game-design/v5/data/planetary-current-executable-v1.json",
+    "sha256": "196feee3d360663f57ce085823d2797f159e6ffbe39647e95aed8a3e13524148",
+    "status": "ACCEPTED-PRODUCT-FREEZE"
+  },
+  "versionContract": {
+    "contentVersion": "materials.7.0.0-fireseed-frontier-steam-electric-automation-planetary",
+    "rulesetVersion": "materials.7.0.0-fireseed-frontier-steam-electric-automation-planetary",
+    "scenarioId": "scenario.mvp.fireseed-frontier-steam-electric-automation-planetary-100x100",
+    "scenarioVersion": 7,
+    "worldGenerationVersion": 10,
+    "technologyCatalogVersion": "technology-path.current-executable.fireseed-frontier-steam-electric-automation-planetary-v1",
+    "saveSchemaTarget": "SaveGameV12",
+    "assetManifestIds": [
+      "v5-planetary-native-resource-nodes-v1",
+      "v5-planetary-material-items-v1",
+      "v5-planetary-building-identities-v1"
+    ],
+    "exactTupleRequired": true,
+    "mismatchedTuplePolicy": "reject-fail-closed-preserve-raw"
+  },
+  "currentExecutableCount": 27,
+  "holdExcludedItemIds": [
+    "item.planetary.regional-cargo-capsule",
+    "item.planetary.habitat-module",
+    "item.planetary.orbital-truss",
+    "item.planetary.launch-fuel-tank",
+    "item.planetary.planetary-relay",
+    "item.planetary.ecological-genome",
+    "item.planetary.orbital-manifest"
+  ],
+  "records": [
+    {
+      "itemId": "item.planetary.algae-biomass",
+      "labels": {
+        "zh-CN": "藻类生物质",
+        "en": null,
+        "localizationKey": "content.item.planetary.algae-biomass.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "raw",
+      "sourceResourceNodeId": "resource-node.planetary.algae-biomass",
+      "extractorBuildingId": "building.planetary.biosampler",
+      "revealTechnologyId": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.algae-biomass",
+        "worldItemAssetId": "asset.item.planetary.algae-biomass.world",
+        "compactHudIconAssetId": "asset.item.planetary.algae-biomass.icon",
+        "catalogAssetId": "asset.item.planetary.algae-biomass.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-01-raw.png",
+        "sha256": "f99c83d512cb7d0b18e64c5d51a64815dc72d4198fccc1141fd94b74ef5e44b9",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.algae-biomass",
+      "worldAssetId": "asset.item.planetary.algae-biomass.world",
+      "iconAssetId": "asset.item.planetary.algae-biomass.icon",
+      "catalogAssetId": "asset.item.planetary.algae-biomass.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.algae-biomass.world.master-1024.png",
+        "sha256": "a509ff77e9c4907785a828f222d9bfcaa01122ff6c289c9e9da5ad56d8678fb8"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.algae-biomass.icon.master-1024.png",
+        "sha256": "bb55d8265dfd7c8d60ea34510da4feb1237026fab84fd54cdd22b26a0f313840"
+      }
+    },
+    {
+      "itemId": "item.planetary.basalt-fiber",
+      "labels": {
+        "zh-CN": "玄武岩纤维",
+        "en": null,
+        "localizationKey": "content.item.planetary.basalt-fiber.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "raw",
+      "sourceResourceNodeId": "resource-node.planetary.basalt-fiber",
+      "extractorBuildingId": "building.planetary.biosampler",
+      "revealTechnologyId": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.basalt-fiber",
+        "worldItemAssetId": "asset.item.planetary.basalt-fiber.world",
+        "compactHudIconAssetId": "asset.item.planetary.basalt-fiber.icon",
+        "catalogAssetId": "asset.item.planetary.basalt-fiber.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-01-raw.png",
+        "sha256": "f99c83d512cb7d0b18e64c5d51a64815dc72d4198fccc1141fd94b74ef5e44b9",
+        "sourceIndex": 1,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.basalt-fiber",
+      "worldAssetId": "asset.item.planetary.basalt-fiber.world",
+      "iconAssetId": "asset.item.planetary.basalt-fiber.icon",
+      "catalogAssetId": "asset.item.planetary.basalt-fiber.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.basalt-fiber.world.master-1024.png",
+        "sha256": "c282f9ffd772b369b20bde063b0c511167fe5c959a11b63b9a99f2c132ed1e39"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.basalt-fiber.icon.master-1024.png",
+        "sha256": "048908ac271bfda5c523cfeab80dd8140eb63875c84641dc9f523d7a36b0c306"
+      }
+    },
+    {
+      "itemId": "item.planetary.titanium-sand",
+      "labels": {
+        "zh-CN": "钛砂",
+        "en": null,
+        "localizationKey": "content.item.planetary.titanium-sand.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "raw",
+      "sourceResourceNodeId": "resource-node.planetary.titanium-sand",
+      "extractorBuildingId": "building.planetary.extractor-titanium-sand",
+      "revealTechnologyId": "technology.planetary.gather.02-biological-extraction",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.titanium-sand",
+        "worldItemAssetId": "asset.item.planetary.titanium-sand.world",
+        "compactHudIconAssetId": "asset.item.planetary.titanium-sand.icon",
+        "catalogAssetId": "asset.item.planetary.titanium-sand.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-01-raw.png",
+        "sha256": "f99c83d512cb7d0b18e64c5d51a64815dc72d4198fccc1141fd94b74ef5e44b9",
+        "sourceIndex": 2,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.titanium-sand",
+      "worldAssetId": "asset.item.planetary.titanium-sand.world",
+      "iconAssetId": "asset.item.planetary.titanium-sand.icon",
+      "catalogAssetId": "asset.item.planetary.titanium-sand.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.titanium-sand.world.master-1024.png",
+        "sha256": "d176c87fc173c1df406d9b655aea20120f5d2ffcecfa5cb7b8f7e1203024bb97"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.titanium-sand.icon.master-1024.png",
+        "sha256": "1a3a9d4ed14b4c74e15d0d060d7f863899575b531fbfa0017e7e7955d51594ae"
+      }
+    },
+    {
+      "itemId": "item.planetary.atmospheric-nitrogen",
+      "labels": {
+        "zh-CN": "大气氮",
+        "en": null,
+        "localizationKey": "content.item.planetary.atmospheric-nitrogen.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "raw",
+      "sourceResourceNodeId": "resource-node.planetary.atmospheric-nitrogen",
+      "extractorBuildingId": "building.planetary.extractor-atmospheric-nitrogen",
+      "revealTechnologyId": "technology.planetary.gather.03-atmospheric-harvesting",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.atmospheric-nitrogen",
+        "worldItemAssetId": "asset.item.planetary.atmospheric-nitrogen.world",
+        "compactHudIconAssetId": "asset.item.planetary.atmospheric-nitrogen.icon",
+        "catalogAssetId": "asset.item.planetary.atmospheric-nitrogen.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-01-raw.png",
+        "sha256": "f99c83d512cb7d0b18e64c5d51a64815dc72d4198fccc1141fd94b74ef5e44b9",
+        "sourceIndex": 3,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.atmospheric-nitrogen",
+      "worldAssetId": "asset.item.planetary.atmospheric-nitrogen.world",
+      "iconAssetId": "asset.item.planetary.atmospheric-nitrogen.icon",
+      "catalogAssetId": "asset.item.planetary.atmospheric-nitrogen.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.atmospheric-nitrogen.world.master-1024.png",
+        "sha256": "d741145b01f9e9c039f93fef84cf4a371ed7b722f81570dda6ce436b2ed42da8"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.atmospheric-nitrogen.icon.master-1024.png",
+        "sha256": "450898fc4a31f5ce6b90eeea48a0aab9315f3f2ccf3f6a0bfec2fb7e85ac6c10"
+      }
+    },
+    {
+      "itemId": "item.planetary.saline-water",
+      "labels": {
+        "zh-CN": "盐水",
+        "en": null,
+        "localizationKey": "content.item.planetary.saline-water.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "raw",
+      "sourceResourceNodeId": "resource-node.planetary.saline-water",
+      "extractorBuildingId": "building.planetary.extractor-saline-water",
+      "revealTechnologyId": "technology.planetary.gather.04-titanium-mining",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.saline-water",
+        "worldItemAssetId": "asset.item.planetary.saline-water.world",
+        "compactHudIconAssetId": "asset.item.planetary.saline-water.icon",
+        "catalogAssetId": "asset.item.planetary.saline-water.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-02-bio-materials.png",
+        "sha256": "04ee1c44ecc2aee01e2c625b619ddf159e55871730e3df79860f2d4a11953f95",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.saline-water",
+      "worldAssetId": "asset.item.planetary.saline-water.world",
+      "iconAssetId": "asset.item.planetary.saline-water.icon",
+      "catalogAssetId": "asset.item.planetary.saline-water.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.saline-water.world.master-1024.png",
+        "sha256": "e71229fc5471d9ab8da6ca4eb4261139a15ded0745b4081b2e096b9de2f1cccd"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.saline-water.icon.master-1024.png",
+        "sha256": "85e7f63216c627ca2b3015112166b2781b73c74684054c39ebb8752dc3ad316f"
+      }
+    },
+    {
+      "itemId": "item.planetary.microbial-culture",
+      "labels": {
+        "zh-CN": "微生物培养物",
+        "en": null,
+        "localizationKey": "content.item.planetary.microbial-culture.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "raw",
+      "sourceResourceNodeId": "resource-node.planetary.microbial-culture",
+      "extractorBuildingId": "building.planetary.extractor-microbial-culture",
+      "revealTechnologyId": "technology.planetary.gather.05-saline-pumping",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.microbial-culture",
+        "worldItemAssetId": "asset.item.planetary.microbial-culture.world",
+        "compactHudIconAssetId": "asset.item.planetary.microbial-culture.icon",
+        "catalogAssetId": "asset.item.planetary.microbial-culture.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-02-bio-materials.png",
+        "sha256": "04ee1c44ecc2aee01e2c625b619ddf159e55871730e3df79860f2d4a11953f95",
+        "sourceIndex": 1,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.microbial-culture",
+      "worldAssetId": "asset.item.planetary.microbial-culture.world",
+      "iconAssetId": "asset.item.planetary.microbial-culture.icon",
+      "catalogAssetId": "asset.item.planetary.microbial-culture.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.microbial-culture.world.master-1024.png",
+        "sha256": "72f7944ef137aee5ce23000cc87a88c2b8d112cdf84c2b67b650249b06f87f00"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.microbial-culture.icon.master-1024.png",
+        "sha256": "0f4ef46280326240050390ef4754e11f46d73cde76dea184dcc3779cbd83fced"
+      }
+    },
+    {
+      "itemId": "item.planetary.bio-resin",
+      "labels": {
+        "zh-CN": "生物树脂",
+        "en": null,
+        "localizationKey": "content.item.planetary.bio-resin.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "一级加工",
+      "materialFamily": "标准材料",
+      "primaryRecipeId": "recipe.planetary.bio-resin",
+      "producerBuildingId": "building.planetary.bioreactor",
+      "unlockTechnologyId": "technology.planetary.research.01-bio-resins",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.bio-resin",
+        "worldItemAssetId": "asset.item.planetary.bio-resin.world",
+        "compactHudIconAssetId": "asset.item.planetary.bio-resin.icon",
+        "catalogAssetId": "asset.item.planetary.bio-resin.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-02-bio-materials.png",
+        "sha256": "04ee1c44ecc2aee01e2c625b619ddf159e55871730e3df79860f2d4a11953f95",
+        "sourceIndex": 2,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.bio-resin",
+      "worldAssetId": "asset.item.planetary.bio-resin.world",
+      "iconAssetId": "asset.item.planetary.bio-resin.icon",
+      "catalogAssetId": "asset.item.planetary.bio-resin.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.bio-resin.world.master-1024.png",
+        "sha256": "bb68b5d1112ace54adbeaccc2718b0c1fe1f313ef3eb14676542b8b1770bea1a"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.bio-resin.icon.master-1024.png",
+        "sha256": "59fa03f724fcb78c072ed944f9c0d3c5bbd061f4455b2481b400bba565a15cec"
+      }
+    },
+    {
+      "itemId": "item.planetary.composite-fiber",
+      "labels": {
+        "zh-CN": "复合纤维",
+        "en": null,
+        "localizationKey": "content.item.planetary.composite-fiber.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "一级加工",
+      "materialFamily": "标准材料",
+      "primaryRecipeId": "recipe.planetary.composite-fiber",
+      "producerBuildingId": "building.planetary.titanium-smelter",
+      "unlockTechnologyId": "technology.planetary.research.01-bio-resins",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.composite-fiber",
+        "worldItemAssetId": "asset.item.planetary.composite-fiber.world",
+        "compactHudIconAssetId": "asset.item.planetary.composite-fiber.icon",
+        "catalogAssetId": "asset.item.planetary.composite-fiber.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-02-bio-materials.png",
+        "sha256": "04ee1c44ecc2aee01e2c625b619ddf159e55871730e3df79860f2d4a11953f95",
+        "sourceIndex": 3,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.composite-fiber",
+      "worldAssetId": "asset.item.planetary.composite-fiber.world",
+      "iconAssetId": "asset.item.planetary.composite-fiber.icon",
+      "catalogAssetId": "asset.item.planetary.composite-fiber.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.composite-fiber.world.master-1024.png",
+        "sha256": "88e7bfbc836552fe25329b4218c995829e08de538704f959e6877f2a1babdd6d"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.composite-fiber.icon.master-1024.png",
+        "sha256": "0f8a50be2cdfac7f01b09ba5c9fcbfa6a0516f560ada06820426f7c8f43e8ad9"
+      }
+    },
+    {
+      "itemId": "item.planetary.titanium-plate",
+      "labels": {
+        "zh-CN": "钛板",
+        "en": null,
+        "localizationKey": "content.item.planetary.titanium-plate.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "一级加工",
+      "materialFamily": "标准材料",
+      "primaryRecipeId": "recipe.planetary.titanium-plate",
+      "producerBuildingId": "building.planetary.water-purifier",
+      "unlockTechnologyId": "technology.planetary.research.02-composite-engineering",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.titanium-plate",
+        "worldItemAssetId": "asset.item.planetary.titanium-plate.world",
+        "compactHudIconAssetId": "asset.item.planetary.titanium-plate.icon",
+        "catalogAssetId": "asset.item.planetary.titanium-plate.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-03-refined-materials.png",
+        "sha256": "2b644e9b8ba8a7d1b8ac1423048ca5a10e1f5a81e89f00809ba394e30e38a308",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.titanium-plate",
+      "worldAssetId": "asset.item.planetary.titanium-plate.world",
+      "iconAssetId": "asset.item.planetary.titanium-plate.icon",
+      "catalogAssetId": "asset.item.planetary.titanium-plate.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.titanium-plate.world.master-1024.png",
+        "sha256": "0739d5e0dd4341b63581220fdc534ee835614c04d02716df700f908a6e629b09"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.titanium-plate.icon.master-1024.png",
+        "sha256": "df0d52883cdb5c5e7ece9f511e8d7fc022c93d034b9f1bab9ce7f7d1d6d9ccb6"
+      }
+    },
+    {
+      "itemId": "item.planetary.ammonia",
+      "labels": {
+        "zh-CN": "氨",
+        "en": null,
+        "localizationKey": "content.item.planetary.ammonia.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "一级加工",
+      "materialFamily": "标准材料",
+      "primaryRecipeId": "recipe.planetary.ammonia",
+      "producerBuildingId": "building.planetary.water-purifier",
+      "unlockTechnologyId": "technology.planetary.research.02-composite-engineering",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.ammonia",
+        "worldItemAssetId": "asset.item.planetary.ammonia.world",
+        "compactHudIconAssetId": "asset.item.planetary.ammonia.icon",
+        "catalogAssetId": "asset.item.planetary.ammonia.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-03-refined-materials.png",
+        "sha256": "2b644e9b8ba8a7d1b8ac1423048ca5a10e1f5a81e89f00809ba394e30e38a308",
+        "sourceIndex": 1,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.ammonia",
+      "worldAssetId": "asset.item.planetary.ammonia.world",
+      "iconAssetId": "asset.item.planetary.ammonia.icon",
+      "catalogAssetId": "asset.item.planetary.ammonia.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.ammonia.world.master-1024.png",
+        "sha256": "64739282fece996f17ae2b819a61e9cd45b61da916a09ae5b2747a6f5decae59"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.ammonia.icon.master-1024.png",
+        "sha256": "23a4357f6957596bd208a2c14feb6a0ea71b8799c1c3e029af4f761fec18ad49"
+      }
+    },
+    {
+      "itemId": "item.planetary.purified-water",
+      "labels": {
+        "zh-CN": "纯化水",
+        "en": null,
+        "localizationKey": "content.item.planetary.purified-water.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "一级加工",
+      "materialFamily": "标准材料",
+      "primaryRecipeId": "recipe.planetary.purified-water",
+      "producerBuildingId": "building.planetary.nutrient-cultivator",
+      "unlockTechnologyId": "technology.planetary.research.03-water-cycles",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.purified-water",
+        "worldItemAssetId": "asset.item.planetary.purified-water.world",
+        "compactHudIconAssetId": "asset.item.planetary.purified-water.icon",
+        "catalogAssetId": "asset.item.planetary.purified-water.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-03-refined-materials.png",
+        "sha256": "2b644e9b8ba8a7d1b8ac1423048ca5a10e1f5a81e89f00809ba394e30e38a308",
+        "sourceIndex": 2,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.purified-water",
+      "worldAssetId": "asset.item.planetary.purified-water.world",
+      "iconAssetId": "asset.item.planetary.purified-water.icon",
+      "catalogAssetId": "asset.item.planetary.purified-water.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.purified-water.world.master-1024.png",
+        "sha256": "73405a50be8a1f25ae1ae7bcbcca936f45cf645a024c53d122596cd04c34748c"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.purified-water.icon.master-1024.png",
+        "sha256": "c494d8d23ada1dd975a6694cdefce78fce64a2d3a038258ace47b0f8fc54f587"
+      }
+    },
+    {
+      "itemId": "item.planetary.nutrient-gel",
+      "labels": {
+        "zh-CN": "营养凝胶",
+        "en": null,
+        "localizationKey": "content.item.planetary.nutrient-gel.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "一级加工",
+      "materialFamily": "标准材料",
+      "primaryRecipeId": "recipe.planetary.nutrient-gel",
+      "producerBuildingId": "building.planetary.nutrient-cultivator",
+      "unlockTechnologyId": "technology.planetary.research.04-nutrient-cultivation",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.nutrient-gel",
+        "worldItemAssetId": "asset.item.planetary.nutrient-gel.world",
+        "compactHudIconAssetId": "asset.item.planetary.nutrient-gel.icon",
+        "catalogAssetId": "asset.item.planetary.nutrient-gel.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-03-refined-materials.png",
+        "sha256": "2b644e9b8ba8a7d1b8ac1423048ca5a10e1f5a81e89f00809ba394e30e38a308",
+        "sourceIndex": 3,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.nutrient-gel",
+      "worldAssetId": "asset.item.planetary.nutrient-gel.world",
+      "iconAssetId": "asset.item.planetary.nutrient-gel.icon",
+      "catalogAssetId": "asset.item.planetary.nutrient-gel.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.nutrient-gel.world.master-1024.png",
+        "sha256": "b27caabee0d8cabf23fc3e3eeac2db14e0fda7fee4ffbf6111fea03e08e450b5"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.nutrient-gel.icon.master-1024.png",
+        "sha256": "c1272605b44567b836967b2629cf298e877919f8c558c4455342a345db9c7948"
+      }
+    },
+    {
+      "itemId": "item.planetary.composite-panel",
+      "labels": {
+        "zh-CN": "复合面板",
+        "en": null,
+        "localizationKey": "content.item.planetary.composite-panel.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "二级部件",
+      "materialFamily": "结构/器件",
+      "primaryRecipeId": "recipe.planetary.composite-panel",
+      "producerBuildingId": "building.planetary.composite-press",
+      "unlockTechnologyId": "technology.planetary.build.02-habitat-sealing",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.composite-panel",
+        "worldItemAssetId": "asset.item.planetary.composite-panel.world",
+        "compactHudIconAssetId": "asset.item.planetary.composite-panel.icon",
+        "catalogAssetId": "asset.item.planetary.composite-panel.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-04-structural-components.png",
+        "sha256": "432c5e7f8d1bc45c0959b93e156ab6516fb92978573c6154387c1ce5982fc09d",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.composite-panel",
+      "worldAssetId": "asset.item.planetary.composite-panel.world",
+      "iconAssetId": "asset.item.planetary.composite-panel.icon",
+      "catalogAssetId": "asset.item.planetary.composite-panel.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.composite-panel.world.master-1024.png",
+        "sha256": "c4ddb3b40c2f0c88e369470e0b66edaba9f25874e35022b7b405b9dc64722a44"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.composite-panel.icon.master-1024.png",
+        "sha256": "7bd523f3f0ae7a560f43a9fb819c040425f3267cf569cfc3fc268687981d086a"
+      }
+    },
+    {
+      "itemId": "item.planetary.habitat-seal",
+      "labels": {
+        "zh-CN": "栖居地密封件",
+        "en": null,
+        "localizationKey": "content.item.planetary.habitat-seal.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "二级部件",
+      "materialFamily": "结构/器件",
+      "primaryRecipeId": "recipe.planetary.habitat-seal",
+      "producerBuildingId": "building.planetary.composite-press",
+      "unlockTechnologyId": "technology.planetary.build.02-habitat-sealing",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.habitat-seal",
+        "worldItemAssetId": "asset.item.planetary.habitat-seal.world",
+        "compactHudIconAssetId": "asset.item.planetary.habitat-seal.icon",
+        "catalogAssetId": "asset.item.planetary.habitat-seal.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-04-structural-components.png",
+        "sha256": "432c5e7f8d1bc45c0959b93e156ab6516fb92978573c6154387c1ce5982fc09d",
+        "sourceIndex": 1,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.habitat-seal",
+      "worldAssetId": "asset.item.planetary.habitat-seal.world",
+      "iconAssetId": "asset.item.planetary.habitat-seal.icon",
+      "catalogAssetId": "asset.item.planetary.habitat-seal.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.habitat-seal.world.master-1024.png",
+        "sha256": "9e9ff3e29f2bcb9c5976bc8c44063cc8df88584da568cc7b64497c002cf359b7"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.habitat-seal.icon.master-1024.png",
+        "sha256": "79769c4956a09218383a8a3d5a13f7d59f5152fb4115429bbc7b9a5adf6d49f2"
+      }
+    },
+    {
+      "itemId": "item.planetary.life-support-membrane",
+      "labels": {
+        "zh-CN": "生命维持膜",
+        "en": null,
+        "localizationKey": "content.item.planetary.life-support-membrane.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "二级部件",
+      "materialFamily": "结构/器件",
+      "primaryRecipeId": "recipe.planetary.life-support-membrane",
+      "producerBuildingId": "building.planetary.life-support-assembler",
+      "unlockTechnologyId": "technology.planetary.build.03-orbital-trusses",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.life-support-membrane",
+        "worldItemAssetId": "asset.item.planetary.life-support-membrane.world",
+        "compactHudIconAssetId": "asset.item.planetary.life-support-membrane.icon",
+        "catalogAssetId": "asset.item.planetary.life-support-membrane.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-04-structural-components.png",
+        "sha256": "432c5e7f8d1bc45c0959b93e156ab6516fb92978573c6154387c1ce5982fc09d",
+        "sourceIndex": 2,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.life-support-membrane",
+      "worldAssetId": "asset.item.planetary.life-support-membrane.world",
+      "iconAssetId": "asset.item.planetary.life-support-membrane.icon",
+      "catalogAssetId": "asset.item.planetary.life-support-membrane.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.life-support-membrane.world.master-1024.png",
+        "sha256": "bdb3b16c848eae6c6a572cfa07351180baeb63faae62d8b369a702f23a4404fa"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.life-support-membrane.icon.master-1024.png",
+        "sha256": "443441d1278dcefe1d1c189d77f37670e6cbde0725fc318334fb40299dd46b97"
+      }
+    },
+    {
+      "itemId": "item.planetary.orbital-ceramic",
+      "labels": {
+        "zh-CN": "轨道陶瓷",
+        "en": null,
+        "localizationKey": "content.item.planetary.orbital-ceramic.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "二级部件",
+      "materialFamily": "结构/器件",
+      "primaryRecipeId": "recipe.planetary.orbital-ceramic",
+      "producerBuildingId": "building.planetary.life-support-assembler",
+      "unlockTechnologyId": "technology.planetary.build.03-orbital-trusses",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.orbital-ceramic",
+        "worldItemAssetId": "asset.item.planetary.orbital-ceramic.world",
+        "compactHudIconAssetId": "asset.item.planetary.orbital-ceramic.icon",
+        "catalogAssetId": "asset.item.planetary.orbital-ceramic.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-04-structural-components.png",
+        "sha256": "432c5e7f8d1bc45c0959b93e156ab6516fb92978573c6154387c1ce5982fc09d",
+        "sourceIndex": 3,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.orbital-ceramic",
+      "worldAssetId": "asset.item.planetary.orbital-ceramic.world",
+      "iconAssetId": "asset.item.planetary.orbital-ceramic.icon",
+      "catalogAssetId": "asset.item.planetary.orbital-ceramic.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.orbital-ceramic.world.master-1024.png",
+        "sha256": "f433aca2f1345b92291908cf0de44b48c09e6803a3002dd93478fde0b0ef2ad5"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.orbital-ceramic.icon.master-1024.png",
+        "sha256": "1ca285deb49aa8e53f723887c87742ab46d0fddf6dd4b1d2aff69af8eb4b81da"
+      }
+    },
+    {
+      "itemId": "item.planetary.radiation-laminate",
+      "labels": {
+        "zh-CN": "辐射层压板",
+        "en": null,
+        "localizationKey": "content.item.planetary.radiation-laminate.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "二级部件",
+      "materialFamily": "结构/器件",
+      "primaryRecipeId": "recipe.planetary.radiation-laminate",
+      "producerBuildingId": "building.planetary.orbital-fabricator",
+      "unlockTechnologyId": "technology.planetary.build.04-cargo-capsule-routing",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.radiation-laminate",
+        "worldItemAssetId": "asset.item.planetary.radiation-laminate.world",
+        "compactHudIconAssetId": "asset.item.planetary.radiation-laminate.icon",
+        "catalogAssetId": "asset.item.planetary.radiation-laminate.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-05-life-support-materials.png",
+        "sha256": "4a4d1abad99cfcc3d9c8f41e7f9c11f45728cb8c0eaa686531f40e6313b3ff44",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.radiation-laminate",
+      "worldAssetId": "asset.item.planetary.radiation-laminate.world",
+      "iconAssetId": "asset.item.planetary.radiation-laminate.icon",
+      "catalogAssetId": "asset.item.planetary.radiation-laminate.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.radiation-laminate.world.master-1024.png",
+        "sha256": "a3d40c2f02c21067a69bbcbc19096c3814669b1b456b9571c033f18a7e4051db"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.radiation-laminate.icon.master-1024.png",
+        "sha256": "0050d5476b28cb753f16bb5b4219b91a90a22b705b3603bd643f29d667ed12b0"
+      }
+    },
+    {
+      "itemId": "item.planetary.cryogenic-pipe",
+      "labels": {
+        "zh-CN": "低温管",
+        "en": null,
+        "localizationKey": "content.item.planetary.cryogenic-pipe.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "二级部件",
+      "materialFamily": "结构/器件",
+      "primaryRecipeId": "recipe.planetary.cryogenic-pipe",
+      "producerBuildingId": "building.planetary.orbital-fabricator",
+      "unlockTechnologyId": "technology.planetary.build.04-cargo-capsule-routing",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.cryogenic-pipe",
+        "worldItemAssetId": "asset.item.planetary.cryogenic-pipe.world",
+        "compactHudIconAssetId": "asset.item.planetary.cryogenic-pipe.icon",
+        "catalogAssetId": "asset.item.planetary.cryogenic-pipe.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-05-life-support-materials.png",
+        "sha256": "4a4d1abad99cfcc3d9c8f41e7f9c11f45728cb8c0eaa686531f40e6313b3ff44",
+        "sourceIndex": 1,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.cryogenic-pipe",
+      "worldAssetId": "asset.item.planetary.cryogenic-pipe.world",
+      "iconAssetId": "asset.item.planetary.cryogenic-pipe.icon",
+      "catalogAssetId": "asset.item.planetary.cryogenic-pipe.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.cryogenic-pipe.world.master-1024.png",
+        "sha256": "16fcff2201ed1f1ce234a45f55a23e090f1efd4561d932c5417e3944b0220d65"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.cryogenic-pipe.icon.master-1024.png",
+        "sha256": "8c2aaf7beb8c9197ad46d5bce6e43c6225ec088ee03842a15d4fbcbef923338f"
+      }
+    },
+    {
+      "itemId": "item.planetary.ecological-substrate",
+      "labels": {
+        "zh-CN": "生态基质",
+        "en": null,
+        "localizationKey": "content.item.planetary.ecological-substrate.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "功能组件",
+      "materialFamily": "复杂组件",
+      "primaryRecipeId": "recipe.planetary.ecological-substrate",
+      "producerBuildingId": "building.planetary.composite-press",
+      "unlockTechnologyId": "technology.planetary.research.03-water-cycles",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.ecological-substrate",
+        "worldItemAssetId": "asset.item.planetary.ecological-substrate.world",
+        "compactHudIconAssetId": "asset.item.planetary.ecological-substrate.icon",
+        "catalogAssetId": "asset.item.planetary.ecological-substrate.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-05-life-support-materials.png",
+        "sha256": "4a4d1abad99cfcc3d9c8f41e7f9c11f45728cb8c0eaa686531f40e6313b3ff44",
+        "sourceIndex": 2,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.ecological-substrate",
+      "worldAssetId": "asset.item.planetary.ecological-substrate.world",
+      "iconAssetId": "asset.item.planetary.ecological-substrate.icon",
+      "catalogAssetId": "asset.item.planetary.ecological-substrate.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.ecological-substrate.world.master-1024.png",
+        "sha256": "1d87762224114c005148c12ce767941c88e8a2c75388abc6117a4a347340cd43"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.ecological-substrate.icon.master-1024.png",
+        "sha256": "98b19dd35b65a2cb350a4ab45c26d66c8a8cb92bd60ba52bd1c5e6a12aba5272"
+      }
+    },
+    {
+      "itemId": "item.planetary.life-support-medium",
+      "labels": {
+        "zh-CN": "生命维持介质",
+        "en": null,
+        "localizationKey": "content.item.planetary.life-support-medium.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "功能组件",
+      "materialFamily": "复杂组件",
+      "primaryRecipeId": "recipe.planetary.life-support-medium",
+      "producerBuildingId": "building.planetary.composite-press",
+      "unlockTechnologyId": "technology.planetary.research.03-water-cycles",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.life-support-medium",
+        "worldItemAssetId": "asset.item.planetary.life-support-medium.world",
+        "compactHudIconAssetId": "asset.item.planetary.life-support-medium.icon",
+        "catalogAssetId": "asset.item.planetary.life-support-medium.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-05-life-support-materials.png",
+        "sha256": "4a4d1abad99cfcc3d9c8f41e7f9c11f45728cb8c0eaa686531f40e6313b3ff44",
+        "sourceIndex": 3,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.life-support-medium",
+      "worldAssetId": "asset.item.planetary.life-support-medium.world",
+      "iconAssetId": "asset.item.planetary.life-support-medium.icon",
+      "catalogAssetId": "asset.item.planetary.life-support-medium.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.life-support-medium.world.master-1024.png",
+        "sha256": "4e90dfab22ec9dc8f323eea8f19f233c4d1cdcb675dccae542ba593c6e88ad69"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.life-support-medium.icon.master-1024.png",
+        "sha256": "f8e2990ec3c0eb9e7f89b75c797c0f8c3b0416f3ac905b3504c8717565955a09"
+      }
+    },
+    {
+      "itemId": "item.planetary.carbon-scrubber",
+      "labels": {
+        "zh-CN": "碳循环滤芯",
+        "en": null,
+        "localizationKey": "content.item.planetary.carbon-scrubber.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "功能组件",
+      "materialFamily": "复杂组件",
+      "primaryRecipeId": "recipe.planetary.carbon-scrubber",
+      "producerBuildingId": "building.planetary.life-support-assembler",
+      "unlockTechnologyId": "technology.planetary.research.04-nutrient-cultivation",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.carbon-scrubber",
+        "worldItemAssetId": "asset.item.planetary.carbon-scrubber.world",
+        "compactHudIconAssetId": "asset.item.planetary.carbon-scrubber.icon",
+        "catalogAssetId": "asset.item.planetary.carbon-scrubber.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-06-engineered-components.png",
+        "sha256": "4562065ded6d9894a0c04d3df4339ec16b95928bfe7655ede719227455814963",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.carbon-scrubber",
+      "worldAssetId": "asset.item.planetary.carbon-scrubber.world",
+      "iconAssetId": "asset.item.planetary.carbon-scrubber.icon",
+      "catalogAssetId": "asset.item.planetary.carbon-scrubber.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.carbon-scrubber.world.master-1024.png",
+        "sha256": "fb5204a6fbb2db25034e327667cf125e3a99b55f7035fc50467adbf00ae93e44"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.carbon-scrubber.icon.master-1024.png",
+        "sha256": "e76988376f631a0498b56dc55e64bc97a0acaaf16d2a912000058201758d8820"
+      }
+    },
+    {
+      "itemId": "item.planetary.water-recycler-core",
+      "labels": {
+        "zh-CN": "水循环核心",
+        "en": null,
+        "localizationKey": "content.item.planetary.water-recycler-core.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "功能组件",
+      "materialFamily": "复杂组件",
+      "primaryRecipeId": "recipe.planetary.water-recycler-core",
+      "producerBuildingId": "building.planetary.life-support-assembler",
+      "unlockTechnologyId": "technology.planetary.research.04-nutrient-cultivation",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.water-recycler-core",
+        "worldItemAssetId": "asset.item.planetary.water-recycler-core.world",
+        "compactHudIconAssetId": "asset.item.planetary.water-recycler-core.icon",
+        "catalogAssetId": "asset.item.planetary.water-recycler-core.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-06-engineered-components.png",
+        "sha256": "4562065ded6d9894a0c04d3df4339ec16b95928bfe7655ede719227455814963",
+        "sourceIndex": 1,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.water-recycler-core",
+      "worldAssetId": "asset.item.planetary.water-recycler-core.world",
+      "iconAssetId": "asset.item.planetary.water-recycler-core.icon",
+      "catalogAssetId": "asset.item.planetary.water-recycler-core.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.water-recycler-core.world.master-1024.png",
+        "sha256": "ab2a68ffbbc0453816ec04605ba1df05ec8615764e2f5756963d67ca3eda039b"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.water-recycler-core.icon.master-1024.png",
+        "sha256": "774f9d6fa6d2b56a6f2906b979e087b3749ed4be4733a27e7531880092afaea5"
+      }
+    },
+    {
+      "itemId": "item.planetary.climate-regulator",
+      "labels": {
+        "zh-CN": "气候调节器",
+        "en": null,
+        "localizationKey": "content.item.planetary.climate-regulator.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "功能组件",
+      "materialFamily": "复杂组件",
+      "primaryRecipeId": "recipe.planetary.climate-regulator",
+      "producerBuildingId": "building.planetary.orbital-fabricator",
+      "unlockTechnologyId": "technology.planetary.research.05-life-support-science",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.climate-regulator",
+        "worldItemAssetId": "asset.item.planetary.climate-regulator.world",
+        "compactHudIconAssetId": "asset.item.planetary.climate-regulator.icon",
+        "catalogAssetId": "asset.item.planetary.climate-regulator.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-06-engineered-components.png",
+        "sha256": "4562065ded6d9894a0c04d3df4339ec16b95928bfe7655ede719227455814963",
+        "sourceIndex": 2,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.climate-regulator",
+      "worldAssetId": "asset.item.planetary.climate-regulator.world",
+      "iconAssetId": "asset.item.planetary.climate-regulator.icon",
+      "catalogAssetId": "asset.item.planetary.climate-regulator.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.climate-regulator.world.master-1024.png",
+        "sha256": "3482249700b2e1c98c33404c0024c507ae7acbca0edc52ff51104794fb4c6335"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.climate-regulator.icon.master-1024.png",
+        "sha256": "86424405661affbc06004dd0f0abe873b297a322deafbd1bd19f380f049ba208"
+      }
+    },
+    {
+      "itemId": "item.planetary.orbital-component",
+      "labels": {
+        "zh-CN": "轨道构件",
+        "en": null,
+        "localizationKey": "content.item.planetary.orbital-component.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "功能组件",
+      "materialFamily": "复杂组件",
+      "primaryRecipeId": "recipe.planetary.orbital-component",
+      "producerBuildingId": "building.planetary.orbital-fabricator",
+      "unlockTechnologyId": "technology.planetary.research.05-life-support-science",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.orbital-component",
+        "worldItemAssetId": "asset.item.planetary.orbital-component.world",
+        "compactHudIconAssetId": "asset.item.planetary.orbital-component.icon",
+        "catalogAssetId": "asset.item.planetary.orbital-component.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-06-engineered-components.png",
+        "sha256": "4562065ded6d9894a0c04d3df4339ec16b95928bfe7655ede719227455814963",
+        "sourceIndex": 3,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.planetary.orbital-component",
+      "worldAssetId": "asset.item.planetary.orbital-component.world",
+      "iconAssetId": "asset.item.planetary.orbital-component.icon",
+      "catalogAssetId": "asset.item.planetary.orbital-component.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.orbital-component.world.master-1024.png",
+        "sha256": "b188124a09e0072380853d43067c3701f03cdf78ef743efcfd61dbf36f3cf92c"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.orbital-component.icon.master-1024.png",
+        "sha256": "7a9209da6e1d77c885e7609ef4d199eb3e53278d36dd3b50c4fc0198ee10f36e"
+      }
+    },
+    {
+      "itemId": "item.planetary.biosphere-seed-bank",
+      "labels": {
+        "zh-CN": "生物圈种子库",
+        "en": null,
+        "localizationKey": "content.item.planetary.biosphere-seed-bank.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "文明载体",
+      "materialFamily": "研究/社会/时代工程",
+      "primaryRecipeId": "recipe.planetary.biosphere-seed-bank",
+      "producerBuildingId": "building.planetary.ecological-institute",
+      "unlockTechnologyId": "technology.planetary.research.06-orbital-materials",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.biosphere-seed-bank",
+        "worldItemAssetId": "asset.item.planetary.biosphere-seed-bank.world",
+        "compactHudIconAssetId": "asset.item.planetary.biosphere-seed-bank.icon",
+        "catalogAssetId": "asset.item.planetary.biosphere-seed-bank.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-07-civilization-artifacts.png",
+        "sha256": "c6ff8ffa291f0791e92e0d3a364a5c94affb77604f495b027c17e142f79d0ebe",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 3
+      },
+      "assetSetId": "asset.item.planetary.biosphere-seed-bank",
+      "worldAssetId": "asset.item.planetary.biosphere-seed-bank.world",
+      "iconAssetId": "asset.item.planetary.biosphere-seed-bank.icon",
+      "catalogAssetId": "asset.item.planetary.biosphere-seed-bank.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.biosphere-seed-bank.world.master-1024.png",
+        "sha256": "f361bad3316ad8209b7b74cc6fb3aa911cd19356c33113cedc67a108bec9ce5b"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.biosphere-seed-bank.icon.master-1024.png",
+        "sha256": "55e42897bb6cc43b3b525af533252a3658153fd4b546943c87d93b10bb92224c"
+      }
+    },
+    {
+      "itemId": "item.planetary.planetary-census-core",
+      "labels": {
+        "zh-CN": "行星人口档案核",
+        "en": null,
+        "localizationKey": "content.item.planetary.planetary-census-core.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "文明载体",
+      "materialFamily": "研究/社会/时代工程",
+      "primaryRecipeId": "recipe.planetary.planetary-census-core",
+      "producerBuildingId": "building.planetary.ecological-institute",
+      "unlockTechnologyId": "technology.planetary.research.07-ecological-systems-integration",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.planetary-census-core",
+        "worldItemAssetId": "asset.item.planetary.planetary-census-core.world",
+        "compactHudIconAssetId": "asset.item.planetary.planetary-census-core.icon",
+        "catalogAssetId": "asset.item.planetary.planetary-census-core.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-07-civilization-artifacts.png",
+        "sha256": "c6ff8ffa291f0791e92e0d3a364a5c94affb77604f495b027c17e142f79d0ebe",
+        "sourceIndex": 1,
+        "sourceLayoutCount": 3
+      },
+      "assetSetId": "asset.item.planetary.planetary-census-core",
+      "worldAssetId": "asset.item.planetary.planetary-census-core.world",
+      "iconAssetId": "asset.item.planetary.planetary-census-core.icon",
+      "catalogAssetId": "asset.item.planetary.planetary-census-core.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.planetary-census-core.world.master-1024.png",
+        "sha256": "ea04832c3119a14ac58ee121dd3993e0830a03d65e85f8aa0c83b1c65968f903"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.planetary-census-core.icon.master-1024.png",
+        "sha256": "60e600b72323fea253e17dca6ed24831b2675ca1285f92cfcc0d05798d0631fd"
+      }
+    },
+    {
+      "itemId": "item.planetary.continuity-charter",
+      "labels": {
+        "zh-CN": "文明延续宪章",
+        "en": null,
+        "localizationKey": "content.item.planetary.continuity-charter.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "文明载体",
+      "materialFamily": "研究/社会/时代工程",
+      "primaryRecipeId": "recipe.planetary.continuity-charter",
+      "producerBuildingId": "building.planetary.orbital-yard",
+      "unlockTechnologyId": "technology.planetary.build.07-planetary-network-engineering",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.planetary.continuity-charter",
+        "worldItemAssetId": "asset.item.planetary.continuity-charter.world",
+        "compactHudIconAssetId": "asset.item.planetary.continuity-charter.icon",
+        "catalogAssetId": "asset.item.planetary.continuity-charter.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/sources/imagegen/items-07-civilization-artifacts.png",
+        "sha256": "c6ff8ffa291f0791e92e0d3a364a5c94affb77604f495b027c17e142f79d0ebe",
+        "sourceIndex": 2,
+        "sourceLayoutCount": 3
+      },
+      "assetSetId": "asset.item.planetary.continuity-charter",
+      "worldAssetId": "asset.item.planetary.continuity-charter.world",
+      "iconAssetId": "asset.item.planetary.continuity-charter.icon",
+      "catalogAssetId": "asset.item.planetary.continuity-charter.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.continuity-charter.world.master-1024.png",
+        "sha256": "4ec07c29f65d887147c98612cfa94014dbce3d8d4b2e07f6e67893d58b41a24c"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-planetary-material-items-v1/masters/asset.item.planetary.continuity-charter.icon.master-1024.png",
+        "sha256": "40ce2ae02b9c8572f498474aa7012ac036dc4a8061de2620aad2e95de34b7a04"
+      }
+    }
+  ],
+  "frameData": {
+    "world-items": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/world-items/frame-data.json",
+      "sha256": "c70152dc5605a071082c66d69bb20a7635fda6c3b69134685d5f8385799cbb17"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frame-data.json",
+      "sha256": "1c32e86b32af036abcf6f4a2f758ccf3ba65c4604c52cc4dd496a3146641b613"
+    }
+  },
+  "contactSheets": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/qa/planetary-material-items-contact-sheet-01-1920x1080.png",
+      "sha256": "06da32e21130095d9b7170586086b99c2ec1e27e4e179f708a435a6b920ffbd5"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/qa/planetary-material-items-contact-sheet-02-1920x1080.png",
+      "sha256": "aa577b24314c2ea61e2cf4fc2304655f81f57c0766e81261019d7c07be43d0ab"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/qa/planetary-material-items-contact-sheet-03-1920x1080.png",
+      "sha256": "275af921fca7446175ad4d2f20cbcee636dc1a18571d2e441e187c4dc000bf82"
+    }
+  ],
+  "provenance": {
+    "path": "assets/licenses/v5-planetary-material-items-v1/provenance.json",
+    "sha256": "eb38c94b685b917ca803120ed06c506895ef510bb0dd99d4d7514be0de2fbe2e"
+  },
+  "catalogRolePolicy": "catalogAssetId is frozen by product; this item family publishes world and compact icon frames only, and catalog UI consumes the compact identity icon without a duplicate bitmap authority",
+  "nonGoals": [
+    "HOLD-publication",
+    "building-art",
+    "resource-node-art",
+    "filename-inference",
+    "alias",
+    "generic-fallback"
+  ]
+}

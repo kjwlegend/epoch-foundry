@@ -1,0 +1,14 @@
+import { defineConfig } from "vitest/config";
+
+export default defineConfig({
+  test: {
+    include: [
+      "packages/**/tests/**/*.test.ts",
+      "apps/**/tests/**/*.test.ts",
+      "tools/**/tests/**/*.test.ts"
+    ],
+    coverage: {
+      reporter: ["text", "html"]
+    }
+  }
+});

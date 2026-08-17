@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-frontier-material-items-v1",
+  "classification": "imagegen-final-authority-production-library",
+  "styleEvolution": "Fireseed continuity with measured joinery, straighter craft geometry, cool mineral accents and early standardization; deliberately stops before steam/industrial visual language",
+  "authorities": {
+    "currentExecutablePacket": {
+      "path": "docs/game-design/v5/data/fireseed-frontier-current-executable-v1.json",
+      "sha256": "cf030b880d87a0f5326a4d8ce4c1ef92b15c7b7f61993ad5f70ade7ff24600f8"
+    },
+    "workbook": {
+      "path": "outputs/v5-tech-tree-master-20260812/V5-全量材料科技建筑与配方总表.xlsx",
+      "sha256": "90aa5471d4246db21a938e89c939e8087495ebc58700fd8cabc9ee14cd8a7957"
+    }
+  },
+  "sourceRecords": [
+    {
+      "itemId": "item.frontier.iron-plate",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/iron-plate-chroma.png",
+        "sha256": "8bf0c5c16da894d4cc415aa088bd8937649005dee8bd66fe4fa51efe51fce53b"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/iron-plate.png",
+        "sha256": "ec9cedd08cde7414eb6e9b33ca04433f6f4c0a9fafc8e1f301938613c5c4386e"
+      },
+      "dividerColumn": 655
+    },
+    {
+      "itemId": "item.frontier.quicklime",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/quicklime-chroma.png",
+        "sha256": "ba114376fa89f8b83b327bcf7bf7f39976114b1b6438ec9cf43622e3023bc4fb"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/quicklime.png",
+        "sha256": "aa9a2fd48c42a288bd0d14124295d9c8c5d84f1843cc60950bc8273db435a705"
+      },
+      "dividerColumn": 735
+    },
+    {
+      "itemId": "item.frontier.glass-blank",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/glass-blank-chroma.png",
+        "sha256": "ae3387b8c2d506fedcc29561d2b5871b8811ea02da234a64eb92279421d27392"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/glass-blank.png",
+        "sha256": "170b10a51998278f821a36c0d01e0fb77c1c14c7807a79e38b645b2b3ed0dde1"
+      },
+      "dividerColumn": 727
+    },
+    {
+      "itemId": "item.frontier.sulfur-compound",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/sulfur-compound-chroma.png",
+        "sha256": "665c7af73ae5b332f9d57d8b4178c189e9764a53aadccae57328c755b93e6c64"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/sulfur-compound.png",
+        "sha256": "a3e6a3b0126ce97318a77130dabe65a6ecf4642c9ba31504b62c0cf4de338155"
+      },
+      "dividerColumn": 721
+    },
+    {
+      "itemId": "item.frontier.hardwood-plank",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/hardwood-plank-chroma.png",
+        "sha256": "3f75ae5a3f4ce7cbbbaa34f5ccfe895bd6aadacc80ca6a4fe3fef5f89f122375"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/hardwood-plank.png",
+        "sha256": "d98f44c041fb83bdf66cc6abb3aef694e494aba91e4688bc861407370e56700f"
+      },
+      "dividerColumn": 672
+    },
+    {
+      "itemId": "item.frontier.woven-mineral-cloth",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/woven-mineral-cloth-chroma.png",
+        "sha256": "16fdb8df974b93030b4c95a26c38466f96a4ea41e3fe3ff7889bfd367519edeb"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/woven-mineral-cloth.png",
+        "sha256": "0322773ec3fff409720cdd1a9eca1783e222d9f993bbe0d1290bd59e0c6f4c3a"
+      },
+      "dividerColumn": 735
+    },
+    {
+      "itemId": "item.frontier.structural-frame",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/structural-frame-chroma.png",
+        "sha256": "15be618e7d8cd8e415c03ae021df1d41a9772f4f72f3160c6313d50800c11b04"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/structural-frame.png",
+        "sha256": "3bbf25acc621986354a4bc095c2a9b59e3d9533d2ee45d629c67b3f9cbac157c"
+      },
+      "dividerColumn": 728
+    },
+    {
+      "itemId": "item.frontier.mechanical-part",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/mechanical-part-chroma.png",
+        "sha256": "60232bb213d47eae81b962b13343c93185da5bdc18bbbbdd48c9da92f714a6ab"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/mechanical-part.png",
+        "sha256": "598a1f4cc8c56db7c81aeea06d7143f9722cfa630eb0af7a1bb005d2781d2ac8"
+      },
+      "dividerColumn": 913
+    },
+    {
+      "itemId": "item.frontier.glass-tube",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/glass-tube-chroma.png",
+        "sha256": "4d3f17dcebbbab4a687fb947e433ab52fc5d5cf0d9ff2295a36d3c52d668896b"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/glass-tube.png",
+        "sha256": "67f04a4e7ae78309a3e6a95a15feafdfea1ef646dd6305feb476a65af58c6f95"
+      },
+      "dividerColumn": 717
+    },
+    {
+      "itemId": "item.frontier.bearing-set",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/bearing-set-chroma.png",
+        "sha256": "b28c50bbdb3051ea600ff80a58ee4f6b5f7596c2bb529477ad5a7277eb55e88b"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/bearing-set.png",
+        "sha256": "758946867666e63784fb858c335af81251c17b873e82876577b58b5a5296c967"
+      },
+      "dividerColumn": 741
+    },
+    {
+      "itemId": "item.frontier.fastener-set",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/fastener-set-chroma.png",
+        "sha256": "0d6072b1a1e47a198f72156dcff14ce6f6440906e9f05feccd67e36e7112809d"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/fastener-set.png",
+        "sha256": "d21323175339dd7b10f41e9642c68e42e87238ee7767f8855bbf022ac81f9768"
+      },
+      "dividerColumn": 901
+    },
+    {
+      "itemId": "item.frontier.reinforced-panel",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/reinforced-panel-chroma.png",
+        "sha256": "950070c9bc1deb6daa892cd46a2dab99da9d9d8b1b02655320c327395e8dff97"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/reinforced-panel.png",
+        "sha256": "8e7c6e4b4979d560c3189b9958e0d26f893564058d88e0385ce89a7a73aaaf7b"
+      },
+      "dividerColumn": 739
+    },
+    {
+      "itemId": "item.frontier.pump-core",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/pump-core-chroma.png",
+        "sha256": "739cfea4ecefc83618f598be9e4e0b45f68f6fabe45ad5ebf5b75567028deac1"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/pump-core.png",
+        "sha256": "5e79dd2a3eab0464d478bf362a29fad53850e1201e65db91541c84826ea76716"
+      },
+      "dividerColumn": 724
+    },
+    {
+      "itemId": "item.frontier.gear-train",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/gear-train-chroma.png",
+        "sha256": "36cdf1097ea1b40ac5b442415092a58ca891312e0d05247e98fa1c22162e5567"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/gear-train.png",
+        "sha256": "975566eb26fce66fb109871d24e352f2509da2f0d6b4c35e04f901f073764c51"
+      },
+      "dividerColumn": 694
+    },
+    {
+      "itemId": "item.frontier.pressure-seal",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/pressure-seal-chroma.png",
+        "sha256": "d32d53336e742f45fc2c4f176a9eb4caa83214eb2c1724089e68a6850dfe3764"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/pressure-seal.png",
+        "sha256": "05ed8664f57f0d09c8e95fcec0edec72511598fa2a14fcda29b252a32d08b7eb"
+      },
+      "dividerColumn": 650
+    },
+    {
+      "itemId": "item.frontier.survey-lens",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/survey-lens-chroma.png",
+        "sha256": "8522f8a27e585ff4b4c9f1b3b1c646a276ca104807f78d7a6ba18ee3f98725ce"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/survey-lens.png",
+        "sha256": "71d77cc5fb5bf3a889fb76a2f932507f7eef23d62e3e5ca7b69661d4419accb0"
+      },
+      "dividerColumn": 739
+    },
+    {
+      "itemId": "item.frontier.buffer-cassette",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/buffer-cassette-chroma.png",
+        "sha256": "19b50bfbfbc1a9df11bc3e674e63375090657aef5abdf74285d38589d7330b08"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/buffer-cassette.png",
+        "sha256": "f99498cf06a3ae3a1cea8a8642b135dc5fd2770ac6deb401228ef7db31a1238b"
+      },
+      "dividerColumn": 719
+    },
+    {
+      "itemId": "item.frontier.outpost-service-kit",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/outpost-service-kit-chroma.png",
+        "sha256": "76b5cfe5664b0f9a9833a09889eb8cd5b54ce80d0faee4dc69389c31904c25c6"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/outpost-service-kit.png",
+        "sha256": "f1d40bfbaeda712db4c77caf027fabc1d374a8238656244f48910fdb6d14ee19"
+      },
+      "dividerColumn": 738
+    },
+    {
+      "itemId": "item.frontier.settlement-beam",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/settlement-beam-chroma.png",
+        "sha256": "425d236002a307a19fb4f14a7ff087bf52609a48ef3fff658dbdea445daee8e1"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/settlement-beam.png",
+        "sha256": "9bc8240e96cd505d16318d64b1fd13da634183f6fda4ac9170bb76fcf6d9f243"
+      },
+      "dividerColumn": 754
+    },
+    {
+      "itemId": "item.frontier.service-conduit",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/service-conduit-chroma.png",
+        "sha256": "8a0c652a889569ed084cfe9b04186e0151acfc2c4ca412f5e89819a38c3f7d92"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/service-conduit.png",
+        "sha256": "92496079295121d25d319c749f14c28d3add8bf9900400adade6711c2d578c7c"
+      },
+      "dividerColumn": 696
+    },
+    {
+      "itemId": "item.frontier.water-tank",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/water-tank-chroma.png",
+        "sha256": "55bc0bacc3c9e57a70d9f9e2cca422f422fb39cfd5cea7bbc614946ec029ad37"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/water-tank.png",
+        "sha256": "c1c5735228b699c3a399b77541c6637204343196fce17c704e6a20c796829bcd"
+      },
+      "dividerColumn": 790
+    },
+    {
+      "itemId": "item.frontier.roadbed-slab",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/roadbed-slab-chroma.png",
+        "sha256": "8f44b8d8fad49ed2bade03cd9b79c07e97e09f253d8cc90e1f75a957ebb5501f"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/roadbed-slab.png",
+        "sha256": "0e8589833a8317aff8cfbc72d32dcf93997462be1406f1789806753424fdde6c"
+      },
+      "dividerColumn": 627
+    },
+    {
+      "itemId": "item.frontier.repair-crate",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/repair-crate-chroma.png",
+        "sha256": "ae3685913a74e78fbf51e88786714bd63d14eaa7350e7531ab3d1250374fd021"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/repair-crate.png",
+        "sha256": "76b2c0b156b11988f6796cd3cbff959e074f4cfce43dd96a3bf1bb955de57e7c"
+      },
+      "dividerColumn": 759
+    },
+    {
+      "itemId": "item.frontier.frontier-charter",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/frontier-charter-chroma.png",
+        "sha256": "37e871dd1494db9fb8e3704fcc9aa80f2d857a8774fc8c65f87f9133f6237cdc"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/frontier-charter.png",
+        "sha256": "bd76467e1fdbc105719aa191764701b9d4eacbf120835f9577257348b4a623a0"
+      },
+      "dividerColumn": 794
+    },
+    {
+      "itemId": "item.frontier.land-survey-map",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/land-survey-map-chroma.png",
+        "sha256": "605bfa4b24d20d7787793f2a97ebc262ecfb178ab48b9ef8ab5195ceb6717e90"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/land-survey-map.png",
+        "sha256": "5813890ab03e3b3bbb6fc1b123c2644cd11c07f4b4aafc36ea054e149f848c56"
+      },
+      "dividerColumn": 758
+    },
+    {
+      "itemId": "item.frontier.workshop-permit",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/workshop-permit-chroma.png",
+        "sha256": "6ff7add62da471647c3df99e2ffa0c9fc83222d45daa86a8f31a9464ddeca517"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/workshop-permit.png",
+        "sha256": "a9480f5ea9862e1b86789f999378431dab96a89860d3f106ba1e01fe8ee067a7"
+      },
+      "dividerColumn": 742
+    },
+    {
+      "itemId": "item.frontier.field-medicine-kit",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/field-medicine-kit-chroma.png",
+        "sha256": "ab608ee72e15d4ae3b898b9efdb17172e90b68c82440e383317dc035615df5ad"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/field-medicine-kit.png",
+        "sha256": "b0694817fc3f93128ac47c3698439297978fb49ca9319673ec64a64f417ebb44"
+      },
+      "dividerColumn": 719
+    },
+    {
+      "itemId": "item.frontier.settlement-archive",
+      "original": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/imagegen/settlement-archive-chroma.png",
+        "sha256": "1f904ad595876aba5708add79048716b0c1b16f89de212d891fc0097bf1d2a67"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-frontier-material-items-v1/sources/extracted/settlement-archive.png",
+        "sha256": "13ca21bdc32bc1f32b18381c8ce827fc9898a4c1a1ef1091b4ae0f7015cbbf03"
+      },
+      "dividerColumn": 659
+    }
+  ],
+  "productionMethod": "one independent ImageGen source sheet per item; originals copied into workspace; official remove_chroma_key workflow; deterministic transparent role split and direct master-to-density outputs",
+  "runtimePublicationPolicy": "all 28 processed items are CURRENT with exact world/icon asset IDs from the accepted packet; no inference, alias, or generic fallback"
+}

@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-electric-building-identities-v1",
+  "classification": "imagegen-final-authority-production-current-only",
+  "styleEvolution": "Steam craft evolves into Electric through cleaner copper conductors, pale porcelain, mica insulation and graphite housings while retaining stone, timber and hand-built silhouettes; no sci-fi blue, plastic, live power state or modern grid language",
+  "authorities": {
+    "currentExecutablePacket": {
+      "path": "docs/game-design/v5/data/electric-current-executable-v1.json",
+      "sha256": "332fb71bbc27f4c03ea585e73fe134248ad433e1c50f7e83d39e44e0bf916b95"
+    }
+  },
+  "sourceRecords": [
+    {
+      "buildingId": "building.electric.conductive-mine",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/conductive-mine-sheet.png",
+        "sha256": "34dec3adcc7c22b430a3fb0286c69b561ffd8ba4ae6a767af1a41243a224fe7e"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/conductive-mine-sheet.png",
+        "sha256": "34dec3adcc7c22b430a3fb0286c69b561ffd8ba4ae6a767af1a41243a224fe7e",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 991
+    },
+    {
+      "buildingId": "building.electric.wire-mill",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/wire-mill-sheet.png",
+        "sha256": "e221d38dddf84df48e91100951eed0e717277979ee76d3fca07b1c028709f44a"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/wire-mill-sheet.png",
+        "sha256": "e221d38dddf84df48e91100951eed0e717277979ee76d3fca07b1c028709f44a",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": null
+    },
+    {
+      "buildingId": "building.electric.electroplating-bath",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/electroplating-bath-sheet.png",
+        "sha256": "e6f0f7f460fb45a6a72a67ba7594a178b5d5856f4faa738db1d651b56d4a980e"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/electroplating-bath-sheet.png",
+        "sha256": "e6f0f7f460fb45a6a72a67ba7594a178b5d5856f4faa738db1d651b56d4a980e",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 982
+    },
+    {
+      "buildingId": "building.electric.wafer-furnace",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/wafer-furnace-sheet.png",
+        "sha256": "52ae784de16fb52481017bd1f91071ca3ce2452433838034b9aa975ba546ff98"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/wafer-furnace-sheet.png",
+        "sha256": "52ae784de16fb52481017bd1f91071ca3ce2452433838034b9aa975ba546ff98",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 867
+    },
+    {
+      "buildingId": "building.electric.insulation-press",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/insulation-press-sheet.png",
+        "sha256": "3f582acd28e9617d9090ec5e5f6357d62e2878ecb0e822f4055fcac7bf346204"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/insulation-press-sheet.png",
+        "sha256": "3f582acd28e9617d9090ec5e5f6357d62e2878ecb0e822f4055fcac7bf346204",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 931
+    },
+    {
+      "buildingId": "building.electric.coil-winder",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/coil-winder-sheet.png",
+        "sha256": "a605f798262a446130d4911448835a77fdcce05b7c24a4dbe732f3aa578a8bcd"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/extracted/coil-winder-sheet.png",
+        "sha256": "b450d71511588f76bf332e32bd25a1571e35c121b804523bb04f269ead1224c8",
+        "mode": "official-remove-chroma-key"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 1002
+    },
+    {
+      "buildingId": "building.electric.power-assembler",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/power-assembler-sheet.png",
+        "sha256": "00dc891c6b5f4f4beb204072775c2af1385e031b76dd17f267c72c5b0492f229"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/power-assembler-sheet.png",
+        "sha256": "00dc891c6b5f4f4beb204072775c2af1385e031b76dd17f267c72c5b0492f229",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 1110
+    },
+    {
+      "buildingId": "building.electric.switchgear-shop",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/switchgear-shop-sheet.png",
+        "sha256": "5e9bfd1b9ae005aa788ece51ad071a6a14237940fde4c5e68124e0e3a28dea95"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/switchgear-shop-sheet.png",
+        "sha256": "5e9bfd1b9ae005aa788ece51ad071a6a14237940fde4c5e68124e0e3a28dea95",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 1131
+    },
+    {
+      "buildingId": "building.electric.electrical-lab",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/electrical-lab-sheet.png",
+        "sha256": "0888756639db487e635fefb83777509ce947d6eae59099861338ddea157c032f"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/extracted/electrical-lab-sheet.png",
+        "sha256": "51dfeb8c4827755e782907bc4a7e335ed493194e388e22ccbd19bc25bebe07f5",
+        "mode": "official-remove-chroma-key"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 1045
+    },
+    {
+      "buildingId": "building.electric.battery-station",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/battery-station-sheet.png",
+        "sha256": "2bec39548c5c8e46c6d847ab39d75dfe5687ac846b056a53dbab0d84aa87d337"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/battery-station-sheet.png",
+        "sha256": "2bec39548c5c8e46c6d847ab39d75dfe5687ac846b056a53dbab0d84aa87d337",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 1134
+    },
+    {
+      "buildingId": "building.electric.electrification-hall",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/electrification-hall-sheet.png",
+        "sha256": "894dc587a62e008745c2634de02b28cb6721bc2c76a00be9b21ef72044e414e0"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/electrification-hall-sheet.png",
+        "sha256": "894dc587a62e008745c2634de02b28cb6721bc2c76a00be9b21ef72044e414e0",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 1090
+    },
+    {
+      "buildingId": "building.electric.extractor-nickel-ore",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/extractor-nickel-ore-sheet.png",
+        "sha256": "e3e2ee3fdacdb6061de219e16fd77677f3d5fcd833fa0f67de4cc69ad99254bd"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/extracted/extractor-nickel-ore-sheet.png",
+        "sha256": "1179ad57de863f79c3c44a36deb3e14b23f962bb509c1dc9294ec9308f85fa2c",
+        "mode": "official-remove-chroma-key"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 1013
+    },
+    {
+      "buildingId": "building.electric.extractor-mica",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/extractor-mica-sheet.png",
+        "sha256": "1e2418cfe946a9b4ea5dd60002726cd762b03dfe7798f0f0ff158c8b5d89bad3"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/extractor-mica-sheet.png",
+        "sha256": "1e2418cfe946a9b4ea5dd60002726cd762b03dfe7798f0f0ff158c8b5d89bad3",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 1088
+    },
+    {
+      "buildingId": "building.electric.extractor-silver-sand",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/extractor-silver-sand-sheet.png",
+        "sha256": "787fe212cdaf46765022107c9011f5ab0f259d5906869936e03fd80b27ae9894"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/extracted/extractor-silver-sand-sheet.png",
+        "sha256": "826b87ab965750c9bd9bb3732dd45757d2f9432bb5372957467d96b4fc7b6f4e",
+        "mode": "official-remove-chroma-key"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 1082
+    },
+    {
+      "buildingId": "building.electric.extractor-quartz-crystal",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/imagegen/extractor-quartz-crystal-sheet.png",
+        "sha256": "9c09870918624ca63e53aead044ea0f8c7bc88b5a1f400261f885b67c2364587"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-electric-building-identities-v1/sources/extracted/extractor-quartz-crystal-sheet.png",
+        "sha256": "57ed810ccbc0eca3047514131fec00e2b14a47f6c5297933b6ef930ae5e0e090",
+        "mode": "official-remove-chroma-key"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 1009
+    }
+  ],
+  "productionMethod": "14 independent built-in ImageGen calls plus one accepted wire-mill candidate; preserve built-in alpha or apply official remove_chroma_key to opaque sources; deterministic role split, contact shadows, empty non-authoritative emissive, direct master-to-1x/2x",
+  "publicationPolicy": "publish exactly 15 runtimePublicationAllowed CURRENT building records; exclude five HOLD buildings and all grid/generation semantics"
+}

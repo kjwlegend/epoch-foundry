@@ -1,0 +1,38 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+# User-reviewed historical/QA outputs. The repository keeps a removal review,
+# not these reproducible or superseded binaries. Final deletion remains manual.
+artifacts/
+
+# Local reports, captures, editor inventories and disposable work areas.
+.tmp/
+.VSCodeCounter/
+.playwright-mcp/
+.codex-spreadsheet-work/
+fluxloom-keyboard-grid-cursor-*.png
+*.tsbuildinfo
+~$*.xlsx
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# External GPL reference checkout. It is an independent Git repository and
+# must never become a product dependency or be staged in this repository.
+reference-game/shapez.io/
+
+# Local-only visual references, ImageGen reviews and rejected directions.
+# Runtime assets remain under assets/ and are published through manifests.
+reference-assets/
+
+# Private product design, development process and Agent coordination archives.
+# These remain available in the local integration checkout but are never
+# published with the public game repository.
+project-internal/
+docs/
+tasks/
+outputs/
+assets/source/

@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-fireseed-lighting-effects-v1",
+  "classification": "repo-owned built-in ImageGen final authority plus deterministic local layer extraction",
+  "authority": {
+    "path": "docs/game-design/v5/30-solar-calendar-day-night-lighting.md",
+    "sha256": "fdaf44c645acc861da9dbe4af134918220be17fc3d8689a7bf60d5d934f0e8a2",
+    "status": "V5 Draft"
+  },
+  "reviewOracle": {
+    "path": "assets/generated/atlases/atlas.ui.v5-solar-calendar-lighting-review-v1/reports/reference-review/fireseed-local-lighting-1920x1080.png",
+    "sha256": "428fa961f3d287f91e4589d9c2cae754762d475f38354a5da8fbe3e1bc7b9cd9"
+  },
+  "runtimeScreenshot": {
+    "path": ".tmp/runtime-evidence/current-main-play-1920x1080-20260811T0225+0800.png",
+    "sha256": "205c1a11023d2c853638e639ca754e89c4d7b4844817fde0659ff9ba55d16051"
+  },
+  "promptRecord": {
+    "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/prompts.md",
+    "sha256": "311cb0cd3f7ee9021df1fed639da99db15d5e9fd03a3e8441f0a05d6dbd4aa1c"
+  },
+  "builtInImageGenCalls": 4,
+  "oneIndependentCallPerSubject": true,
+  "officialRemoveChromaKeyHelper": "imagegen/remove_chroma_key.py",
+  "helperArguments": [
+    "--auto-key",
+    "border",
+    "--soft-matte",
+    "--transparent-threshold",
+    "12",
+    "--opaque-threshold",
+    "220",
+    "--despill"
+  ],
+  "helperRetries": 0,
+  "fallbackCliUsed": false,
+  "sources": [
+    {
+      "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/sources/chroma/building-fireseed-campfire-hold.chroma.png",
+      "sha256": "04e9dd28306491dc956b39d1962a4825c2d5a9ae7427743f39df538c1b2a6f05"
+    },
+    {
+      "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/sources/chroma/building-fireseed-torch-hold.chroma.png",
+      "sha256": "50d6e52def63c893fa8b6cda71ef1c1b407158875d209cb089088127447a1e3d"
+    },
+    {
+      "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/sources/chroma/civilization-hq-hearth.chroma.png",
+      "sha256": "2dce5a1ce19de996c424846dcedc7d543f64c382204198233ed6d04bd4e88a35"
+    },
+    {
+      "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/sources/chroma/civilization-outpost-campfire.chroma.png",
+      "sha256": "bc73216a5de81124df11d307c4236a15d85d6a5aa3b62f856cee5a2a14cdd8b5"
+    },
+    {
+      "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/helper-output/building-fireseed-campfire-hold.helper-output.png",
+      "sha256": "fab69b418ee858260dbab6c3a9b32aef6b6b7b15a700a7b1c3bd788b3af5c960"
+    },
+    {
+      "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/helper-output/building-fireseed-torch-hold.helper-output.png",
+      "sha256": "ea7d668b6749faf0f380b0f2ce813be67d34c4f2f4fa1499f05bf93f9b3b7506"
+    },
+    {
+      "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/helper-output/civilization-hq-hearth.helper-output.png",
+      "sha256": "a952d08791a51729e3253fb7c43db490a75c6508cebf38462b7e17b5a307325b"
+    },
+    {
+      "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/helper-output/civilization-outpost-campfire.helper-output.png",
+      "sha256": "3bf21286ec452b6f5b2e12eafb7e664151f0e0db4123b011cbb8d79c880b491f"
+    }
+  ],
+  "productionMasters": [
+    {
+      "profileId": "lighting-profile.civilization-hq-hearth",
+      "baseId": "asset.effect.lighting.civilization-hq-hearth",
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "identity": {
+        "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-hq-hearth.identity.png",
+        "sha256": "fae569799acaa92315828734fc4320fbe6876dc017897aee07e75eff4a19142d"
+      },
+      "contactShadow": {
+        "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-hq-hearth.contact-shadow.png",
+        "sha256": "f5bb9fa2f36c9bcce5b7c39501168daaff484f4a4e9f01a0c0594696a6ee68c1"
+      },
+      "emissiveMask": {
+        "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-hq-hearth.emissive-mask.png",
+        "sha256": "6e90d012c575e744778e25dd3954323cdfc7557b6dd44cdcf26dc5559e50a277"
+      },
+      "localLightMask": {
+        "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-hq-hearth.local-light-mask.png",
+        "sha256": "6071e653d06d89ff4aa9c35745634848f2037992e916083927b17b1a7c70b200"
+      },
+      "flameFrames": [
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-00",
+          "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-hq-hearth.flame.frame-00.png",
+          "sha256": "af360224389c733a8d1cda215f2eca4a7aa9a873cbc30173da43ffab19908965"
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-01",
+          "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-hq-hearth.flame.frame-01.png",
+          "sha256": "df6da2379df22d595c657fe515a03bf7f3023f81b49fb7192ac82df0c31f071f"
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-02",
+          "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-hq-hearth.flame.frame-02.png",
+          "sha256": "c45723df26649d0739df71fa6a5d75ba17e6d227732e4eb4085530398ec6224a"
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-03",
+          "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-hq-hearth.flame.frame-03.png",
+          "sha256": "eeb4b093d3b8a9e666077d66698802fc238aba4be154ffc90f8942beba7579eb"
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-04",
+          "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-hq-hearth.flame.frame-04.png",
+          "sha256": "3fcc0fd138aed75ebf6e49b16455c08cd419358dca01cdae51495387275829b6"
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-05",
+          "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-hq-hearth.flame.frame-05.png",
+          "sha256": "61117e445dbb6c01c31c1dbb5dc3fe436068397062620ce52d811a3d1eccaa5b"
+        }
+      ]
+    },
+    {
+      "profileId": "lighting-profile.civilization-outpost-campfire",
+      "baseId": "asset.effect.lighting.civilization-outpost-campfire",
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "identity": {
+        "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-outpost-campfire.identity.png",
+        "sha256": "321feeb2fd805ecfe164f6fcf18f54357a128f5a5e2bbb5a45b6a24892ff9d3e"
+      },
+      "contactShadow": {
+        "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-outpost-campfire.contact-shadow.png",
+        "sha256": "3c8a2d47a4fd24ca1f16602960df15902e36f9776238fcb31056ead0f56d8d2d"
+      },
+      "emissiveMask": {
+        "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-outpost-campfire.emissive-mask.png",
+        "sha256": "edf9f7c2e6f3f2d0022c1f5e98780f2781fe17bc2fe09ef889480eb512e67d5a"
+      },
+      "localLightMask": {
+        "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-outpost-campfire.local-light-mask.png",
+        "sha256": "effb33ac29dfa89e154d04366272fea9bc6af92ae442207ff914141dabf49cc2"
+      },
+      "flameFrames": [
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-00",
+          "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-outpost-campfire.flame.frame-00.png",
+          "sha256": "104a56cbe817d3d48b3298073c07581fc3492f905f2a09a50da30740ce74c04d"
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-01",
+          "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-outpost-campfire.flame.frame-01.png",
+          "sha256": "ad3251b40e16866f81616dcc4cb7b913f568ab36176cea64a030fa329f6344a4"
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-02",
+          "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-outpost-campfire.flame.frame-02.png",
+          "sha256": "12dfb5257a6ad224ab9bc7ca32df169894881492c769bf829ccaccb83a0c4bf5"
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-03",
+          "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-outpost-campfire.flame.frame-03.png",
+          "sha256": "28b8bfbb89d00bc32a4f4428644fa96218637a31c7589c1f32468e856541236d"
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-04",
+          "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-outpost-campfire.flame.frame-04.png",
+          "sha256": "bcc80ca3b6acb8a948889d3c7c1d19a40050ada3c84b0dd40d2112b483b2b3cb"
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-05",
+          "path": "assets/source/sprites/v5-fireseed-lighting-effects-v1/masters/asset.effect.lighting.civilization-outpost-campfire.flame.frame-05.png",
+          "sha256": "4bf0fd2087bcd6c264875fa04468f72d07ebdcfb7caf112383a91469584b6e5a"
+        }
+      ]
+    }
+  ],
+  "deterministicDerivation": "fit helper alpha to 1024 master; HSV-like warm-pixel mask separates fire; fixed six-frame affine flame cadence; generated shadow ellipse and radial falloff; both densities render directly from 1024 masters"
+}

@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-electric-native-resource-design-v1",
+  "role": "body",
+  "status": "production-current-runtime-publication",
+  "runtimePublication": true,
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.world.resource-node.electric.zinc-ore",
+    "asset.world.resource-node.electric.nickel-ore",
+    "asset.world.resource-node.electric.mica",
+    "asset.world.resource-node.electric.silver-sand",
+    "asset.world.resource-node.electric.quartz-crystal"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/body@1x.png",
+        "sha256": "fd4845255e3d37b568612e41a6bdf2c3e309096c7e6221278da2d4253769b605",
+        "size": [
+          320,
+          64
+        ]
+      },
+      "densityScale": 1,
+      "logicalFrameSize": [
+        56,
+        56
+      ],
+      "padding": 4,
+      "cellSize": [
+        64,
+        64
+      ],
+      "frames": [
+        {
+          "stableAssetId": "asset.world.resource-node.electric.zinc-ore",
+          "resourceNodeId": "resource-node.electric.zinc-ore",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/frames/asset.world.resource-node.electric.zinc-ore@1x.png",
+          "sha256": "07307f45f9781852916accf869b5b173664471a3d92fda4b0512b3e58d38859d",
+          "rect": [
+            4,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.nickel-ore",
+          "resourceNodeId": "resource-node.electric.nickel-ore",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/frames/asset.world.resource-node.electric.nickel-ore@1x.png",
+          "sha256": "357b8143b320392be8a0b9f042d508b67580d7204b657b5404d5fa8fa09ddf4a",
+          "rect": [
+            68,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.mica",
+          "resourceNodeId": "resource-node.electric.mica",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/frames/asset.world.resource-node.electric.mica@1x.png",
+          "sha256": "ffd7589f4e7ebaff4598ad29e7e95099cab357ad35d51e651b497588255c7e06",
+          "rect": [
+            132,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.silver-sand",
+          "resourceNodeId": "resource-node.electric.silver-sand",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/frames/asset.world.resource-node.electric.silver-sand@1x.png",
+          "sha256": "a6f8e563dac17f69c014e9f630bedb07b757166a435773be8a46abe34c84ccab",
+          "rect": [
+            196,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.quartz-crystal",
+          "resourceNodeId": "resource-node.electric.quartz-crystal",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/frames/asset.world.resource-node.electric.quartz-crystal@1x.png",
+          "sha256": "21ac697c64b0e595895aa3fdfc5ee4058b69bdd6ab1994fc917e5bb958f61acf",
+          "rect": [
+            260,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/body@2x.png",
+        "sha256": "2e4d999ef182e4b31b2e55c33814489e1223dcbf7efd10485afbb1f1f3861f57",
+        "size": [
+          640,
+          128
+        ]
+      },
+      "densityScale": 2,
+      "logicalFrameSize": [
+        56,
+        56
+      ],
+      "padding": 8,
+      "cellSize": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "stableAssetId": "asset.world.resource-node.electric.zinc-ore",
+          "resourceNodeId": "resource-node.electric.zinc-ore",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/frames/asset.world.resource-node.electric.zinc-ore@2x.png",
+          "sha256": "6df41d72aa75a976dc805818f8a001342b60facc9fbd8e8bdfebb4272387594a",
+          "rect": [
+            8,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.nickel-ore",
+          "resourceNodeId": "resource-node.electric.nickel-ore",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/frames/asset.world.resource-node.electric.nickel-ore@2x.png",
+          "sha256": "63c7e6f212c75f4e29a8598830193f5c523e8da277d2d32471495387db930517",
+          "rect": [
+            136,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.mica",
+          "resourceNodeId": "resource-node.electric.mica",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/frames/asset.world.resource-node.electric.mica@2x.png",
+          "sha256": "f8e1ea07484b337508aab96c771b6515bf9bbc72792f95069454de6722af0e0d",
+          "rect": [
+            264,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.silver-sand",
+          "resourceNodeId": "resource-node.electric.silver-sand",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/frames/asset.world.resource-node.electric.silver-sand@2x.png",
+          "sha256": "327306a4d620ba824acecc3b07600495ec4a371727ec0735b82dc8bb01a84e1b",
+          "rect": [
+            392,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.quartz-crystal",
+          "resourceNodeId": "resource-node.electric.quartz-crystal",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/frames/asset.world.resource-node.electric.quartz-crystal@2x.png",
+          "sha256": "d7105ff57e8cbd753494a9a00f5fec68266b30b1a828080f0ae47c6bb2dde2b7",
+          "rect": [
+            520,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  }
+}

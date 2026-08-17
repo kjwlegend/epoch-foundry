@@ -1,0 +1,76 @@
+.mvp-era-transition-overlay {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+
+.mvp-era-transition-copy {
+  min-width: 0;
+}
+
+.mvp-era-transition-copy strong,
+.mvp-era-transition-copy p {
+  display: block;
+  margin: 4px 0 0;
+}
+
+.mvp-era-transition-copy p:last-child {
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+
+.mvp-era-transition-overlay.is-normal .mvp-era-transition-copy {
+  animation: mvp-era-transition-settle 220ms ease-out both;
+}
+
+.mvp-era-transition-overlay.is-muted .mvp-era-transition-copy {
+  border-left: 2px solid var(--muted);
+  padding-left: 8px;
+}
+
+.mvp-era-transition-overlay.is-reduced-motion,
+.mvp-era-transition-overlay.is-asset-missing,
+.mvp-era-transition-overlay.is-skipped {
+  border-top-color: var(--line-strong);
+}
+
+.mvp-era-transition-overlay.is-asset-missing .mvp-era-transition-copy {
+  border-left: 2px dashed var(--muted);
+  padding-left: 8px;
+}
+
+.mvp-era-transition-skip:focus-visible,
+.mvp-transition-authorize:focus-visible,
+.mvp-construction-authorize:focus-visible,
+.mvp-civilization-details summary:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.mvp-era-transition-overlay.is-skipped .mvp-era-transition-copy,
+.mvp-era-transition-overlay.is-reduced-motion .mvp-era-transition-copy,
+.mvp-era-transition-overlay.is-asset-missing .mvp-era-transition-copy {
+  animation: none;
+}
+
+@keyframes mvp-era-transition-settle {
+  from {
+    opacity: 0.72;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mvp-era-transition-overlay.is-normal .mvp-era-transition-copy {
+    animation: none;
+  }
+}

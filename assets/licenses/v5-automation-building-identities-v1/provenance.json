@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "classification": "imagegen-final-authority-production-current-only",
+  "authority": {
+    "path": "docs/game-design/v5/data/automation-current-executable-v1.json",
+    "sha256": "ef9846b559e81372b84db548e960e80e7f1e3c0754c4b245684b9c2821c2f971",
+    "status": "ACCEPTED-PRODUCT-FREEZE"
+  },
+  "styleEvolution": "Electric craft evolves into Automation through cleaner ivory ceramic shells, graphite structure, precise warm-copper joints and restrained amethyst optics; era continuity remains visible and no held filter, quota, signal, blueprint, remote or combat behavior is implied.",
+  "extraction": {
+    "helper": "imagegen/remove_chroma_key.py",
+    "autoKey": "border",
+    "softMatte": true,
+    "transparentThreshold": 14,
+    "opaqueThreshold": 210,
+    "despill": true
+  },
+  "familyId": "v5-automation-building-identities-v1",
+  "externalReuse": {
+    "manifest": "assets/manifests/v5-imagegen-asset-library-v1.json",
+    "body": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.deep-mine.body.png",
+    "shadow": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.deep-mine.contact-shadow.png"
+  },
+  "sourceFiles": [
+    "assets/source/sprites/v5-automation-building-identities-v1/sources/imagegen/buildings-01-processing-chroma.png",
+    "assets/source/sprites/v5-automation-building-identities-v1/sources/imagegen/buildings-02-systems-chroma.png",
+    "assets/source/sprites/v5-automation-building-identities-v1/sources/imagegen/buildings-03-logistics-extractors-chroma.png",
+    "assets/source/sprites/v5-automation-building-identities-v1/sources/imagegen/buildings-04-specialist-extractors-chroma.png"
+  ]
+}

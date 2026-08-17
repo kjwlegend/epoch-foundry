@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "batchId": "general-background-music-v1",
+  "status": "runtime-approved",
+  "generatedOn": "2026-08-13",
+  "sourceDirectory": "assets/source/audio/music/general-background-music-v1",
+  "generatedDirectory": "assets/generated/audio/general-background-music-v1",
+  "runtimePolicy": {
+    "runtimeApproved": true,
+    "runtimeConsumer": "apps/web/src/presentation/audio/general-background-music-player.ts",
+    "missingAssetsMustFailOpenForGameStartup": true,
+    "simulationAuthority": false,
+    "eraAssignment": null
+  },
+  "provenance": {
+    "kind": "user-provided-project-supply",
+    "suppliedBy": "user",
+    "suppliedOn": "2026-08-13",
+    "rightsStatus": "User asserted project supply rights; no independent rights verification was performed.",
+    "externalGenerativeService": "not established from file metadata",
+    "projectComposed": false,
+    "modificationChain": "exact binary copy; no re-encode or transformation",
+    "originalFilesPreserved": true
+  },
+  "tracks": [
+    {
+      "trackId": "audio.music.background.factory-motion-01",
+      "suppliedFilename": "Conveyor Belt Stutter.mp3",
+      "sourceFile": "assets/source/audio/music/general-background-music-v1/audio.music.background.factory-motion-01.source.mp3",
+      "file": "assets/generated/audio/general-background-music-v1/audio.music.background.factory-motion-01.mp3",
+      "sourceSha256": "sha256:864fa90e0ce910a65cccd0bab55e0dfb413f32d940c8db0e69bb59f57feaa2da",
+      "fileSha256": "sha256:864fa90e0ce910a65cccd0bab55e0dfb413f32d940c8db0e69bb59f57feaa2da",
+      "sourceBytes": 3743040,
+      "bytes": 3743040,
+      "technical": {
+        "codec": "mp3",
+        "mpegVersion": "1",
+        "sampleRate": 48000,
+        "channels": 2,
+        "channelLayout": "stereo",
+        "frameCount": 6023,
+        "audioBytes": 3715584,
+        "bitrateKbps": 205.633,
+        "durationSeconds": 144.552,
+        "id3v2": true,
+        "firstFrameOffset": 27456,
+        "browserDecodeSignature": true
+      },
+      "playback": {
+        "bus": "Music",
+        "era": null,
+        "selection": "random-shuffle-bag",
+        "naturalEndAdvances": true,
+        "repeat": false,
+        "immediateRepeatAvoidance": "across-bag-boundaries"
+      },
+      "acceptance": {
+        "runtimeApproved": true,
+        "runtimeConsumer": "apps/web/src/presentation/audio/general-background-music-player.ts",
+        "technicalValidation": "passed-mp3-frame-parser",
+        "listeningReview": "manual-spot-check-required"
+      }
+    },
+    {
+      "trackId": "audio.music.background.forge-pulse-01",
+      "suppliedFilename": "First Forge.mp3",
+      "sourceFile": "assets/source/audio/music/general-background-music-v1/audio.music.background.forge-pulse-01.source.mp3",
+      "file": "assets/generated/audio/general-background-music-v1/audio.music.background.forge-pulse-01.mp3",
+      "sourceSha256": "sha256:2b7a130dc48b6d1604e59ba52c080a8d89adb404af13f1b3fb1dac9acc2fc8c2",
+      "fileSha256": "sha256:2b7a130dc48b6d1604e59ba52c080a8d89adb404af13f1b3fb1dac9acc2fc8c2",
+      "sourceBytes": 3469267,
+      "bytes": 3469267,
+      "technical": {
+        "codec": "mp3",
+        "mpegVersion": "1",
+        "sampleRate": 48000,
+        "channels": 2,
+        "channelLayout": "stereo",
+        "frameCount": 5723,
+        "audioBytes": 3445488,
+        "bitrateKbps": 200.681,
+        "durationSeconds": 137.352,
+        "id3v2": true,
+        "firstFrameOffset": 23779,
+        "browserDecodeSignature": true
+      },
+      "playback": {
+        "bus": "Music",
+        "era": null,
+        "selection": "random-shuffle-bag",
+        "naturalEndAdvances": true,
+        "repeat": false,
+        "immediateRepeatAvoidance": "across-bag-boundaries"
+      },
+      "acceptance": {
+        "runtimeApproved": true,
+        "runtimeConsumer": "apps/web/src/presentation/audio/general-background-music-player.ts",
+        "technicalValidation": "passed-mp3-frame-parser",
+        "listeningReview": "manual-spot-check-required"
+      }
+    },
+    {
+      "trackId": "audio.music.background.gear-hum-01",
+      "suppliedFilename": "First Gear Hum (1).mp3",
+      "sourceFile": "assets/source/audio/music/general-background-music-v1/audio.music.background.gear-hum-01.source.mp3",
+      "file": "assets/generated/audio/general-background-music-v1/audio.music.background.gear-hum-01.mp3",
+      "sourceSha256": "sha256:eb986ba848dff4029efa54398f6fff7d82bcdb51b0a2c25d87af336af318e6ce",
+      "fileSha256": "sha256:eb986ba848dff4029efa54398f6fff7d82bcdb51b0a2c25d87af336af318e6ce",
+      "sourceBytes": 1363000,
+      "bytes": 1363000,
+      "technical": {
+        "codec": "mp3",
+        "mpegVersion": "1",
+        "sampleRate": 48000,
+        "channels": 2,
+        "channelLayout": "stereo",
+        "frameCount": 2195,
+        "audioBytes": 1336896,
+        "bitrateKbps": 203.021,
+        "durationSeconds": 52.68,
+        "id3v2": true,
+        "firstFrameOffset": 26104,
+        "browserDecodeSignature": true
+      },
+      "playback": {
+        "bus": "Music",
+        "era": null,
+        "selection": "random-shuffle-bag",
+        "naturalEndAdvances": true,
+        "repeat": false,
+        "immediateRepeatAvoidance": "across-bag-boundaries"
+      },
+      "acceptance": {
+        "runtimeApproved": true,
+        "runtimeConsumer": "apps/web/src/presentation/audio/general-background-music-player.ts",
+        "technicalValidation": "passed-mp3-frame-parser",
+        "listeningReview": "manual-spot-check-required"
+      }
+    },
+    {
+      "trackId": "audio.music.background.gear-hum-02",
+      "suppliedFilename": "First Gear Hum (2).mp3",
+      "sourceFile": "assets/source/audio/music/general-background-music-v1/audio.music.background.gear-hum-02.source.mp3",
+      "file": "assets/generated/audio/general-background-music-v1/audio.music.background.gear-hum-02.mp3",
+      "sourceSha256": "sha256:0fc2010bf081f06b12a026d2a66e20fef2cd908226bc5beb00bad927c376308c",
+      "fileSha256": "sha256:0fc2010bf081f06b12a026d2a66e20fef2cd908226bc5beb00bad927c376308c",
+      "sourceBytes": 1438898,
+      "bytes": 1438898,
+      "technical": {
+        "codec": "mp3",
+        "mpegVersion": "1",
+        "sampleRate": 48000,
+        "channels": 2,
+        "channelLayout": "stereo",
+        "frameCount": 2483,
+        "audioBytes": 1413144,
+        "bitrateKbps": 189.709,
+        "durationSeconds": 59.592,
+        "id3v2": true,
+        "firstFrameOffset": 25754,
+        "browserDecodeSignature": true
+      },
+      "playback": {
+        "bus": "Music",
+        "era": null,
+        "selection": "random-shuffle-bag",
+        "naturalEndAdvances": true,
+        "repeat": false,
+        "immediateRepeatAvoidance": "across-bag-boundaries"
+      },
+      "acceptance": {
+        "runtimeApproved": true,
+        "runtimeConsumer": "apps/web/src/presentation/audio/general-background-music-player.ts",
+        "technicalValidation": "passed-mp3-frame-parser",
+        "listeningReview": "manual-spot-check-required"
+      }
+    },
+    {
+      "trackId": "audio.music.background.gear-hum-03",
+      "suppliedFilename": "First Gear Hum (3).mp3",
+      "sourceFile": "assets/source/audio/music/general-background-music-v1/audio.music.background.gear-hum-03.source.mp3",
+      "file": "assets/generated/audio/general-background-music-v1/audio.music.background.gear-hum-03.mp3",
+      "sourceSha256": "sha256:11847b3469b3b868bf389c3cb026a30862d198dae2cd549f8826082dccc504e2",
+      "fileSha256": "sha256:11847b3469b3b868bf389c3cb026a30862d198dae2cd549f8826082dccc504e2",
+      "sourceBytes": 3138678,
+      "bytes": 3138678,
+      "technical": {
+        "codec": "mp3",
+        "mpegVersion": "1",
+        "sampleRate": 48000,
+        "channels": 2,
+        "channelLayout": "stereo",
+        "frameCount": 5098,
+        "audioBytes": 3115872,
+        "bitrateKbps": 203.732,
+        "durationSeconds": 122.352,
+        "id3v2": true,
+        "firstFrameOffset": 22806,
+        "browserDecodeSignature": true
+      },
+      "playback": {
+        "bus": "Music",
+        "era": null,
+        "selection": "random-shuffle-bag",
+        "naturalEndAdvances": true,
+        "repeat": false,
+        "immediateRepeatAvoidance": "across-bag-boundaries"
+      },
+      "acceptance": {
+        "runtimeApproved": true,
+        "runtimeConsumer": "apps/web/src/presentation/audio/general-background-music-player.ts",
+        "technicalValidation": "passed-mp3-frame-parser",
+        "listeningReview": "manual-spot-check-required"
+      }
+    }
+  ]
+}

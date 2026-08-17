@@ -1,0 +1,145 @@
+@media (max-width: 780px) {
+  .local-flow-chain {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3px;
+  }
+
+  .local-flow-slot {
+    display: grid;
+    min-height: 88px;
+    width: 100%;
+    grid-template-columns: 40px minmax(0, 1fr);
+    align-items: start;
+    gap: 4px 9px;
+    padding: 8px 10px;
+  }
+
+  .local-flow-slot:not(.is-first-failure) {
+    min-height: 72px;
+    grid-template-columns:
+      34px minmax(0, 1fr) minmax(64px, auto);
+    gap: 2px 7px;
+    padding: 6px 8px;
+  }
+
+  .local-flow-slot-label {
+    grid-column: 1 / -1;
+  }
+
+  .local-flow-slot .local-flow-glyph {
+    grid-column: 1;
+    grid-row: 2 / span 4;
+  }
+
+  .local-flow-entity,
+  .local-flow-state,
+  .local-flow-direction,
+  .local-flow-item,
+  .local-flow-position {
+    grid-column: 2;
+  }
+
+  .local-flow-slot:not(.is-first-failure)
+    .local-flow-locate-action {
+    grid-row: 2 / span 6;
+    grid-column: 3;
+    width: auto;
+    min-height: 44px;
+    align-self: center;
+    justify-content: center;
+    padding: 5px 6px;
+    border: 1px dotted var(--flow);
+    text-align: center;
+  }
+
+  .local-flow-slot:not(.is-first-failure)
+    .local-flow-locate-action > span {
+    display: none;
+  }
+
+  .local-flow-slot.is-first-failure
+    .local-flow-locate-action {
+    grid-column: 2;
+    min-height: 32px;
+  }
+
+  .local-flow-position {
+    margin-top: 0;
+  }
+
+  .local-flow-failure-copy {
+    grid-column: 1 / -1;
+  }
+
+  .local-flow-connection {
+    display: grid;
+    width: 100%;
+    min-height: 24px;
+    grid-template-columns: 1fr 18px 1fr;
+    align-items: center;
+    gap: 8px;
+    text-align: left;
+  }
+
+  .local-flow-connection i {
+    width: 14px;
+    height: 22px;
+    grid-column: 2;
+  }
+
+  .local-flow-connection i::before {
+    top: 0;
+    right: auto;
+    bottom: 6px;
+    left: 6px;
+    border-top: 0;
+    border-left: 2px solid currentColor;
+  }
+
+  .local-flow-connection i::after {
+    top: auto;
+    right: auto;
+    bottom: 2px;
+    left: 3px;
+    border: 0;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+  }
+
+  .local-flow-connection > span {
+    grid-column: 3;
+  }
+
+  .local-flow-connection.is-rejected i {
+    background:
+      linear-gradient(
+        0deg,
+        transparent calc(50% - 1px),
+        currentColor calc(50% - 1px) calc(50% + 1px),
+        transparent calc(50% + 1px)
+      );
+  }
+
+  .local-flow-connection.is-disconnected i::before {
+    border-left-style: dashed;
+  }
+
+  .local-flow-connection.is-unknown i::before {
+    border-left-style: dotted;
+  }
+
+  .local-flow-connection.is-terminal i::before {
+    border-left-style: double;
+    border-left-width: 4px;
+  }
+
+  .local-flow-connection.is-terminal i::after {
+    bottom: 0;
+    left: 2px;
+    width: 10px;
+    height: 3px;
+    background: currentColor;
+    transform: none;
+  }
+}

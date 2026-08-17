@@ -1,0 +1,1838 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1",
+  "status": "ag05-consumable-production",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "worldCellSize": 56,
+  "worldIdentityLogicalSize": [
+    64,
+    64
+  ],
+  "roleAnchorPolicy": "identity/contact-shadow/flame/emissive use building anchor; normalized local-light mask uses center anchor [0.5,0.5] and Runtime rangeCells scaling",
+  "motion": {
+    "frameCount": 6,
+    "frameDurationMs": 100,
+    "loop": true,
+    "deterministicSequence": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "reducedMotionFrame": 2
+  },
+  "records": [
+    {
+      "buildingId": "building.fireseed.torch",
+      "nameZh": "火把",
+      "assetSetId": "asset.building.fireseed.torch",
+      "profileId": "lighting-profile.fireseed-torch",
+      "footprint": [
+        1,
+        1
+      ],
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "pivot": [
+        32.0,
+        58.88
+      ],
+      "logicalSize": [
+        64,
+        64
+      ],
+      "visibleTarget": [
+        36,
+        58
+      ],
+      "temperatureKelvin": 2400,
+      "rangeCells": 4,
+      "clarityPermille": 550,
+      "technologyId": "technology.fireseed.build.03-timber-structure",
+      "sourceAuthority": {
+        "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/sources/imagegen-scale-correction-v2/building.fireseed.torch.compact-identity.raw.png",
+        "sha256": "f4f9d21082087ff058493d9950e959295f10b7c03b2f0954b1f170a228103f85",
+        "tool": "built-in-imagegen-edit"
+      },
+      "normalizedAuthority": {
+        "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/sources/imagegen-final-authority/building.fireseed.torch.accepted-identity-1024.png",
+        "sha256": "f25b27bdbd55bb16247d55f97fb81ebbe2f764bfd5a4cda16f57c55f5cdc3c9c",
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      "supersededScaleEvidence": {
+        "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/sources/imagegen-final-authority/building.fireseed.torch.accepted-identity-1024.png",
+        "sha256": "e6d3759ff710eb15e74bae432c9f1f3e87ac5374862a4ce6d740639b56d8f608",
+        "active": false
+      },
+      "layerAnchors": {
+        "identity": [
+          0.5,
+          0.92
+        ],
+        "contact-shadow": [
+          0.5,
+          0.92
+        ],
+        "flame": [
+          0.5,
+          0.92
+        ],
+        "emissive-mask": [
+          0.5,
+          0.92
+        ],
+        "local-light-mask": [
+          0.5,
+          0.5
+        ]
+      },
+      "productionMasters": {
+        "identity": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/identity/asset.building.fireseed.torch.identity.master-1024.png",
+          "sha256": "e59490016f4db1b897b98e8006e2893e8276c868a80b320b65f2e7671ba43db1"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/contact-shadow/asset.building.fireseed.torch.contact-shadow.master-1024.png",
+          "sha256": "0407b2d8dcd3cfbef415c791c33e10d247a8754ee3911110b12d863c9cf5d6fa"
+        },
+        "emissive-mask": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/emissive-mask/asset.building.fireseed.torch.emissive-mask.master-1024.png",
+          "sha256": "ec34a75b0b0cc11b09e3d6d760ab0551dc7e7abf8f509f19abe8286082eaaf71"
+        },
+        "local-light-mask": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/local-light-mask/asset.building.fireseed.torch.local-light-mask.master-1024.png",
+          "sha256": "b640c28f3ce2e3a975dd0354bed78d6508eafbf61f66507f2f8d1d728c53242e"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/catalog-thumbnail/asset.building.fireseed.torch.catalog-thumbnail.master-1024.png",
+          "sha256": "c865bdc711c6c689f702387b542b861d1509d9d31c41570e58a5db2224a85399"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/compact-icon/asset.building.fireseed.torch.compact-icon.master-1024.png",
+          "sha256": "bd03779a641d262cbc1646039e54e8c8bbf53d65856d1b33cbea9d9c44764613"
+        }
+      },
+      "flameFrames": [
+        {
+          "stableFrameId": "asset.building.fireseed.torch.flame.frame-00",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.torch.flame.frame-00.master-1024.png",
+          "sha256": "1339417b61aecdc3bd3ced4ef143b4d65a5ebdc797bcbd78fbf90af66b4ba9f6"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.torch.flame.frame-01",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.torch.flame.frame-01.master-1024.png",
+          "sha256": "9dfbde39e9b8c8f8b68b576442b4d96f6cf0aaea19653558152e23e1b3c85da2"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.torch.flame.frame-02",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.torch.flame.frame-02.master-1024.png",
+          "sha256": "f054689ebebed58f8cc5868b5a4e1d96ff533789ce2d8f7f71ac45e8e9382180"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.torch.flame.frame-03",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.torch.flame.frame-03.master-1024.png",
+          "sha256": "1d7d2fccfb59a2c0397a719d2699ed21317c67224edcdaac631a985ccd109557"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.torch.flame.frame-04",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.torch.flame.frame-04.master-1024.png",
+          "sha256": "4b4cbb8ac33978307709e5fd6063b6c63a6e7ff92955186405b7196399f79396"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.torch.flame.frame-05",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.torch.flame.frame-05.master-1024.png",
+          "sha256": "9c743a32e879d651ca55224fcbcccad48a413eea30a49b7654243d42e5636578"
+        }
+      ]
+    },
+    {
+      "buildingId": "building.fireseed.campfire",
+      "nameZh": "篝火",
+      "assetSetId": "asset.building.fireseed.campfire",
+      "profileId": "lighting-profile.fireseed-campfire",
+      "footprint": [
+        2,
+        2
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        32.0,
+        32.0
+      ],
+      "logicalSize": [
+        64,
+        64
+      ],
+      "visibleTarget": [
+        47,
+        48
+      ],
+      "temperatureKelvin": 2000,
+      "rangeCells": 7,
+      "clarityPermille": 780,
+      "technologyId": "technology.fireseed.build.03-timber-structure",
+      "sourceAuthority": {
+        "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/sources/imagegen-scale-correction-v2/building.fireseed.campfire.compact-identity.raw.png",
+        "sha256": "c0bab59af7edc3cf737dc8dc2f16df68b1706d9e1809da454edd0ffa37156708",
+        "tool": "built-in-imagegen-edit"
+      },
+      "normalizedAuthority": {
+        "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/sources/imagegen-final-authority/building.fireseed.campfire.accepted-identity-1024.png",
+        "sha256": "06fb158bf234df68e70260336386739241a997d2f3e9850214751dc80d8363bc",
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      "supersededScaleEvidence": {
+        "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/sources/imagegen-final-authority/building.fireseed.campfire.accepted-identity-1024.png",
+        "sha256": "89b813693bf95b2015d7b7021f34224f02ff3f8143865dc107b2752f77eca97c",
+        "active": false
+      },
+      "layerAnchors": {
+        "identity": [
+          0.5,
+          0.5
+        ],
+        "contact-shadow": [
+          0.5,
+          0.5
+        ],
+        "flame": [
+          0.5,
+          0.5
+        ],
+        "emissive-mask": [
+          0.5,
+          0.5
+        ],
+        "local-light-mask": [
+          0.5,
+          0.5
+        ]
+      },
+      "productionMasters": {
+        "identity": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/identity/asset.building.fireseed.campfire.identity.master-1024.png",
+          "sha256": "c7116352483fd2c3f0588291e8517a71fa71928a71737f27f886f67c52d60278"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/contact-shadow/asset.building.fireseed.campfire.contact-shadow.master-1024.png",
+          "sha256": "9da7fbd6d255f9927b2b7522f23cfc5dfcef2815667b078a9bca65c6800c6b9a"
+        },
+        "emissive-mask": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/emissive-mask/asset.building.fireseed.campfire.emissive-mask.master-1024.png",
+          "sha256": "cbce4166067c28024a6319ed807e7305b21f245e13b1320a77e30fd9c2fe6648"
+        },
+        "local-light-mask": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/local-light-mask/asset.building.fireseed.campfire.local-light-mask.master-1024.png",
+          "sha256": "553923072a4081a22ca90e9018fc05b1709ca11a7ed84ee2d422f2e8fcd6fdcb"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/catalog-thumbnail/asset.building.fireseed.campfire.catalog-thumbnail.master-1024.png",
+          "sha256": "74efd9e5795081acec9c4a2e4d78f8ac01713e5f80902d57171c146bdf6bc8c3"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/compact-icon/asset.building.fireseed.campfire.compact-icon.master-1024.png",
+          "sha256": "0b427902d6e33b7be21cb8250856101d32613843fb20aee285feb8601c4a229c"
+        }
+      },
+      "flameFrames": [
+        {
+          "stableFrameId": "asset.building.fireseed.campfire.flame.frame-00",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.campfire.flame.frame-00.master-1024.png",
+          "sha256": "9747ca8a6238eb4ecd6c315436560bc5de9ddd135a543ae01b4c1020a591a9b6"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.campfire.flame.frame-01",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.campfire.flame.frame-01.master-1024.png",
+          "sha256": "1093e9f166b01f0768ef3a729e571d13fe507561467e5865f656946c76a15c0f"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.campfire.flame.frame-02",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.campfire.flame.frame-02.master-1024.png",
+          "sha256": "a37f954b72b26c8d186f2bfeec600d8ba1d360662c33fc95ddb3ebb80eb99fde"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.campfire.flame.frame-03",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.campfire.flame.frame-03.master-1024.png",
+          "sha256": "a88f41b0bebd0d4c395bc535ce9067704abd3b0a188435fbfd274a3cb25b6649"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.campfire.flame.frame-04",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.campfire.flame.frame-04.master-1024.png",
+          "sha256": "4027da72ff32b7bc1c13fa6e7eadd57ab1b64e4f2c9257e14e70b17e8869fcff"
+        },
+        {
+          "stableFrameId": "asset.building.fireseed.campfire.flame.frame-05",
+          "path": "assets/source/sprites/v5-fireseed-standalone-lighting-buildings-v1/production-masters/flame/asset.building.fireseed.campfire.flame.frame-05.master-1024.png",
+          "sha256": "4610216f06d4540f0a1b21a23cdd658c7364da0d2f21d1ed01ac7c5d7e8e0bea"
+        }
+      ]
+    }
+  ],
+  "roles": {
+    "identity": {
+      "1x": {
+        "atlas": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/identity/body@1x.png",
+          "sha256": "1ae9c291861e8632bcdf60750689a7001ae7511991b57cbdcab76397e2f7994c",
+          "size": [
+            144,
+            72
+          ]
+        },
+        "logicalFrameSize": [
+          64,
+          64
+        ],
+        "densityScale": 1,
+        "padding": 4,
+        "cellSize": [
+          72,
+          72
+        ],
+        "frames": [
+          {
+            "stableFrameId": "asset.building.fireseed.torch.identity",
+            "buildingId": "building.fireseed.torch",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/identity/frames/asset.building.fireseed.torch.identity@1x.png",
+            "sha256": "f0226bb0e8be84f657316e95d549d02f8ddef091e4195cdda8e672f599e0704e",
+            "densityScale": 1,
+            "rect": [
+              4,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              32.0,
+              58.88
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.identity",
+            "buildingId": "building.fireseed.campfire",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/identity/frames/asset.building.fireseed.campfire.identity@1x.png",
+            "sha256": "779600a2d65aeb5d211a8f87f2dd287455ae651211d86749260e3ec2ed680b37",
+            "densityScale": 1,
+            "rect": [
+              76,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              32.0,
+              32.0
+            ]
+          }
+        ]
+      },
+      "2x": {
+        "atlas": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/identity/body@2x.png",
+          "sha256": "2196bedd2d23dc31722e90bd9408157dc470a74301d4949502bab124d4a9c6b0",
+          "size": [
+            288,
+            144
+          ]
+        },
+        "logicalFrameSize": [
+          64,
+          64
+        ],
+        "densityScale": 2,
+        "padding": 8,
+        "cellSize": [
+          144,
+          144
+        ],
+        "frames": [
+          {
+            "stableFrameId": "asset.building.fireseed.torch.identity",
+            "buildingId": "building.fireseed.torch",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/identity/frames/asset.building.fireseed.torch.identity@2x.png",
+            "sha256": "5843fe4be948cd3f4490b905b94b861a1617fb5f30a038c931e47c3c4f0b01ee",
+            "densityScale": 2,
+            "rect": [
+              8,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              64.0,
+              117.76
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.identity",
+            "buildingId": "building.fireseed.campfire",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/identity/frames/asset.building.fireseed.campfire.identity@2x.png",
+            "sha256": "15c007c0e30403e9eedfd59d1ded0eb9ab07c2ed52b2a4d355060599e9450771",
+            "densityScale": 2,
+            "rect": [
+              152,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              64.0,
+              64.0
+            ]
+          }
+        ]
+      }
+    },
+    "contact-shadow": {
+      "1x": {
+        "atlas": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/contact-shadow/body@1x.png",
+          "sha256": "4a494acaa2b2202dd586cf3dade5b0b7b0650a32ed516babc9fd83228f912726",
+          "size": [
+            144,
+            72
+          ]
+        },
+        "logicalFrameSize": [
+          64,
+          64
+        ],
+        "densityScale": 1,
+        "padding": 4,
+        "cellSize": [
+          72,
+          72
+        ],
+        "frames": [
+          {
+            "stableFrameId": "asset.building.fireseed.torch.contact-shadow",
+            "buildingId": "building.fireseed.torch",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/contact-shadow/frames/asset.building.fireseed.torch.contact-shadow@1x.png",
+            "sha256": "cf236b65998d42ba90633eb65dfd79846bf6ea03c8e4ced3e42c201f37229e29",
+            "densityScale": 1,
+            "rect": [
+              4,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              32.0,
+              58.88
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.contact-shadow",
+            "buildingId": "building.fireseed.campfire",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/contact-shadow/frames/asset.building.fireseed.campfire.contact-shadow@1x.png",
+            "sha256": "bbff1260fa3c78703b0f20933173738aab9edcf80b74f9682ebf00333b455142",
+            "densityScale": 1,
+            "rect": [
+              76,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              32.0,
+              32.0
+            ]
+          }
+        ]
+      },
+      "2x": {
+        "atlas": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/contact-shadow/body@2x.png",
+          "sha256": "8f05e80035b3279be528176d5de87210699d48f164a1b03c7b33efaff57c0f42",
+          "size": [
+            288,
+            144
+          ]
+        },
+        "logicalFrameSize": [
+          64,
+          64
+        ],
+        "densityScale": 2,
+        "padding": 8,
+        "cellSize": [
+          144,
+          144
+        ],
+        "frames": [
+          {
+            "stableFrameId": "asset.building.fireseed.torch.contact-shadow",
+            "buildingId": "building.fireseed.torch",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/contact-shadow/frames/asset.building.fireseed.torch.contact-shadow@2x.png",
+            "sha256": "61476a2a503182ffcb4144d77c4c1156fafd3aa6a1e68131682f43c46d7a1a6f",
+            "densityScale": 2,
+            "rect": [
+              8,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              64.0,
+              117.76
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.contact-shadow",
+            "buildingId": "building.fireseed.campfire",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/contact-shadow/frames/asset.building.fireseed.campfire.contact-shadow@2x.png",
+            "sha256": "3ea11d0d0115b4b0dd6d74578c3af918fb1c5ada49f93f4ba0c461be908a2029",
+            "densityScale": 2,
+            "rect": [
+              152,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              64.0,
+              64.0
+            ]
+          }
+        ]
+      }
+    },
+    "emissive-mask": {
+      "1x": {
+        "atlas": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/emissive-mask/body@1x.png",
+          "sha256": "4236f472e0fa1e512fb83103a02891b910135451a6e56f17b6633630ca1363e7",
+          "size": [
+            144,
+            72
+          ]
+        },
+        "logicalFrameSize": [
+          64,
+          64
+        ],
+        "densityScale": 1,
+        "padding": 4,
+        "cellSize": [
+          72,
+          72
+        ],
+        "frames": [
+          {
+            "stableFrameId": "asset.building.fireseed.torch.emissive-mask",
+            "buildingId": "building.fireseed.torch",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/emissive-mask/frames/asset.building.fireseed.torch.emissive-mask@1x.png",
+            "sha256": "ec4abcdba5ca83355fad481691a080604a0dde2d24317cd0903b24d22d2ad6f8",
+            "densityScale": 1,
+            "rect": [
+              4,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              32.0,
+              58.88
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.emissive-mask",
+            "buildingId": "building.fireseed.campfire",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/emissive-mask/frames/asset.building.fireseed.campfire.emissive-mask@1x.png",
+            "sha256": "121e314d8c947d78b74367ab32e872f3600c5876bb2c8174fd0c434c55e115c2",
+            "densityScale": 1,
+            "rect": [
+              76,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              32.0,
+              32.0
+            ]
+          }
+        ]
+      },
+      "2x": {
+        "atlas": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/emissive-mask/body@2x.png",
+          "sha256": "abe678a779298d9284c3b1bd8825d3f886f1035279387c6f9a9f129cc8e9dd3d",
+          "size": [
+            288,
+            144
+          ]
+        },
+        "logicalFrameSize": [
+          64,
+          64
+        ],
+        "densityScale": 2,
+        "padding": 8,
+        "cellSize": [
+          144,
+          144
+        ],
+        "frames": [
+          {
+            "stableFrameId": "asset.building.fireseed.torch.emissive-mask",
+            "buildingId": "building.fireseed.torch",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/emissive-mask/frames/asset.building.fireseed.torch.emissive-mask@2x.png",
+            "sha256": "b0f3d6705fe4f7e4c94019c181100a6ad00b8ac26294587f57a33429c94feca9",
+            "densityScale": 2,
+            "rect": [
+              8,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              64.0,
+              117.76
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.emissive-mask",
+            "buildingId": "building.fireseed.campfire",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/emissive-mask/frames/asset.building.fireseed.campfire.emissive-mask@2x.png",
+            "sha256": "c4dd76d5ba3125f5b08d28ee356998ce2d2a134626e474063c8890037e0e3bd5",
+            "densityScale": 2,
+            "rect": [
+              152,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              64.0,
+              64.0
+            ]
+          }
+        ]
+      }
+    },
+    "local-light-mask": {
+      "1x": {
+        "atlas": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/local-light-mask/body@1x.png",
+          "sha256": "9b282630212c94ebd893bafa78737489b413f2e21d6bc3278a5233933dac4499",
+          "size": [
+            272,
+            136
+          ]
+        },
+        "logicalFrameSize": [
+          128,
+          128
+        ],
+        "densityScale": 1,
+        "padding": 4,
+        "cellSize": [
+          136,
+          136
+        ],
+        "frames": [
+          {
+            "stableFrameId": "asset.building.fireseed.torch.local-light-mask",
+            "buildingId": "building.fireseed.torch",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/local-light-mask/frames/asset.building.fireseed.torch.local-light-mask@1x.png",
+            "sha256": "1ef84fc136e3a4b0a0a506a048a7034b2c7055be1a7849611144199c8ac33b03",
+            "densityScale": 1,
+            "rect": [
+              4,
+              4,
+              128,
+              128
+            ],
+            "logicalSize": [
+              128,
+              128
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              64.0,
+              64.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.local-light-mask",
+            "buildingId": "building.fireseed.campfire",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/local-light-mask/frames/asset.building.fireseed.campfire.local-light-mask@1x.png",
+            "sha256": "2f085ef35823e537dd7421871fc2a9f8429b38990326e8eac61e06c8bc967461",
+            "densityScale": 1,
+            "rect": [
+              140,
+              4,
+              128,
+              128
+            ],
+            "logicalSize": [
+              128,
+              128
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              64.0,
+              64.0
+            ]
+          }
+        ]
+      },
+      "2x": {
+        "atlas": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/local-light-mask/body@2x.png",
+          "sha256": "799011b1a0930379edf86ad5d573e4512df60bc2d435edb89ae70389e1a36561",
+          "size": [
+            544,
+            272
+          ]
+        },
+        "logicalFrameSize": [
+          128,
+          128
+        ],
+        "densityScale": 2,
+        "padding": 8,
+        "cellSize": [
+          272,
+          272
+        ],
+        "frames": [
+          {
+            "stableFrameId": "asset.building.fireseed.torch.local-light-mask",
+            "buildingId": "building.fireseed.torch",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/local-light-mask/frames/asset.building.fireseed.torch.local-light-mask@2x.png",
+            "sha256": "2bf7a08caf64d25e8cf8637c31893ee651c360c722f233b90e323f8f3921b131",
+            "densityScale": 2,
+            "rect": [
+              8,
+              8,
+              256,
+              256
+            ],
+            "logicalSize": [
+              128,
+              128
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              128.0,
+              128.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.local-light-mask",
+            "buildingId": "building.fireseed.campfire",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/local-light-mask/frames/asset.building.fireseed.campfire.local-light-mask@2x.png",
+            "sha256": "9da1285ea4081b81036267acb7aa07f566cd659903e1772655eaf1f08bde0a1e",
+            "densityScale": 2,
+            "rect": [
+              280,
+              8,
+              256,
+              256
+            ],
+            "logicalSize": [
+              128,
+              128
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              128.0,
+              128.0
+            ]
+          }
+        ]
+      }
+    },
+    "catalog-thumbnail": {
+      "1x": {
+        "atlas": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/catalog-thumbnail/body@1x.png",
+          "sha256": "1ae2e0ef6b2066f67a6a4a4979ed4d641c1fc551cc80be0da3e0babeb3c976e3",
+          "size": [
+            304,
+            152
+          ]
+        },
+        "logicalFrameSize": [
+          144,
+          144
+        ],
+        "densityScale": 1,
+        "padding": 4,
+        "cellSize": [
+          152,
+          152
+        ],
+        "frames": [
+          {
+            "stableFrameId": "asset.building.fireseed.torch.catalog-thumbnail",
+            "buildingId": "building.fireseed.torch",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/catalog-thumbnail/frames/asset.building.fireseed.torch.catalog-thumbnail@1x.png",
+            "sha256": "a79d7349bd6e479a99492c9bc91118785ba9b2394e799f8b388965da6ce48f41",
+            "densityScale": 1,
+            "rect": [
+              4,
+              4,
+              144,
+              144
+            ],
+            "logicalSize": [
+              144,
+              144
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              72.0,
+              72.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.catalog-thumbnail",
+            "buildingId": "building.fireseed.campfire",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/catalog-thumbnail/frames/asset.building.fireseed.campfire.catalog-thumbnail@1x.png",
+            "sha256": "8f7fc432fc77988f17b5e5887a1fd393bd5a388594b08a49b19b198ea821d7a5",
+            "densityScale": 1,
+            "rect": [
+              156,
+              4,
+              144,
+              144
+            ],
+            "logicalSize": [
+              144,
+              144
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              72.0,
+              72.0
+            ]
+          }
+        ]
+      },
+      "2x": {
+        "atlas": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/catalog-thumbnail/body@2x.png",
+          "sha256": "f70e4b57573b67b43b00e43d8738f513bfd7d7a5a2adb3b26d8f2e4b83f05cb5",
+          "size": [
+            608,
+            304
+          ]
+        },
+        "logicalFrameSize": [
+          144,
+          144
+        ],
+        "densityScale": 2,
+        "padding": 8,
+        "cellSize": [
+          304,
+          304
+        ],
+        "frames": [
+          {
+            "stableFrameId": "asset.building.fireseed.torch.catalog-thumbnail",
+            "buildingId": "building.fireseed.torch",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/catalog-thumbnail/frames/asset.building.fireseed.torch.catalog-thumbnail@2x.png",
+            "sha256": "4efa82f99278e25ada463baefe91c51053b5faab5096a52edc97373e555d0adf",
+            "densityScale": 2,
+            "rect": [
+              8,
+              8,
+              288,
+              288
+            ],
+            "logicalSize": [
+              144,
+              144
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              144.0,
+              144.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.catalog-thumbnail",
+            "buildingId": "building.fireseed.campfire",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/catalog-thumbnail/frames/asset.building.fireseed.campfire.catalog-thumbnail@2x.png",
+            "sha256": "58ff4898b26494d90d4814012d0f6841df2a004bceda6cb01f7afbc39dd28e05",
+            "densityScale": 2,
+            "rect": [
+              312,
+              8,
+              288,
+              288
+            ],
+            "logicalSize": [
+              144,
+              144
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              144.0,
+              144.0
+            ]
+          }
+        ]
+      }
+    },
+    "compact-icon": {
+      "1x": {
+        "atlas": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/compact-icon/body@1x.png",
+          "sha256": "9355850cea9c6bdec2d099e320facfb92304bae5c6634fc4b91af90fbeb866cd",
+          "size": [
+            112,
+            56
+          ]
+        },
+        "logicalFrameSize": [
+          48,
+          48
+        ],
+        "densityScale": 1,
+        "padding": 4,
+        "cellSize": [
+          56,
+          56
+        ],
+        "frames": [
+          {
+            "stableFrameId": "asset.building.fireseed.torch.compact-icon",
+            "buildingId": "building.fireseed.torch",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/compact-icon/frames/asset.building.fireseed.torch.compact-icon@1x.png",
+            "sha256": "9d863755f49d27d63d9604d9c521015075e4c0d6935970663c4c8e6e4a971285",
+            "densityScale": 1,
+            "rect": [
+              4,
+              4,
+              48,
+              48
+            ],
+            "logicalSize": [
+              48,
+              48
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              24.0,
+              24.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.compact-icon",
+            "buildingId": "building.fireseed.campfire",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/compact-icon/frames/asset.building.fireseed.campfire.compact-icon@1x.png",
+            "sha256": "b9d4fb9c43ba7258f0b9e72f144de74cab1c30f47c3246e24bf0191685b68962",
+            "densityScale": 1,
+            "rect": [
+              60,
+              4,
+              48,
+              48
+            ],
+            "logicalSize": [
+              48,
+              48
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              24.0,
+              24.0
+            ]
+          }
+        ]
+      },
+      "2x": {
+        "atlas": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/compact-icon/body@2x.png",
+          "sha256": "f296a040f6ae0cbb0cc9aff63b07a19c92dcca8399114b6c71b7c87dd6c5870c",
+          "size": [
+            224,
+            112
+          ]
+        },
+        "logicalFrameSize": [
+          48,
+          48
+        ],
+        "densityScale": 2,
+        "padding": 8,
+        "cellSize": [
+          112,
+          112
+        ],
+        "frames": [
+          {
+            "stableFrameId": "asset.building.fireseed.torch.compact-icon",
+            "buildingId": "building.fireseed.torch",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/compact-icon/frames/asset.building.fireseed.torch.compact-icon@2x.png",
+            "sha256": "2c5e0fc6741de27f84cf3031d5a102ce11fc9f94717b579481c787bd03e43a17",
+            "densityScale": 2,
+            "rect": [
+              8,
+              8,
+              96,
+              96
+            ],
+            "logicalSize": [
+              48,
+              48
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              48.0,
+              48.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.compact-icon",
+            "buildingId": "building.fireseed.campfire",
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/compact-icon/frames/asset.building.fireseed.campfire.compact-icon@2x.png",
+            "sha256": "0118c4920fac0e89bca0803b7394172c0cccb0dbe956a8ea7266783759a8ba39",
+            "densityScale": 2,
+            "rect": [
+              120,
+              8,
+              96,
+              96
+            ],
+            "logicalSize": [
+              48,
+              48
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              48.0,
+              48.0
+            ]
+          }
+        ]
+      }
+    },
+    "flame": {
+      "1x": {
+        "atlas": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/body@1x.png",
+          "sha256": "cd7d24ca52dd3896ea8db1744b275795b8ff72c662ac0c351f20caf216e141ff",
+          "size": [
+            864,
+            72
+          ]
+        },
+        "logicalFrameSize": [
+          64,
+          64
+        ],
+        "densityScale": 1,
+        "padding": 4,
+        "cellSize": [
+          72,
+          72
+        ],
+        "frames": [
+          {
+            "stableFrameId": "asset.building.fireseed.torch.flame.frame-00",
+            "buildingId": "building.fireseed.torch",
+            "frameIndex": 0,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.torch.flame.frame-00@1x.png",
+            "sha256": "7eb6dab37ac30398c10a78090056c19f2d03cd0d82ead92fc29df26c44e8f8f0",
+            "densityScale": 1,
+            "rect": [
+              4,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              32.0,
+              58.88
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.torch.flame.frame-01",
+            "buildingId": "building.fireseed.torch",
+            "frameIndex": 1,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.torch.flame.frame-01@1x.png",
+            "sha256": "04f02e0d9dfdac1f9a91785443a6460f8096cbf27e15a562654abaacf13a0885",
+            "densityScale": 1,
+            "rect": [
+              76,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              32.0,
+              58.88
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.torch.flame.frame-02",
+            "buildingId": "building.fireseed.torch",
+            "frameIndex": 2,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.torch.flame.frame-02@1x.png",
+            "sha256": "9f39b05236e8da91396b45eb268fa48985a9914395ef59bc0fac2d7ebd54126a",
+            "densityScale": 1,
+            "rect": [
+              148,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              32.0,
+              58.88
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.torch.flame.frame-03",
+            "buildingId": "building.fireseed.torch",
+            "frameIndex": 3,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.torch.flame.frame-03@1x.png",
+            "sha256": "18c5569bb7e56b7c71bf7efa5593d8f04563844c497d079135b44663d8332a6c",
+            "densityScale": 1,
+            "rect": [
+              220,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              32.0,
+              58.88
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.torch.flame.frame-04",
+            "buildingId": "building.fireseed.torch",
+            "frameIndex": 4,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.torch.flame.frame-04@1x.png",
+            "sha256": "6240616857858d05aae9a0e9cd66638fcced5ca1ce5b97016abe2cbe86d9479d",
+            "densityScale": 1,
+            "rect": [
+              292,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              32.0,
+              58.88
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.torch.flame.frame-05",
+            "buildingId": "building.fireseed.torch",
+            "frameIndex": 5,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.torch.flame.frame-05@1x.png",
+            "sha256": "ba3941a2c60159bb659eb3ab6bff9a36738350c1ec75c858de8734fdcd4ffd5c",
+            "densityScale": 1,
+            "rect": [
+              364,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              32.0,
+              58.88
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.flame.frame-00",
+            "buildingId": "building.fireseed.campfire",
+            "frameIndex": 0,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.campfire.flame.frame-00@1x.png",
+            "sha256": "50bab4ffefc2be3a623703127ac0a4c39cec97952924557c4fb436dd74f34134",
+            "densityScale": 1,
+            "rect": [
+              436,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              32.0,
+              32.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.flame.frame-01",
+            "buildingId": "building.fireseed.campfire",
+            "frameIndex": 1,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.campfire.flame.frame-01@1x.png",
+            "sha256": "772876369653ae6723aef1254efdebb3487eff10b43007f6ca8407119d118608",
+            "densityScale": 1,
+            "rect": [
+              508,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              32.0,
+              32.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.flame.frame-02",
+            "buildingId": "building.fireseed.campfire",
+            "frameIndex": 2,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.campfire.flame.frame-02@1x.png",
+            "sha256": "f2c9a348f2bf0002ec07b5928f791d298c21f16863e5aa9d6dcbc4d0a9f4cabe",
+            "densityScale": 1,
+            "rect": [
+              580,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              32.0,
+              32.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.flame.frame-03",
+            "buildingId": "building.fireseed.campfire",
+            "frameIndex": 3,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.campfire.flame.frame-03@1x.png",
+            "sha256": "0e9205fac4f15ed9b637bc2e2fb7db66f162e2b8721f7ab56a8c80bfa6effe78",
+            "densityScale": 1,
+            "rect": [
+              652,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              32.0,
+              32.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.flame.frame-04",
+            "buildingId": "building.fireseed.campfire",
+            "frameIndex": 4,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.campfire.flame.frame-04@1x.png",
+            "sha256": "53275aac716b907394b7379458fa683cfe002ee7e68d584bd7381703969d39b9",
+            "densityScale": 1,
+            "rect": [
+              724,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              32.0,
+              32.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.flame.frame-05",
+            "buildingId": "building.fireseed.campfire",
+            "frameIndex": 5,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.campfire.flame.frame-05@1x.png",
+            "sha256": "2f800768ba9b7a01ef83c01da0d9aeaa7c8ff8595deb037cbed65c2437245097",
+            "densityScale": 1,
+            "rect": [
+              796,
+              4,
+              64,
+              64
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              32.0,
+              32.0
+            ]
+          }
+        ]
+      },
+      "2x": {
+        "atlas": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/body@2x.png",
+          "sha256": "deac99534ea24c47aeeb347886a484eb030752f05c74f4343911089b2789ba2d",
+          "size": [
+            1728,
+            144
+          ]
+        },
+        "logicalFrameSize": [
+          64,
+          64
+        ],
+        "densityScale": 2,
+        "padding": 8,
+        "cellSize": [
+          144,
+          144
+        ],
+        "frames": [
+          {
+            "stableFrameId": "asset.building.fireseed.torch.flame.frame-00",
+            "buildingId": "building.fireseed.torch",
+            "frameIndex": 0,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.torch.flame.frame-00@2x.png",
+            "sha256": "99ceb6f4ecbc027aac201d49e68d6dbcc4c9d91bcaf005117bd43ba2ac7c2a26",
+            "densityScale": 2,
+            "rect": [
+              8,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              64.0,
+              117.76
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.torch.flame.frame-01",
+            "buildingId": "building.fireseed.torch",
+            "frameIndex": 1,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.torch.flame.frame-01@2x.png",
+            "sha256": "d69f1d665e32e782cdc4a94781b223a6ea768017b8aca4bb44eb13e42dae6a6a",
+            "densityScale": 2,
+            "rect": [
+              152,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              64.0,
+              117.76
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.torch.flame.frame-02",
+            "buildingId": "building.fireseed.torch",
+            "frameIndex": 2,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.torch.flame.frame-02@2x.png",
+            "sha256": "13b8922a9c6c25f6eabc2000ef66bfbd397d8d5201d473cbf5228a7d49c50abe",
+            "densityScale": 2,
+            "rect": [
+              296,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              64.0,
+              117.76
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.torch.flame.frame-03",
+            "buildingId": "building.fireseed.torch",
+            "frameIndex": 3,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.torch.flame.frame-03@2x.png",
+            "sha256": "59890f02465fa6d7ef6ea8d7d27c5dc2ea6a2de5c021bf95b61ae1a35bb40893",
+            "densityScale": 2,
+            "rect": [
+              440,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              64.0,
+              117.76
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.torch.flame.frame-04",
+            "buildingId": "building.fireseed.torch",
+            "frameIndex": 4,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.torch.flame.frame-04@2x.png",
+            "sha256": "c01a713b7e2c32361f5cabd4520d9a9e91b112a2fbf153e60de016eb89e832f3",
+            "densityScale": 2,
+            "rect": [
+              584,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              64.0,
+              117.76
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.torch.flame.frame-05",
+            "buildingId": "building.fireseed.torch",
+            "frameIndex": 5,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.torch.flame.frame-05@2x.png",
+            "sha256": "4242976e1ec65ae96e2ca033939a21a413baa68e781b3662d235dead54768fd6",
+            "densityScale": 2,
+            "rect": [
+              728,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.92
+            ],
+            "pivot": [
+              64.0,
+              117.76
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.flame.frame-00",
+            "buildingId": "building.fireseed.campfire",
+            "frameIndex": 0,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.campfire.flame.frame-00@2x.png",
+            "sha256": "da7eeaafc69143c3af8facab3219db13b20cc9916ec35553ee101108e1c6807b",
+            "densityScale": 2,
+            "rect": [
+              872,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              64.0,
+              64.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.flame.frame-01",
+            "buildingId": "building.fireseed.campfire",
+            "frameIndex": 1,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.campfire.flame.frame-01@2x.png",
+            "sha256": "537cc5d0a9c86472ba8de7cca4102fddb57932ba1be5ea3a4213c6fa66c71344",
+            "densityScale": 2,
+            "rect": [
+              1016,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              64.0,
+              64.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.flame.frame-02",
+            "buildingId": "building.fireseed.campfire",
+            "frameIndex": 2,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.campfire.flame.frame-02@2x.png",
+            "sha256": "d027aca8b3e899e8d8277fdd798d222127110d350928ba356aeedec490ffc056",
+            "densityScale": 2,
+            "rect": [
+              1160,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              64.0,
+              64.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.flame.frame-03",
+            "buildingId": "building.fireseed.campfire",
+            "frameIndex": 3,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.campfire.flame.frame-03@2x.png",
+            "sha256": "4e66eca0228b355bb9fbdf8cfe83f4409bddc1f263668b8e813108b9d1276ce6",
+            "densityScale": 2,
+            "rect": [
+              1304,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              64.0,
+              64.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.flame.frame-04",
+            "buildingId": "building.fireseed.campfire",
+            "frameIndex": 4,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.campfire.flame.frame-04@2x.png",
+            "sha256": "b1efcacacf2ca6490bea42b2b34cc7839b9ab11e1254f1832ad397710054a625",
+            "densityScale": 2,
+            "rect": [
+              1448,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              64.0,
+              64.0
+            ]
+          },
+          {
+            "stableFrameId": "asset.building.fireseed.campfire.flame.frame-05",
+            "buildingId": "building.fireseed.campfire",
+            "frameIndex": 5,
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-standalone-lighting-buildings-v1/flame/frames/asset.building.fireseed.campfire.flame.frame-05@2x.png",
+            "sha256": "c130d78986ec5a8f66552cba1d6c57ef2d97c1c5a1eb6a66ab101503d162858c",
+            "densityScale": 2,
+            "rect": [
+              1592,
+              8,
+              128,
+              128
+            ],
+            "logicalSize": [
+              64,
+              64
+            ],
+            "anchor": [
+              0.5,
+              0.5
+            ],
+            "pivot": [
+              64.0,
+              64.0
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1306 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-starseed-material-items-v1",
+  "atlasSetId": "atlas.sprite.v5-starseed-material-items-v1",
+  "status": "production-ready-starseed-materials-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "authority": {
+    "path": "docs/game-design/v5/data/starseed-current-executable-v1.json",
+    "sha256": "ee2055f1cbc5203b977ea947bdf20e7d1dd9159da6f541bc318f7db27091a38b",
+    "status": "ACCEPTED-PRODUCT-FREEZE"
+  },
+  "versionContract": {
+    "contentVersion": "materials.8.0.0-fireseed-frontier-steam-electric-automation-planetary-starseed",
+    "rulesetVersion": "materials.8.0.0-fireseed-frontier-steam-electric-automation-planetary-starseed",
+    "scenarioId": "scenario.mvp.fireseed-frontier-steam-electric-automation-planetary-starseed-100x100",
+    "scenarioVersion": 8,
+    "worldGenerationVersion": 11,
+    "technologyCatalogVersion": "technology-path.current-executable.fireseed-frontier-steam-electric-automation-planetary-starseed-v1",
+    "saveSchemaTarget": "SaveGameV12",
+    "assetManifestIds": [
+      "v5-starseed-native-resource-nodes-v1",
+      "v5-starseed-material-items-v1",
+      "v5-starseed-building-identities-v1"
+    ],
+    "exactTupleRequired": true,
+    "mismatchedTuplePolicy": "reject-fail-closed-preserve-raw"
+  },
+  "currentExecutableCount": 29,
+  "holdExcludedItemIds": [
+    "item.starseed.command-spire",
+    "item.starseed.seed-vault",
+    "item.starseed.founder-memory-lattice",
+    "item.starseed.launch-covenant",
+    "item.starseed.civilization-seed"
+  ],
+  "records": [
+    {
+      "itemId": "item.starseed.regolith-simulant",
+      "labels": {
+        "zh-CN": "星壤模拟料",
+        "en": null,
+        "localizationKey": "content.item.starseed.regolith-simulant.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "raw",
+      "sourceResourceNodeId": "resource-node.starseed.regolith-simulant",
+      "extractorBuildingId": "building.starseed.regolith-harvester",
+      "revealTechnologyId": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.regolith-simulant",
+        "worldItemAssetId": "asset.item.starseed.regolith-simulant.world",
+        "compactHudIconAssetId": "asset.item.starseed.regolith-simulant.icon",
+        "catalogAssetId": "asset.item.starseed.regolith-simulant.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/raw-regolith-simulant.png",
+        "sha256": "31db867eb81d521f2f1fbec16809e533424c0c93f4ce1cc262ae4d9071837a07",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 1
+      },
+      "assetSetId": "asset.item.starseed.regolith-simulant",
+      "worldAssetId": "asset.item.starseed.regolith-simulant.world",
+      "iconAssetId": "asset.item.starseed.regolith-simulant.icon",
+      "catalogAssetId": "asset.item.starseed.regolith-simulant.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.regolith-simulant.world.master-1024.png",
+        "sha256": "82eddf19f9ac44e996cda3c50bd4e08b91e2f991cd2b10389046a21bc48bf303"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.regolith-simulant.icon.master-1024.png",
+        "sha256": "f3c8abbad00fb43aa30bd3afcecd60a0f859638f7ec77f4c5e82572d782bf440"
+      }
+    },
+    {
+      "itemId": "item.starseed.helium-3",
+      "labels": {
+        "zh-CN": "氦三",
+        "en": null,
+        "localizationKey": "content.item.starseed.helium-3.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "raw",
+      "sourceResourceNodeId": "resource-node.starseed.helium-3",
+      "extractorBuildingId": "building.starseed.regolith-harvester",
+      "revealTechnologyId": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.helium-3",
+        "worldItemAssetId": "asset.item.starseed.helium-3.world",
+        "compactHudIconAssetId": "asset.item.starseed.helium-3.icon",
+        "catalogAssetId": "asset.item.starseed.helium-3.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/raw-helium-3.png",
+        "sha256": "a5a41a0bf9290ec2a29d3596a405bedaea4599015b7a6512b1eba1564139220b",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 1
+      },
+      "assetSetId": "asset.item.starseed.helium-3",
+      "worldAssetId": "asset.item.starseed.helium-3.world",
+      "iconAssetId": "asset.item.starseed.helium-3.icon",
+      "catalogAssetId": "asset.item.starseed.helium-3.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.helium-3.world.master-1024.png",
+        "sha256": "75fd8ef0b5b2027406c8eff7e97fb72ed0ff73cdcc7e447fe4d328552037fe43"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.helium-3.icon.master-1024.png",
+        "sha256": "5d173e6ebffa2fdd2cb9e7fe3ce97cc08890666e2831b5311b1f6385235a04e3"
+      }
+    },
+    {
+      "itemId": "item.starseed.superconductive-ore",
+      "labels": {
+        "zh-CN": "超导矿砂",
+        "en": null,
+        "localizationKey": "content.item.starseed.superconductive-ore.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "raw",
+      "sourceResourceNodeId": "resource-node.starseed.superconductive-ore",
+      "extractorBuildingId": "building.starseed.extractor-superconductive-ore",
+      "revealTechnologyId": "technology.starseed.gather.02-helium-three-extraction",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.superconductive-ore",
+        "worldItemAssetId": "asset.item.starseed.superconductive-ore.world",
+        "compactHudIconAssetId": "asset.item.starseed.superconductive-ore.icon",
+        "catalogAssetId": "asset.item.starseed.superconductive-ore.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/raw-superconductive-ore.png",
+        "sha256": "909d13f00e0a38e208a01e77b91b96766e53eb68ced9e7a2caddf7e473cdebcc",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 1
+      },
+      "assetSetId": "asset.item.starseed.superconductive-ore",
+      "worldAssetId": "asset.item.starseed.superconductive-ore.world",
+      "iconAssetId": "asset.item.starseed.superconductive-ore.icon",
+      "catalogAssetId": "asset.item.starseed.superconductive-ore.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.superconductive-ore.world.master-1024.png",
+        "sha256": "02f27c72f059d2eeff2de147d40fc8f857330e4fdaafe7691716d7557b1d32d6"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.superconductive-ore.icon.master-1024.png",
+        "sha256": "de1418ab0b29c6007efd405866e04f36f448323cfb29e6f386878bf46112340b"
+      }
+    },
+    {
+      "itemId": "item.starseed.stellar-ice",
+      "labels": {
+        "zh-CN": "恒星冰",
+        "en": null,
+        "localizationKey": "content.item.starseed.stellar-ice.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "raw",
+      "sourceResourceNodeId": "resource-node.starseed.stellar-ice",
+      "extractorBuildingId": "building.starseed.extractor-stellar-ice",
+      "revealTechnologyId": "technology.starseed.gather.03-superconductive-sorting",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.stellar-ice",
+        "worldItemAssetId": "asset.item.starseed.stellar-ice.world",
+        "compactHudIconAssetId": "asset.item.starseed.stellar-ice.icon",
+        "catalogAssetId": "asset.item.starseed.stellar-ice.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/raw-stellar-ice.png",
+        "sha256": "975e832f16e83bb13b9eb82958e79bedff53616eb404b56ae4571e1a57524be3",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 1
+      },
+      "assetSetId": "asset.item.starseed.stellar-ice",
+      "worldAssetId": "asset.item.starseed.stellar-ice.world",
+      "iconAssetId": "asset.item.starseed.stellar-ice.icon",
+      "catalogAssetId": "asset.item.starseed.stellar-ice.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.stellar-ice.world.master-1024.png",
+        "sha256": "232587cca7b0c460bd70e1e247f5d566d5b2efc9b337f93f1137352065559cb2"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.stellar-ice.icon.master-1024.png",
+        "sha256": "a0eeff0ed5e3d4df37752de3bc02b7180838e9d3cddde0618d278657ce7fc08f"
+      }
+    },
+    {
+      "itemId": "item.starseed.vacuum-ceramic-dust",
+      "labels": {
+        "zh-CN": "真空陶瓷粉",
+        "en": null,
+        "localizationKey": "content.item.starseed.vacuum-ceramic-dust.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "raw",
+      "sourceResourceNodeId": "resource-node.starseed.vacuum-ceramic-dust",
+      "extractorBuildingId": "building.starseed.extractor-vacuum-ceramic-dust",
+      "revealTechnologyId": "technology.starseed.gather.04-stellar-ice-drilling",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.vacuum-ceramic-dust",
+        "worldItemAssetId": "asset.item.starseed.vacuum-ceramic-dust.world",
+        "compactHudIconAssetId": "asset.item.starseed.vacuum-ceramic-dust.icon",
+        "catalogAssetId": "asset.item.starseed.vacuum-ceramic-dust.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/raw-vacuum-ceramic-dust.png",
+        "sha256": "ce3ffb6540b1a3fe8470676f76122cc98c691976601a2f4d9deac4ba150afa4c",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 1
+      },
+      "assetSetId": "asset.item.starseed.vacuum-ceramic-dust",
+      "worldAssetId": "asset.item.starseed.vacuum-ceramic-dust.world",
+      "iconAssetId": "asset.item.starseed.vacuum-ceramic-dust.icon",
+      "catalogAssetId": "asset.item.starseed.vacuum-ceramic-dust.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.vacuum-ceramic-dust.world.master-1024.png",
+        "sha256": "5d92f0f7494c604a61747ece521ba524f27475875b778bf99bda33933629d956"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.vacuum-ceramic-dust.icon.master-1024.png",
+        "sha256": "c88dc21b7b6cd07d34971c2546ee9a1f741c5c84e1726cf361c3bab0c1c447f8"
+      }
+    },
+    {
+      "itemId": "item.starseed.archive-culture",
+      "labels": {
+        "zh-CN": "档案菌种",
+        "en": null,
+        "localizationKey": "content.item.starseed.archive-culture.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "raw",
+      "sourceResourceNodeId": "resource-node.starseed.archive-culture",
+      "extractorBuildingId": "building.starseed.extractor-archive-culture",
+      "revealTechnologyId": "technology.starseed.gather.05-vacuum-ceramic-powder",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.archive-culture",
+        "worldItemAssetId": "asset.item.starseed.archive-culture.world",
+        "compactHudIconAssetId": "asset.item.starseed.archive-culture.icon",
+        "catalogAssetId": "asset.item.starseed.archive-culture.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/raw-archive-culture.png",
+        "sha256": "99f47ba4c8a57342fcc8845ef4e5133516545c5cc58d82280427bb31077bc394",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 1
+      },
+      "assetSetId": "asset.item.starseed.archive-culture",
+      "worldAssetId": "asset.item.starseed.archive-culture.world",
+      "iconAssetId": "asset.item.starseed.archive-culture.icon",
+      "catalogAssetId": "asset.item.starseed.archive-culture.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.archive-culture.world.master-1024.png",
+        "sha256": "d1c182669303d06d6fcff5e0b8ef0f4997f9542aabe6ade63536406d68c7a5a6"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.archive-culture.icon.master-1024.png",
+        "sha256": "dbc93f9589c26bae790278cd4084a8c048e5781d7dd790471f8810fd3b8705e0"
+      }
+    },
+    {
+      "itemId": "item.starseed.superconductor-strand",
+      "labels": {
+        "zh-CN": "超导线束",
+        "en": null,
+        "localizationKey": "content.item.starseed.superconductor-strand.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "一级加工",
+      "materialFamily": "标准材料",
+      "primaryRecipeId": "recipe.starseed.superconductor-strand",
+      "producerBuildingId": "building.starseed.superconductor-foundry",
+      "unlockTechnologyId": "technology.starseed.research.01-superconductive-strands",
+      "workbookProducerBuildingId": "building.starseed.superconductor-foundry",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.superconductor-strand",
+        "worldItemAssetId": "asset.item.starseed.superconductor-strand.world",
+        "compactHudIconAssetId": "asset.item.starseed.superconductor-strand.icon",
+        "catalogAssetId": "asset.item.starseed.superconductor-strand.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-01-foundation-materials.png",
+        "sha256": "ca1afa2eae3bfa5e49361393c4a2123b01634bb4317d4d6706429ae641b28873",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.superconductor-strand",
+      "worldAssetId": "asset.item.starseed.superconductor-strand.world",
+      "iconAssetId": "asset.item.starseed.superconductor-strand.icon",
+      "catalogAssetId": "asset.item.starseed.superconductor-strand.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.superconductor-strand.world.master-1024.png",
+        "sha256": "7f915155d24c2cbdf0e0dbe65678817cbdb09f4410703328643e622fe9f5f128"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.superconductor-strand.icon.master-1024.png",
+        "sha256": "42a48a84ab9ce724c727fa4e1c1fc1bdd00be1aeee2c9d468f9ffd57f7a97064"
+      }
+    },
+    {
+      "itemId": "item.starseed.stellar-alloy",
+      "labels": {
+        "zh-CN": "星种合金",
+        "en": null,
+        "localizationKey": "content.item.starseed.stellar-alloy.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "一级加工",
+      "materialFamily": "标准材料",
+      "primaryRecipeId": "recipe.starseed.stellar-alloy",
+      "producerBuildingId": "building.starseed.superconductor-foundry",
+      "unlockTechnologyId": "technology.starseed.research.01-superconductive-strands",
+      "workbookProducerBuildingId": "building.starseed.fusion-pellet-plant",
+      "producerOverrideReason": "repair-current-producer-before-consumer-cost; ordinary-process.recipe-only",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.stellar-alloy",
+        "worldItemAssetId": "asset.item.starseed.stellar-alloy.world",
+        "compactHudIconAssetId": "asset.item.starseed.stellar-alloy.icon",
+        "catalogAssetId": "asset.item.starseed.stellar-alloy.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-01-foundation-materials.png",
+        "sha256": "ca1afa2eae3bfa5e49361393c4a2123b01634bb4317d4d6706429ae641b28873",
+        "sourceIndex": 1,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.stellar-alloy",
+      "worldAssetId": "asset.item.starseed.stellar-alloy.world",
+      "iconAssetId": "asset.item.starseed.stellar-alloy.icon",
+      "catalogAssetId": "asset.item.starseed.stellar-alloy.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.stellar-alloy.world.master-1024.png",
+        "sha256": "de45037428e9b65f434332d932fa25c88acfb22b6b8af34007d4983c1a3c0870"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.stellar-alloy.icon.master-1024.png",
+        "sha256": "295099de63afca94f067e71edd0e2b6c62cc015126328d421719ea8f59d47d21"
+      }
+    },
+    {
+      "itemId": "item.starseed.fusion-fuel-pellet",
+      "labels": {
+        "zh-CN": "聚变燃料丸",
+        "en": null,
+        "localizationKey": "content.item.starseed.fusion-fuel-pellet.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "一级加工",
+      "materialFamily": "标准材料",
+      "primaryRecipeId": "recipe.starseed.fusion-fuel-pellet",
+      "producerBuildingId": "building.starseed.fusion-pellet-plant",
+      "unlockTechnologyId": "technology.starseed.research.02-starseed-alloys",
+      "workbookProducerBuildingId": "building.starseed.vacuum-ceramic-furnace",
+      "producerOverrideReason": "repair-current-producer-before-consumer-cost; ordinary-process.recipe-only",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.fusion-fuel-pellet",
+        "worldItemAssetId": "asset.item.starseed.fusion-fuel-pellet.world",
+        "compactHudIconAssetId": "asset.item.starseed.fusion-fuel-pellet.icon",
+        "catalogAssetId": "asset.item.starseed.fusion-fuel-pellet.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-01-foundation-materials.png",
+        "sha256": "ca1afa2eae3bfa5e49361393c4a2123b01634bb4317d4d6706429ae641b28873",
+        "sourceIndex": 2,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.fusion-fuel-pellet",
+      "worldAssetId": "asset.item.starseed.fusion-fuel-pellet.world",
+      "iconAssetId": "asset.item.starseed.fusion-fuel-pellet.icon",
+      "catalogAssetId": "asset.item.starseed.fusion-fuel-pellet.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.fusion-fuel-pellet.world.master-1024.png",
+        "sha256": "2710665dcfc8208fb82a4ce0a02bddf943f877f1769c0b1030f8a4203f917da1"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.fusion-fuel-pellet.icon.master-1024.png",
+        "sha256": "9a72fbf5c4a0659faf2370ab9335b15abbab09edd34ad243aab4993183c02249"
+      }
+    },
+    {
+      "itemId": "item.starseed.cryogenic-gel",
+      "labels": {
+        "zh-CN": "低温凝胶",
+        "en": null,
+        "localizationKey": "content.item.starseed.cryogenic-gel.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "一级加工",
+      "materialFamily": "标准材料",
+      "primaryRecipeId": "recipe.starseed.cryogenic-gel",
+      "producerBuildingId": "building.starseed.fusion-pellet-plant",
+      "unlockTechnologyId": "technology.starseed.research.02-starseed-alloys",
+      "workbookProducerBuildingId": "building.starseed.vacuum-ceramic-furnace",
+      "producerOverrideReason": "repair-current-producer-before-consumer-cost; ordinary-process.recipe-only",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.cryogenic-gel",
+        "worldItemAssetId": "asset.item.starseed.cryogenic-gel.world",
+        "compactHudIconAssetId": "asset.item.starseed.cryogenic-gel.icon",
+        "catalogAssetId": "asset.item.starseed.cryogenic-gel.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-01-foundation-materials.png",
+        "sha256": "ca1afa2eae3bfa5e49361393c4a2123b01634bb4317d4d6706429ae641b28873",
+        "sourceIndex": 3,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.cryogenic-gel",
+      "worldAssetId": "asset.item.starseed.cryogenic-gel.world",
+      "iconAssetId": "asset.item.starseed.cryogenic-gel.icon",
+      "catalogAssetId": "asset.item.starseed.cryogenic-gel.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.cryogenic-gel.world.master-1024.png",
+        "sha256": "4716eaedc38f31fefb5a0f53476f9c52f8653059639c7fb350d68a156adfe2a8"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.cryogenic-gel.icon.master-1024.png",
+        "sha256": "ca6fdcd85e7f0bcbe6d9adcd9b8f310792b2f305cd0a416fd4b0fec9e6e9b148"
+      }
+    },
+    {
+      "itemId": "item.starseed.vacuum-ceramic",
+      "labels": {
+        "zh-CN": "真空陶瓷",
+        "en": null,
+        "localizationKey": "content.item.starseed.vacuum-ceramic.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "一级加工",
+      "materialFamily": "标准材料",
+      "primaryRecipeId": "recipe.starseed.vacuum-ceramic",
+      "producerBuildingId": "building.starseed.vacuum-ceramic-furnace",
+      "unlockTechnologyId": "technology.starseed.research.03-fusion-fuel",
+      "workbookProducerBuildingId": "building.starseed.genomic-weaver",
+      "producerOverrideReason": "repair-current-producer-before-consumer-cost; ordinary-process.recipe-only",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.vacuum-ceramic",
+        "worldItemAssetId": "asset.item.starseed.vacuum-ceramic.world",
+        "compactHudIconAssetId": "asset.item.starseed.vacuum-ceramic.icon",
+        "catalogAssetId": "asset.item.starseed.vacuum-ceramic.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-02-advanced-materials.png",
+        "sha256": "04f38172330f9eaf98745032e428c21bd79dcdbcc253382a44e09be8b3a84f93",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.vacuum-ceramic",
+      "worldAssetId": "asset.item.starseed.vacuum-ceramic.world",
+      "iconAssetId": "asset.item.starseed.vacuum-ceramic.icon",
+      "catalogAssetId": "asset.item.starseed.vacuum-ceramic.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.vacuum-ceramic.world.master-1024.png",
+        "sha256": "0b720dcae92f62d5573c3b80e1cdba5b2ddf853ec73036778060a7da264cf51b"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.vacuum-ceramic.icon.master-1024.png",
+        "sha256": "7bb7c516cd388767d78ba735206fa12a659d79153adfee30426a3b447ac2d8d8"
+      }
+    },
+    {
+      "itemId": "item.starseed.genomic-substrate",
+      "labels": {
+        "zh-CN": "基因基质",
+        "en": null,
+        "localizationKey": "content.item.starseed.genomic-substrate.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "一级加工",
+      "materialFamily": "标准材料",
+      "primaryRecipeId": "recipe.starseed.genomic-substrate",
+      "producerBuildingId": "building.starseed.genomic-weaver",
+      "unlockTechnologyId": "technology.starseed.research.04-cryogenic-gels",
+      "workbookProducerBuildingId": "building.starseed.genomic-weaver",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.genomic-substrate",
+        "worldItemAssetId": "asset.item.starseed.genomic-substrate.world",
+        "compactHudIconAssetId": "asset.item.starseed.genomic-substrate.icon",
+        "catalogAssetId": "asset.item.starseed.genomic-substrate.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-02-advanced-materials.png",
+        "sha256": "04f38172330f9eaf98745032e428c21bd79dcdbcc253382a44e09be8b3a84f93",
+        "sourceIndex": 1,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.genomic-substrate",
+      "worldAssetId": "asset.item.starseed.genomic-substrate.world",
+      "iconAssetId": "asset.item.starseed.genomic-substrate.icon",
+      "catalogAssetId": "asset.item.starseed.genomic-substrate.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.genomic-substrate.world.master-1024.png",
+        "sha256": "ee599a3760fc0d26e6215730b6cd014760d4467c788cf74e4e95092041197166"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.genomic-substrate.icon.master-1024.png",
+        "sha256": "f38b767599add0e1169ebcc4d0041824dce575862d87a05096fb878730343879"
+      }
+    },
+    {
+      "itemId": "item.starseed.hull-lattice",
+      "labels": {
+        "zh-CN": "舰体晶格",
+        "en": null,
+        "localizationKey": "content.item.starseed.hull-lattice.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "二级部件",
+      "materialFamily": "结构/器件",
+      "primaryRecipeId": "recipe.starseed.hull-lattice",
+      "producerBuildingId": "building.starseed.ark-module-dock",
+      "unlockTechnologyId": "technology.starseed.build.02-habitat-ring-assembly",
+      "workbookProducerBuildingId": "building.starseed.ark-module-dock",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.hull-lattice",
+        "worldItemAssetId": "asset.item.starseed.hull-lattice.world",
+        "compactHudIconAssetId": "asset.item.starseed.hull-lattice.icon",
+        "catalogAssetId": "asset.item.starseed.hull-lattice.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-02-advanced-materials.png",
+        "sha256": "04f38172330f9eaf98745032e428c21bd79dcdbcc253382a44e09be8b3a84f93",
+        "sourceIndex": 2,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.hull-lattice",
+      "worldAssetId": "asset.item.starseed.hull-lattice.world",
+      "iconAssetId": "asset.item.starseed.hull-lattice.icon",
+      "catalogAssetId": "asset.item.starseed.hull-lattice.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.hull-lattice.world.master-1024.png",
+        "sha256": "cd4a508d05b787411623b9bb7c9dff9c64e4a315857a915a46cf30b9a71258f6"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.hull-lattice.icon.master-1024.png",
+        "sha256": "bc8355899b28cfda8d3aaf89063652133c8c23eba800a5f9d13de81e86e44212"
+      }
+    },
+    {
+      "itemId": "item.starseed.field-coil",
+      "labels": {
+        "zh-CN": "场线圈",
+        "en": null,
+        "localizationKey": "content.item.starseed.field-coil.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "二级部件",
+      "materialFamily": "结构/器件",
+      "primaryRecipeId": "recipe.starseed.field-coil",
+      "producerBuildingId": "building.starseed.ark-module-dock",
+      "unlockTechnologyId": "technology.starseed.build.02-habitat-ring-assembly",
+      "workbookProducerBuildingId": "building.starseed.ark-module-dock",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.field-coil",
+        "worldItemAssetId": "asset.item.starseed.field-coil.world",
+        "compactHudIconAssetId": "asset.item.starseed.field-coil.icon",
+        "catalogAssetId": "asset.item.starseed.field-coil.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-02-advanced-materials.png",
+        "sha256": "04f38172330f9eaf98745032e428c21bd79dcdbcc253382a44e09be8b3a84f93",
+        "sourceIndex": 3,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.field-coil",
+      "worldAssetId": "asset.item.starseed.field-coil.world",
+      "iconAssetId": "asset.item.starseed.field-coil.icon",
+      "catalogAssetId": "asset.item.starseed.field-coil.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.field-coil.world.master-1024.png",
+        "sha256": "5d3ccb1022d5bf624c65b940b4aa57d1b8d9e77296768c565d82d0fe45a3765f"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.field-coil.icon.master-1024.png",
+        "sha256": "91b567e090b7bfef2feab08878f2e6923e7820f69175059885dee2c3965c4d21"
+      }
+    },
+    {
+      "itemId": "item.starseed.navigation-crystal",
+      "labels": {
+        "zh-CN": "导航晶体",
+        "en": null,
+        "localizationKey": "content.item.starseed.navigation-crystal.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "二级部件",
+      "materialFamily": "结构/器件",
+      "primaryRecipeId": "recipe.starseed.navigation-crystal",
+      "producerBuildingId": "building.starseed.propulsion-assembly",
+      "unlockTechnologyId": "technology.starseed.build.03-engine-clusters",
+      "workbookProducerBuildingId": "building.starseed.propulsion-assembly",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.navigation-crystal",
+        "worldItemAssetId": "asset.item.starseed.navigation-crystal.world",
+        "compactHudIconAssetId": "asset.item.starseed.navigation-crystal.icon",
+        "catalogAssetId": "asset.item.starseed.navigation-crystal.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-03-systems.png",
+        "sha256": "be0fb3d01a168c4ce9d4942868272576818a1874b9fe4374d9e388c059aa5abb",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.navigation-crystal",
+      "worldAssetId": "asset.item.starseed.navigation-crystal.world",
+      "iconAssetId": "asset.item.starseed.navigation-crystal.icon",
+      "catalogAssetId": "asset.item.starseed.navigation-crystal.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.navigation-crystal.world.master-1024.png",
+        "sha256": "911ca38c9a3624fc2b8607c2c653f882deb9d9098e5fb1d9685d0f9b35b404a5"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.navigation-crystal.icon.master-1024.png",
+        "sha256": "ed67b7291f175431baef009f7cf5157a6c0fd9c283cd3e64337d0df6b4a6e7cc"
+      }
+    },
+    {
+      "itemId": "item.starseed.life-support-matrix",
+      "labels": {
+        "zh-CN": "生命维持矩阵",
+        "en": null,
+        "localizationKey": "content.item.starseed.life-support-matrix.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "二级部件",
+      "materialFamily": "结构/器件",
+      "primaryRecipeId": "recipe.starseed.life-support-matrix",
+      "producerBuildingId": "building.starseed.propulsion-assembly",
+      "unlockTechnologyId": "technology.starseed.build.03-engine-clusters",
+      "workbookProducerBuildingId": "building.starseed.propulsion-assembly",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.life-support-matrix",
+        "worldItemAssetId": "asset.item.starseed.life-support-matrix.world",
+        "compactHudIconAssetId": "asset.item.starseed.life-support-matrix.icon",
+        "catalogAssetId": "asset.item.starseed.life-support-matrix.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-03-systems.png",
+        "sha256": "be0fb3d01a168c4ce9d4942868272576818a1874b9fe4374d9e388c059aa5abb",
+        "sourceIndex": 1,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.life-support-matrix",
+      "worldAssetId": "asset.item.starseed.life-support-matrix.world",
+      "iconAssetId": "asset.item.starseed.life-support-matrix.icon",
+      "catalogAssetId": "asset.item.starseed.life-support-matrix.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.life-support-matrix.world.master-1024.png",
+        "sha256": "a164e6557b4c25c66a891410d4c6ec3437e94560999918b26add6d6705da8fd5"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.life-support-matrix.icon.master-1024.png",
+        "sha256": "762b0b09371a5cf8fddbf77d5b4117717b8d90257d3084d30978a8c64cedcf2f"
+      }
+    },
+    {
+      "itemId": "item.starseed.archive-wafer",
+      "labels": {
+        "zh-CN": "档案晶片",
+        "en": null,
+        "localizationKey": "content.item.starseed.archive-wafer.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "二级部件",
+      "materialFamily": "结构/器件",
+      "primaryRecipeId": "recipe.starseed.archive-wafer",
+      "producerBuildingId": "building.starseed.archive-synthesizer",
+      "unlockTechnologyId": "technology.starseed.build.04-command-spire",
+      "workbookProducerBuildingId": "building.starseed.archive-synthesizer",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.archive-wafer",
+        "worldItemAssetId": "asset.item.starseed.archive-wafer.world",
+        "compactHudIconAssetId": "asset.item.starseed.archive-wafer.icon",
+        "catalogAssetId": "asset.item.starseed.archive-wafer.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-03-systems.png",
+        "sha256": "be0fb3d01a168c4ce9d4942868272576818a1874b9fe4374d9e388c059aa5abb",
+        "sourceIndex": 2,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.archive-wafer",
+      "worldAssetId": "asset.item.starseed.archive-wafer.world",
+      "iconAssetId": "asset.item.starseed.archive-wafer.icon",
+      "catalogAssetId": "asset.item.starseed.archive-wafer.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.archive-wafer.world.master-1024.png",
+        "sha256": "8d6bbf6bb5c5446ae91c084a2e54ec7f016068fd0f350c0823cfe628644d30d5"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.archive-wafer.icon.master-1024.png",
+        "sha256": "aa6738dcedd04b42fd42bc112d529c07ab8e19b3a0e4e5b86835fcc7228be65b"
+      }
+    },
+    {
+      "itemId": "item.starseed.radiation-shield",
+      "labels": {
+        "zh-CN": "方舟辐射盾",
+        "en": null,
+        "localizationKey": "content.item.starseed.radiation-shield.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "二级部件",
+      "materialFamily": "结构/器件",
+      "primaryRecipeId": "recipe.starseed.radiation-shield",
+      "producerBuildingId": "building.starseed.archive-synthesizer",
+      "unlockTechnologyId": "technology.starseed.build.04-command-spire",
+      "workbookProducerBuildingId": "building.starseed.archive-synthesizer",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.radiation-shield",
+        "worldItemAssetId": "asset.item.starseed.radiation-shield.world",
+        "compactHudIconAssetId": "asset.item.starseed.radiation-shield.icon",
+        "catalogAssetId": "asset.item.starseed.radiation-shield.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-03-systems.png",
+        "sha256": "be0fb3d01a168c4ce9d4942868272576818a1874b9fe4374d9e388c059aa5abb",
+        "sourceIndex": 3,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.radiation-shield",
+      "worldAssetId": "asset.item.starseed.radiation-shield.world",
+      "iconAssetId": "asset.item.starseed.radiation-shield.icon",
+      "catalogAssetId": "asset.item.starseed.radiation-shield.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.radiation-shield.world.master-1024.png",
+        "sha256": "b3609a1bcf77e2d4ad15ba64cb78c748c9f3edcd02b98991e9b7c213d9905ebf"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.radiation-shield.icon.master-1024.png",
+        "sha256": "2b2b903f3a86cfa5484a238918d961a85204584c02510e9c492ff4d6fd459b41"
+      }
+    },
+    {
+      "itemId": "item.starseed.ark-hull-section",
+      "labels": {
+        "zh-CN": "方舟舰体段",
+        "en": null,
+        "localizationKey": "content.item.starseed.ark-hull-section.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "功能组件",
+      "materialFamily": "复杂组件",
+      "primaryRecipeId": "recipe.starseed.ark-hull-section",
+      "producerBuildingId": "building.starseed.ark-module-dock",
+      "unlockTechnologyId": "technology.starseed.research.03-fusion-fuel",
+      "workbookProducerBuildingId": "building.starseed.ark-module-dock",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.ark-hull-section",
+        "worldItemAssetId": "asset.item.starseed.ark-hull-section.world",
+        "compactHudIconAssetId": "asset.item.starseed.ark-hull-section.icon",
+        "catalogAssetId": "asset.item.starseed.ark-hull-section.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-04-ark-cores.png",
+        "sha256": "42e7ff9949651a1c002d7a83c5765d05132e0313cf53749768592d8eeb970f37",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.ark-hull-section",
+      "worldAssetId": "asset.item.starseed.ark-hull-section.world",
+      "iconAssetId": "asset.item.starseed.ark-hull-section.icon",
+      "catalogAssetId": "asset.item.starseed.ark-hull-section.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.ark-hull-section.world.master-1024.png",
+        "sha256": "bc6f82e597022396d11f32a8a32fda7764990172a12eba31643aadbadc7cacd5"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.ark-hull-section.icon.master-1024.png",
+        "sha256": "cbf580eea506737874560ea09406f90fa46c4c30eeb3af75899fe41df69f829e"
+      }
+    },
+    {
+      "itemId": "item.starseed.ark-propulsion-core",
+      "labels": {
+        "zh-CN": "方舟推进核心",
+        "en": null,
+        "localizationKey": "content.item.starseed.ark-propulsion-core.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "功能组件",
+      "materialFamily": "复杂组件",
+      "primaryRecipeId": "recipe.starseed.ark-propulsion-core",
+      "producerBuildingId": "building.starseed.ark-module-dock",
+      "unlockTechnologyId": "technology.starseed.research.03-fusion-fuel",
+      "workbookProducerBuildingId": "building.starseed.ark-module-dock",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.ark-propulsion-core",
+        "worldItemAssetId": "asset.item.starseed.ark-propulsion-core.world",
+        "compactHudIconAssetId": "asset.item.starseed.ark-propulsion-core.icon",
+        "catalogAssetId": "asset.item.starseed.ark-propulsion-core.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-04-ark-cores.png",
+        "sha256": "42e7ff9949651a1c002d7a83c5765d05132e0313cf53749768592d8eeb970f37",
+        "sourceIndex": 1,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.ark-propulsion-core",
+      "worldAssetId": "asset.item.starseed.ark-propulsion-core.world",
+      "iconAssetId": "asset.item.starseed.ark-propulsion-core.icon",
+      "catalogAssetId": "asset.item.starseed.ark-propulsion-core.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.ark-propulsion-core.world.master-1024.png",
+        "sha256": "e57b0c0046444f143898f74fe78867945e7ff90e2a746a8ae7450354ca190c1d"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.ark-propulsion-core.icon.master-1024.png",
+        "sha256": "3afd44bd757f4edab1fecae2239f39159bf1d11763b0df56ea225a89d23479ef"
+      }
+    },
+    {
+      "itemId": "item.starseed.ark-navigation-core",
+      "labels": {
+        "zh-CN": "方舟导航核心",
+        "en": null,
+        "localizationKey": "content.item.starseed.ark-navigation-core.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "功能组件",
+      "materialFamily": "复杂组件",
+      "primaryRecipeId": "recipe.starseed.ark-navigation-core",
+      "producerBuildingId": "building.starseed.propulsion-assembly",
+      "unlockTechnologyId": "technology.starseed.research.04-cryogenic-gels",
+      "workbookProducerBuildingId": "building.starseed.propulsion-assembly",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.ark-navigation-core",
+        "worldItemAssetId": "asset.item.starseed.ark-navigation-core.world",
+        "compactHudIconAssetId": "asset.item.starseed.ark-navigation-core.icon",
+        "catalogAssetId": "asset.item.starseed.ark-navigation-core.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-04-ark-cores.png",
+        "sha256": "42e7ff9949651a1c002d7a83c5765d05132e0313cf53749768592d8eeb970f37",
+        "sourceIndex": 2,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.ark-navigation-core",
+      "worldAssetId": "asset.item.starseed.ark-navigation-core.world",
+      "iconAssetId": "asset.item.starseed.ark-navigation-core.icon",
+      "catalogAssetId": "asset.item.starseed.ark-navigation-core.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.ark-navigation-core.world.master-1024.png",
+        "sha256": "428e12be12239323bad579fa6499787fdc06bc578efa67a85254d98459178de0"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.ark-navigation-core.icon.master-1024.png",
+        "sha256": "00172d067c97efb574f3f82f8166ad704d9c6d62e3b2f3b3d890c03d4749b745"
+      }
+    },
+    {
+      "itemId": "item.starseed.ark-biosphere-capsule",
+      "labels": {
+        "zh-CN": "方舟生物圈舱",
+        "en": null,
+        "localizationKey": "content.item.starseed.ark-biosphere-capsule.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "功能组件",
+      "materialFamily": "复杂组件",
+      "primaryRecipeId": "recipe.starseed.ark-biosphere-capsule",
+      "producerBuildingId": "building.starseed.propulsion-assembly",
+      "unlockTechnologyId": "technology.starseed.research.04-cryogenic-gels",
+      "workbookProducerBuildingId": "building.starseed.propulsion-assembly",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.ark-biosphere-capsule",
+        "worldItemAssetId": "asset.item.starseed.ark-biosphere-capsule.world",
+        "compactHudIconAssetId": "asset.item.starseed.ark-biosphere-capsule.icon",
+        "catalogAssetId": "asset.item.starseed.ark-biosphere-capsule.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-04-ark-cores.png",
+        "sha256": "42e7ff9949651a1c002d7a83c5765d05132e0313cf53749768592d8eeb970f37",
+        "sourceIndex": 3,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.ark-biosphere-capsule",
+      "worldAssetId": "asset.item.starseed.ark-biosphere-capsule.world",
+      "iconAssetId": "asset.item.starseed.ark-biosphere-capsule.icon",
+      "catalogAssetId": "asset.item.starseed.ark-biosphere-capsule.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.ark-biosphere-capsule.world.master-1024.png",
+        "sha256": "a51359082eaa78237474f905263d8ffbdaffafe89942712b91688aa60795c0e3"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.ark-biosphere-capsule.icon.master-1024.png",
+        "sha256": "888da4695ed57cec2c47ec3ab12f1d410ae5b44b83a751383a3e23d35203da72"
+      }
+    },
+    {
+      "itemId": "item.starseed.civilization-archive",
+      "labels": {
+        "zh-CN": "文明档案",
+        "en": null,
+        "localizationKey": "content.item.starseed.civilization-archive.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "功能组件",
+      "materialFamily": "复杂组件",
+      "primaryRecipeId": "recipe.starseed.civilization-archive",
+      "producerBuildingId": "building.starseed.archive-synthesizer",
+      "unlockTechnologyId": "technology.starseed.research.05-vacuum-ceramics",
+      "workbookProducerBuildingId": "building.starseed.archive-synthesizer",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.civilization-archive",
+        "worldItemAssetId": "asset.item.starseed.civilization-archive.world",
+        "compactHudIconAssetId": "asset.item.starseed.civilization-archive.icon",
+        "catalogAssetId": "asset.item.starseed.civilization-archive.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-05-ark-structure.png",
+        "sha256": "c9b234bb10a0fe0d78d163927a20671c5cd0d02cbf9e0522d82f1ba111fdddf4",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.civilization-archive",
+      "worldAssetId": "asset.item.starseed.civilization-archive.world",
+      "iconAssetId": "asset.item.starseed.civilization-archive.icon",
+      "catalogAssetId": "asset.item.starseed.civilization-archive.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.civilization-archive.world.master-1024.png",
+        "sha256": "ff64b44af7891e6b586dd211bb3e6b8ce222589077a17fe6afb01e27fc36c7b1"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.civilization-archive.icon.master-1024.png",
+        "sha256": "b1a4056dbe2fac0b2e44f564afca0669f5f17e36146e10694b33436c2292d6d4"
+      }
+    },
+    {
+      "itemId": "item.starseed.launch-guidance-unit",
+      "labels": {
+        "zh-CN": "发射制导单元",
+        "en": null,
+        "localizationKey": "content.item.starseed.launch-guidance-unit.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "功能组件",
+      "materialFamily": "复杂组件",
+      "primaryRecipeId": "recipe.starseed.launch-guidance-unit",
+      "producerBuildingId": "building.starseed.archive-synthesizer",
+      "unlockTechnologyId": "technology.starseed.research.05-vacuum-ceramics",
+      "workbookProducerBuildingId": "building.starseed.archive-synthesizer",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.launch-guidance-unit",
+        "worldItemAssetId": "asset.item.starseed.launch-guidance-unit.world",
+        "compactHudIconAssetId": "asset.item.starseed.launch-guidance-unit.icon",
+        "catalogAssetId": "asset.item.starseed.launch-guidance-unit.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-05-ark-structure.png",
+        "sha256": "c9b234bb10a0fe0d78d163927a20671c5cd0d02cbf9e0522d82f1ba111fdddf4",
+        "sourceIndex": 1,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.launch-guidance-unit",
+      "worldAssetId": "asset.item.starseed.launch-guidance-unit.world",
+      "iconAssetId": "asset.item.starseed.launch-guidance-unit.icon",
+      "catalogAssetId": "asset.item.starseed.launch-guidance-unit.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.launch-guidance-unit.world.master-1024.png",
+        "sha256": "bc1b6e5a3a630c469c017c6ba1f7e55cb2a628ae1604c80e9c93a39b197ae0c7"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.launch-guidance-unit.icon.master-1024.png",
+        "sha256": "e12a2fb00eb61bbfefcb549fc5dbef4ebbf7ec3779a674f6896880d83bf5b100"
+      }
+    },
+    {
+      "itemId": "item.starseed.ark-keel-module",
+      "labels": {
+        "zh-CN": "方舟龙骨模块",
+        "en": null,
+        "localizationKey": "content.item.starseed.ark-keel-module.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "工程材料",
+      "materialFamily": "基础设施/补给",
+      "primaryRecipeId": "recipe.starseed.ark-keel-module",
+      "producerBuildingId": "building.starseed.launch-manifold",
+      "unlockTechnologyId": "technology.starseed.build.05-seed-vault-construction",
+      "workbookProducerBuildingId": "building.starseed.launch-manifold",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.ark-keel-module",
+        "worldItemAssetId": "asset.item.starseed.ark-keel-module.world",
+        "compactHudIconAssetId": "asset.item.starseed.ark-keel-module.icon",
+        "catalogAssetId": "asset.item.starseed.ark-keel-module.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-05-ark-structure.png",
+        "sha256": "c9b234bb10a0fe0d78d163927a20671c5cd0d02cbf9e0522d82f1ba111fdddf4",
+        "sourceIndex": 2,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.ark-keel-module",
+      "worldAssetId": "asset.item.starseed.ark-keel-module.world",
+      "iconAssetId": "asset.item.starseed.ark-keel-module.icon",
+      "catalogAssetId": "asset.item.starseed.ark-keel-module.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.ark-keel-module.world.master-1024.png",
+        "sha256": "b59c2b1f72cd11ae25d8994d9827cd641c0132989cbb67935b128f5e6a10b927"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.ark-keel-module.icon.master-1024.png",
+        "sha256": "66dafc8d33c989a1e2c86668198a07686df3bad6640915b634c928178e35abd1"
+      }
+    },
+    {
+      "itemId": "item.starseed.habitat-ring-segment",
+      "labels": {
+        "zh-CN": "栖居环段",
+        "en": null,
+        "localizationKey": "content.item.starseed.habitat-ring-segment.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "工程材料",
+      "materialFamily": "基础设施/补给",
+      "primaryRecipeId": "recipe.starseed.habitat-ring-segment",
+      "producerBuildingId": "building.starseed.launch-manifold",
+      "unlockTechnologyId": "technology.starseed.build.05-seed-vault-construction",
+      "workbookProducerBuildingId": "building.starseed.launch-manifold",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.habitat-ring-segment",
+        "worldItemAssetId": "asset.item.starseed.habitat-ring-segment.world",
+        "compactHudIconAssetId": "asset.item.starseed.habitat-ring-segment.icon",
+        "catalogAssetId": "asset.item.starseed.habitat-ring-segment.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-05-ark-structure.png",
+        "sha256": "c9b234bb10a0fe0d78d163927a20671c5cd0d02cbf9e0522d82f1ba111fdddf4",
+        "sourceIndex": 3,
+        "sourceLayoutCount": 4
+      },
+      "assetSetId": "asset.item.starseed.habitat-ring-segment",
+      "worldAssetId": "asset.item.starseed.habitat-ring-segment.world",
+      "iconAssetId": "asset.item.starseed.habitat-ring-segment.icon",
+      "catalogAssetId": "asset.item.starseed.habitat-ring-segment.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.habitat-ring-segment.world.master-1024.png",
+        "sha256": "2c129ae931a1df99fd64f67b7815565e971c4f06686ff794916152003aa793e5"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.habitat-ring-segment.icon.master-1024.png",
+        "sha256": "e35a1a426bd9bccf0358d0ef97e187b2d9bf78b5c8569ff541b100f4cb5f68ac"
+      }
+    },
+    {
+      "itemId": "item.starseed.engine-cluster",
+      "labels": {
+        "zh-CN": "引擎集群",
+        "en": null,
+        "localizationKey": "content.item.starseed.engine-cluster.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "工程材料",
+      "materialFamily": "基础设施/补给",
+      "primaryRecipeId": "recipe.starseed.engine-cluster",
+      "producerBuildingId": "building.starseed.launch-manifold",
+      "unlockTechnologyId": "technology.starseed.build.06-launch-manifold",
+      "workbookProducerBuildingId": "building.starseed.launch-manifold",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.engine-cluster",
+        "worldItemAssetId": "asset.item.starseed.engine-cluster.world",
+        "compactHudIconAssetId": "asset.item.starseed.engine-cluster.icon",
+        "catalogAssetId": "asset.item.starseed.engine-cluster.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-06-final-civilization.png",
+        "sha256": "df6916596433f6e71ca77cb3afef3a5928dada584b38772cee1444fa69176513",
+        "sourceIndex": 0,
+        "sourceLayoutCount": 3
+      },
+      "assetSetId": "asset.item.starseed.engine-cluster",
+      "worldAssetId": "asset.item.starseed.engine-cluster.world",
+      "iconAssetId": "asset.item.starseed.engine-cluster.icon",
+      "catalogAssetId": "asset.item.starseed.engine-cluster.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.engine-cluster.world.master-1024.png",
+        "sha256": "d03ce62e7b0b215d6cb997287b07b1def2cf7c0d9243eae5fd400d7e88e4e53e"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.engine-cluster.icon.master-1024.png",
+        "sha256": "2a4f0086065b94ab66aee49d8d1053aa19f4694b0b65da8624b8389380f3a0ae"
+      }
+    },
+    {
+      "itemId": "item.starseed.starseed-charter",
+      "labels": {
+        "zh-CN": "星种宪章",
+        "en": null,
+        "localizationKey": "content.item.starseed.starseed-charter.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "文明载体",
+      "materialFamily": "研究/社会/时代工程",
+      "primaryRecipeId": "recipe.starseed.starseed-charter",
+      "producerBuildingId": "building.starseed.navigation-observatory",
+      "unlockTechnologyId": "technology.starseed.research.06-genomic-substrates",
+      "workbookProducerBuildingId": "building.starseed.navigation-observatory",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.starseed-charter",
+        "worldItemAssetId": "asset.item.starseed.starseed-charter.world",
+        "compactHudIconAssetId": "asset.item.starseed.starseed-charter.icon",
+        "catalogAssetId": "asset.item.starseed.starseed-charter.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-06-final-civilization.png",
+        "sha256": "df6916596433f6e71ca77cb3afef3a5928dada584b38772cee1444fa69176513",
+        "sourceIndex": 1,
+        "sourceLayoutCount": 3
+      },
+      "assetSetId": "asset.item.starseed.starseed-charter",
+      "worldAssetId": "asset.item.starseed.starseed-charter.world",
+      "iconAssetId": "asset.item.starseed.starseed-charter.icon",
+      "catalogAssetId": "asset.item.starseed.starseed-charter.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.starseed-charter.world.master-1024.png",
+        "sha256": "9f7a9541e2657f500b7102d3ef8d5b460be3023da9988dcbf38de5f3ad2699ad"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.starseed-charter.icon.master-1024.png",
+        "sha256": "d3fbfbe821dc4506538bcfe76fa158451099dd215a8c3ac285b07f25548bc91a"
+      }
+    },
+    {
+      "itemId": "item.starseed.destination-atlas",
+      "labels": {
+        "zh-CN": "目的地星图",
+        "en": null,
+        "localizationKey": "content.item.starseed.destination-atlas.name",
+        "englishStatus": "unavailable-in-workbook"
+      },
+      "materialTier": "文明载体",
+      "materialFamily": "研究/社会/时代工程",
+      "primaryRecipeId": "recipe.starseed.destination-atlas",
+      "producerBuildingId": "building.starseed.navigation-observatory",
+      "unlockTechnologyId": "technology.starseed.research.07-civilization-archive-science",
+      "workbookProducerBuildingId": "building.starseed.navigation-observatory",
+      "producerOverrideReason": null,
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "blockers": [],
+      "assetRoles": {
+        "assetSetId": "asset.item.starseed.destination-atlas",
+        "worldItemAssetId": "asset.item.starseed.destination-atlas.world",
+        "compactHudIconAssetId": "asset.item.starseed.destination-atlas.icon",
+        "catalogAssetId": "asset.item.starseed.destination-atlas.catalog-thumbnail"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/sources/imagegen/items-06-final-civilization.png",
+        "sha256": "df6916596433f6e71ca77cb3afef3a5928dada584b38772cee1444fa69176513",
+        "sourceIndex": 2,
+        "sourceLayoutCount": 3
+      },
+      "assetSetId": "asset.item.starseed.destination-atlas",
+      "worldAssetId": "asset.item.starseed.destination-atlas.world",
+      "iconAssetId": "asset.item.starseed.destination-atlas.icon",
+      "catalogAssetId": "asset.item.starseed.destination-atlas.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.destination-atlas.world.master-1024.png",
+        "sha256": "a26aca3f003f62df55d38a7fee4c16d982f6dec5b52551de71b9c7d00000fc8a"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-starseed-material-items-v1/masters/asset.item.starseed.destination-atlas.icon.master-1024.png",
+        "sha256": "f4c4f03cc3eb40d77204ef026add59a268140f02d6bb1477984ec48ab313aba4"
+      }
+    }
+  ],
+  "frameData": {
+    "world-items": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-material-items-v1/world-items/frame-data.json",
+      "sha256": "bb14607ec804673fbe3cb09513a69f20ce3901754b20cfe83b6b7e34232206bb"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-material-items-v1/compact-icons/frame-data.json",
+      "sha256": "e1f8aa3dd28ce9431b976df55e6b30a79ffadc3c76b8176478b9fb2355f7bed1"
+    }
+  },
+  "contactSheets": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-material-items-v1/qa/starseed-material-items-contact-sheet-01-1920x1080.png",
+      "sha256": "7cafac3b4ae8bbf7fea8dc9edf3f3af827771943ec3d3ea362d11952fe8b92bd"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-material-items-v1/qa/starseed-material-items-contact-sheet-02-1920x1080.png",
+      "sha256": "52bbd86a4b7821f9755b137c955ddd8436067f18e054704ce07a4a8a93eaefa9"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-material-items-v1/qa/starseed-material-items-contact-sheet-03-1920x1080.png",
+      "sha256": "0ba7338840d4258c9a7a836a834bd6a1f4bc15577fb2113ac58a9875865bc55c"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-material-items-v1/qa/starseed-material-items-contact-sheet-04-1920x1080.png",
+      "sha256": "429d620f364310a366bc54024e97aeab9c07b14210dee02f7e3376c89131e9dd"
+    }
+  ],
+  "provenance": {
+    "path": "assets/licenses/v5-starseed-material-items-v1/provenance.json",
+    "sha256": "270bd5933d9205a15e614248a324d19abe44941228797ccc7ccf61f1074d0861"
+  },
+  "catalogRolePolicy": "catalogAssetId is frozen by product; this item family publishes world and compact icon frames only, and catalog UI consumes the compact identity icon without a duplicate bitmap authority",
+  "nonGoals": [
+    "HOLD-publication",
+    "building-art",
+    "resource-node-art",
+    "filename-inference",
+    "alias",
+    "generic-fallback"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-starseed-building-identities-v1",
+  "classification": "independent-imagegen-final-authority-production-cutouts",
+  "authority": {
+    "path": "docs/game-design/v5/data/starseed-current-executable-v1.json",
+    "sha256": "ee2055f1cbc5203b977ea947bdf20e7d1dd9159da6f541bc318f7db27091a38b"
+  },
+  "sourceRecords": [
+    {
+      "buildingId": "building.starseed.regolith-harvester",
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/sources/imagegen/regolith-harvester.png",
+        "sha256": "49d0193f7a4d81b521ba1e62bced169037d67597c8a096ee4078f5415623d8d2",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "deterministic-flat-green-chroma-removal-soft-antialias-despill-plus-largest-subject-cleanup"
+    },
+    {
+      "buildingId": "building.starseed.superconductor-foundry",
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/sources/imagegen/superconductor-foundry.png",
+        "sha256": "cc7be876be185535ff812a0dfe8d373fec842add4e6778cb3217a8f46ac84b85",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "deterministic-flat-green-chroma-removal-soft-antialias-despill-plus-largest-subject-cleanup"
+    },
+    {
+      "buildingId": "building.starseed.fusion-pellet-plant",
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/sources/imagegen/fusion-pellet-plant.png",
+        "sha256": "d9133563d6732d9f5fdbeed0c5c9ca96745966163e8f47eba8d08c8098e2e0d7",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "deterministic-flat-green-chroma-removal-soft-antialias-despill-plus-largest-subject-cleanup"
+    },
+    {
+      "buildingId": "building.starseed.vacuum-ceramic-furnace",
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/sources/imagegen/vacuum-ceramic-furnace.png",
+        "sha256": "87c44dba9b20db3b964e036b21b9dca0aa8eba5e9869a174127b0fa8da9c0fdc",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "deterministic-flat-green-chroma-removal-soft-antialias-despill-plus-largest-subject-cleanup"
+    },
+    {
+      "buildingId": "building.starseed.genomic-weaver",
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/sources/imagegen/genomic-weaver.png",
+        "sha256": "85a5bd23a4abad5dc942d4e3d515b206d1bc8dc4448d7c244913959f5fe95b16",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "deterministic-flat-green-chroma-removal-soft-antialias-despill-plus-largest-subject-cleanup"
+    },
+    {
+      "buildingId": "building.starseed.ark-module-dock",
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/sources/imagegen/ark-module-dock.png",
+        "sha256": "d8f8c6a1f53e2230eefbbcbd089503a42c965660983c3f34a7841e4d62854990",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "deterministic-flat-green-chroma-removal-soft-antialias-despill-plus-largest-subject-cleanup"
+    },
+    {
+      "buildingId": "building.starseed.propulsion-assembly",
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/sources/imagegen/propulsion-assembly.png",
+        "sha256": "b6e17d5b9cfceb2d8c700c87f535d30eb2fba20f60bf5ac907b64425356bf088",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "deterministic-flat-green-chroma-removal-soft-antialias-despill-plus-largest-subject-cleanup"
+    },
+    {
+      "buildingId": "building.starseed.archive-synthesizer",
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/sources/imagegen/archive-synthesizer.png",
+        "sha256": "0fa1ee5b4dfe6194c96fe4d244d12ed33ae0b8dff6c3ab221b70ad50d43d28fe",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "deterministic-flat-green-chroma-removal-soft-antialias-despill-plus-largest-subject-cleanup"
+    },
+    {
+      "buildingId": "building.starseed.navigation-observatory",
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/sources/imagegen/navigation-observatory.png",
+        "sha256": "885d0c7fe2e79f2868cd9059b6bf26343e9b13e772b5b66a37f044739090dc29",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "deterministic-flat-green-chroma-removal-soft-antialias-despill-plus-largest-subject-cleanup"
+    },
+    {
+      "buildingId": "building.starseed.launch-manifold",
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/sources/imagegen/launch-manifold.png",
+        "sha256": "e38bdf7b5b73aa894b97949f78ff175d2c1df3e128e815c5b1121ae2ea2f8238",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "deterministic-flat-green-chroma-removal-soft-antialias-despill-plus-largest-subject-cleanup"
+    },
+    {
+      "buildingId": "building.starseed.extractor-superconductive-ore",
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/sources/imagegen/extractor-superconductive-ore.png",
+        "sha256": "acc8549c418833e564fd6eda2d8ad4ac44ad50fa1f6ca965f1cc1575f20fe8fb",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "deterministic-flat-green-chroma-removal-soft-antialias-despill-plus-largest-subject-cleanup"
+    },
+    {
+      "buildingId": "building.starseed.extractor-stellar-ice",
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/sources/imagegen/extractor-stellar-ice.png",
+        "sha256": "79d8361fe00f9cd5aaef5d6e87fb8cd3ab33af8972c841a1d3d8aaf205082b7c",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "deterministic-flat-green-chroma-removal-soft-antialias-despill-plus-largest-subject-cleanup"
+    },
+    {
+      "buildingId": "building.starseed.extractor-vacuum-ceramic-dust",
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/sources/imagegen/extractor-vacuum-ceramic-dust.png",
+        "sha256": "b2ba25942066b0807f75526eb98b792c83b850f594621384c44c9c8b1eb12cf3",
+        "size": [
+          1536,
+          1024
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "deterministic-flat-green-chroma-removal-soft-antialias-despill-plus-largest-subject-cleanup"
+    },
+    {
+      "buildingId": "building.starseed.extractor-archive-culture",
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/sources/imagegen/extractor-archive-culture.png",
+        "sha256": "352b5fa96f298ccb74d7c12a125eb493d94302327fdddd6fbee254988064c207",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "deterministic-flat-green-chroma-removal-soft-antialias-despill-plus-largest-subject-cleanup"
+    }
+  ],
+  "workbook": {
+    "path": "outputs/v5-tech-tree-master-20260812/V5-全量材料科技建筑与配方总表.xlsx",
+    "declaredSha256": "efdbb1b1989dc7aeb719b5884db44ce98d8de846bc6f2ad2619b36d544b3a3d9",
+    "observedSharedMainSha256": "efdbb1b1989dc7aeb719b5884db44ce98d8de846bc6f2ad2619b36d544b3a3d9",
+    "verificationStatus": "verified"
+  },
+  "visualLanguage": "Starseed evolves from prior eras through dark graphite foundations, pale vacuum ceramic shells, restrained cyan material windows and warm amber service light; advanced but grounded, with no launch state, survival system, combat, ports, arrows or cargo baked into identity pixels",
+  "modificationChain": [
+    "fourteen independent built-in ImageGen flat-chroma sources copied byte-for-byte into workspace",
+    "deterministic soft chroma extraction, despill, edge cleanup and largest-connected-subject isolation",
+    "independent 1024 body, contact-shadow and catalog masters",
+    "direct 1024-master-to-1x/2x projection; never upscale from 1x"
+  ],
+  "license": "OpenAI built-in ImageGen output produced for this project; project-owned derived production assets"
+}

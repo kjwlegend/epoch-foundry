@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-fireseed-building-identities-v1",
+  "classification": "repo-owned built-in ImageGen final authority",
+  "generationMode": "independent built-in ImageGen identities plus deliberate reuse of the accepted settlement outpost body for the scouting outpost",
+  "fallbackCliUsed": false,
+  "chromaRemoval": {
+    "helper": "${CODEX_HOME}/skills/.system/imagegen/scripts/remove_chroma_key.py",
+    "arguments": [
+      "--auto-key",
+      "border",
+      "--soft-matte",
+      "--transparent-threshold",
+      "12",
+      "--opaque-threshold",
+      "220",
+      "--despill"
+    ]
+  },
+  "artDirectionReview": {
+    "path": "assets/source/sprites/v5-fireseed-building-identities-v1/reports/reference-review/fireseed-building-lineup-art-direction-1920x1080.png",
+    "sha256": "30331b6c94502aede555e8e916426c4401b9ab5cb4eab355dee80b9ccaa4bfb0",
+    "reviewOnly": true,
+    "neverCropAsRuntime": true
+  },
+  "sources": [
+    {
+      "buildingId": "building.extractor",
+      "sourceChroma": "assets/source/sprites/v5-fireseed-building-identities-v1/sources/chroma/asset.building.extractor.basic.chroma.png",
+      "master": "assets/source/sprites/v5-fireseed-building-identities-v1/masters/asset.building.extractor.basic.body.png",
+      "masterSha256": "ec7f801badf17ed094397e4cd2ba7a0f425bde397a390477f407af7978820284"
+    },
+    {
+      "buildingId": "building.extractor.forestry",
+      "sourceChroma": "assets/source/sprites/v5-fireseed-building-identities-v1/sources/chroma/asset.building.extractor.forestry.chroma.png",
+      "master": "assets/source/sprites/v5-fireseed-building-identities-v1/masters/asset.building.extractor.forestry.body.png",
+      "masterSha256": "a26c5de54c1f4d112a8c9cf55bb7344df100df377cbbc95ae124f9253a50f91f"
+    },
+    {
+      "buildingId": "building.extractor.surface-mine",
+      "sourceChroma": "assets/source/sprites/v5-fireseed-building-identities-v1/sources/chroma/asset.building.extractor.surface-mine.chroma.png",
+      "master": "assets/source/sprites/v5-fireseed-building-identities-v1/masters/asset.building.extractor.surface-mine.body.png",
+      "masterSha256": "1ef46c5edb1b6dc30bae907b9e709a13e11728b976adc4cbea9c40161b6ec3e6"
+    },
+    {
+      "buildingId": "building.extractor.deep-mine",
+      "sourceChroma": "assets/source/sprites/v5-fireseed-building-identities-v1/sources/chroma/asset.building.extractor.deep-mine.chroma.png",
+      "master": "assets/source/sprites/v5-fireseed-building-identities-v1/masters/asset.building.extractor.deep-mine.body.png",
+      "masterSha256": "a0ec05f8ddca40058c48b8d26c6497a26628b152c741fe9e363be85fccc0d428"
+    },
+    {
+      "buildingId": "building.processor.material-converter",
+      "sourceChroma": "assets/source/sprites/v5-fireseed-building-identities-v1/sources/chroma/asset.building.processor.material-converter.chroma.png",
+      "master": "assets/source/sprites/v5-fireseed-building-identities-v1/masters/asset.building.processor.material-converter.body.png",
+      "masterSha256": "2e47de235953774b810d0cb552bdfe71904c96b0cd376687951d90e301381b2b"
+    },
+    {
+      "buildingId": "building.hub",
+      "sourceChroma": "assets/source/sprites/v5-fireseed-building-identities-v1/sources/chroma/asset.building.hub.chroma.png",
+      "master": "assets/source/sprites/v5-fireseed-building-identities-v1/masters/asset.building.hub.body.png",
+      "masterSha256": "5811d8920b2da0f6671224766e94c9bdf711c536ccb3b0c8e63eaf550ed989d3"
+    },
+    {
+      "buildingId": "settlement.mvp.outpost-01",
+      "sourceChroma": "assets/source/sprites/v5-fireseed-building-identities-v1/sources/chroma/asset.settlement.mvp.outpost-01.chroma.png",
+      "master": "assets/source/sprites/v5-fireseed-building-identities-v1/masters/asset.settlement.mvp.outpost-01.body.png",
+      "masterSha256": "a69d8a28cb01cebce58079f66d3ec3dfa72a522d061e0fde6312fff0cfc8b51f"
+    },
+    {
+      "buildingId": "building.fireseed.scouting-outpost",
+      "sourceChroma": null,
+      "master": "assets/source/sprites/v5-fireseed-building-identities-v1/masters/asset.building.fireseed.scouting-outpost.body.png",
+      "masterSha256": "a69d8a28cb01cebce58079f66d3ec3dfa72a522d061e0fde6312fff0cfc8b51f"
+    },
+    {
+      "buildingId": "building.fireseed.palisade-fence",
+      "sourceChroma": null,
+      "master": "assets/source/sprites/v5-fireseed-building-identities-v1/masters/asset.building.fireseed.palisade-fence.body.png",
+      "masterSha256": "0ed6b18b2b8e65e3042dc643d9df11ae3f09bd34db7dd4496797e6fab9071fde"
+    },
+    {
+      "buildingId": "building.belt",
+      "sourceChroma": "assets/source/sprites/v5-fireseed-building-identities-v1/sources/chroma/asset.building.transport-belt.catalog.chroma.png",
+      "master": "assets/source/sprites/v5-fireseed-building-identities-v1/masters/asset.building.transport-belt.catalog.body.png",
+      "masterSha256": "2f89847b1def781a2b981123cddf67de89bbce469fdf598d81574158fc36a7a0"
+    }
+  ]
+}

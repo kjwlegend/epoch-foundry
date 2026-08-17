@@ -1,0 +1,263 @@
+.extractor-spatial-summary {
+  margin-top: 15px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.extractor-spatial-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.extractor-spatial-heading p,
+.extractor-spatial-heading h3,
+.extractor-source-section h4,
+.extractor-queue h4 {
+  margin: 0;
+}
+
+.extractor-spatial-heading p {
+  color: var(--flow);
+  font-family: var(--mono);
+  font-size: 0.54rem;
+  letter-spacing: 0.08em;
+}
+
+.extractor-spatial-heading h3,
+.extractor-source-section h4,
+.extractor-queue h4 {
+  color: var(--text);
+  font-size: 0.78rem;
+}
+
+.extractor-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.extractor-footprint {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
+  gap: 6px;
+  padding: 8px;
+  border: 1px solid rgba(112, 183, 200, 0.28);
+  background:
+    linear-gradient(
+      135deg,
+      rgba(112, 183, 200, 0.08),
+      rgba(18, 28, 24, 0.16)
+    );
+}
+
+.extractor-footprint-cell,
+.extractor-output-target {
+  position: relative;
+  display: grid;
+  min-height: 48px;
+  align-content: center;
+  gap: 3px;
+  padding: 7px 9px;
+  border: 1px solid var(--line);
+  background: rgba(11, 18, 15, 0.64);
+  font-family: var(--mono);
+}
+
+.extractor-footprint-cell b,
+.extractor-output-target b {
+  color: var(--text);
+  font-size: 0.62rem;
+}
+
+.extractor-footprint-cell small,
+.extractor-output-target small {
+  color: var(--muted);
+  font-size: 0.52rem;
+}
+
+.extractor-footprint-cell[data-source="true"]::after {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 7px;
+  height: 7px;
+  border: 2px solid var(--field);
+  border-radius: 50%;
+  background: var(--flow);
+  content: "";
+}
+
+.extractor-footprint-cell[data-anchor="true"] {
+  border-left: 3px solid var(--action);
+}
+
+.extractor-output-target {
+  grid-template-columns: 22px 1fr;
+  border-style: dashed;
+  border-color: var(--action);
+}
+
+.extractor-output-target i {
+  grid-row: 1 / span 2;
+  align-self: center;
+  color: var(--action);
+  font-size: 1.1rem;
+  font-style: normal;
+}
+
+.extractor-spatial-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  margin: 8px 0 13px;
+  background: var(--line);
+}
+
+.extractor-spatial-metrics > div {
+  min-width: 0;
+  padding: 8px 9px;
+  background: var(--panel-strong);
+}
+
+.extractor-spatial-metrics dt {
+  color: var(--muted);
+  font-size: 0.54rem;
+}
+
+.extractor-spatial-metrics dd {
+  overflow-wrap: anywhere;
+  margin: 4px 0 0;
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 0.59rem;
+}
+
+.extractor-source-section h4 {
+  margin-bottom: 7px;
+}
+
+.extractor-source-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.extractor-source-card {
+  min-width: 0;
+  padding: 9px;
+  border: 1px solid rgba(127, 202, 143, 0.25);
+  background: rgba(127, 202, 143, 0.045);
+}
+
+.extractor-source-title {
+  display: grid;
+  grid-template-columns: 20px 20px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 5px;
+}
+
+.extractor-source-title > span {
+  display: grid;
+  width: 18px;
+  height: 18px;
+  place-items: center;
+  border: 1px solid var(--success);
+  color: var(--success);
+  font-family: var(--mono);
+  font-size: 0.52rem;
+}
+
+.extractor-source-title .material-glyph {
+  width: 18px;
+  height: 18px;
+}
+
+.extractor-source-title strong {
+  overflow: hidden;
+  color: var(--text);
+  font-size: 0.64rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.extractor-source-title small {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.5rem;
+}
+
+.extractor-source-card > p {
+  margin: 7px 0 6px;
+  color: var(--muted);
+  font-size: 0.56rem;
+}
+
+.extractor-cycle-track {
+  height: 5px;
+  overflow: hidden;
+  border: 1px solid rgba(127, 202, 143, 0.35);
+  background: rgba(127, 202, 143, 0.08);
+}
+
+.extractor-cycle-track i {
+  display: block;
+  height: 100%;
+  background: var(--success);
+}
+
+.extractor-source-card dl {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+  margin: 8px 0 0;
+}
+
+.extractor-source-card dl div {
+  min-width: 0;
+}
+
+.extractor-source-card dt {
+  color: var(--muted);
+  font-size: 0.48rem;
+}
+
+.extractor-source-card dd {
+  margin: 2px 0 0;
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 0.52rem;
+}
+
+@media (max-width: 520px) {
+  .extractor-source-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .extractor-spatial-metrics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .extractor-footprint {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-contrast: more) {
+  .extractor-footprint-cell,
+  .extractor-output-target,
+  .extractor-source-card,
+  .extractor-queue,
+  .extractor-queue-slots li {
+    border-width: 2px;
+  }
+}

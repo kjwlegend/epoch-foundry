@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-fireseed-native-resource-design-v1",
+  "familyId": "v5-fireseed-native-resource-design-v1",
+  "atlasSetId": "atlas.sprite.v5-fireseed-native-resource-design-v1",
+  "status": "published-current-fireseed-six-awaiting-runtime-wiring",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "productPacket": {
+    "path": "docs/game-design/v5/data/fireseed-six-resources-lighting-world-v1.json",
+    "sha256": "73623a6d72af682b64b11a38c3d8f878624e245b08c387f66b1c732b365ab74a"
+  },
+  "currentExecutableTechnologyPacket": {
+    "path": "docs/game-design/v5/data/technology-path-current-executable-v2.json",
+    "sha256": "b8b78b12eb9aa10662336a4622ab5e3c5f390733a850a442be618102ca3f8582"
+  },
+  "resourceNodeCount": 6,
+  "records": [
+    {
+      "slug": "wood",
+      "nameZh": "木材",
+      "resourceNodeId": "resource-node.forest",
+      "itemId": "item.wood",
+      "nodeAssetId": "asset.world.resource-node.forest",
+      "itemFrameKey": "asset.item.wood.world",
+      "iconFrameKey": "asset.item.wood.icon",
+      "nodeIconFrameKey": "asset.world.resource-node.forest.compact-icon",
+      "itemAssetBinding": {
+        "status": "ag06-frozen-publication-id",
+        "worldAssetId": "asset.item.wood.world",
+        "iconAssetId": "asset.item.wood.icon"
+      },
+      "masters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.wood.world-node.design-master-1024.png",
+          "sha256": "bb870a86a80162feeac5c91a4fe3ea4cf48e1874d00c03ecc3891f3d12471f00"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.wood.raw-item.design-master-1024.png",
+          "sha256": "3a186396b0fe36410f7a1ed3b7a80136e73fea2bad72a033413986c7357b0311"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.wood.compact-icon.design-master-1024.png",
+          "sha256": "2bddfcddc6d7b2978caa04b05826882d56e594330eca67c26a8003caa8c834c5"
+        }
+      },
+      "productionMasters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.wood.world-node.master-1024.png",
+          "sha256": "08ff8c81679330b0e84d2f89c8cceb694a2cb6a4e4237da3f1301f926b0d9767"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.wood.raw-item.master-1024.png",
+          "sha256": "3a186396b0fe36410f7a1ed3b7a80136e73fea2bad72a033413986c7357b0311"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.wood.compact-icon.master-1024.png",
+          "sha256": "2bddfcddc6d7b2978caa04b05826882d56e594330eca67c26a8003caa8c834c5"
+        }
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/contact-shadows/asset.world.resource-node.forest.contact-shadow.master-1024.png",
+        "sha256": "3d48c422e7555615774e6796049827a50cd19e34062e0fa4b7d72f28890ab2a5"
+      },
+      "shadowFrameKey": "asset.world.resource-node.forest.contact-shadow"
+    },
+    {
+      "slug": "fiber-grass",
+      "nameZh": "纤维草",
+      "resourceNodeId": "resource-node.fireseed.fiber-grass",
+      "itemId": "item.fireseed.fiber-grass",
+      "nodeAssetId": "asset.world.resource-node.fireseed.fiber-grass",
+      "itemFrameKey": "asset.item.fireseed.fiber-grass.world",
+      "iconFrameKey": "asset.item.fireseed.fiber-grass.icon",
+      "nodeIconFrameKey": "asset.world.resource-node.fireseed.fiber-grass.compact-icon",
+      "itemAssetBinding": {
+        "status": "ag06-frozen-publication-id",
+        "worldAssetId": "asset.item.fireseed.fiber-grass.world",
+        "iconAssetId": "asset.item.fireseed.fiber-grass.icon"
+      },
+      "masters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.fiber-grass.world-node.design-master-1024.png",
+          "sha256": "efadd48b630bf925daa698aa578612bec7a0eeeb7730286008229f3bcdb7a3c6"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.fiber-grass.raw-item.design-master-1024.png",
+          "sha256": "c2cea6ee843e1c02390e82158a608c661631bf951378882c83ced47bf48c3cd9"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.fiber-grass.compact-icon.design-master-1024.png",
+          "sha256": "a185ccd5261e024e55d33436c50ad89af985d909b2d4b07b5c3447c1fd46cbbf"
+        }
+      },
+      "productionMasters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.fiber-grass.world-node.master-1024.png",
+          "sha256": "0c9e2ccb05f678e1e1ab76895186480dc6d6dbf2b7ef75d2b333c4745c9711c7"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.fiber-grass.raw-item.master-1024.png",
+          "sha256": "c2cea6ee843e1c02390e82158a608c661631bf951378882c83ced47bf48c3cd9"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.fiber-grass.compact-icon.master-1024.png",
+          "sha256": "a185ccd5261e024e55d33436c50ad89af985d909b2d4b07b5c3447c1fd46cbbf"
+        }
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/contact-shadows/asset.world.resource-node.fireseed.fiber-grass.contact-shadow.master-1024.png",
+        "sha256": "efcba786d5d80f17718b612979b16c0faf10fa578ebe3a00fe80d46ed5d0834d"
+      },
+      "shadowFrameKey": "asset.world.resource-node.fireseed.fiber-grass.contact-shadow"
+    },
+    {
+      "slug": "river-clay",
+      "nameZh": "河床黏土",
+      "resourceNodeId": "resource-node.fireseed.river-clay",
+      "itemId": "item.fireseed.river-clay",
+      "nodeAssetId": "asset.world.resource-node.fireseed.river-clay",
+      "itemFrameKey": "asset.item.fireseed.river-clay.world",
+      "iconFrameKey": "asset.item.fireseed.river-clay.icon",
+      "nodeIconFrameKey": "asset.world.resource-node.fireseed.river-clay.compact-icon",
+      "itemAssetBinding": {
+        "status": "ag06-frozen-publication-id",
+        "worldAssetId": "asset.item.fireseed.river-clay.world",
+        "iconAssetId": "asset.item.fireseed.river-clay.icon"
+      },
+      "masters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.river-clay.world-node.design-master-1024.png",
+          "sha256": "564d52e92c71556447edf8452d74aa472aa566b273619686b293d468a4c1331a"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.river-clay.raw-item.design-master-1024.png",
+          "sha256": "ab8366bef9a1b63fb291edf0b90b01eca746055c94f9c41eab27df75584fb713"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.river-clay.compact-icon.design-master-1024.png",
+          "sha256": "f7752a10e586a5f1e2a81bdf38d83c9d0ba81577a6a42199210ca93bd1db0c16"
+        }
+      },
+      "productionMasters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.river-clay.world-node.master-1024.png",
+          "sha256": "5bd15a46bb604c76b70035d3804e1ed747457a51e26fadc4f676a2ff13e51b1f"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.river-clay.raw-item.master-1024.png",
+          "sha256": "ab8366bef9a1b63fb291edf0b90b01eca746055c94f9c41eab27df75584fb713"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.river-clay.compact-icon.master-1024.png",
+          "sha256": "f7752a10e586a5f1e2a81bdf38d83c9d0ba81577a6a42199210ca93bd1db0c16"
+        }
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/contact-shadows/asset.world.resource-node.fireseed.river-clay.contact-shadow.master-1024.png",
+        "sha256": "df4a4469d088140f9a8908f80096d0b18101c4531df2ebc4e9b063d6d13ea5b4"
+      },
+      "shadowFrameKey": "asset.world.resource-node.fireseed.river-clay.contact-shadow"
+    },
+    {
+      "slug": "flint",
+      "nameZh": "燧石",
+      "resourceNodeId": "resource-node.fireseed.flint",
+      "itemId": "item.fireseed.flint",
+      "nodeAssetId": "asset.world.resource-node.fireseed.flint",
+      "itemFrameKey": "asset.item.fireseed.flint.world",
+      "iconFrameKey": "asset.item.fireseed.flint.icon",
+      "nodeIconFrameKey": "asset.world.resource-node.fireseed.flint.compact-icon",
+      "itemAssetBinding": {
+        "status": "ag06-frozen-publication-id",
+        "worldAssetId": "asset.item.fireseed.flint.world",
+        "iconAssetId": "asset.item.fireseed.flint.icon"
+      },
+      "masters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.flint.world-node.design-master-1024.png",
+          "sha256": "6be68cef409525108649a3c7e7fa966790701f952cb1c2898c8039a446bc1fdc"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.flint.raw-item.design-master-1024.png",
+          "sha256": "2b4095773a0f345eeca05491e829d65e06e0daae04affccf82e6705ff5c90ee9"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.flint.compact-icon.design-master-1024.png",
+          "sha256": "b8ceda942e39ee1cb8ee2052c0b90fa1c59db0345a8015b7ee4e2ad8c44ba719"
+        }
+      },
+      "productionMasters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.flint.world-node.master-1024.png",
+          "sha256": "c1e7f41ad825d301dda17598e5dad5097a27ce11264b9f5c8bef37abdbe94dc9"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.flint.raw-item.master-1024.png",
+          "sha256": "2b4095773a0f345eeca05491e829d65e06e0daae04affccf82e6705ff5c90ee9"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.flint.compact-icon.master-1024.png",
+          "sha256": "b8ceda942e39ee1cb8ee2052c0b90fa1c59db0345a8015b7ee4e2ad8c44ba719"
+        }
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/contact-shadows/asset.world.resource-node.fireseed.flint.contact-shadow.master-1024.png",
+        "sha256": "18e6e809843fdf505c46fb98b9e617669115e1e14a842c7a77d4a306addd874d"
+      },
+      "shadowFrameKey": "asset.world.resource-node.fireseed.flint.contact-shadow"
+    },
+    {
+      "slug": "moss-gel",
+      "nameZh": "苔藓胶",
+      "resourceNodeId": "resource-node.fireseed.moss-gel",
+      "itemId": "item.fireseed.moss-gel",
+      "nodeAssetId": "asset.world.resource-node.fireseed.moss-gel",
+      "itemFrameKey": "asset.item.fireseed.moss-gel.world",
+      "iconFrameKey": "asset.item.fireseed.moss-gel.icon",
+      "nodeIconFrameKey": "asset.world.resource-node.fireseed.moss-gel.compact-icon",
+      "itemAssetBinding": {
+        "status": "ag06-frozen-publication-id",
+        "worldAssetId": "asset.item.fireseed.moss-gel.world",
+        "iconAssetId": "asset.item.fireseed.moss-gel.icon"
+      },
+      "masters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.moss-gel.world-node.design-master-1024.png",
+          "sha256": "8323b1b9409cf8d59c5838e31954adc29671a131f832413eee8f539ab5e9307a"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.moss-gel.raw-item.design-master-1024.png",
+          "sha256": "83d516b302fdd175ae4ea2070782caea8d0e7e75bc4702c62a440c5300e05349"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.moss-gel.compact-icon.design-master-1024.png",
+          "sha256": "768f6995fd1899a0db746f73e62bfb99d53dec76a000f1d6a7f122a4b3ccf033"
+        }
+      },
+      "productionMasters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.moss-gel.world-node.master-1024.png",
+          "sha256": "1a44914023135803921e861869fcce89fcec353401d4fa9526cddc705b9086a0"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.moss-gel.raw-item.master-1024.png",
+          "sha256": "83d516b302fdd175ae4ea2070782caea8d0e7e75bc4702c62a440c5300e05349"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.moss-gel.compact-icon.master-1024.png",
+          "sha256": "768f6995fd1899a0db746f73e62bfb99d53dec76a000f1d6a7f122a4b3ccf033"
+        }
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/contact-shadows/asset.world.resource-node.fireseed.moss-gel.contact-shadow.master-1024.png",
+        "sha256": "705ac758b314185ce63fa7cd2eea8e7cf94ff6d73048295b49507bc7bfed9101"
+      },
+      "shadowFrameKey": "asset.world.resource-node.fireseed.moss-gel.contact-shadow"
+    },
+    {
+      "slug": "salt-crystal",
+      "nameZh": "浅层盐晶",
+      "resourceNodeId": "resource-node.fireseed.salt-crystal",
+      "itemId": "item.fireseed.salt-crystal",
+      "nodeAssetId": "asset.world.resource-node.fireseed.salt-crystal",
+      "itemFrameKey": "asset.item.fireseed.salt-crystal.world",
+      "iconFrameKey": "asset.item.fireseed.salt-crystal.icon",
+      "nodeIconFrameKey": "asset.world.resource-node.fireseed.salt-crystal.compact-icon",
+      "itemAssetBinding": {
+        "status": "ag06-frozen-publication-id",
+        "worldAssetId": "asset.item.fireseed.salt-crystal.world",
+        "iconAssetId": "asset.item.fireseed.salt-crystal.icon"
+      },
+      "masters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.salt-crystal.world-node.design-master-1024.png",
+          "sha256": "037046bade313bb4f885e0f38e74cbfa667f8e1f5b6575106e41cdba62c216dd"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.salt-crystal.raw-item.design-master-1024.png",
+          "sha256": "5c16ea08f9e34372b8944c9dda1fae0dd5cf3cd2255df731878c81ac1447dc66"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/masters/item.fireseed.salt-crystal.compact-icon.design-master-1024.png",
+          "sha256": "0e6fdeb50192ba38a2354fd66c4d6a23c632751b6b2d7aa971ac4cef87e6d2ef"
+        }
+      },
+      "productionMasters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.salt-crystal.world-node.master-1024.png",
+          "sha256": "f25af1317f374376b93fc760ad17f40c0035a3893620d1355c3ba06e78b847bb"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.salt-crystal.raw-item.master-1024.png",
+          "sha256": "5c16ea08f9e34372b8944c9dda1fae0dd5cf3cd2255df731878c81ac1447dc66"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/consumers/item.fireseed.salt-crystal.compact-icon.master-1024.png",
+          "sha256": "0e6fdeb50192ba38a2354fd66c4d6a23c632751b6b2d7aa971ac4cef87e6d2ef"
+        }
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-fireseed-native-resource-design-v1/production-masters/contact-shadows/asset.world.resource-node.fireseed.salt-crystal.contact-shadow.master-1024.png",
+        "sha256": "8fd21f4f52b96769b8e64e8dde96368373efd5d3ff59f31faeab749c4910536c"
+      },
+      "shadowFrameKey": "asset.world.resource-node.fireseed.salt-crystal.contact-shadow"
+    }
+  ],
+  "frameData": {
+    "world-nodes": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-nodes/frame-data.json",
+      "sha256": "3ce0a7f5b7902bfa7ac00fa005986a8898cbdaf2a094e3e35c71062093dec570"
+    },
+    "raw-items": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/frame-data.json",
+      "sha256": "aef68b736f79c92dae0892c2630380503c77aeeaca8f0d1d5502e3757204bdb3"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/compact-icons/frame-data.json",
+      "sha256": "a2e472b508765688330b324f074869741b362c93dfd30d2946d29bf8362baa8a"
+    },
+    "node-compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/node-compact-icons/frame-data.json",
+      "sha256": "456a9898d743cbb07b3ca640f5c02a260f1250ba699f2f3ddf53538ce5b3d814"
+    },
+    "world-contact-shadows": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-contact-shadows/frame-data.json",
+      "sha256": "1bef26e82961faa523d020065a6710d9c324d81be583b82223e82cd55d1d08f3"
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/qa-report.json",
+    "sha256": "37b5ce3527bb938f187ded73d67e5eb457b2e20e3313b97f083e2cb379adc648"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/hash-ledger.json",
+    "sha256": "884f777e9e64c2bcb07a5a44676cd0aab1acb46d1105ee531e7e70d96da6e469"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-fireseed-native-resource-design-v1/provenance.json",
+    "sha256": "955cdb1f22fb276cdf2af29673852e0e62dec953ee2d6d60e60148385190b11a"
+  },
+  "contactSheet": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/qa/fireseed-six-resource-production-contact-sheet-1920x1080.png",
+    "sha256": "ccfea5d0c1a8099f262135e927aecee14a749a6de686b33e48707df496cc8ab8",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "worldScaleEvidence": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/qa/fireseed-six-resource-world-scale-1920x1080.png",
+    "sha256": "9f94b7ca98e24dc0224e173814cab0480d854777c8bf35b1b97b45a145ce73bd",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "itemAssetIdPolicy": "AG-06 publication freeze owns exact ItemDefinition world/icon asset IDs for all six; Runtime must bind by manifest IDs without filename inference",
+  "forestAuthority": "this family is the sole current authority for resource-node.forest; the prior five-node family remains later-era authority for coal/iron/copper/gold only",
+  "noGenericFallback": true
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.resource-nodes",
+  "algorithm": "sha256",
+  "bodyAtlas": "a8c85674388259c70be0733400a694d24e43992d840d99674642b4970687cd5b",
+  "contactShadowAtlas": "fe7eb213b0ba6a7d128a288f4e071c122d39f0f3e870649f836d6e78f035bde0",
+  "frames": [
+    {
+      "frameId": "asset.world.resource-node.coal-layer.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.coal-layer.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.coal-layer.contact-shadow.png",
+      "contentHash": "4f4c06d900a7a36fa5cc1a4271fa0087d7f19ee18761dea7f55ae346ed5ec748",
+      "shadowHash": "d4ce332b80f094211b9a20b1796a517c2cbad12f0b2de9b0727c2e6f0b9e2bce",
+      "packedFrameHash": "03a92e09d518fee091d04277f812fc7e9b319d9482d08e87729d3be2cd1013b2"
+    },
+    {
+      "frameId": "asset.world.resource-node.copper-vein.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.copper-vein.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.copper-vein.contact-shadow.png",
+      "contentHash": "e23b99fa030c133c2b755ef406d44a3e76fd255d30ae1c7ec57c8fffbd0c1417",
+      "shadowHash": "2bd974bd30a24b124fcf3caf14cdbf309b47b277b49969d34a36c1eb57039d30",
+      "packedFrameHash": "68731155109a451741161f6fc542d9f22be1a08956b5cb28c1ccbbcaac18ea2f"
+    },
+    {
+      "frameId": "asset.world.resource-node.forest.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.forest.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.forest.contact-shadow.png",
+      "contentHash": "4a31e466c5a783a0d452cefce53ca9eb25fcc965afcf45fd563b8d415f3c89bf",
+      "shadowHash": "54e3cb27d975c9a8a045ce98051d01b4e2cfa6d1a87016af300b0db8813fd787",
+      "packedFrameHash": "845d0342575b3af86f716294e9642bac9f6c23112989444b6ea3c233d755dfce"
+    },
+    {
+      "frameId": "asset.world.resource-node.gold-deep.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.gold-deep.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.gold-deep.contact-shadow.png",
+      "contentHash": "a8a468e05a79aae1324e79e3b680d4be036f36094c62d789c14c3b33aef3d5bb",
+      "shadowHash": "25c49c84b7bee0c003d05a6a28efdfbf93fe642b513d38c355bf9bd568a80e7f",
+      "packedFrameHash": "e22ca31f6264a706266836bd8eb59b22d08d0e1632da6311cff1d9afa56e7f4c"
+    },
+    {
+      "frameId": "asset.world.resource-node.gold-surface.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.gold-surface.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.gold-surface.contact-shadow.png",
+      "contentHash": "0b10eed1488bd588d87eea97b84f788e0bec225f2af985d3e20d7cfd2a61f783",
+      "shadowHash": "d35e873b8ab41770ffffb0985c99c9c18a98d5f125e891692b4cf1782f44a0cd",
+      "packedFrameHash": "759ac52733a27f5d2018a1490ca7a2abf5c7ec9bab528fffa42dd663c8d8eebb"
+    },
+    {
+      "frameId": "asset.world.resource-node.iron-surface.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.iron-surface.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/resources/asset.world.resource-node.iron-surface.contact-shadow.png",
+      "contentHash": "8789f2e772cfafd89243c53af1957fd3e746b4a3ca8825a58b6656b0a171c87f",
+      "shadowHash": "6476b761b296fdc6e88c8a5519bf12ff047d015ce1e3f603a7bc44ed5d1a51e3",
+      "packedFrameHash": "c51d4a460df580051a91aa559ab6ea5f918e8b1d535b0c27a9a771fe1886127d"
+    }
+  ]
+}

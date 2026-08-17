@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.extraction-buildings",
+  "density": "2x",
+  "algorithm": "sha256",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "frameSize": [
+    224,
+    224
+  ],
+  "cell": 256,
+  "padding": 16,
+  "downsample": "Lanczos 1024px source master to 224px frame; alpha <= 1 cleared",
+  "bodyAtlas": "97654c5fa7416ed1b93672c5fe45252d9b77534fa625153972a00bc30b2fc83d",
+  "contactShadowAtlas": "a76adee8f8caef9e0c246b575f24ed64158c967aa18fdb12cb1f648ee51862d1",
+  "frames": [
+    {
+      "frameId": "asset.building.extractor.body",
+      "bodyFrameHash": "6af44e45f5646fcf6593f55dc6474a76e672a65a28e7d7ff202b156782000a63",
+      "contactShadowFrameHash": "c1bf4273ef6d0088c6234c6036cb4a00ca5ac25f18b38ed00cbd192b74549aea",
+      "framePairHash": "99cb134c7baf09228dd42c80ecde2a5ac741900b5e75bcaef4ddd0a7c4c36fc7"
+    },
+    {
+      "frameId": "asset.building.extractor.deep-mine.body",
+      "bodyFrameHash": "369675491e2f72bce2c28cf6ebd20d5d1a8202488e28b2c326298ba6b8be3d54",
+      "contactShadowFrameHash": "9a4f783f62b3fea90eb6a34ad28d57c3e4c1722cc9c8d5f9676d34a3406d6b3f",
+      "framePairHash": "ca638aef3872bac195124a7e401e3563dee4bb6f29e4cf7b95a9c0a84614af37"
+    },
+    {
+      "frameId": "asset.building.extractor.forestry.body",
+      "bodyFrameHash": "a349daa42ee3c4940e6c179d66ed6c7a39a997b11171f42d06864727c502d9ce",
+      "contactShadowFrameHash": "80007a73e210aeb7debf29b1bd9a719ffbecc13bf1083937fbfeb524180ac5ba",
+      "framePairHash": "6ee6a6eafd1fb8919f682e721d19f398cd60eac15088c9cae215745d36830a9f"
+    },
+    {
+      "frameId": "asset.building.extractor.surface-mine.body",
+      "bodyFrameHash": "58ef7684a92413e1bc9fefdbce41e7908d9f3450aac0265256ebd279fab3efb9",
+      "contactShadowFrameHash": "1dc3c1a9bae3dd5c59b6841536f5819b7ec501929c85993063e8cbdc675947b8",
+      "framePairHash": "0db3931c091c6b3ca94095e67319a77e56a68dbc514f6226d365af19901dabb4"
+    }
+  ]
+}

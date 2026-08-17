@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-current-resource-presentation-v1",
+  "familyId": "v5-current-resource-presentation-v1",
+  "atlasSetId": "atlas.sprite.v5-current-resource-presentation-v1",
+  "status": "assets-ready-candidate",
+  "candidateOnly": true,
+  "runtimePublication": false,
+  "runtimeIntegration": false,
+  "consumerGate": {
+    "worldNodeBodies": "candidate-ready; current predecessor family is Runtime-consumed",
+    "worldNodeContactShadows": "not-integrated-fail-closed",
+    "smallIcons": "candidate-ready for all six current Content item IDs"
+  },
+  "noRuntimeClaims": true,
+  "styleContract": "assets/source/sprites/v5-current-resource-presentation-v1/STYLE-CONTRACT.md",
+  "provenance": "assets/source/sprites/v5-current-resource-presentation-v1/provenance.json",
+  "qa": {
+    "alphaAndCoverage": "assets/source/sprites/v5-current-resource-presentation-v1/qa/alpha-and-coverage-report.json",
+    "contactSheet": "assets/source/sprites/v5-current-resource-presentation-v1/qa/contact-sheet-1920x1080.png"
+  },
+  "worldNodes": {
+    "stableFrameOrder": [
+      "asset.world.resource-node.forest",
+      "asset.world.resource-node.coal-layer",
+      "asset.world.resource-node.iron-surface",
+      "asset.world.resource-node.copper-vein",
+      "asset.world.resource-node.gold-surface",
+      "asset.world.resource-node.gold-deep"
+    ],
+    "bodyShadowSeparated": true,
+    "atlas": {
+      "1x": {
+        "body": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/world-nodes/body@1x.png",
+          "sha256": "d1e8e379aec3058c53b81bcfc69b95b1e627c3196484a3c1ed69acf3714cdee7",
+          "size": [
+            720,
+            120
+          ]
+        },
+        "contactShadow": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/world-nodes/contact-shadow@1x.png",
+          "sha256": "a3732ec0c84c9f74fb1812a6ddc62071fa767b0d2b6d6db7ea20a5fa5c2dfc0e",
+          "size": [
+            720,
+            120
+          ]
+        },
+        "cell": [
+          120,
+          120
+        ],
+        "padding": 4
+      },
+      "2x": {
+        "body": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/world-nodes/body@2x.png",
+          "sha256": "9b4ddec50497df3c4012fe469ada2a8c46b8baa164f658b66554d09fa7c72a71",
+          "size": [
+            1440,
+            240
+          ]
+        },
+        "contactShadow": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/world-nodes/contact-shadow@2x.png",
+          "sha256": "7705d3ed403d39c0df06b3d13ce42ab56223b915bc3f8b568bc2cd0399ac27bd",
+          "size": [
+            1440,
+            240
+          ]
+        },
+        "cell": [
+          240,
+          240
+        ],
+        "padding": 8
+      }
+    },
+    "frameData": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/world-nodes/frame-data.json",
+      "sha256": "0594cd830356790bd13567702396fc6c09ae947138d4f80f0abcf62d5e584045"
+    }
+  },
+  "smallIcons": {
+    "stableFrameOrder": [
+      "asset.item.wood.icon",
+      "asset.item.iron-ore.icon",
+      "asset.item.copper-ore.icon",
+      "asset.item.coal.icon",
+      "asset.item.gold-ore.icon",
+      "asset.item.wood-plank.icon"
+    ],
+    "independentComposition": true,
+    "neverScaleWorldBodyAsIcon": true,
+    "logicalIconSize": [
+      32,
+      32
+    ],
+    "recognitionSizes": [
+      16,
+      20,
+      24,
+      32
+    ],
+    "atlas": {
+      "1x": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/body@1x.png",
+        "sha256": "33163a49210975d7f47169c38c1954bceff034989fe44cb6bfa414cf5c4759de",
+        "size": [
+          240,
+          40
+        ],
+        "cell": [
+          40,
+          40
+        ],
+        "padding": 4
+      },
+      "2x": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/body@2x.png",
+        "sha256": "f9792323fe4c26d5a3f831ec870f1077fb7112c5738e85b2560496aee457771f",
+        "size": [
+          480,
+          80
+        ],
+        "cell": [
+          80,
+          80
+        ],
+        "padding": 8
+      }
+    },
+    "frameData": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/frame-data.json",
+      "sha256": "fbf3a9343e35062abee2bf232b18e8eb4a1da9ee5b200c96d793c3557cd5a965"
+    }
+  },
+  "contentItemIconCoverage": {
+    "complete": true,
+    "canonicalItemIds": [
+      "item.wood",
+      "item.iron-ore",
+      "item.copper-ore",
+      "item.coal",
+      "item.gold-ore",
+      "item.wood-plank"
+    ],
+    "canonicalSmallIconIds": [
+      "asset.item.wood.icon",
+      "asset.item.iron-ore.icon",
+      "asset.item.copper-ore.icon",
+      "asset.item.coal.icon",
+      "asset.item.gold-ore.icon",
+      "asset.item.wood-plank.icon"
+    ]
+  }
+}

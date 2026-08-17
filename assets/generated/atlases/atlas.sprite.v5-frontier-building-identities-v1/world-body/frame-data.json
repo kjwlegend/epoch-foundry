@@ -1,0 +1,1303 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-frontier-building-identities-v1",
+  "role": "world-body",
+  "status": "production-current-with-hold-library-frame",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/body@1x.png",
+        "sha256": "fb6c4f03ff860397ada762a66d8ed369410efc340baf6cadd06fb9c915ce22ca",
+        "size": [
+          1104,
+          552
+        ]
+      },
+      "densityScale": 1,
+      "padding": 0,
+      "frames": [
+        {
+          "buildingId": "building.extractor.surface-mine",
+          "stableFrameId": "asset.building.extractor.surface-mine",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.extractor.surface-mine@1x.png",
+          "sha256": "a92cc27e08b242a791c3ec135e80c60e0e5f587745d9e2467c5ec1bb0931620a",
+          "rect": [
+            64,
+            36,
+            56,
+            112
+          ],
+          "cell": [
+            0,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.frontier-quarry",
+          "stableFrameId": "asset.building.frontier.frontier-quarry",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.frontier-quarry@1x.png",
+          "sha256": "539f8c9ff761a3912b0d67c1ee2caa84277470a3dfa88d78f0c744fa18637779",
+          "rect": [
+            220,
+            36,
+            112,
+            112
+          ],
+          "cell": [
+            184,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.ore-smelter",
+          "stableFrameId": "asset.building.frontier.ore-smelter",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.ore-smelter@1x.png",
+          "sha256": "fe4c4bfe81bff305ab6cdb380152d43c7a93b1e4d2285f7f441298d26e059ed8",
+          "rect": [
+            432,
+            36,
+            56,
+            112
+          ],
+          "cell": [
+            368,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.lime-kiln",
+          "stableFrameId": "asset.building.frontier.lime-kiln",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.lime-kiln@1x.png",
+          "sha256": "524bad0747e364a8120f4439f35a77823d1309b1c2d122536048579a9fe6abdb",
+          "rect": [
+            588,
+            36,
+            112,
+            112
+          ],
+          "cell": [
+            552,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.glassworks",
+          "stableFrameId": "asset.building.frontier.glassworks",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.glassworks@1x.png",
+          "sha256": "6406f44c3465dc29460c4bcb5818544ad04607e16d63ddc3b8cb1ef7810fe1fd",
+          "rect": [
+            772,
+            36,
+            112,
+            112
+          ],
+          "cell": [
+            736,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.fiber-loom",
+          "stableFrameId": "asset.building.frontier.fiber-loom",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.fiber-loom@1x.png",
+          "sha256": "bc07daa3109d949fcfbde80aab9f3f850690191242a403a7729d89c80aeaa5b9",
+          "rect": [
+            956,
+            36,
+            112,
+            112
+          ],
+          "cell": [
+            920,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.frame-assembler",
+          "stableFrameId": "asset.building.frontier.frame-assembler",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.frame-assembler@1x.png",
+          "sha256": "be46d57cbf301d59115e96cf5ba7c98b290efaefad9bec5d995053055801438f",
+          "rect": [
+            36,
+            220,
+            112,
+            112
+          ],
+          "cell": [
+            0,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.mechanical-workshop",
+          "stableFrameId": "asset.building.frontier.mechanical-workshop",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.mechanical-workshop@1x.png",
+          "sha256": "423b81a8265820bd38f22075372999fe0ee11b62a2f17170efc2830b4abeeb79",
+          "rect": [
+            220,
+            220,
+            112,
+            112
+          ],
+          "cell": [
+            184,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.precision-bench",
+          "stableFrameId": "asset.building.frontier.precision-bench",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.precision-bench@1x.png",
+          "sha256": "c6e5afa27bd4cf8fef7ab520e23fd887d4cd0c5c2f5c5cd304671df7ed2e74c6",
+          "rect": [
+            376,
+            192,
+            168,
+            168
+          ],
+          "cell": [
+            368,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.frontier-laboratory",
+          "stableFrameId": "asset.building.frontier.frontier-laboratory",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.frontier-laboratory@1x.png",
+          "sha256": "98bd73c0681d971a18c84471de59cc8d2bd16b82c106cafd9d04ab3aa6e6f202",
+          "rect": [
+            560,
+            192,
+            168,
+            168
+          ],
+          "cell": [
+            552,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.settlement-depot",
+          "stableFrameId": "asset.building.frontier.settlement-depot",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.settlement-depot@1x.png",
+          "sha256": "9def8f7467fd950a4c68e86a50a6dceede280a895b9b1b1804fc6824d2c4835a",
+          "rect": [
+            744,
+            192,
+            168,
+            168
+          ],
+          "cell": [
+            736,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.roadworks-yard",
+          "stableFrameId": "asset.building.frontier.roadworks-yard",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.roadworks-yard@1x.png",
+          "sha256": "12d3f3d048be9609917d673611775cd75df82404ce54d17594967a92c03bdb63",
+          "rect": [
+            956,
+            220,
+            112,
+            112
+          ],
+          "cell": [
+            920,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.frontier-civic-hall",
+          "stableFrameId": "asset.building.frontier.frontier-civic-hall",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.frontier-civic-hall@1x.png",
+          "sha256": "9243b534470caf33779b58e43dae344d17fc55800b62aaca83fafe2d3151a012",
+          "rect": [
+            8,
+            376,
+            168,
+            168
+          ],
+          "cell": [
+            0,
+            368,
+            184,
+            184
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.extractor-quartz-sand",
+          "stableFrameId": "asset.building.frontier.extractor-quartz-sand",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.extractor-quartz-sand@1x.png",
+          "sha256": "71dfe94637ec5ccec8dc86b7141c12985f1e6584c38f76114d770f37b4ff61d1",
+          "rect": [
+            248,
+            432,
+            56,
+            56
+          ],
+          "cell": [
+            184,
+            368,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.extractor-sulfur-clay",
+          "stableFrameId": "asset.building.frontier.extractor-sulfur-clay",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.extractor-sulfur-clay@1x.png",
+          "sha256": "4fc3564ba2abe6c03c4eaf7b6329ec679b22cf760bc091522d2a146a1a687dfc",
+          "rect": [
+            432,
+            404,
+            56,
+            112
+          ],
+          "cell": [
+            368,
+            368,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.extractor-hardwood",
+          "stableFrameId": "asset.building.frontier.extractor-hardwood",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.extractor-hardwood@1x.png",
+          "sha256": "73b84689493f59f1bd532ae597ee1b3ecc68afb0d4bac373305feee6bd255735",
+          "rect": [
+            616,
+            404,
+            56,
+            112
+          ],
+          "cell": [
+            552,
+            368,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.extractor-mineral-fiber",
+          "stableFrameId": "asset.building.frontier.extractor-mineral-fiber",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.extractor-mineral-fiber@1x.png",
+          "sha256": "13ca3ba7331912cb3eb40aca044f05c596e9b6a27908e845716e8a01aa2de633",
+          "rect": [
+            772,
+            404,
+            112,
+            112
+          ],
+          "cell": [
+            736,
+            368,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.enclosed-lantern",
+          "stableFrameId": "asset.building.frontier.enclosed-lantern",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.enclosed-lantern@1x.png",
+          "sha256": "d1817fa1a6287b08110075f8dbc5741e45eb8ce01dfc9d6e0551693e35970df7",
+          "rect": [
+            984,
+            432,
+            56,
+            56
+          ],
+          "cell": [
+            920,
+            368,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/body@2x.png",
+        "sha256": "33b14ccc92f32daf2797ae3f76e0a227929805b01c1d0b312672373ba53f09a6",
+        "size": [
+          2208,
+          1104
+        ]
+      },
+      "densityScale": 2,
+      "padding": 0,
+      "frames": [
+        {
+          "buildingId": "building.extractor.surface-mine",
+          "stableFrameId": "asset.building.extractor.surface-mine",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.extractor.surface-mine@2x.png",
+          "sha256": "5bed804a8c2379c93ed1058a9cf98e572220027d64a9f060bf50ee91dbff5723",
+          "rect": [
+            128,
+            72,
+            112,
+            224
+          ],
+          "cell": [
+            0,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.frontier-quarry",
+          "stableFrameId": "asset.building.frontier.frontier-quarry",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.frontier-quarry@2x.png",
+          "sha256": "589bdfedcee4e59b50887559dd1d37b33b1708a315b76ef3e7e19eddd30f5f45",
+          "rect": [
+            440,
+            72,
+            224,
+            224
+          ],
+          "cell": [
+            368,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.ore-smelter",
+          "stableFrameId": "asset.building.frontier.ore-smelter",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.ore-smelter@2x.png",
+          "sha256": "e16a0fc91f569e22acf2023d51a68678683d47c5dab5abebef975bf21421cd92",
+          "rect": [
+            864,
+            72,
+            112,
+            224
+          ],
+          "cell": [
+            736,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.lime-kiln",
+          "stableFrameId": "asset.building.frontier.lime-kiln",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.lime-kiln@2x.png",
+          "sha256": "25c80064df0c010ecc4382d8cfcd2ab5d014dabc2b68cb9746023f11efbd43e7",
+          "rect": [
+            1176,
+            72,
+            224,
+            224
+          ],
+          "cell": [
+            1104,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.glassworks",
+          "stableFrameId": "asset.building.frontier.glassworks",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.glassworks@2x.png",
+          "sha256": "23b276653e9ee3ba2508ff9dfc1f3d078d6ae155e852750d2899f7aec2092d82",
+          "rect": [
+            1544,
+            72,
+            224,
+            224
+          ],
+          "cell": [
+            1472,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.fiber-loom",
+          "stableFrameId": "asset.building.frontier.fiber-loom",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.fiber-loom@2x.png",
+          "sha256": "9aae11f921e637deb08c92fb6fe45923dcadd97beb56e06f8d44447df817397b",
+          "rect": [
+            1912,
+            72,
+            224,
+            224
+          ],
+          "cell": [
+            1840,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.frame-assembler",
+          "stableFrameId": "asset.building.frontier.frame-assembler",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.frame-assembler@2x.png",
+          "sha256": "466238a6ff4787ee90c2ae853513ed0dbb097375e701fee20632025650a94179",
+          "rect": [
+            72,
+            440,
+            224,
+            224
+          ],
+          "cell": [
+            0,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.mechanical-workshop",
+          "stableFrameId": "asset.building.frontier.mechanical-workshop",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.mechanical-workshop@2x.png",
+          "sha256": "239998ee609f422e0b639e13b4b3a6db7927acfe59158eb46992f15ed8362256",
+          "rect": [
+            440,
+            440,
+            224,
+            224
+          ],
+          "cell": [
+            368,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.precision-bench",
+          "stableFrameId": "asset.building.frontier.precision-bench",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.precision-bench@2x.png",
+          "sha256": "4a01eccc3976203790845b34424676fb51b95cad0cabc5cedeae856ce93f29b6",
+          "rect": [
+            752,
+            384,
+            336,
+            336
+          ],
+          "cell": [
+            736,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.frontier-laboratory",
+          "stableFrameId": "asset.building.frontier.frontier-laboratory",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.frontier-laboratory@2x.png",
+          "sha256": "0be1f71eea05c5b6bf2de11ebaa2d02f5a1368825ff887e69893f24c4fca74a7",
+          "rect": [
+            1120,
+            384,
+            336,
+            336
+          ],
+          "cell": [
+            1104,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.settlement-depot",
+          "stableFrameId": "asset.building.frontier.settlement-depot",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.settlement-depot@2x.png",
+          "sha256": "c7044fb21d510038b75b88ac767cb44aef22e3c9a9305193916cabcbdf9fd037",
+          "rect": [
+            1488,
+            384,
+            336,
+            336
+          ],
+          "cell": [
+            1472,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.roadworks-yard",
+          "stableFrameId": "asset.building.frontier.roadworks-yard",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.roadworks-yard@2x.png",
+          "sha256": "2a48f4d0842346ec8c16fbac52080c6547daf6f46e40f8eecbc250a2b34d0515",
+          "rect": [
+            1912,
+            440,
+            224,
+            224
+          ],
+          "cell": [
+            1840,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.frontier-civic-hall",
+          "stableFrameId": "asset.building.frontier.frontier-civic-hall",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.frontier-civic-hall@2x.png",
+          "sha256": "c168a885b47bb8145f8fbc8f4e5ea5f38645dd9e6eb58918e652da8abae75b84",
+          "rect": [
+            16,
+            752,
+            336,
+            336
+          ],
+          "cell": [
+            0,
+            736,
+            368,
+            368
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.extractor-quartz-sand",
+          "stableFrameId": "asset.building.frontier.extractor-quartz-sand",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.extractor-quartz-sand@2x.png",
+          "sha256": "6d0d2303fe06c4d63bf021a985b6a3b79baadd2803f228f2d3f94fe8f05d678c",
+          "rect": [
+            496,
+            864,
+            112,
+            112
+          ],
+          "cell": [
+            368,
+            736,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.extractor-sulfur-clay",
+          "stableFrameId": "asset.building.frontier.extractor-sulfur-clay",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.extractor-sulfur-clay@2x.png",
+          "sha256": "19b7d69f9ee24b45c17fd45b106352190049cb39da56bf25c26fae273b5f36b7",
+          "rect": [
+            864,
+            808,
+            112,
+            224
+          ],
+          "cell": [
+            736,
+            736,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.extractor-hardwood",
+          "stableFrameId": "asset.building.frontier.extractor-hardwood",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.extractor-hardwood@2x.png",
+          "sha256": "2e02176439a9899d7c522bb7b17c7a771fcc068d311e740db6584ff98b1bff04",
+          "rect": [
+            1232,
+            808,
+            112,
+            224
+          ],
+          "cell": [
+            1104,
+            736,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.extractor-mineral-fiber",
+          "stableFrameId": "asset.building.frontier.extractor-mineral-fiber",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.extractor-mineral-fiber@2x.png",
+          "sha256": "bf1e75765a83254f4c968b8feb157fd356e3f70b3b4111101c72219f055acd99",
+          "rect": [
+            1544,
+            808,
+            224,
+            224
+          ],
+          "cell": [
+            1472,
+            736,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.frontier.enclosed-lantern",
+          "stableFrameId": "asset.building.frontier.enclosed-lantern",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frames/asset.building.frontier.enclosed-lantern@2x.png",
+          "sha256": "decc43dff0d6b32ce3f4fa7a1d90165dd05e3a32aa3d7b3399adbe511a279d85",
+          "rect": [
+            1968,
+            864,
+            112,
+            112
+          ],
+          "cell": [
+            1840,
+            736,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        }
+      ]
+    }
+  }
+}

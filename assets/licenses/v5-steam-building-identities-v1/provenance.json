@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-steam-building-identities-v1",
+  "classification": "imagegen-final-authority-production-current-only",
+  "styleEvolution": "Fireseed craft evolves into disciplined early steam construction through blackened iron, warm copper and brass, refractory brick and ceramic, organized stone and timber, and controlled pressure mechanics; electric, modern-industrial and sci-fi language excluded",
+  "authorities": {
+    "currentExecutablePacket": {
+      "path": "docs/game-design/v5/data/steam-current-executable-v1.json",
+      "sha256": "1353569f3b4ef532c38429381d163026ca09842b1b027171c5ecc8ef97d0bea5"
+    }
+  },
+  "sourceRecords": [
+    {
+      "buildingId": "building.steam.heavy-extractor",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/imagegen/building-steam-heavy-extractor-chroma.png",
+        "sha256": "bb58ed826662da21174e125ee5cfa7b06d778668ca14d548e6e0ffb96d4637b9"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/extracted/building-steam-heavy-extractor-extracted.png",
+        "sha256": "bb58ed826662da21174e125ee5cfa7b06d778668ca14d548e6e0ffb96d4637b9",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 803
+    },
+    {
+      "buildingId": "building.steam.coking-oven",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/imagegen/building-steam-coking-oven-chroma.png",
+        "sha256": "ee8e6e65b8de891bc914b2387315ef8b0febb31faf2c499c0e5c18b2c798b01a"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/extracted/building-steam-coking-oven-extracted.png",
+        "sha256": "ee8e6e65b8de891bc914b2387315ef8b0febb31faf2c499c0e5c18b2c798b01a",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 650
+    },
+    {
+      "buildingId": "building.steam.enzyme-vat",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/imagegen/building-steam-enzyme-vat-chroma.png",
+        "sha256": "d2db82d28aaf2159d45cc865fe91d204a2316f37a0f941fe02bfd89d8de26d09"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/extracted/building-steam-enzyme-vat-extracted.png",
+        "sha256": "d2db82d28aaf2159d45cc865fe91d204a2316f37a0f941fe02bfd89d8de26d09",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 784
+    },
+    {
+      "buildingId": "building.steam.catalytic-carbonizer",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/imagegen/building-steam-catalytic-carbonizer-chroma.png",
+        "sha256": "8932a8bab156340d4c4fe9262e1dedfbe6415863a5ab9f2262b6ef3bd76cd11e"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/extracted/building-steam-catalytic-carbonizer-extracted.png",
+        "sha256": "8932a8bab156340d4c4fe9262e1dedfbe6415863a5ab9f2262b6ef3bd76cd11e",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 752
+    },
+    {
+      "buildingId": "building.steam.refractory-kiln",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/imagegen/building-steam-refractory-kiln-chroma.png",
+        "sha256": "14b5e414065407111b927db16c9090fcc0d8df10d5c3e64453b972094a24e456"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/extracted/building-steam-refractory-kiln-extracted.png",
+        "sha256": "44402b3846341176b42b048a155d9876ee5525d0572b12898a36e40c925969a5",
+        "mode": "official-remove-chroma-key"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 683
+    },
+    {
+      "buildingId": "building.steam.heavy-press",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/imagegen/building-steam-heavy-press-chroma.png",
+        "sha256": "a4f63b0d2b6710b8a30c2e4fd3cf165432c0778ec17b9fbd1671be35752a12f9"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/extracted/building-steam-heavy-press-extracted.png",
+        "sha256": "a4f63b0d2b6710b8a30c2e4fd3cf165432c0778ec17b9fbd1671be35752a12f9",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 633
+    },
+    {
+      "buildingId": "building.steam.boiler-works",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/imagegen/building-steam-boiler-works-chroma.png",
+        "sha256": "3bf5a4506cc093fe291a8b1bddfc700401cf0165d3cdbd11da659c5afdf6d77a"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/extracted/building-steam-boiler-works-extracted.png",
+        "sha256": "3bf5a4506cc093fe291a8b1bddfc700401cf0165d3cdbd11da659c5afdf6d77a",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 804
+    },
+    {
+      "buildingId": "building.steam.turbine-shop",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/imagegen/building-steam-turbine-shop-chroma.png",
+        "sha256": "82b5a18ceddd01805cba1e45ea52f45004a9cecb7a3c340a6b2d85ee952d13b6"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/extracted/building-steam-turbine-shop-extracted.png",
+        "sha256": "44e6830b03cb4f7ab7b076084ffca2988b9293a8ef1a0a2fc4035e35d31bd913",
+        "mode": "official-remove-chroma-key"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 806
+    },
+    {
+      "buildingId": "building.steam.thermal-institute",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/imagegen/building-steam-thermal-institute-chroma.png",
+        "sha256": "f36739cf02afb65e88fd6a82a8629cb7a599ddc2a34d27079b35ff6ef3a7446c"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/extracted/building-steam-thermal-institute-extracted.png",
+        "sha256": "f36739cf02afb65e88fd6a82a8629cb7a599ddc2a34d27079b35ff6ef3a7446c",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 776
+    },
+    {
+      "buildingId": "building.steam.steam-power-house",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/imagegen/building-steam-steam-power-house-chroma.png",
+        "sha256": "931510f2993037d0d7ec9324f0cf5e08e94beba1653807754cc29f12e9b64aed"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/extracted/building-steam-steam-power-house-extracted.png",
+        "sha256": "931510f2993037d0d7ec9324f0cf5e08e94beba1653807754cc29f12e9b64aed",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 843
+    },
+    {
+      "buildingId": "building.steam.extractor-graphite",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/imagegen/building-steam-extractor-graphite-chroma.png",
+        "sha256": "1744993a8d1ad22ddf709003f374e81b53f515dbbb00cbc25b5b0a7d43bac357"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/extracted/building-steam-extractor-graphite-extracted.png",
+        "sha256": "1744993a8d1ad22ddf709003f374e81b53f515dbbb00cbc25b5b0a7d43bac357",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 577
+    },
+    {
+      "buildingId": "building.steam.extractor-sulfur-crystal",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/imagegen/building-steam-extractor-sulfur-crystal-chroma.png",
+        "sha256": "b8979a22e63244ab47659bcdb39ba7c7dbd9385000172f28f6a4aaab43f257fe"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/extracted/building-steam-extractor-sulfur-crystal-extracted.png",
+        "sha256": "b8979a22e63244ab47659bcdb39ba7c7dbd9385000172f28f6a4aaab43f257fe",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 564
+    },
+    {
+      "buildingId": "building.steam.extractor-hot-spring-brine",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/imagegen/building-steam-extractor-hot-spring-brine-chroma.png",
+        "sha256": "9b591a63303dbaf2fd3c455d340a6775f009558268b42198b458c3dc3f5b137a"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/extracted/building-steam-extractor-hot-spring-brine-extracted.png",
+        "sha256": "9b591a63303dbaf2fd3c455d340a6775f009558268b42198b458c3dc3f5b137a",
+        "mode": "built-in-alpha-verbatim"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 0
+      },
+      "dividerColumn": 620
+    },
+    {
+      "buildingId": "building.steam.extractor-iron-rich-clay",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/imagegen/building-steam-extractor-iron-rich-clay-chroma.png",
+        "sha256": "e67da07529cd788aca819080c952e5f07d8e6be96e711f0bece21fc7657722bf"
+      },
+      "transparentExtraction": {
+        "path": "assets/source/sprites/v5-steam-building-identities-v1/sources/extracted/building-steam-extractor-iron-rich-clay-extracted.png",
+        "sha256": "f4cbb3b6eafcde387d0292785bd7c47a8eceeb643756bcfb05e2374c3258fc95",
+        "mode": "official-remove-chroma-key"
+      },
+      "deterministicFunctionalLayerCleanup": {
+        "removedStaticSmokePixels": 13980
+      },
+      "dividerColumn": 703
+    }
+  ],
+  "productionMethod": "14 independent built-in ImageGen calls; preserve built-in alpha or apply official remove_chroma_key to opaque chroma sources; deterministic role split, contact shadows, emissive, direct master-to-1x/2x",
+  "publicationPolicy": "publish exactly 14 runtimePublicationAllowed CURRENT building records; exclude four HOLD buildings"
+}

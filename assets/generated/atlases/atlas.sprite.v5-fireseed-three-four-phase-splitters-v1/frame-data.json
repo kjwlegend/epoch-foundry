@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-fireseed-three-four-phase-splitters-v1",
+  "atlasId": "atlas.sprite.v5-fireseed-three-four-phase-splitters-v1",
+  "status": "production-consumable",
+  "logicalCellSize": [
+    56,
+    56
+  ],
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "identitySpriteRotation": "fixed-zero",
+  "functionalPortOverlay": "runtime-resolved-from-public-content",
+  "frames": [
+    {
+      "buildingId": "building.logistics.three-phase-splitter",
+      "assetSetId": "asset.building.logistics.three-phase-splitter",
+      "footprint": [
+        1,
+        1
+      ],
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        28.0,
+        28.0
+      ],
+      "roles": {
+        "identity": "asset.building.logistics.three-phase-splitter",
+        "contactShadow": "asset.building.logistics.three-phase-splitter.contact-shadow",
+        "catalogThumbnail": "asset.building.logistics.three-phase-splitter.catalog-thumbnail",
+        "compactIcon": "asset.building.logistics.three-phase-splitter.compact-icon"
+      },
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "directFrom1024Master": true,
+          "roles": {
+            "body": {
+              "stableFrameId": "asset.building.logistics.three-phase-splitter",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/frames/asset.building.logistics.three-phase-splitter@1x.png",
+              "sha256": "53641664a21722c9126c7e2d73ec578633325ff981547c9705a132d15947ac4e",
+              "size": [
+                56,
+                56
+              ],
+              "atlasRect": {
+                "x": 32,
+                "y": 32,
+                "w": 56,
+                "h": 56
+              }
+            },
+            "contact-shadow": {
+              "stableFrameId": "asset.building.logistics.three-phase-splitter.contact-shadow",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/frames/asset.building.logistics.three-phase-splitter.contact-shadow@1x.png",
+              "sha256": "53322bacf8480bd07485f890826b057863f2262490e296009a4dd313b0012607",
+              "size": [
+                56,
+                56
+              ],
+              "atlasRect": {
+                "x": 32,
+                "y": 32,
+                "w": 56,
+                "h": 56
+              }
+            },
+            "catalog-thumbnail": {
+              "stableFrameId": "asset.building.logistics.three-phase-splitter.catalog-thumbnail",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/catalog/frames/asset.building.logistics.three-phase-splitter.catalog-thumbnail@1x.png",
+              "sha256": "2ffdd235b9d3b6ee1136be46fbacfe0f5daea4608593aba32aa179aa0d2cd791",
+              "size": [
+                144,
+                144
+              ],
+              "atlasRect": {
+                "x": 8,
+                "y": 8,
+                "w": 144,
+                "h": 144
+              }
+            },
+            "compact-icon": {
+              "stableFrameId": "asset.building.logistics.three-phase-splitter.compact-icon",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/icons/frames/asset.building.logistics.three-phase-splitter.compact-icon@1x.png",
+              "sha256": "6c6e50aa90d8a043014e871b466a1a9cf7dc0db83651c95aa41e47b4ba2a3a99",
+              "size": [
+                48,
+                48
+              ],
+              "atlasRect": {
+                "x": 4,
+                "y": 4,
+                "w": 48,
+                "h": 48
+              }
+            }
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "directFrom1024Master": true,
+          "roles": {
+            "body": {
+              "stableFrameId": "asset.building.logistics.three-phase-splitter",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/frames/asset.building.logistics.three-phase-splitter@2x.png",
+              "sha256": "9171c1f098176a242ad140b66c0322107b7c055bb8f2f06ad772c34ee0c2d99c",
+              "size": [
+                112,
+                112
+              ],
+              "atlasRect": {
+                "x": 64,
+                "y": 64,
+                "w": 112,
+                "h": 112
+              }
+            },
+            "contact-shadow": {
+              "stableFrameId": "asset.building.logistics.three-phase-splitter.contact-shadow",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/frames/asset.building.logistics.three-phase-splitter.contact-shadow@2x.png",
+              "sha256": "3e547b1655babc7997a004843a74516c1125a5f0d0bad335d6ce0bed7e0b3aea",
+              "size": [
+                112,
+                112
+              ],
+              "atlasRect": {
+                "x": 64,
+                "y": 64,
+                "w": 112,
+                "h": 112
+              }
+            },
+            "catalog-thumbnail": {
+              "stableFrameId": "asset.building.logistics.three-phase-splitter.catalog-thumbnail",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/catalog/frames/asset.building.logistics.three-phase-splitter.catalog-thumbnail@2x.png",
+              "sha256": "bbf7d346510b1008b4f7a25e411168550cd4f1ed7f64eb32f7f65417a53381c8",
+              "size": [
+                288,
+                288
+              ],
+              "atlasRect": {
+                "x": 16,
+                "y": 16,
+                "w": 288,
+                "h": 288
+              }
+            },
+            "compact-icon": {
+              "stableFrameId": "asset.building.logistics.three-phase-splitter.compact-icon",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/icons/frames/asset.building.logistics.three-phase-splitter.compact-icon@2x.png",
+              "sha256": "f4711c34fa6cd22857921fb19c8f7d4f9f5d6be5a52b6b6505d76307275a8788",
+              "size": [
+                96,
+                96
+              ],
+              "atlasRect": {
+                "x": 8,
+                "y": 8,
+                "w": 96,
+                "h": 96
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "buildingId": "building.logistics.four-phase-splitter",
+      "assetSetId": "asset.building.logistics.four-phase-splitter",
+      "footprint": [
+        2,
+        1
+      ],
+      "logicalSize": [
+        112,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        56.0,
+        28.0
+      ],
+      "roles": {
+        "identity": "asset.building.logistics.four-phase-splitter",
+        "contactShadow": "asset.building.logistics.four-phase-splitter.contact-shadow",
+        "catalogThumbnail": "asset.building.logistics.four-phase-splitter.catalog-thumbnail",
+        "compactIcon": "asset.building.logistics.four-phase-splitter.compact-icon"
+      },
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "directFrom1024Master": true,
+          "roles": {
+            "body": {
+              "stableFrameId": "asset.building.logistics.four-phase-splitter",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/frames/asset.building.logistics.four-phase-splitter@1x.png",
+              "sha256": "7fcb6546182d66b5a861b8a0b117e6dec91bfe26612c3901397405b15d785c38",
+              "size": [
+                112,
+                56
+              ],
+              "atlasRect": {
+                "x": 124,
+                "y": 32,
+                "w": 112,
+                "h": 56
+              }
+            },
+            "contact-shadow": {
+              "stableFrameId": "asset.building.logistics.four-phase-splitter.contact-shadow",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/frames/asset.building.logistics.four-phase-splitter.contact-shadow@1x.png",
+              "sha256": "1e31bd8fc509f6fc960cd12ab336683e784420c8cd3b0c036df034592684b6ec",
+              "size": [
+                112,
+                56
+              ],
+              "atlasRect": {
+                "x": 124,
+                "y": 32,
+                "w": 112,
+                "h": 56
+              }
+            },
+            "catalog-thumbnail": {
+              "stableFrameId": "asset.building.logistics.four-phase-splitter.catalog-thumbnail",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/catalog/frames/asset.building.logistics.four-phase-splitter.catalog-thumbnail@1x.png",
+              "sha256": "4c639d06d2f3433a445aaf12e67efb4571efd97664691d52ae3841836d5f1d1c",
+              "size": [
+                144,
+                144
+              ],
+              "atlasRect": {
+                "x": 168,
+                "y": 8,
+                "w": 144,
+                "h": 144
+              }
+            },
+            "compact-icon": {
+              "stableFrameId": "asset.building.logistics.four-phase-splitter.compact-icon",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/icons/frames/asset.building.logistics.four-phase-splitter.compact-icon@1x.png",
+              "sha256": "270af3589096f519624ed06f9a4cc4b732322bc42be332c9fea81368cfeee3df",
+              "size": [
+                48,
+                48
+              ],
+              "atlasRect": {
+                "x": 60,
+                "y": 4,
+                "w": 48,
+                "h": 48
+              }
+            }
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "directFrom1024Master": true,
+          "roles": {
+            "body": {
+              "stableFrameId": "asset.building.logistics.four-phase-splitter",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/frames/asset.building.logistics.four-phase-splitter@2x.png",
+              "sha256": "38b4ea1349bb6650395aa4bf91cdb4b50a63425639060e4ba60c15feec7688fa",
+              "size": [
+                224,
+                112
+              ],
+              "atlasRect": {
+                "x": 248,
+                "y": 64,
+                "w": 224,
+                "h": 112
+              }
+            },
+            "contact-shadow": {
+              "stableFrameId": "asset.building.logistics.four-phase-splitter.contact-shadow",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/frames/asset.building.logistics.four-phase-splitter.contact-shadow@2x.png",
+              "sha256": "c99fe31c3927da9a420796e086f50c1ce2d9ecce8b4b8acb125c57dd28a18613",
+              "size": [
+                224,
+                112
+              ],
+              "atlasRect": {
+                "x": 248,
+                "y": 64,
+                "w": 224,
+                "h": 112
+              }
+            },
+            "catalog-thumbnail": {
+              "stableFrameId": "asset.building.logistics.four-phase-splitter.catalog-thumbnail",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/catalog/frames/asset.building.logistics.four-phase-splitter.catalog-thumbnail@2x.png",
+              "sha256": "23cba50e3fba2ece0714e0f7a125bbdb9a938366e3ac564d774f3d91963d4c02",
+              "size": [
+                288,
+                288
+              ],
+              "atlasRect": {
+                "x": 336,
+                "y": 16,
+                "w": 288,
+                "h": 288
+              }
+            },
+            "compact-icon": {
+              "stableFrameId": "asset.building.logistics.four-phase-splitter.compact-icon",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/icons/frames/asset.building.logistics.four-phase-splitter.compact-icon@2x.png",
+              "sha256": "937670debd879070b40ac444d69e71a0dbe35de2d46595d30c0d7d292ba1f6f4",
+              "size": [
+                96,
+                96
+              ],
+              "atlasRect": {
+                "x": 120,
+                "y": 8,
+                "w": 96,
+                "h": 96
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "atlases": {
+    "world-body@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/body@1x.png",
+      "sha256": "0d22b5859aa6e200d6220f09e677a64e806de1d30c22bb6f64ae4552e16b5bcc",
+      "size": [
+        240,
+        120
+      ]
+    },
+    "world-contact-shadow@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/contact-shadow@1x.png",
+      "sha256": "c2a1926c8b680c547f17f1e2144c9e6e62d015c735ccffb9ce07abdda9cff552",
+      "size": [
+        240,
+        120
+      ]
+    },
+    "catalog-thumbnail@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/catalog/body@1x.png",
+      "sha256": "7bf3896356f439fc1331f9dc81d657dd2b4562c4de0d69e5fae7d5d31269c5b2",
+      "size": [
+        320,
+        160
+      ]
+    },
+    "compact-icon@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/icons/body@1x.png",
+      "sha256": "2ee1642b6b9a4f8646f9e17d84d397b7cf817d45ce75c8bd3fe746ea259c5cf3",
+      "size": [
+        112,
+        56
+      ]
+    },
+    "world-body@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/body@2x.png",
+      "sha256": "bae27500d14b6c73ca706ce7f9c68cee5c534678a65046b5d43baf32bdd5b539",
+      "size": [
+        480,
+        240
+      ]
+    },
+    "world-contact-shadow@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/contact-shadow@2x.png",
+      "sha256": "3af58007d1fe4bb7b0ea37fa6523cd16a15154ad36fcd0de92919657b1d6d636",
+      "size": [
+        480,
+        240
+      ]
+    },
+    "catalog-thumbnail@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/catalog/body@2x.png",
+      "sha256": "3e6010be08fdbf88c7cee232bbbe5d3f40e16395659287984302d3228e3ec240",
+      "size": [
+        640,
+        320
+      ]
+    },
+    "compact-icon@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/icons/body@2x.png",
+      "sha256": "15e0434a97a87419f7fda73843d5c900593307638239eeb2e5e128bc5db65fd3",
+      "size": [
+        224,
+        112
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@fluxloom/content",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./qa/precision-splitter": "./src/qa/precision-splitter-content.ts"
+  },
+  "dependencies": {
+    "@fluxloom/sim": "*"
+  }
+}

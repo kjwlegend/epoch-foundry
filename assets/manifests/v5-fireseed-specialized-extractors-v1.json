@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-fireseed-specialized-extractors-v1",
+  "familyId": "v5-fireseed-specialized-extractors-v1",
+  "atlasSetId": "atlas.sprite.v5-fireseed-specialized-extractors-v1",
+  "status": "published-current-buildings-awaiting-runtime-wiring",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "fallback": null,
+  "productPacket": {
+    "path": "docs/game-design/v5/data/fireseed-six-resources-lighting-world-v1.json",
+    "sha256": "73623a6d72af682b64b11a38c3d8f878624e245b08c387f66b1c732b365ab74a"
+  },
+  "records": [
+    {
+      "buildingId": "building.fireseed.extractor-river-clay",
+      "footprint": [
+        1,
+        1
+      ],
+      "assetSetId": "asset.building.fireseed.extractor-river-clay",
+      "roles": {
+        "identity": "asset.building.fireseed.extractor-river-clay",
+        "contactShadow": "asset.building.fireseed.extractor-river-clay.contact-shadow",
+        "catalogThumbnail": "asset.building.fireseed.extractor-river-clay.catalog-thumbnail",
+        "compactIcon": "asset.building.fireseed.extractor-river-clay.compact-icon"
+      }
+    },
+    {
+      "buildingId": "building.fireseed.extractor-flint",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.fireseed.extractor-flint",
+      "roles": {
+        "identity": "asset.building.fireseed.extractor-flint",
+        "contactShadow": "asset.building.fireseed.extractor-flint.contact-shadow",
+        "catalogThumbnail": "asset.building.fireseed.extractor-flint.catalog-thumbnail",
+        "compactIcon": "asset.building.fireseed.extractor-flint.compact-icon"
+      }
+    },
+    {
+      "buildingId": "building.fireseed.extractor-moss-gel",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.fireseed.extractor-moss-gel",
+      "roles": {
+        "identity": "asset.building.fireseed.extractor-moss-gel",
+        "contactShadow": "asset.building.fireseed.extractor-moss-gel.contact-shadow",
+        "catalogThumbnail": "asset.building.fireseed.extractor-moss-gel.catalog-thumbnail",
+        "compactIcon": "asset.building.fireseed.extractor-moss-gel.compact-icon"
+      }
+    },
+    {
+      "buildingId": "building.fireseed.extractor-salt-crystal",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.fireseed.extractor-salt-crystal",
+      "roles": {
+        "identity": "asset.building.fireseed.extractor-salt-crystal",
+        "contactShadow": "asset.building.fireseed.extractor-salt-crystal.contact-shadow",
+        "catalogThumbnail": "asset.building.fireseed.extractor-salt-crystal.catalog-thumbnail",
+        "compactIcon": "asset.building.fireseed.extractor-salt-crystal.compact-icon"
+      }
+    }
+  ],
+  "assetRegistry": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/asset-registry.json",
+    "sha256": "1d8a2559ab58e003771334f0f08e08801e46b858efbc9bb913120ec6f243a638"
+  },
+  "frameData": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/frame-data.json",
+    "sha256": "b3bc6a3a6d9283ffb0da7c27b8da7aa0a26f30e6c8c1ffdcf105daa67722d717"
+  },
+  "atlases": {
+    "world-body@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/body@1x.png",
+      "sha256": "b36d7faa60b2f7b6d1923a95aff8d952f9ec57cc85daa4c2126cc03339158b0b",
+      "size": [
+        480,
+        120
+      ]
+    },
+    "world-contact-shadow@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/contact-shadow@1x.png",
+      "sha256": "afb3834871b0da4ba6f88f8fea74ae6326316f9cf1b6607c7ee6dac1124c0d68",
+      "size": [
+        480,
+        120
+      ]
+    },
+    "catalog-thumbnail@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/catalog/body@1x.png",
+      "sha256": "c8edaf0e9f1950066a381a7620d905d4089d025d4d5c965f8920a70aef39df10",
+      "size": [
+        640,
+        160
+      ]
+    },
+    "compact-icon@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/icons/body@1x.png",
+      "sha256": "069b920f2f38cd6f6ca73a90c17ece548370fac56a2418c564b101e406350e94",
+      "size": [
+        224,
+        56
+      ]
+    },
+    "world-body@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/body@2x.png",
+      "sha256": "4058229141577410c09176f96ca35680cf067ec4229e261d4c2516fbcd692c17",
+      "size": [
+        960,
+        240
+      ]
+    },
+    "world-contact-shadow@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/contact-shadow@2x.png",
+      "sha256": "f886a8794c3e2a2c9caed17f2a48054c2b0dc80a99f3bf8a4bdebde00dad8f4e",
+      "size": [
+        960,
+        240
+      ]
+    },
+    "catalog-thumbnail@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/catalog/body@2x.png",
+      "sha256": "02218517226973ff11dd51910a26c78a886dc67524f1e44d679b32cddd3a46fd",
+      "size": [
+        1280,
+        320
+      ]
+    },
+    "compact-icon@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/icons/body@2x.png",
+      "sha256": "db76b3d9ecf916748fa35cf80a03604da3e1f65598fc6227ae0a9c1ad68cd6b6",
+      "size": [
+        448,
+        112
+      ]
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/qa-report.json",
+    "sha256": "eb6cd2022f853dd3300d5e908870213e4ddd91c68258f43405a6ee916833f83a"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/hash-ledger.json",
+    "sha256": "3eec61a09c789bdc96a4fa3c9da0b95e1b403a33067dc0a0dc778d4de1320ffb"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-fireseed-specialized-extractors-v1/provenance.json",
+    "sha256": "813c7f8809900d1af8190e45983f48b7f60eb08f58330b69b725752d4360ae14"
+  },
+  "contactSheet": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/qa/fireseed-specialized-extractors-contact-sheet-1920x1080.png",
+    "sha256": "f58ac9bef23439469a97bdbe066270a35e4863b4fd6ea01545eae17acae55f16",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "integrationContract": "bind each exact BuildingDefinition.id to its exact assetSetId; consume role IDs from asset-registry.json; no filename inference, generic fallback, alias, or dual authority"
+}

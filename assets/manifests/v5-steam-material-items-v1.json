@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-steam-material-items-v1",
+  "atlasSetId": "atlas.sprite.v5-steam-material-items-v1",
+  "status": "production-ready-steam-materials-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "runtimePublicationScope": "exact-22-current-executable-processed-materials",
+  "authority": {
+    "path": "docs/game-design/v5/data/steam-current-executable-v1.json",
+    "sha256": "1353569f3b4ef532c38429381d163026ca09842b1b027171c5ecc8ef97d0bea5",
+    "status": "accepted-current-executable-target"
+  },
+  "recordCount": 22,
+  "currentExecutableCount": 22,
+  "holdExcludedItemIds": [
+    "item.steam.emergency-steam-pack",
+    "item.steam.guild-foundry-seal",
+    "item.steam.safety-manifold",
+    "item.steam.smoke-filter",
+    "item.steam.steam-era-codex",
+    "item.steam.town-heat-certificate"
+  ],
+  "styleEvolution": "Fireseed craft continuity evolved toward early Steam through blackened iron, warm copper/brass, refractory ceramic, controlled soot and repeatable hand-built mechanisms",
+  "records": [
+    {
+      "itemId": "item.steam.coke",
+      "nameZh": "焦炭",
+      "worldAssetId": "asset.item.steam.coke.world",
+      "iconAssetId": "asset.item.steam.coke.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.coke.world.master-1024.png",
+        "sha256": "3142af92dd18e1000c0e22bceba015dc5579ff41d4809031b0ab1777dc53722d"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.coke.icon.master-1024.png",
+        "sha256": "08f8a47a66c3ec6ec5f5f79eea42de5cd39fcadcc767c94c0f6355472afe883c"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.carbon-fuel",
+      "nameZh": "碳燃料",
+      "worldAssetId": "asset.item.steam.carbon-fuel.world",
+      "iconAssetId": "asset.item.steam.carbon-fuel.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.carbon-fuel.world.master-1024.png",
+        "sha256": "ab7ca5bdf617aac77ddde58589f7a3bff477f94cf8372eec4d0a8a1499a063f1"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.carbon-fuel.icon.master-1024.png",
+        "sha256": "f2b96baee88b9da850b5cf19c6f217b36ea79a79c720c1e8089a43ad2b646dd9"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.enzyme-catalyst",
+      "nameZh": "酶催化剂",
+      "worldAssetId": "asset.item.steam.enzyme-catalyst.world",
+      "iconAssetId": "asset.item.steam.enzyme-catalyst.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.enzyme-catalyst.world.master-1024.png",
+        "sha256": "920952fe8c2aae24fdccb285286774416235029252b0924d72fd5b5d9c0db928"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.enzyme-catalyst.icon.master-1024.png",
+        "sha256": "847c4a0de31643e00c5825f2febf0ad123b9390740402a543ffe153f0604961f"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.bio-carbon",
+      "nameZh": "生物碳",
+      "worldAssetId": "asset.item.steam.bio-carbon.world",
+      "iconAssetId": "asset.item.steam.bio-carbon.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.bio-carbon.world.master-1024.png",
+        "sha256": "5d5ae9ea73625a2804abc32d75ba2b0e0a9e330f46984cdfe246e4320b412c6f"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.bio-carbon.icon.master-1024.png",
+        "sha256": "e1b0bd40cc79e19b2fde4ef932222b9019ddfc82281a7f27111bdb1f5ade69e0"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.steam-oil",
+      "nameZh": "蒸汽机油",
+      "worldAssetId": "asset.item.steam.steam-oil.world",
+      "iconAssetId": "asset.item.steam.steam-oil.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.steam-oil.world.master-1024.png",
+        "sha256": "4f0e72662d40a4ad99ef30381d04c99f96999df2009e32e5ffed7c0586604fa5"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.steam-oil.icon.master-1024.png",
+        "sha256": "245ff17a199ba3ec00023b6db747ecdbbbbec853f7484b8ad53b2cfc6c00f04d"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.refractory-brick",
+      "nameZh": "耐火砖",
+      "worldAssetId": "asset.item.steam.refractory-brick.world",
+      "iconAssetId": "asset.item.steam.refractory-brick.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.refractory-brick.world.master-1024.png",
+        "sha256": "5c6dee1a8dd1bebd6636fa2d17b6a67d3ca18a22308a63c57368910633b613ca"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.refractory-brick.icon.master-1024.png",
+        "sha256": "05fc202f809e58949166f7e75e071be061de0d376407426637f0d42159cbaba7"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.pressure-vessel",
+      "nameZh": "压力容器",
+      "worldAssetId": "asset.item.steam.pressure-vessel.world",
+      "iconAssetId": "asset.item.steam.pressure-vessel.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.pressure-vessel.world.master-1024.png",
+        "sha256": "0d935bd642e2a5ecad39927034f6df8cf25a7f30e65ff90b41bcd7b709c80957"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.pressure-vessel.icon.master-1024.png",
+        "sha256": "61b3f9b748b6bd1f92d0a9da54d13d485bd88d8d3ebe980d164451d7961e6cec"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.boiler-tube",
+      "nameZh": "锅炉管",
+      "worldAssetId": "asset.item.steam.boiler-tube.world",
+      "iconAssetId": "asset.item.steam.boiler-tube.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.boiler-tube.world.master-1024.png",
+        "sha256": "2cae8e35862283ebb9e47a037d68f7ffab5acb4221ccefd4c9d1840b1ac668de"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.boiler-tube.icon.master-1024.png",
+        "sha256": "efe52035038092fcd42fc295beb6d1d0d744fbd5a5a83447806be315792a159f"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.piston-ring",
+      "nameZh": "活塞环",
+      "worldAssetId": "asset.item.steam.piston-ring.world",
+      "iconAssetId": "asset.item.steam.piston-ring.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.piston-ring.world.master-1024.png",
+        "sha256": "4e6c6e3f64328d85953b478b80fcb313c2bf8a83262520fc9c8d30a00c67489a"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.piston-ring.icon.master-1024.png",
+        "sha256": "763577432129495ed154213a75e8f851c0d34278c7f04cb14f93c696e9bb836f"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.steam-valve",
+      "nameZh": "蒸汽阀",
+      "worldAssetId": "asset.item.steam.steam-valve.world",
+      "iconAssetId": "asset.item.steam.steam-valve.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.steam-valve.world.master-1024.png",
+        "sha256": "db03b0b5b5fbb1ab0f83497b91b41274f5473db671ef83ae564a676fdd6f5ed2"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.steam-valve.icon.master-1024.png",
+        "sha256": "b9ed2c940bdd1c7a43f8d00bde126d761a683cacf2abb2979230900adc339e1f"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.thermal-bearing",
+      "nameZh": "耐热轴承",
+      "worldAssetId": "asset.item.steam.thermal-bearing.world",
+      "iconAssetId": "asset.item.steam.thermal-bearing.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.thermal-bearing.world.master-1024.png",
+        "sha256": "f6a44053f7accbecdb115645c9d4b11edd93dc115533de94ca3e927bf4d18cff"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.thermal-bearing.icon.master-1024.png",
+        "sha256": "fd65281c8f3637dfda5d7783fd5a659893d229e4cbcb1a58d835463c8847f8f0"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.insulation-felt",
+      "nameZh": "隔热毡",
+      "worldAssetId": "asset.item.steam.insulation-felt.world",
+      "iconAssetId": "asset.item.steam.insulation-felt.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.insulation-felt.world.master-1024.png",
+        "sha256": "d2814a6cd139f945336542e93284234767575d81f8b81063146970fcfccafde3"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.insulation-felt.icon.master-1024.png",
+        "sha256": "46a4db39ab7f63bb66b1d40f45125ac7cb83468b4c22a6bcdb5c418c49bab1dd"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.steam-engine-core",
+      "nameZh": "蒸汽机芯",
+      "worldAssetId": "asset.item.steam.steam-engine-core.world",
+      "iconAssetId": "asset.item.steam.steam-engine-core.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.steam-engine-core.world.master-1024.png",
+        "sha256": "e75f60f2d3e6c64c43f6b031c22063b3a27542f8dc5d5bc9a5aefde35965a785"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.steam-engine-core.icon.master-1024.png",
+        "sha256": "60ba2cd7c9b891da767004decb5f6c6f46914af8efc2ccb2e8095ad9f2bb10ba"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.heat-exchanger",
+      "nameZh": "换热器",
+      "worldAssetId": "asset.item.steam.heat-exchanger.world",
+      "iconAssetId": "asset.item.steam.heat-exchanger.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.heat-exchanger.world.master-1024.png",
+        "sha256": "fc21621ce71c96998cbf9769e1ec9b248a3cf9de43081776048a166fd09e7f97"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.heat-exchanger.icon.master-1024.png",
+        "sha256": "ce8608e8eb1f77724499dd75e306dd17665673831ae62e79a001bf51c0a03651"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.turbine-blade",
+      "nameZh": "涡轮叶片",
+      "worldAssetId": "asset.item.steam.turbine-blade.world",
+      "iconAssetId": "asset.item.steam.turbine-blade.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.turbine-blade.world.master-1024.png",
+        "sha256": "379b4df18e8b5adcbceb854e2ac4dffb03dcf5bed66d6ed4cceaf949f7ef1948"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.turbine-blade.icon.master-1024.png",
+        "sha256": "8490beb2ec5530e7bb4699ad5790ec6d7e41426401955ea6552c4a0ccdf83c3c"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.pump-governor",
+      "nameZh": "泵速调节器",
+      "worldAssetId": "asset.item.steam.pump-governor.world",
+      "iconAssetId": "asset.item.steam.pump-governor.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.pump-governor.world.master-1024.png",
+        "sha256": "fba87af119e0824fea7b90fc6f605aba4c7dbbaaf3065870f87b424fbd5e45c0"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.pump-governor.icon.master-1024.png",
+        "sha256": "52c9fdf8e34a423489f091ae8ab9b7ea5d385f854ba2ea7098683f8add0fe36b"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.pressure-gauge",
+      "nameZh": "压力表组",
+      "worldAssetId": "asset.item.steam.pressure-gauge.world",
+      "iconAssetId": "asset.item.steam.pressure-gauge.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.pressure-gauge.world.master-1024.png",
+        "sha256": "ffe12fd15e51d27f29b9387fa18efc1ad6fd20cc55adc5ac069de214fb27d0cf"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.pressure-gauge.icon.master-1024.png",
+        "sha256": "489d7d708c6c9779fa44856a17260b73ff6e2577e5863a8852e9a43c7b017480"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.catalytic-bed",
+      "nameZh": "催化床",
+      "worldAssetId": "asset.item.steam.catalytic-bed.world",
+      "iconAssetId": "asset.item.steam.catalytic-bed.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.catalytic-bed.world.master-1024.png",
+        "sha256": "48c7d14dc9af894a13d4c60b3e7de5da46bb81575dd9664b3dae80cde44ba9a4"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.catalytic-bed.icon.master-1024.png",
+        "sha256": "eed6466181e10df34be6eb5fe138a01623421e24a667e2fb9e61f0b90a44c02e"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.boiler-module",
+      "nameZh": "锅炉模块",
+      "worldAssetId": "asset.item.steam.boiler-module.world",
+      "iconAssetId": "asset.item.steam.boiler-module.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.boiler-module.world.master-1024.png",
+        "sha256": "4b22a83e5d90b262b5f03987b94951882820f428bc51315a5267c49939433b1e"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.boiler-module.icon.master-1024.png",
+        "sha256": "39babaef82cf92fb256131d294b7f5530b1b1e5ca6e3e8adb9fd628736835740"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.rail-coupler",
+      "nameZh": "轨道联接器",
+      "worldAssetId": "asset.item.steam.rail-coupler.world",
+      "iconAssetId": "asset.item.steam.rail-coupler.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.rail-coupler.world.master-1024.png",
+        "sha256": "b0020bc2f1ecd3d15425213f59eb0c5d516170ee29fe6fd9b30ba4e32ace7744"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.rail-coupler.icon.master-1024.png",
+        "sha256": "5f4fb017b13e288a5deee8581b4d978bdaa633e790d8090807d60f4fd1eb21ae"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.batch-drum",
+      "nameZh": "批次滚筒",
+      "worldAssetId": "asset.item.steam.batch-drum.world",
+      "iconAssetId": "asset.item.steam.batch-drum.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.batch-drum.world.master-1024.png",
+        "sha256": "2661894f5898f9d56841c50a4cf15abf4cbc5e08c2a2f13d3564ac64003d34d6"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.batch-drum.icon.master-1024.png",
+        "sha256": "88270acbd8a5364fe804852dedd7a55e2626c951154772df29421508de04722a"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.steam.steam-process-manual",
+      "nameZh": "蒸汽工艺册",
+      "worldAssetId": "asset.item.steam.steam-process-manual.world",
+      "iconAssetId": "asset.item.steam.steam-process-manual.icon",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.steam-process-manual.world.master-1024.png",
+        "sha256": "f9dce1807577327648c46e0b659476597259fba2b07e34383fda54422a965f33"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/masters/item.steam.steam-process-manual.icon.master-1024.png",
+        "sha256": "b2d1ab3c50d646c272159b4704ddd84ac51b5224e8c499c83b59f82b9c667c58"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    }
+  ],
+  "frameData": {
+    "world-items": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frame-data.json",
+      "sha256": "ea97ff079bfd4f8c44a97f159f2252c71137aabc2e18a94b49acbed25735853a"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/compact-icons/frame-data.json",
+      "sha256": "37799f2f5786c26abff21e9500e6347188f7f85fbe86f2e32b2f60f36141a6b0"
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/qa-report.json",
+    "sha256": "4c73a9b09eed4d62f8c82701e30365bcc341ae9905bd4e805c37b36a2658ddcf"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/hash-ledger.json",
+    "sha256": "af16225b3c5819641640b8a43756155aff2512cd6e0f74fdd60269e5f1c00136"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-steam-material-items-v1/provenance.json",
+    "sha256": "949cb6d7f16501f7011d17121966aac7ede94ee05c01e45a31c6a457306c8923"
+  },
+  "contactSheets": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/qa/steam-material-items-contact-sheet-01-1920x1080.png",
+      "sha256": "27d31cbec9fd447c6a9ac642e5dbe8e5d19c2048a0f4477d3a4b409ac546ce72",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/qa/steam-material-items-contact-sheet-02-1920x1080.png",
+      "sha256": "a78829af017b1caf1364d2eb8489ce5b0073ace5113b2d8383d155b194d9e1ac",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/qa/steam-material-items-contact-sheet-03-1920x1080.png",
+      "sha256": "049c5e6f4c97ef8ee52d281f03d7715ee54d91eba54e5190702d6ec852658cc3",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "noGenericFallback": true,
+  "noInventedCurrentRuntimeAuthority": true
+}

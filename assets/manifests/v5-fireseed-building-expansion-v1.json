@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-fireseed-building-expansion-v1",
+  "atlasSetId": "atlas.sprite.v5-fireseed-building-expansion-v1",
+  "status": "production-ready-fireseed-building-expansion-library-runtime-held",
+  "productionCutout": true,
+  "ag05Consumable": false,
+  "runtimePublication": false,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "recordCount": 8,
+  "records": [
+    {
+      "buildingId": "building.fireseed.fiber-vat",
+      "nameZh": "纤维浸泡槽",
+      "footprint": [
+        2,
+        2
+      ],
+      "category": "一级加工",
+      "status": "proposal-visual-library-hold",
+      "bodyAssetId": "asset.building.fireseed.fiber-vat",
+      "shadowAssetId": "asset.building.fireseed.fiber-vat.contact-shadow",
+      "catalogAssetId": "asset.building.fireseed.fiber-vat.catalog-thumbnail",
+      "iconAssetId": "asset.building.fireseed.fiber-vat.compact-icon",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.fiber-vat.body.master-1024.png",
+          "sha256": "3ac1c83f78a6027a9d7478c8825328c802c761192db40b5236d35caea6c7cdc4"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.fiber-vat.contact-shadow.master-1024.png",
+          "sha256": "336d17a1088bbb4fa6a6cbb914e27bbbda8efd5658fae6b0a91ac1e317692b99"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.fiber-vat.catalog-thumbnail.master-1024.png",
+          "sha256": "fd035642db328c574d75701d096058d476b84b2b1125920ed8e5ad766d123026"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.fiber-vat.compact-icon.master-1024.png",
+          "sha256": "e61cfefe2f3910bd2e61a048065c92a4decb3f8f57354d57f04196fb64f4f33d"
+        }
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": false,
+      "buildabilityClaim": false
+    },
+    {
+      "buildingId": "building.fireseed.clay-kiln",
+      "nameZh": "陶土窑",
+      "footprint": [
+        2,
+        2
+      ],
+      "category": "专用加工",
+      "status": "proposal-visual-library-hold",
+      "bodyAssetId": "asset.building.fireseed.clay-kiln",
+      "shadowAssetId": "asset.building.fireseed.clay-kiln.contact-shadow",
+      "catalogAssetId": "asset.building.fireseed.clay-kiln.catalog-thumbnail",
+      "iconAssetId": "asset.building.fireseed.clay-kiln.compact-icon",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.clay-kiln.body.master-1024.png",
+          "sha256": "3e90dac5c232b77d575235cc280b121637e2dd36d530705c03cf22b6eae1deab"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.clay-kiln.contact-shadow.master-1024.png",
+          "sha256": "155724a249b08bab17a21e57da57634db0eeea4a6b582deafc8779a813c238f7"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.clay-kiln.catalog-thumbnail.master-1024.png",
+          "sha256": "1bb92f920f6182621783f224f5104a7c53bd90b8efdc7b8d2989eff0f86f9ebf"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.clay-kiln.compact-icon.master-1024.png",
+          "sha256": "e38fb5b7c63ca89f9a27f557aa921bd036bb7a044e9a92dfff3963f48c803c22"
+        }
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": false,
+      "buildabilityClaim": false
+    },
+    {
+      "buildingId": "building.fireseed.stone-mill",
+      "nameZh": "石粉磨",
+      "footprint": [
+        2,
+        2
+      ],
+      "category": "专用加工",
+      "status": "proposal-visual-library-hold",
+      "bodyAssetId": "asset.building.fireseed.stone-mill",
+      "shadowAssetId": "asset.building.fireseed.stone-mill.contact-shadow",
+      "catalogAssetId": "asset.building.fireseed.stone-mill.catalog-thumbnail",
+      "iconAssetId": "asset.building.fireseed.stone-mill.compact-icon",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.stone-mill.body.master-1024.png",
+          "sha256": "7be99c34cfc6f430d70b46aafaf49a8ff2896e596d86884e181b17bf646bc56a"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.stone-mill.contact-shadow.master-1024.png",
+          "sha256": "b6aa6f014b6f847c81a5b622896990539558ebe09abf242b7dbb2f62ab7d565b"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.stone-mill.catalog-thumbnail.master-1024.png",
+          "sha256": "cc1b1d1975ec7347593808179e36552990303974b25bb1c6bbb973e643963618"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.stone-mill.compact-icon.master-1024.png",
+          "sha256": "9e98855cc1b54e8f9c5a49f2c8528a77f837c1385925051a02ed3514570b8c10"
+        }
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": false,
+      "buildabilityClaim": false
+    },
+    {
+      "buildingId": "building.fireseed.basic-assembler",
+      "nameZh": "简易组装台",
+      "footprint": [
+        2,
+        2
+      ],
+      "category": "基础组装",
+      "status": "proposal-visual-library-hold",
+      "bodyAssetId": "asset.building.fireseed.basic-assembler",
+      "shadowAssetId": "asset.building.fireseed.basic-assembler.contact-shadow",
+      "catalogAssetId": "asset.building.fireseed.basic-assembler.catalog-thumbnail",
+      "iconAssetId": "asset.building.fireseed.basic-assembler.compact-icon",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.basic-assembler.body.master-1024.png",
+          "sha256": "c0fc237d628b185b62a1d330372cf14f582a5507824bfcdb8e521caff15660cb"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.basic-assembler.contact-shadow.master-1024.png",
+          "sha256": "db30796a067baf9e89920571789c34edf8110ad1993d182fd3989f61982f2d4e"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.basic-assembler.catalog-thumbnail.master-1024.png",
+          "sha256": "b4a8140ae50371548460df4d146f3fc96a49491cd3ec8101039ff3cfa4f14e83"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.basic-assembler.compact-icon.master-1024.png",
+          "sha256": "65610d09cc88f28dff39c6796addd19834c22875815179ca9e35028ca85ed54a"
+        }
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": false,
+      "buildabilityClaim": false
+    },
+    {
+      "buildingId": "building.fireseed.mechanism-bench",
+      "nameZh": "机括工坊",
+      "footprint": [
+        2,
+        2
+      ],
+      "category": "精密组装",
+      "status": "proposal-visual-library-hold",
+      "bodyAssetId": "asset.building.fireseed.mechanism-bench",
+      "shadowAssetId": "asset.building.fireseed.mechanism-bench.contact-shadow",
+      "catalogAssetId": "asset.building.fireseed.mechanism-bench.catalog-thumbnail",
+      "iconAssetId": "asset.building.fireseed.mechanism-bench.compact-icon",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.mechanism-bench.body.master-1024.png",
+          "sha256": "2ae3f8eb1e190d584fb0ed2a4ce2ddb67fa292781489e7cac80bdd87a52195b1"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.mechanism-bench.contact-shadow.master-1024.png",
+          "sha256": "e8eebc520bfc6d9a1788c880da50a6c4e6a55d6e5ed49868e08b1eaa18e3c2e4"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.mechanism-bench.catalog-thumbnail.master-1024.png",
+          "sha256": "a55d0c29fef995ef9626f1ae6707a26ce1d9a5b27d7de4971dbc89b57bc7201d"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.mechanism-bench.compact-icon.master-1024.png",
+          "sha256": "be61c996c2da978ba7abb0437e994cd9bd3012f5c6491616b6bb8b8801510173"
+        }
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": false,
+      "buildabilityClaim": false
+    },
+    {
+      "buildingId": "building.fireseed.supply-workbench",
+      "nameZh": "补给工坊",
+      "footprint": [
+        3,
+        3
+      ],
+      "category": "复杂组装",
+      "status": "proposal-visual-library-hold",
+      "bodyAssetId": "asset.building.fireseed.supply-workbench",
+      "shadowAssetId": "asset.building.fireseed.supply-workbench.contact-shadow",
+      "catalogAssetId": "asset.building.fireseed.supply-workbench.catalog-thumbnail",
+      "iconAssetId": "asset.building.fireseed.supply-workbench.compact-icon",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.supply-workbench.body.master-1024.png",
+          "sha256": "1bd0b3e799f0b5f0d5afad27eb1e4f26c615e50be6dc40ec63fef9f765bcc397"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.supply-workbench.contact-shadow.master-1024.png",
+          "sha256": "a2842c6acbe4b43c011bdfd6aaeea25b9fa1ed25994edba769bbb493b8295c9e"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.supply-workbench.catalog-thumbnail.master-1024.png",
+          "sha256": "182f574e1594cec3950ad9217e05755e440a7cd93c295abc1d49c8afcf2476db"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.supply-workbench.compact-icon.master-1024.png",
+          "sha256": "d0cff1f43fc7238177232006b81b9d20314ba80d3c63703d78b0fe962b3caac3"
+        }
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ],
+      "runtimePublication": false,
+      "buildabilityClaim": false
+    },
+    {
+      "buildingId": "building.fireseed.research-hearth",
+      "nameZh": "研究火炉",
+      "footprint": [
+        3,
+        3
+      ],
+      "category": "研究设施",
+      "status": "proposal-visual-library-hold",
+      "bodyAssetId": "asset.building.fireseed.research-hearth",
+      "shadowAssetId": "asset.building.fireseed.research-hearth.contact-shadow",
+      "catalogAssetId": "asset.building.fireseed.research-hearth.catalog-thumbnail",
+      "iconAssetId": "asset.building.fireseed.research-hearth.compact-icon",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.research-hearth.body.master-1024.png",
+          "sha256": "046286abe95ca80224954ce960cd77a60987448863aa04baffe1f5df05f02f33"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.research-hearth.contact-shadow.master-1024.png",
+          "sha256": "75a91b59ef2a999860e97409f099e5b8914661ffcb4949feaf93468786700348"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.research-hearth.catalog-thumbnail.master-1024.png",
+          "sha256": "b726c962ff801c46bdbcebeedc4d1f66c9e44378c594cdc1a53dd8cc4a89ed69"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.research-hearth.compact-icon.master-1024.png",
+          "sha256": "9503427f06ff945d9a4950474e7add716bee36eb7f996b308aa9e2228a8efd09"
+        }
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ],
+      "runtimePublication": false,
+      "buildabilityClaim": false
+    },
+    {
+      "buildingId": "building.fireseed.camp-depot",
+      "nameZh": "营地仓",
+      "footprint": [
+        3,
+        3
+      ],
+      "category": "基础设施",
+      "status": "proposal-visual-library-hold",
+      "bodyAssetId": "asset.building.fireseed.camp-depot",
+      "shadowAssetId": "asset.building.fireseed.camp-depot.contact-shadow",
+      "catalogAssetId": "asset.building.fireseed.camp-depot.catalog-thumbnail",
+      "iconAssetId": "asset.building.fireseed.camp-depot.compact-icon",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.camp-depot.body.master-1024.png",
+          "sha256": "b4a65a4a6e9598e038b83522355075af21ce98fa636985a4b0097f54b0da49c0"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.camp-depot.contact-shadow.master-1024.png",
+          "sha256": "3e1457ce4a09fbd9fc6542a4e747f39cda2d7fa57b62e74d4154196792903978"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.camp-depot.catalog-thumbnail.master-1024.png",
+          "sha256": "e58985da484dba98b41598b3fa4e52bed7cb4ac8371ed7f9eaf9451acb92432a"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-fireseed-building-expansion-v1/masters/asset.building.fireseed.camp-depot.compact-icon.master-1024.png",
+          "sha256": "410e4ec5570187aad9287437cccf4d21266754a6358d7559fd482a5bdc5087bd"
+        }
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ],
+      "runtimePublication": false,
+      "buildabilityClaim": false
+    }
+  ],
+  "frameData": {
+    "world-body": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-expansion-v1/world-body/frame-data.json",
+      "sha256": "a9a02e50b01dc63218620faa97d6529c4d7bd44f36d7de6d2c5f6345ff51e0f7"
+    },
+    "world-contact-shadow": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-expansion-v1/world-contact-shadow/frame-data.json",
+      "sha256": "a793f4c33298a072a94f85499b0bb797a620a67142d348ee549b60763ff0dc6b"
+    },
+    "catalog-thumbnails": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-expansion-v1/catalog-thumbnails/frame-data.json",
+      "sha256": "501b4a308abbffb2c83d387be4fb6b9c983dad2e87ad356583adcf293fbc002b"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-expansion-v1/compact-icons/frame-data.json",
+      "sha256": "d405c596cf90439ecab0084aa1c6e905a795aef5c9d6cb3a7369817a1dcba77c"
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-expansion-v1/qa-report.json",
+    "sha256": "a851dd38b78b7082242c21915697470f3981f6040dc72f5e0213ca11ecdd6aae"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-expansion-v1/hash-ledger.json",
+    "sha256": "9e30852992c90e70fc110140a29f8c43d257be1cdead9c32a5ea105e543801ad"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-fireseed-building-expansion-v1/provenance.json",
+    "sha256": "c0eb513ea853815946b61ecdfa25b2934e3389850ce2196bd20c283c2c7e7ffb"
+  },
+  "contactSheets": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-expansion-v1/qa/fireseed-building-expansion-contact-sheet-01-1920x1080.png",
+      "sha256": "989bfa877e4d2001cfd5cddb08b5a4af964f4f95fd3cd8251a5f75ad505a2b0e",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-expansion-v1/qa/fireseed-building-expansion-contact-sheet-02-1920x1080.png",
+      "sha256": "fd0049e2112a842480df50712c24ff79024a7d98dc291bfbb5b8987cc7ca8063",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "worldScaleEvidence": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-expansion-v1/qa/fireseed-building-expansion-world-scale-1920x1080.png",
+    "sha256": "e1d0de56e3d731b33e696ff487dd93e721f25c17584333c767070a6f6fa4a130",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "noGenericFallback": true,
+  "noInventedRuntimePublication": true
+}

@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-fireseed-resource-topbar-v1.runtime-icons",
+  "logicalIconSize": [
+    32,
+    32
+  ],
+  "masterSize": [
+    512,
+    512
+  ],
+  "densityScale": {
+    "1x": 1,
+    "2x": 2
+  },
+  "atlas": {
+    "1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/body@1x.png",
+      "sha256": "1b3da89b6d85cc5e8e6df88a12cdd32204ecf3345d06e61c82cc92be3753af6a",
+      "size": [
+        200,
+        40
+      ],
+      "cell": [
+        40,
+        40
+      ],
+      "padding": 4,
+      "extrusion": 4
+    },
+    "2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/body@2x.png",
+      "sha256": "79666c4254efed68e55abd908bd68fab873e99cfc1b661cad18e1dc7f94ea0da",
+      "size": [
+        400,
+        80
+      ],
+      "cell": [
+        80,
+        80
+      ],
+      "padding": 8,
+      "extrusion": 8
+    }
+  },
+  "frames": [
+    {
+      "stableAssetId": "asset.item.wood.icon",
+      "resource": "wood",
+      "master": {
+        "path": "assets/source/ui/v5-fireseed-resource-topbar-v1/runtime-cutouts/masters/asset.item.wood.icon.png",
+        "sha256": "5076c93e8109b801762e6d6e7cf693cf38a40a51f86cffe16db5d33265e98396",
+        "size": [
+          512,
+          512
+        ]
+      },
+      "outputs": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/frames/asset-item-wood-icon@1x.png",
+          "sha256": "f7e9256162c43cc3cad1cf42db27107b309b4b9e53d126eb4256a5c9b42099e6",
+          "size": [
+            32,
+            32
+          ],
+          "densityScale": 1,
+          "atlasRect": {
+            "x": 4,
+            "y": 4,
+            "w": 32,
+            "h": 32
+          }
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/frames/asset-item-wood-icon@2x.png",
+          "sha256": "2537886d9538c33a340049a316c4b9e9a3047736f1db37d739e6f85ce1088e8e",
+          "size": [
+            64,
+            64
+          ],
+          "densityScale": 2,
+          "atlasRect": {
+            "x": 8,
+            "y": 8,
+            "w": 64,
+            "h": 64
+          }
+        }
+      },
+      "normalization": {
+        "sourceBbox": [
+          193,
+          233,
+          1061,
+          975
+        ],
+        "masterSubjectExtent": [
+          400,
+          342
+        ],
+        "masterOffset": [
+          56,
+          85
+        ],
+        "masterSize": [
+          512,
+          512
+        ],
+        "normalization": "alpha bbox normalized to 400px maximum extent on centered 512px transparent canvas"
+      },
+      "contactShadow": null,
+      "bodyOnly": true
+    },
+    {
+      "stableAssetId": "asset.item.iron-ore.icon",
+      "resource": "iron-ore",
+      "master": {
+        "path": "assets/source/ui/v5-fireseed-resource-topbar-v1/runtime-cutouts/masters/asset.item.iron-ore.icon.png",
+        "sha256": "8cef80b6d1aed714f75300341da033808c749f3fe3243efd6335e8b35983286c",
+        "size": [
+          512,
+          512
+        ]
+      },
+      "outputs": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/frames/asset-item-iron-ore-icon@1x.png",
+          "sha256": "c71870f1b286725a26701cdaf6d7ce00fca2378686a65daebb8f5c941154b61f",
+          "size": [
+            32,
+            32
+          ],
+          "densityScale": 1,
+          "atlasRect": {
+            "x": 44,
+            "y": 4,
+            "w": 32,
+            "h": 32
+          }
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/frames/asset-item-iron-ore-icon@2x.png",
+          "sha256": "8d74e646c18709ed64012d80936d723edc88e6f2c445a4d8fe1d2d0bd7058bb1",
+          "size": [
+            64,
+            64
+          ],
+          "densityScale": 2,
+          "atlasRect": {
+            "x": 88,
+            "y": 8,
+            "w": 64,
+            "h": 64
+          }
+        }
+      },
+      "normalization": {
+        "sourceBbox": [
+          210,
+          226,
+          1052,
+          1045
+        ],
+        "masterSubjectExtent": [
+          400,
+          389
+        ],
+        "masterOffset": [
+          56,
+          61
+        ],
+        "masterSize": [
+          512,
+          512
+        ],
+        "normalization": "alpha bbox normalized to 400px maximum extent on centered 512px transparent canvas"
+      },
+      "contactShadow": null,
+      "bodyOnly": true
+    },
+    {
+      "stableAssetId": "asset.item.copper-ore.icon",
+      "resource": "copper-ore",
+      "master": {
+        "path": "assets/source/ui/v5-fireseed-resource-topbar-v1/runtime-cutouts/masters/asset.item.copper-ore.icon.png",
+        "sha256": "7493fba74881ea14666b653ee603c61cb6398de1124915b620f58c6e7634369f",
+        "size": [
+          512,
+          512
+        ]
+      },
+      "outputs": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/frames/asset-item-copper-ore-icon@1x.png",
+          "sha256": "cf3f21d8e5505319e85e0f50305f9513620489d25822fe29b5f01bec1f0f7ced",
+          "size": [
+            32,
+            32
+          ],
+          "densityScale": 1,
+          "atlasRect": {
+            "x": 84,
+            "y": 4,
+            "w": 32,
+            "h": 32
+          }
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/frames/asset-item-copper-ore-icon@2x.png",
+          "sha256": "ca5b2c315c6e1bd1fe945ba5a2f4033ad174f292c400d269133a16bfede6fb89",
+          "size": [
+            64,
+            64
+          ],
+          "densityScale": 2,
+          "atlasRect": {
+            "x": 168,
+            "y": 8,
+            "w": 64,
+            "h": 64
+          }
+        }
+      },
+      "normalization": {
+        "sourceBbox": [
+          230,
+          275,
+          1026,
+          979
+        ],
+        "masterSubjectExtent": [
+          400,
+          354
+        ],
+        "masterOffset": [
+          56,
+          79
+        ],
+        "masterSize": [
+          512,
+          512
+        ],
+        "normalization": "alpha bbox normalized to 400px maximum extent on centered 512px transparent canvas"
+      },
+      "contactShadow": null,
+      "bodyOnly": true
+    },
+    {
+      "stableAssetId": "asset.item.coal.icon",
+      "resource": "coal",
+      "master": {
+        "path": "assets/source/ui/v5-fireseed-resource-topbar-v1/runtime-cutouts/masters/asset.item.coal.icon.png",
+        "sha256": "d1fc66bb4695996247979dc81b5a9ac6b2e5db1129f82fa004ae8d2c89171789",
+        "size": [
+          512,
+          512
+        ]
+      },
+      "outputs": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/frames/asset-item-coal-icon@1x.png",
+          "sha256": "487be27bde2ae4a86ff5bc7d7d2df8b200cce6168b52f5ee94dfa5789bc5db1c",
+          "size": [
+            32,
+            32
+          ],
+          "densityScale": 1,
+          "atlasRect": {
+            "x": 124,
+            "y": 4,
+            "w": 32,
+            "h": 32
+          }
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/frames/asset-item-coal-icon@2x.png",
+          "sha256": "b75716ba1a9a4888839c8cb4a34351cc8f50079ae72b421bd6b6c6187893bad5",
+          "size": [
+            64,
+            64
+          ],
+          "densityScale": 2,
+          "atlasRect": {
+            "x": 248,
+            "y": 8,
+            "w": 64,
+            "h": 64
+          }
+        }
+      },
+      "normalization": {
+        "sourceBbox": [
+          233,
+          251,
+          1024,
+          1004
+        ],
+        "masterSubjectExtent": [
+          400,
+          381
+        ],
+        "masterOffset": [
+          56,
+          65
+        ],
+        "masterSize": [
+          512,
+          512
+        ],
+        "normalization": "alpha bbox normalized to 400px maximum extent on centered 512px transparent canvas"
+      },
+      "contactShadow": null,
+      "bodyOnly": true
+    },
+    {
+      "stableAssetId": "asset.item.gold-ore.icon",
+      "resource": "gold-ore",
+      "master": {
+        "path": "assets/source/ui/v5-fireseed-resource-topbar-v1/runtime-cutouts/masters/asset.item.gold-ore.icon.png",
+        "sha256": "a4d9bd687e919979a06a4b54daef7d95ca5c9db9c48b368f0aa77e35a8a3d614",
+        "size": [
+          512,
+          512
+        ]
+      },
+      "outputs": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/frames/asset-item-gold-ore-icon@1x.png",
+          "sha256": "2f435cf3b6db93aefa0d0a2beb5a5cdc2184d800c0500a16e95e8b4a68117964",
+          "size": [
+            32,
+            32
+          ],
+          "densityScale": 1,
+          "atlasRect": {
+            "x": 164,
+            "y": 4,
+            "w": 32,
+            "h": 32
+          }
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/frames/asset-item-gold-ore-icon@2x.png",
+          "sha256": "8e5827fd3a0eeb8263351ca9ceadcf8fc8708ecb1bd5eb39763e2c1a0eb01d44",
+          "size": [
+            64,
+            64
+          ],
+          "densityScale": 2,
+          "atlasRect": {
+            "x": 328,
+            "y": 8,
+            "w": 64,
+            "h": 64
+          }
+        }
+      },
+      "normalization": {
+        "sourceBbox": [
+          231,
+          259,
+          1024,
+          993
+        ],
+        "masterSubjectExtent": [
+          400,
+          370
+        ],
+        "masterOffset": [
+          56,
+          71
+        ],
+        "masterSize": [
+          512,
+          512
+        ],
+        "normalization": "alpha bbox normalized to 400px maximum extent on centered 512px transparent canvas"
+      },
+      "contactShadow": null,
+      "bodyOnly": true
+    }
+  ],
+  "sourceMasterToDensity": true,
+  "upscaleFrom1x": false,
+  "bodyOnly": true,
+  "contactShadow": "none"
+}

@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-planetary-building-identities-v1",
+  "classification": "independent-imagegen-final-authority-production-cutouts",
+  "authority": {
+    "path": "docs/game-design/v5/data/planetary-current-executable-v1.json",
+    "sha256": "196feee3d360663f57ce085823d2797f159e6ffbe39647e95aed8a3e13524148"
+  },
+  "sourceRecords": [
+    {
+      "buildingId": "building.planetary.biosampler",
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/sources/imagegen/biosampler.png",
+        "sha256": "e4fb635a42008b54fb16dc5a6fe25482a7424db87cb3d30f3395ce623cd2ae40",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "built-in-transparent-alpha-verbatim-plus-deterministic-edge-cleanup"
+    },
+    {
+      "buildingId": "building.planetary.bioreactor",
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/sources/imagegen/bioreactor.png",
+        "sha256": "647c1f2aa4eb5e2cdd83ad6d3860bbdeab41cdc688ab59ce4d86f2fba441c591",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "built-in-transparent-alpha-verbatim-plus-deterministic-edge-cleanup"
+    },
+    {
+      "buildingId": "building.planetary.titanium-smelter",
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/sources/imagegen/titanium-smelter.png",
+        "sha256": "5f764f5214850dd4705ede938c4b59b4c02a66c8f09a3ab8f374e43cec7e83a4",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "built-in-transparent-alpha-verbatim-plus-deterministic-edge-cleanup"
+    },
+    {
+      "buildingId": "building.planetary.water-purifier",
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/sources/imagegen/water-purifier.png",
+        "sha256": "b39e515285a59b3d42514ef5de19298647db348b282e74649c7cb7a4e908847d",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "built-in-transparent-alpha-verbatim-plus-deterministic-edge-cleanup"
+    },
+    {
+      "buildingId": "building.planetary.nutrient-cultivator",
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/sources/imagegen/nutrient-cultivator.png",
+        "sha256": "1b26e65c48e27212b04bc7fab8a615fbe6ab008295d3024fe6f6fa73d4aa22d3",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "built-in-transparent-alpha-verbatim-plus-deterministic-edge-cleanup"
+    },
+    {
+      "buildingId": "building.planetary.composite-press",
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/sources/imagegen/composite-press.png",
+        "sha256": "506068f2eb23369dce050ed29b6fe55b6347cdca90a7912799eaec5cd9d481cf",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "built-in-transparent-alpha-verbatim-plus-deterministic-edge-cleanup"
+    },
+    {
+      "buildingId": "building.planetary.life-support-assembler",
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/sources/imagegen/life-support-assembler.png",
+        "sha256": "de8b308296dab9bb4a48dcd9a252d311b5f0f60acede2ca60f03df3b56c6e353",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "built-in-transparent-alpha-verbatim-plus-deterministic-edge-cleanup"
+    },
+    {
+      "buildingId": "building.planetary.orbital-fabricator",
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/sources/imagegen/orbital-fabricator.png",
+        "sha256": "bc377faee087885b85e4b40c3defe06217901320bf40b6d269758ec5f5a3a6af",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "built-in-transparent-alpha-verbatim-plus-deterministic-edge-cleanup"
+    },
+    {
+      "buildingId": "building.planetary.ecological-institute",
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/sources/imagegen/ecological-institute.png",
+        "sha256": "957c99cec5de38af5b2fdd215cbbb0b405b63acf5c3c0db1f0be5ba52baafcd8",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "built-in-transparent-alpha-verbatim-plus-deterministic-edge-cleanup"
+    },
+    {
+      "buildingId": "building.planetary.orbital-yard",
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/sources/imagegen/orbital-yard.png",
+        "sha256": "efb450b772638df558fdca6e0e021774eae9d84377c3c50dc7b234355d89b652",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "built-in-transparent-alpha-verbatim-plus-deterministic-edge-cleanup"
+    },
+    {
+      "buildingId": "building.planetary.extractor-titanium-sand",
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/sources/imagegen/extractor-titanium-sand.png",
+        "sha256": "59677e59c4d9739fc0a0905b0ee56b2d8203c7421bcb941e9fe18a180b7c077e",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "built-in-transparent-alpha-verbatim-plus-deterministic-edge-cleanup"
+    },
+    {
+      "buildingId": "building.planetary.extractor-atmospheric-nitrogen",
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/sources/imagegen/extractor-atmospheric-nitrogen.png",
+        "sha256": "428080854f9e0893398ad3aa2ea4d03ddee9ae97b60036a6a792c8a6b26266c8",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "built-in-transparent-alpha-verbatim-plus-deterministic-edge-cleanup"
+    },
+    {
+      "buildingId": "building.planetary.extractor-saline-water",
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/sources/imagegen/extractor-saline-water.png",
+        "sha256": "d3630c91b04641a3e68c9f99989b4a784de4f81854b027ae8f901475f39c7f88",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "built-in-transparent-alpha-verbatim-plus-deterministic-edge-cleanup"
+    },
+    {
+      "buildingId": "building.planetary.extractor-microbial-culture",
+      "source": {
+        "path": "assets/source/sprites/v5-planetary-building-identities-v1/sources/imagegen/extractor-microbial-culture.png",
+        "sha256": "2eb442b87227244bd6c8894f887b5a98550007a75384b2f77f61ddb1d6556b81",
+        "size": [
+          1254,
+          1254
+        ]
+      },
+      "mode": "independent-built-in-imagegen-final-authority",
+      "extraction": "built-in-transparent-alpha-verbatim-plus-deterministic-edge-cleanup"
+    }
+  ],
+  "workbook": {
+    "path": "outputs/v5-tech-tree-master-20260812/V5-全量材料科技建筑与配方总表.xlsx",
+    "declaredSha256": "a0594aa210924e909bfb390721770d82160acd8567f71e54dbff96bea13cfe66",
+    "observedSharedMainSha256": "efdbb1b1989dc7aeb719b5884db44ce98d8de846bc6f2ad2619b36d544b3a3d9",
+    "verificationStatus": "parallel-byte-drift-non-authoritative-for-this-family"
+  },
+  "visualLanguage": "Planetary evolves from prior eras through pale mineral ceramic, basalt foundations, titanium ribs, muted teal biological/material windows and restrained amber craft light; no live power state, regional simulation, orbital operations, combat, ports, arrows or cargo",
+  "modificationChain": [
+    "fourteen independent built-in ImageGen transparent sources copied byte-for-byte into workspace",
+    "deterministic edge cleanup and largest-connected-subject isolation",
+    "independent 1024 body, contact-shadow and catalog masters",
+    "direct 1024-master-to-1x/2x projection; never upscale from 1x"
+  ],
+  "license": "OpenAI built-in ImageGen output produced for this project; project-owned derived production assets"
+}

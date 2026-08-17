@@ -1,0 +1,1093 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-electric-building-identities-v1",
+  "role": "world-emissive",
+  "status": "production-current-only",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/body@1x.png",
+        "sha256": "1da0346b85b3f177c32ebaa413377925b6181c6ed67d3f1b7a246f7ef9a2dec7",
+        "size": [
+          1104,
+          552
+        ]
+      },
+      "densityScale": 1,
+      "padding": 0,
+      "frames": [
+        {
+          "buildingId": "building.electric.conductive-mine",
+          "stableFrameId": "asset.building.electric.conductive-mine.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.conductive-mine.emissive@1x.png",
+          "sha256": "4c1cc40efee5509d723c7c25b732edf3240629be26070215d4057349fec868d8",
+          "rect": [
+            64,
+            64,
+            56,
+            56
+          ],
+          "cell": [
+            0,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.wire-mill",
+          "stableFrameId": "asset.building.electric.wire-mill.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.wire-mill.emissive@1x.png",
+          "sha256": "506ad28fcaaee6afd40f58e9a8e8a7845f8e23389e7ff058f82e60a0b37c1baf",
+          "rect": [
+            248,
+            36,
+            56,
+            112
+          ],
+          "cell": [
+            184,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.electroplating-bath",
+          "stableFrameId": "asset.building.electric.electroplating-bath.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.electroplating-bath.emissive@1x.png",
+          "sha256": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03",
+          "rect": [
+            404,
+            36,
+            112,
+            112
+          ],
+          "cell": [
+            368,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.wafer-furnace",
+          "stableFrameId": "asset.building.electric.wafer-furnace.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.wafer-furnace.emissive@1x.png",
+          "sha256": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03",
+          "rect": [
+            588,
+            36,
+            112,
+            112
+          ],
+          "cell": [
+            552,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.insulation-press",
+          "stableFrameId": "asset.building.electric.insulation-press.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.insulation-press.emissive@1x.png",
+          "sha256": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03",
+          "rect": [
+            772,
+            36,
+            112,
+            112
+          ],
+          "cell": [
+            736,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.coil-winder",
+          "stableFrameId": "asset.building.electric.coil-winder.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.coil-winder.emissive@1x.png",
+          "sha256": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03",
+          "rect": [
+            956,
+            36,
+            112,
+            112
+          ],
+          "cell": [
+            920,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.power-assembler",
+          "stableFrameId": "asset.building.electric.power-assembler.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.power-assembler.emissive@1x.png",
+          "sha256": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03",
+          "rect": [
+            36,
+            220,
+            112,
+            112
+          ],
+          "cell": [
+            0,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.switchgear-shop",
+          "stableFrameId": "asset.building.electric.switchgear-shop.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.switchgear-shop.emissive@1x.png",
+          "sha256": "5d84f533f7f3524319900532be4dde98b124f0d9d709dab5adb8cb637d279844",
+          "rect": [
+            192,
+            192,
+            168,
+            168
+          ],
+          "cell": [
+            184,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.electrical-lab",
+          "stableFrameId": "asset.building.electric.electrical-lab.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.electrical-lab.emissive@1x.png",
+          "sha256": "5d84f533f7f3524319900532be4dde98b124f0d9d709dab5adb8cb637d279844",
+          "rect": [
+            376,
+            192,
+            168,
+            168
+          ],
+          "cell": [
+            368,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.battery-station",
+          "stableFrameId": "asset.building.electric.battery-station.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.battery-station.emissive@1x.png",
+          "sha256": "5d84f533f7f3524319900532be4dde98b124f0d9d709dab5adb8cb637d279844",
+          "rect": [
+            560,
+            192,
+            168,
+            168
+          ],
+          "cell": [
+            552,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.electrification-hall",
+          "stableFrameId": "asset.building.electric.electrification-hall.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.electrification-hall.emissive@1x.png",
+          "sha256": "5d84f533f7f3524319900532be4dde98b124f0d9d709dab5adb8cb637d279844",
+          "rect": [
+            744,
+            192,
+            168,
+            168
+          ],
+          "cell": [
+            736,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.extractor-nickel-ore",
+          "stableFrameId": "asset.building.electric.extractor-nickel-ore.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.extractor-nickel-ore.emissive@1x.png",
+          "sha256": "4c1cc40efee5509d723c7c25b732edf3240629be26070215d4057349fec868d8",
+          "rect": [
+            984,
+            248,
+            56,
+            56
+          ],
+          "cell": [
+            920,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.extractor-mica",
+          "stableFrameId": "asset.building.electric.extractor-mica.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.extractor-mica.emissive@1x.png",
+          "sha256": "506ad28fcaaee6afd40f58e9a8e8a7845f8e23389e7ff058f82e60a0b37c1baf",
+          "rect": [
+            64,
+            404,
+            56,
+            112
+          ],
+          "cell": [
+            0,
+            368,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.extractor-silver-sand",
+          "stableFrameId": "asset.building.electric.extractor-silver-sand.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.extractor-silver-sand.emissive@1x.png",
+          "sha256": "506ad28fcaaee6afd40f58e9a8e8a7845f8e23389e7ff058f82e60a0b37c1baf",
+          "rect": [
+            248,
+            404,
+            56,
+            112
+          ],
+          "cell": [
+            184,
+            368,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.extractor-quartz-crystal",
+          "stableFrameId": "asset.building.electric.extractor-quartz-crystal.emissive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.extractor-quartz-crystal.emissive@1x.png",
+          "sha256": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03",
+          "rect": [
+            404,
+            404,
+            112,
+            112
+          ],
+          "cell": [
+            368,
+            368,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/body@2x.png",
+        "sha256": "80a5aed5cff81a9df91621bc739b9d18e3cd07268fd8c0c76d73f77b93d6939b",
+        "size": [
+          2208,
+          1104
+        ]
+      },
+      "densityScale": 2,
+      "padding": 0,
+      "frames": [
+        {
+          "buildingId": "building.electric.conductive-mine",
+          "stableFrameId": "asset.building.electric.conductive-mine.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.conductive-mine.emissive@2x.png",
+          "sha256": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03",
+          "rect": [
+            128,
+            128,
+            112,
+            112
+          ],
+          "cell": [
+            0,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.wire-mill",
+          "stableFrameId": "asset.building.electric.wire-mill.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.wire-mill.emissive@2x.png",
+          "sha256": "2cf0d4b4a219d7e470bbbf29911d2b72cc3b0d5a79305957879a75bd4f8628cd",
+          "rect": [
+            496,
+            72,
+            112,
+            224
+          ],
+          "cell": [
+            368,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.electroplating-bath",
+          "stableFrameId": "asset.building.electric.electroplating-bath.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.electroplating-bath.emissive@2x.png",
+          "sha256": "d3d589cda239bf04cec415f158659414cd181aab2fcae3c3ccffeee1b6236d33",
+          "rect": [
+            808,
+            72,
+            224,
+            224
+          ],
+          "cell": [
+            736,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.wafer-furnace",
+          "stableFrameId": "asset.building.electric.wafer-furnace.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.wafer-furnace.emissive@2x.png",
+          "sha256": "d3d589cda239bf04cec415f158659414cd181aab2fcae3c3ccffeee1b6236d33",
+          "rect": [
+            1176,
+            72,
+            224,
+            224
+          ],
+          "cell": [
+            1104,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.insulation-press",
+          "stableFrameId": "asset.building.electric.insulation-press.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.insulation-press.emissive@2x.png",
+          "sha256": "d3d589cda239bf04cec415f158659414cd181aab2fcae3c3ccffeee1b6236d33",
+          "rect": [
+            1544,
+            72,
+            224,
+            224
+          ],
+          "cell": [
+            1472,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.coil-winder",
+          "stableFrameId": "asset.building.electric.coil-winder.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.coil-winder.emissive@2x.png",
+          "sha256": "d3d589cda239bf04cec415f158659414cd181aab2fcae3c3ccffeee1b6236d33",
+          "rect": [
+            1912,
+            72,
+            224,
+            224
+          ],
+          "cell": [
+            1840,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.power-assembler",
+          "stableFrameId": "asset.building.electric.power-assembler.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.power-assembler.emissive@2x.png",
+          "sha256": "d3d589cda239bf04cec415f158659414cd181aab2fcae3c3ccffeee1b6236d33",
+          "rect": [
+            72,
+            440,
+            224,
+            224
+          ],
+          "cell": [
+            0,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.switchgear-shop",
+          "stableFrameId": "asset.building.electric.switchgear-shop.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.switchgear-shop.emissive@2x.png",
+          "sha256": "af94cca50d6732a9647ff9842daa6d28bc91146c16aaf1721c92e09b5915f627",
+          "rect": [
+            384,
+            384,
+            336,
+            336
+          ],
+          "cell": [
+            368,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.electrical-lab",
+          "stableFrameId": "asset.building.electric.electrical-lab.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.electrical-lab.emissive@2x.png",
+          "sha256": "af94cca50d6732a9647ff9842daa6d28bc91146c16aaf1721c92e09b5915f627",
+          "rect": [
+            752,
+            384,
+            336,
+            336
+          ],
+          "cell": [
+            736,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.battery-station",
+          "stableFrameId": "asset.building.electric.battery-station.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.battery-station.emissive@2x.png",
+          "sha256": "af94cca50d6732a9647ff9842daa6d28bc91146c16aaf1721c92e09b5915f627",
+          "rect": [
+            1120,
+            384,
+            336,
+            336
+          ],
+          "cell": [
+            1104,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.electrification-hall",
+          "stableFrameId": "asset.building.electric.electrification-hall.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.electrification-hall.emissive@2x.png",
+          "sha256": "af94cca50d6732a9647ff9842daa6d28bc91146c16aaf1721c92e09b5915f627",
+          "rect": [
+            1488,
+            384,
+            336,
+            336
+          ],
+          "cell": [
+            1472,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.extractor-nickel-ore",
+          "stableFrameId": "asset.building.electric.extractor-nickel-ore.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.extractor-nickel-ore.emissive@2x.png",
+          "sha256": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03",
+          "rect": [
+            1968,
+            496,
+            112,
+            112
+          ],
+          "cell": [
+            1840,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.extractor-mica",
+          "stableFrameId": "asset.building.electric.extractor-mica.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.extractor-mica.emissive@2x.png",
+          "sha256": "2cf0d4b4a219d7e470bbbf29911d2b72cc3b0d5a79305957879a75bd4f8628cd",
+          "rect": [
+            128,
+            808,
+            112,
+            224
+          ],
+          "cell": [
+            0,
+            736,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.extractor-silver-sand",
+          "stableFrameId": "asset.building.electric.extractor-silver-sand.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.extractor-silver-sand.emissive@2x.png",
+          "sha256": "2cf0d4b4a219d7e470bbbf29911d2b72cc3b0d5a79305957879a75bd4f8628cd",
+          "rect": [
+            496,
+            808,
+            112,
+            224
+          ],
+          "cell": [
+            368,
+            736,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.electric.extractor-quartz-crystal",
+          "stableFrameId": "asset.building.electric.extractor-quartz-crystal.emissive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frames/asset.building.electric.extractor-quartz-crystal.emissive@2x.png",
+          "sha256": "d3d589cda239bf04cec415f158659414cd181aab2fcae3c3ccffeee1b6236d33",
+          "rect": [
+            808,
+            808,
+            224,
+            224
+          ],
+          "cell": [
+            736,
+            736,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        }
+      ]
+    }
+  }
+}

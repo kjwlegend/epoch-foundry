@@ -1,0 +1,117 @@
+{
+  "gateId": "perf.mvp-100x100-era-transition.v1",
+  "status": "planned",
+  "scenarioId": "scenario.mvp.fireseed-frontier-100x100",
+  "scenarioVersion": 1,
+  "contentVersion": "materials.1.4.0-mvp.1",
+  "rulesetVersion": "materials.1.4.0-mvp.1",
+  "saveSchemaVersion": 8,
+  "worldGenerationVersion": 4,
+  "bounds": {
+    "minX": -50,
+    "maxX": 49,
+    "minY": -50,
+    "maxY": 49,
+    "cellCount": 10000
+  },
+  "anchors": {
+    "hub": {
+      "buildingId": "building.hub",
+      "x": 0,
+      "y": 0,
+      "planks": 4,
+      "completionTicks": 60
+    },
+    "outpost": {
+      "settlementId": "settlement.mvp.outpost-01",
+      "x": 12,
+      "y": 8,
+      "planks": 6,
+      "completionTicks": 60
+    }
+  },
+  "supply": {
+    "ratePerMinute": 18,
+    "windowTicks": 400,
+    "qualificationTicks": 200,
+    "graceTicks": 80,
+    "interruptionRecovery": "deterministic"
+  },
+  "technology": "technology.fireseed.basic-construction",
+  "transition": {
+    "manualConfirmation": "era.transition-authorize",
+    "activeEra": "era.frontier",
+    "capability": "capability.frontier.outpost-operations",
+    "objective": "objective.frontier.maintain-outpost",
+    "sameTick": true
+  },
+  "commands": [
+    "complete-basic-construction",
+    "supply-planks",
+    "build-hub-4-planks",
+    "build-outpost-6-planks",
+    "interrupt-supply",
+    "restore-supply",
+    "qualify-18-per-minute-400-200-80",
+    "era.transition-authorize"
+  ],
+  "canonicalSequence": [
+    "technology.fireseed.basic-construction",
+    "before-construction",
+    "building.hub:4-planks:60-ticks",
+    "settlement.mvp.outpost-01:6-planks:60-ticks",
+    "supply-interrupted",
+    "supply-recovered-qualified:18-per-minute:400-200-80",
+    "era.transition-authorize",
+    "frontier-active-same-tick"
+  ],
+  "requiredCheckpoints": [
+    "before-construction",
+    "supply-interrupted",
+    "supply-recovered-qualified",
+    "before-era-confirm",
+    "frontier-active-same-tick",
+    "v8-round-trip",
+    "continued-2000-ticks"
+  ],
+  "eventSequence": [
+    "era.transition-authorized",
+    "era.activated",
+    "content.unlocked"
+  ],
+  "eventIdentity": {
+    "eventId": null,
+    "tick": null,
+    "sequenceInTick": null,
+    "sequenceInTickRule": "strictly-increasing-relative-order",
+    "stableAcross": [
+      "canonical-replay",
+      "v8-round-trip",
+      "continued-2000-ticks"
+    ]
+  },
+  "seed": null,
+  "expectedStateHash": null,
+  "hashAlgorithm": "sha256",
+  "hashInput": "public-canonical-v8-encode-bytes",
+  "expectedBuildingCounts": null,
+  "expectedItemCounts": null,
+  "webVariants": [
+    "normal",
+    "skip",
+    "mute",
+    "reduced-motion",
+    "missing-placeholder"
+  ],
+  "excludedFeatures": [
+    "item.iron-ore",
+    "building.upgrade.generic",
+    "building.logistics.precision-splitter",
+    "resident.authoritative-individual",
+    "frontier.complete-content",
+    "asset.formal-mvp-production",
+    "audio.formal-mvp-production",
+    "site.homepage"
+  ],
+  "plannedReason": "Seed, content-validator clearance at (12,8), canonical replay, checkpoint ticks, authoritative counts, event identities and expected state hashes are not frozen by the candidate owner. This manifest is metadata only and cannot qualify the release gate."
+}

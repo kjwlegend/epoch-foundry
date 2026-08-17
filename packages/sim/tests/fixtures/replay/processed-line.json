@@ -1,0 +1,165 @@
+{
+  "fixtureVersion": 1,
+  "id": "baseline.processed-line",
+  "seed": 9988,
+  "commands": [
+    {
+      "kind": "place-building",
+      "buildingId": "building.extractor",
+      "position": { "x": -6, "y": 0 },
+      "direction": 1,
+      "expectedResult": { "ok": true }
+    },
+    {
+      "kind": "place-building",
+      "buildingId": "building.belt",
+      "position": { "x": -5, "y": 0 },
+      "direction": 1,
+      "expectedResult": { "ok": true }
+    },
+    {
+      "kind": "place-building",
+      "buildingId": "building.processor.test",
+      "position": { "x": -4, "y": 0 },
+      "direction": 1,
+      "expectedResult": { "ok": true }
+    },
+    {
+      "kind": "place-building",
+      "buildingId": "building.belt",
+      "position": { "x": -3, "y": 0 },
+      "direction": 1,
+      "expectedResult": { "ok": true }
+    },
+    {
+      "kind": "place-building",
+      "buildingId": "building.belt",
+      "position": { "x": -2, "y": 0 },
+      "direction": 1,
+      "expectedResult": { "ok": true }
+    },
+    {
+      "kind": "place-building",
+      "buildingId": "building.belt",
+      "position": { "x": -1, "y": 0 },
+      "direction": 1,
+      "expectedResult": { "ok": true }
+    },
+    {
+      "kind": "place-building",
+      "buildingId": "building.belt",
+      "position": { "x": 5, "y": 5 },
+      "direction": 1,
+      "expectedResult": { "ok": true }
+    },
+    {
+      "kind": "set-direction",
+      "position": { "x": 5, "y": 5 },
+      "direction": 2,
+      "expectedResult": true
+    },
+    {
+      "kind": "remove-building",
+      "position": { "x": 5, "y": 5 },
+      "expectedResult": true
+    },
+    {
+      "kind": "place-building",
+      "buildingId": "building.extractor",
+      "position": { "x": -5, "y": 1 },
+      "direction": 1,
+      "expectedResult": {
+        "ok": false,
+        "reason": "extractor-needs-resource"
+      }
+    },
+    {
+      "kind": "advance-ticks",
+      "ticks": 777
+    }
+  ],
+  "expectedSnapshot": {
+    "seed": 9988,
+    "tick": 777,
+    "delivered": 17,
+    "deliveredByItem": {
+      "item.processed-material": 17,
+      "item.raw-material": 0
+    },
+    "deliveryRatePerMinute": 30,
+    "buildings": [
+      {
+        "buildingId": "building.extractor",
+        "kind": "extractor",
+        "position": { "x": -6, "y": 0 },
+        "direction": 1,
+        "sourceStates": [
+          {
+            "position": { "x": -6, "y": 0 },
+            "cycleTicks": 7
+          }
+        ],
+        "outputQueue": [
+          {
+            "id": 21,
+            "itemId": "item.raw-material",
+            "progress": 1000
+          },
+          {
+            "id": 22,
+            "itemId": "item.raw-material",
+            "progress": 1000
+          }
+        ]
+      },
+      {
+        "buildingId": "building.belt",
+        "kind": "belt",
+        "position": { "x": -5, "y": 0 },
+        "direction": 1,
+        "item": {
+          "id": 20,
+          "itemId": "item.raw-material",
+          "progress": 1000
+        }
+      },
+      {
+        "buildingId": "building.processor.test",
+        "kind": "tuner",
+        "position": { "x": -4, "y": 0 },
+        "direction": 1,
+        "item": {
+          "id": 19,
+          "itemId": "item.raw-material",
+          "progress": 200
+        },
+        "processingTicks": 8
+      },
+      {
+        "buildingId": "building.belt",
+        "kind": "belt",
+        "position": { "x": -3, "y": 0 },
+        "direction": 1,
+        "item": null
+      },
+      {
+        "buildingId": "building.belt",
+        "kind": "belt",
+        "position": { "x": -2, "y": 0 },
+        "direction": 1,
+        "item": {
+          "id": 18,
+          "itemId": "item.processed-material",
+          "progress": 290
+        }
+      },
+      {
+        "buildingId": "building.belt",
+        "kind": "belt",
+        "position": { "x": -1, "y": 0 },
+        "direction": 1,
+        "item": null
+      }
+    ]
+  }
+}

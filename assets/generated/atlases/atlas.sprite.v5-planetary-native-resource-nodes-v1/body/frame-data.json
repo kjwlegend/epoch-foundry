@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-planetary-native-resource-nodes-v1",
+  "role": "body",
+  "status": "production-current-runtime-publication",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.world.resource-node.planetary.algae-biomass.body",
+    "asset.world.resource-node.planetary.basalt-fiber.body",
+    "asset.world.resource-node.planetary.titanium-sand.body",
+    "asset.world.resource-node.planetary.atmospheric-nitrogen.body",
+    "asset.world.resource-node.planetary.saline-water.body",
+    "asset.world.resource-node.planetary.microbial-culture.body"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/body@1x.png",
+        "sha256": "314630d8f40cf99ded1086269d6d128fad1bb99281213442dc7cd08ac5b7bb91",
+        "size": [
+          384,
+          64
+        ]
+      },
+      "densityScale": 1,
+      "padding": 4,
+      "cellSize": [
+        64,
+        64
+      ],
+      "frames": [
+        {
+          "resourceNodeId": "resource-node.planetary.algae-biomass",
+          "stableFrameId": "asset.world.resource-node.planetary.algae-biomass.body",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/frames/asset.world.resource-node.planetary.algae-biomass.body@1x.png",
+          "sha256": "f5ef62a45637ebff9774303cc8b2cdbebb53efb6e78ae08413242ebccf07ae7e",
+          "rect": [
+            4,
+            4,
+            56,
+            56
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.planetary.basalt-fiber",
+          "stableFrameId": "asset.world.resource-node.planetary.basalt-fiber.body",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/frames/asset.world.resource-node.planetary.basalt-fiber.body@1x.png",
+          "sha256": "938106b22a60d4a3a6d04db0080a409546ee7d5c2d16844a7a77899d3a73a791",
+          "rect": [
+            68,
+            4,
+            56,
+            56
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.planetary.titanium-sand",
+          "stableFrameId": "asset.world.resource-node.planetary.titanium-sand.body",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/frames/asset.world.resource-node.planetary.titanium-sand.body@1x.png",
+          "sha256": "2826c0c0f06bc96849008ae676fb3b5a157e8cb1467be8289b6dfd47a3954fb4",
+          "rect": [
+            132,
+            4,
+            56,
+            56
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.planetary.atmospheric-nitrogen",
+          "stableFrameId": "asset.world.resource-node.planetary.atmospheric-nitrogen.body",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/frames/asset.world.resource-node.planetary.atmospheric-nitrogen.body@1x.png",
+          "sha256": "145d8c49319511c4f1ba25257448fe79a4cd731bf8f17a8a527b9923557eaa0b",
+          "rect": [
+            196,
+            4,
+            56,
+            56
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.planetary.saline-water",
+          "stableFrameId": "asset.world.resource-node.planetary.saline-water.body",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/frames/asset.world.resource-node.planetary.saline-water.body@1x.png",
+          "sha256": "46796a9eff6212e4c3b00df457e81c06c0c5f0fcb9cc6afc6e473e056a07dc26",
+          "rect": [
+            260,
+            4,
+            56,
+            56
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.planetary.microbial-culture",
+          "stableFrameId": "asset.world.resource-node.planetary.microbial-culture.body",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/frames/asset.world.resource-node.planetary.microbial-culture.body@1x.png",
+          "sha256": "217f1af150566a53f741557999ad7087295d28a6be135254a56ff9c3ba6f92a5",
+          "rect": [
+            324,
+            4,
+            56,
+            56
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/body@2x.png",
+        "sha256": "1bd9a6f284eeb4146b6adedfc24499df9fdeb7e193550963a4ad0e17d44f3033",
+        "size": [
+          768,
+          128
+        ]
+      },
+      "densityScale": 2,
+      "padding": 8,
+      "cellSize": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "resourceNodeId": "resource-node.planetary.algae-biomass",
+          "stableFrameId": "asset.world.resource-node.planetary.algae-biomass.body",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/frames/asset.world.resource-node.planetary.algae-biomass.body@2x.png",
+          "sha256": "8a53ca91c38cb003496d17020e473654a8c5e36f71f497198aa628dc73521c7a",
+          "rect": [
+            8,
+            8,
+            112,
+            112
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.planetary.basalt-fiber",
+          "stableFrameId": "asset.world.resource-node.planetary.basalt-fiber.body",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/frames/asset.world.resource-node.planetary.basalt-fiber.body@2x.png",
+          "sha256": "811c8cbe218b645fe388bdbc804fec157cfc6d9ca9d1c77b478219140fe3142f",
+          "rect": [
+            136,
+            8,
+            112,
+            112
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.planetary.titanium-sand",
+          "stableFrameId": "asset.world.resource-node.planetary.titanium-sand.body",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/frames/asset.world.resource-node.planetary.titanium-sand.body@2x.png",
+          "sha256": "5b4123c1ee1ab1f84cc7090364613ea1b9f3fb6719e53cb11ea3a2236bf18744",
+          "rect": [
+            264,
+            8,
+            112,
+            112
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.planetary.atmospheric-nitrogen",
+          "stableFrameId": "asset.world.resource-node.planetary.atmospheric-nitrogen.body",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/frames/asset.world.resource-node.planetary.atmospheric-nitrogen.body@2x.png",
+          "sha256": "4b9cf32ed39d33e7391fb09d9739af010f4333bf22c14910b2d398dd34504573",
+          "rect": [
+            392,
+            8,
+            112,
+            112
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.planetary.saline-water",
+          "stableFrameId": "asset.world.resource-node.planetary.saline-water.body",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/frames/asset.world.resource-node.planetary.saline-water.body@2x.png",
+          "sha256": "0993ccfa13bc578d954ae6fcc6180352118730378004a1eb7f301f52a62fab69",
+          "rect": [
+            520,
+            8,
+            112,
+            112
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.planetary.microbial-culture",
+          "stableFrameId": "asset.world.resource-node.planetary.microbial-culture.body",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/frames/asset.world.resource-node.planetary.microbial-culture.body@2x.png",
+          "sha256": "4d5e1e826d9d2fd5c88d2a27dd502c178323709ccdf645ffc9b6eab1b62b78b7",
+          "rect": [
+            648,
+            8,
+            112,
+            112
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1080 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-fireseed-building-identities-v1",
+  "status": "ag05-consumable",
+  "logicalCellSize": [
+    56,
+    56
+  ],
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "frames": [
+    {
+      "buildingId": "building.extractor",
+      "stableAssetId": "asset.building.extractor.basic",
+      "contentAssetSetId": "asset.building.extractor.basic",
+      "footprint": [
+        1,
+        1
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        28.0,
+        28.0
+      ],
+      "logicalSize": [
+        56,
+        56
+      ],
+      "bodyShadowSeparated": true,
+      "emissiveSeparated": true,
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.basic.body@1x.png",
+            "sha256": "eb27c857d1f2aef421bbdfe517514c7ac31ce9f7a880e463a729724d76e898f5"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.basic.contact-shadow@1x.png",
+            "sha256": "9ba088c1ae6d107b732872f636dcb960c65fcd45c355e188d0c31156e881cd8d"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.basic.emissive@1x.png",
+            "sha256": "f78583bfcc236f8cc89c50b44017edaa6e9d3fc4046b7aa339247719d0a12f9f"
+          },
+          "atlasRect": {
+            "x": 60,
+            "y": 60,
+            "w": 56,
+            "h": 56
+          },
+          "atlasCell": {
+            "x": 0,
+            "y": 0,
+            "w": 176,
+            "h": 176
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.basic.body@2x.png",
+            "sha256": "25e2fee6f8b3a9a91f93e0e249df83cca9b11e515503586c3e6a65f5e4ef669e"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.basic.contact-shadow@2x.png",
+            "sha256": "a3456f47f9f9e3da18764cdb234767ed5ae08b1b24b047c1503be29187c30e58"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.basic.emissive@2x.png",
+            "sha256": "da10de1acdb93db8046e0dec3a29f9d0d345ac167326738afdc779d6033e3724"
+          },
+          "atlasRect": {
+            "x": 120,
+            "y": 120,
+            "w": 112,
+            "h": 112
+          },
+          "atlasCell": {
+            "x": 0,
+            "y": 0,
+            "w": 352,
+            "h": 352
+          }
+        }
+      }
+    },
+    {
+      "buildingId": "building.extractor.forestry",
+      "stableAssetId": "asset.building.extractor.forestry",
+      "contentAssetSetId": "asset.building.extractor.forestry",
+      "footprint": [
+        2,
+        2
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        56.0,
+        56.0
+      ],
+      "logicalSize": [
+        112,
+        112
+      ],
+      "bodyShadowSeparated": true,
+      "emissiveSeparated": true,
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.forestry.body@1x.png",
+            "sha256": "1e884ef12e4daa831801669f3220c2fe7b956f8bd90da8087de12e0d3d980c96"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.forestry.contact-shadow@1x.png",
+            "sha256": "8078a2a260778781ff8c03a1b093582c2579bfb3565302711be1d582b58ef413"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.forestry.emissive@1x.png",
+            "sha256": "6aaaf6365073cf7cda67b7148924631704d4e0679f5936a2fa28294b827a5674"
+          },
+          "atlasRect": {
+            "x": 208,
+            "y": 32,
+            "w": 112,
+            "h": 112
+          },
+          "atlasCell": {
+            "x": 176,
+            "y": 0,
+            "w": 176,
+            "h": 176
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.forestry.body@2x.png",
+            "sha256": "7b10238fb96e0424a58b22b2e98ef7a6000218584ee06634fc9baf696c961365"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.forestry.contact-shadow@2x.png",
+            "sha256": "92c7d8e3a0e017189e5cd559b931da37ce3e678cb9041d254ad82dbb4883a7a9"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.forestry.emissive@2x.png",
+            "sha256": "65fd94468a4cf6e6a875b224654f0a553aff1b5dc0824a8923158110d09eed0e"
+          },
+          "atlasRect": {
+            "x": 416,
+            "y": 64,
+            "w": 224,
+            "h": 224
+          },
+          "atlasCell": {
+            "x": 352,
+            "y": 0,
+            "w": 352,
+            "h": 352
+          }
+        }
+      }
+    },
+    {
+      "buildingId": "building.extractor.surface-mine",
+      "stableAssetId": "asset.building.extractor.surface-mine",
+      "contentAssetSetId": "asset.building.extractor.surface-mine",
+      "footprint": [
+        1,
+        2
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        28.0,
+        56.0
+      ],
+      "logicalSize": [
+        56,
+        112
+      ],
+      "bodyShadowSeparated": true,
+      "emissiveSeparated": true,
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.surface-mine.body@1x.png",
+            "sha256": "9695c0459a82cb9cafba4d83a47a6463e9cf527cce88a279451f042c64f62938"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.surface-mine.contact-shadow@1x.png",
+            "sha256": "ebcbffcb007d8fadd05d5c71e265093337b42a98e3929177ea1551718ab36061"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.surface-mine.emissive@1x.png",
+            "sha256": "56165f7d4a5efc97813806b853b770273d83540efb56712046216a95290c1f13"
+          },
+          "atlasRect": {
+            "x": 412,
+            "y": 32,
+            "w": 56,
+            "h": 112
+          },
+          "atlasCell": {
+            "x": 352,
+            "y": 0,
+            "w": 176,
+            "h": 176
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.surface-mine.body@2x.png",
+            "sha256": "9804d0ae64db4018f6395a13dce0cec6b20b623ec9cfc41472dcb6e93911ef9e"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.surface-mine.contact-shadow@2x.png",
+            "sha256": "aa25c214cdf6f1d0ce42c7c69264990ce9feda6c47ad6f88ba2b0f0924ae63fa"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.surface-mine.emissive@2x.png",
+            "sha256": "3173eaf626aeb54245470b27be9600b29b4a4ff80e595a984ea3193b27dfe3c4"
+          },
+          "atlasRect": {
+            "x": 824,
+            "y": 64,
+            "w": 112,
+            "h": 224
+          },
+          "atlasCell": {
+            "x": 704,
+            "y": 0,
+            "w": 352,
+            "h": 352
+          }
+        }
+      }
+    },
+    {
+      "buildingId": "building.extractor.deep-mine",
+      "stableAssetId": "asset.building.extractor.deep-mine",
+      "contentAssetSetId": "asset.building.extractor.deep-mine",
+      "footprint": [
+        2,
+        2
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        56.0,
+        56.0
+      ],
+      "logicalSize": [
+        112,
+        112
+      ],
+      "bodyShadowSeparated": true,
+      "emissiveSeparated": true,
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.deep-mine.body@1x.png",
+            "sha256": "00aae27e5f8494cf23ee186cd8668c753d043e2690683056fabd8874a59cf8ee"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.deep-mine.contact-shadow@1x.png",
+            "sha256": "792e8aca1aa5682d0047fdec7879b22a24eefc8fb1eec034ffd32a8116e4ed10"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.deep-mine.emissive@1x.png",
+            "sha256": "91b3dd4d22828fe427d7cd0c13bc4498e353aaa8d97a4e8fde5fe536313fa2e5"
+          },
+          "atlasRect": {
+            "x": 560,
+            "y": 32,
+            "w": 112,
+            "h": 112
+          },
+          "atlasCell": {
+            "x": 528,
+            "y": 0,
+            "w": 176,
+            "h": 176
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.deep-mine.body@2x.png",
+            "sha256": "fe132fd8ad06ee5244537d236b2ea93fa1b42f17cde74d07db70471d3b1f989e"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.deep-mine.contact-shadow@2x.png",
+            "sha256": "ac2d8702844765b6de8615f7ed052fbea0cdf3119d7f6a8ed58f00c461baafa6"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.extractor.deep-mine.emissive@2x.png",
+            "sha256": "5ddb3709b42a4b3a6ccefa6529218cc5b7139f9ee59c5820e38a3da95b7af199"
+          },
+          "atlasRect": {
+            "x": 1120,
+            "y": 64,
+            "w": 224,
+            "h": 224
+          },
+          "atlasCell": {
+            "x": 1056,
+            "y": 0,
+            "w": 352,
+            "h": 352
+          }
+        }
+      }
+    },
+    {
+      "buildingId": "building.processor.material-converter",
+      "stableAssetId": "asset.building.processor.material-converter",
+      "contentAssetSetId": "asset.building.processor.material-converter",
+      "footprint": [
+        1,
+        1
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        28.0,
+        28.0
+      ],
+      "logicalSize": [
+        56,
+        56
+      ],
+      "bodyShadowSeparated": true,
+      "emissiveSeparated": true,
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.processor.material-converter.body@1x.png",
+            "sha256": "e2bc837c9822f66e18977783f9c3e8220efa36cda7cee701ecefde9d7a8ea0fb"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.processor.material-converter.contact-shadow@1x.png",
+            "sha256": "fdd04388407f72d8cbbafdb7fa8c16f19d50974de45b494c604de264aad56448"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.processor.material-converter.emissive@1x.png",
+            "sha256": "8fb2889e9316e164cea6c4e1692065b7d2a486763a76d02cc82863b5535113ca"
+          },
+          "atlasRect": {
+            "x": 764,
+            "y": 60,
+            "w": 56,
+            "h": 56
+          },
+          "atlasCell": {
+            "x": 704,
+            "y": 0,
+            "w": 176,
+            "h": 176
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.processor.material-converter.body@2x.png",
+            "sha256": "ccc6041d05446964a1fa20886612b1da2103968a82ebcaab347706d11d62f571"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.processor.material-converter.contact-shadow@2x.png",
+            "sha256": "08a3be3963ee9272452fc49c684ecd4e897e211bcb1f59d9bd3652363bb74ece"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.processor.material-converter.emissive@2x.png",
+            "sha256": "4a6abf7df78a8d922b539ccfec96d95de3db6a70c51a5d13d156c1235032c2e5"
+          },
+          "atlasRect": {
+            "x": 1528,
+            "y": 120,
+            "w": 112,
+            "h": 112
+          },
+          "atlasCell": {
+            "x": 1408,
+            "y": 0,
+            "w": 352,
+            "h": 352
+          }
+        }
+      }
+    },
+    {
+      "buildingId": "building.hub",
+      "stableAssetId": "asset.building.facility.research-core",
+      "contentAssetSetId": "asset.building.facility.research-core",
+      "footprint": [
+        3,
+        3
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        84.0,
+        84.0
+      ],
+      "logicalSize": [
+        168,
+        168
+      ],
+      "bodyShadowSeparated": true,
+      "emissiveSeparated": true,
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.facility.research-core.body@1x.png",
+            "sha256": "1b70d15d4942131742ed5991251af822367c0e614ac134fad85f5951b9cc4050"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.facility.research-core.contact-shadow@1x.png",
+            "sha256": "509f27caea24c7d8f17a386354fac578666eb4be1750c4478e6829753e0034ce"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.facility.research-core.emissive@1x.png",
+            "sha256": "ebb28c949c67d64f03828545bb0a5c9c38f97ce3e99ead63ee9257ef46cb59c0"
+          },
+          "atlasRect": {
+            "x": 4,
+            "y": 180,
+            "w": 168,
+            "h": 168
+          },
+          "atlasCell": {
+            "x": 0,
+            "y": 176,
+            "w": 176,
+            "h": 176
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.facility.research-core.body@2x.png",
+            "sha256": "1691845559214cc6e01205cca30491ec0d03d5631b3015b66a5d57c24840244a"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.facility.research-core.contact-shadow@2x.png",
+            "sha256": "a559548d249663e751d9b240860c2c22296f1003472ef97dbded39720a49958f"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.facility.research-core.emissive@2x.png",
+            "sha256": "a715863d93c8beec244bfab3a7e791f1c23229d4bff8ac450613189e2004ece9"
+          },
+          "atlasRect": {
+            "x": 8,
+            "y": 360,
+            "w": 336,
+            "h": 336
+          },
+          "atlasCell": {
+            "x": 0,
+            "y": 352,
+            "w": 352,
+            "h": 352
+          }
+        }
+      }
+    },
+    {
+      "buildingId": "settlement.mvp.outpost-01",
+      "stableAssetId": "asset.settlement.mvp.outpost-01",
+      "contentAssetSetId": null,
+      "footprint": [
+        1,
+        1
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        28.0,
+        28.0
+      ],
+      "logicalSize": [
+        56,
+        56
+      ],
+      "bodyShadowSeparated": true,
+      "emissiveSeparated": true,
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.settlement.mvp.outpost-01.body@1x.png",
+            "sha256": "7ffa53180ad6af5562217d9a3a09c4e2576147cf70df9f68d2ce3e15d7e9a61c"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.settlement.mvp.outpost-01.contact-shadow@1x.png",
+            "sha256": "04d3156b768cd174743ba7ae231eef0cc4a6141df789820f90f4de7150771bec"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.settlement.mvp.outpost-01.emissive@1x.png",
+            "sha256": "6f5e2758a2b11e0e7acdf9cf573aba2feb47015c071dfe501432ceff4cc6220c"
+          },
+          "atlasRect": {
+            "x": 236,
+            "y": 236,
+            "w": 56,
+            "h": 56
+          },
+          "atlasCell": {
+            "x": 176,
+            "y": 176,
+            "w": 176,
+            "h": 176
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.settlement.mvp.outpost-01.body@2x.png",
+            "sha256": "0a9c5dd27f633c65a0f044bd8e8aec509f813cf30f37de34293507da4fefb8cd"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.settlement.mvp.outpost-01.contact-shadow@2x.png",
+            "sha256": "a0e6f95617d4a617767f3e0395a763183243d1309c0f0c5f28042cd8aea1429b"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.settlement.mvp.outpost-01.emissive@2x.png",
+            "sha256": "c7b83abcbbe36e44924ab958f82b145f35e235eddc6b5181ef7bd5c42e712854"
+          },
+          "atlasRect": {
+            "x": 472,
+            "y": 472,
+            "w": 112,
+            "h": 112
+          },
+          "atlasCell": {
+            "x": 352,
+            "y": 352,
+            "w": 352,
+            "h": 352
+          }
+        }
+      }
+    },
+    {
+      "buildingId": "building.fireseed.scouting-outpost",
+      "stableAssetId": "asset.building.fireseed.scouting-outpost",
+      "contentAssetSetId": "asset.building.fireseed.scouting-outpost",
+      "footprint": [
+        1,
+        1
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        28.0,
+        28.0
+      ],
+      "logicalSize": [
+        56,
+        56
+      ],
+      "bodyShadowSeparated": true,
+      "emissiveSeparated": true,
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.fireseed.scouting-outpost.body@1x.png",
+            "sha256": "7ffa53180ad6af5562217d9a3a09c4e2576147cf70df9f68d2ce3e15d7e9a61c"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.fireseed.scouting-outpost.contact-shadow@1x.png",
+            "sha256": "04d3156b768cd174743ba7ae231eef0cc4a6141df789820f90f4de7150771bec"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.fireseed.scouting-outpost.emissive@1x.png",
+            "sha256": "4c1cc40efee5509d723c7c25b732edf3240629be26070215d4057349fec868d8"
+          },
+          "atlasRect": {
+            "x": 412,
+            "y": 236,
+            "w": 56,
+            "h": 56
+          },
+          "atlasCell": {
+            "x": 352,
+            "y": 176,
+            "w": 176,
+            "h": 176
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.fireseed.scouting-outpost.body@2x.png",
+            "sha256": "0a9c5dd27f633c65a0f044bd8e8aec509f813cf30f37de34293507da4fefb8cd"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.fireseed.scouting-outpost.contact-shadow@2x.png",
+            "sha256": "a0e6f95617d4a617767f3e0395a763183243d1309c0f0c5f28042cd8aea1429b"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.fireseed.scouting-outpost.emissive@2x.png",
+            "sha256": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03"
+          },
+          "atlasRect": {
+            "x": 824,
+            "y": 472,
+            "w": 112,
+            "h": 112
+          },
+          "atlasCell": {
+            "x": 704,
+            "y": 352,
+            "w": 352,
+            "h": 352
+          }
+        }
+      }
+    },
+    {
+      "buildingId": "building.fireseed.palisade-fence",
+      "stableAssetId": "asset.building.fireseed.palisade-fence",
+      "contentAssetSetId": "asset.building.fireseed.palisade-fence",
+      "footprint": [
+        1,
+        1
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        28.0,
+        28.0
+      ],
+      "logicalSize": [
+        56,
+        56
+      ],
+      "bodyShadowSeparated": true,
+      "emissiveSeparated": true,
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.fireseed.palisade-fence.body@1x.png",
+            "sha256": "ec19cf5f1c90c4036a1742764966c06df1e323623eb1e210290d79791e618a8f"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.fireseed.palisade-fence.contact-shadow@1x.png",
+            "sha256": "b3d550bcc443e942c1578721f9aebf924d9050bf9fe46f720297224848c3d0fb"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.fireseed.palisade-fence.emissive@1x.png",
+            "sha256": "4c1cc40efee5509d723c7c25b732edf3240629be26070215d4057349fec868d8"
+          },
+          "atlasRect": {
+            "x": 588,
+            "y": 236,
+            "w": 56,
+            "h": 56
+          },
+          "atlasCell": {
+            "x": 528,
+            "y": 176,
+            "w": 176,
+            "h": 176
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.fireseed.palisade-fence.body@2x.png",
+            "sha256": "7871740f727e2ef7a11fc73200a247b5ce5efab3cb9b15012fde8988c4ef4d14"
+          },
+          "contact-shadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.fireseed.palisade-fence.contact-shadow@2x.png",
+            "sha256": "fb6d6b38e3164b536cf0b6e9a846197b7fab91b3fc7a81d4c40276b24905fc63"
+          },
+          "emissive": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/frames/asset.building.fireseed.palisade-fence.emissive@2x.png",
+            "sha256": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03"
+          },
+          "atlasRect": {
+            "x": 1176,
+            "y": 472,
+            "w": 112,
+            "h": 112
+          },
+          "atlasCell": {
+            "x": 1056,
+            "y": 352,
+            "w": 352,
+            "h": 352
+          }
+        }
+      }
+    }
+  ],
+  "catalogFramesByDensity": {
+    "1x": {
+      "asset.building.extractor.basic": {
+        "buildingId": "building.extractor",
+        "frame": {
+          "x": 16,
+          "y": 16,
+          "w": 256,
+          "h": 256
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-extractor-basic@1x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.building.extractor.forestry": {
+        "buildingId": "building.extractor.forestry",
+        "frame": {
+          "x": 304,
+          "y": 16,
+          "w": 256,
+          "h": 256
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-extractor-forestry@1x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.building.extractor.surface-mine": {
+        "buildingId": "building.extractor.surface-mine",
+        "frame": {
+          "x": 592,
+          "y": 16,
+          "w": 256,
+          "h": 256
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-extractor-surface-mine@1x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.building.extractor.deep-mine": {
+        "buildingId": "building.extractor.deep-mine",
+        "frame": {
+          "x": 880,
+          "y": 16,
+          "w": 256,
+          "h": 256
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-extractor-deep-mine@1x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.building.processor.material-converter": {
+        "buildingId": "building.processor.material-converter",
+        "frame": {
+          "x": 1168,
+          "y": 16,
+          "w": 256,
+          "h": 256
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-processor-material-converter@1x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.building.facility.research-core": {
+        "buildingId": "building.hub",
+        "frame": {
+          "x": 16,
+          "y": 304,
+          "w": 256,
+          "h": 256
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-facility-research-core@1x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.settlement.mvp.outpost-01": {
+        "buildingId": "settlement.mvp.outpost-01",
+        "frame": {
+          "x": 304,
+          "y": 304,
+          "w": 256,
+          "h": 256
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-settlement-mvp-outpost-01@1x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.building.fireseed.scouting-outpost": {
+        "buildingId": "building.fireseed.scouting-outpost",
+        "frame": {
+          "x": 592,
+          "y": 304,
+          "w": 256,
+          "h": 256
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-fireseed-scouting-outpost@1x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.building.fireseed.palisade-fence": {
+        "buildingId": "building.fireseed.palisade-fence",
+        "frame": {
+          "x": 880,
+          "y": 304,
+          "w": 256,
+          "h": 256
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-fireseed-palisade-fence@1x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.ui.build-catalog.building.belt.card-art": {
+        "buildingId": "building.belt",
+        "frame": {
+          "x": 1168,
+          "y": 304,
+          "w": 256,
+          "h": 256
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-ui-build-catalog-building-belt-card-art@1x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "2x": {
+      "asset.building.extractor.basic": {
+        "buildingId": "building.extractor",
+        "frame": {
+          "x": 32,
+          "y": 32,
+          "w": 512,
+          "h": 512
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-extractor-basic@2x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.building.extractor.forestry": {
+        "buildingId": "building.extractor.forestry",
+        "frame": {
+          "x": 608,
+          "y": 32,
+          "w": 512,
+          "h": 512
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-extractor-forestry@2x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.building.extractor.surface-mine": {
+        "buildingId": "building.extractor.surface-mine",
+        "frame": {
+          "x": 1184,
+          "y": 32,
+          "w": 512,
+          "h": 512
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-extractor-surface-mine@2x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.building.extractor.deep-mine": {
+        "buildingId": "building.extractor.deep-mine",
+        "frame": {
+          "x": 1760,
+          "y": 32,
+          "w": 512,
+          "h": 512
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-extractor-deep-mine@2x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.building.processor.material-converter": {
+        "buildingId": "building.processor.material-converter",
+        "frame": {
+          "x": 2336,
+          "y": 32,
+          "w": 512,
+          "h": 512
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-processor-material-converter@2x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.building.facility.research-core": {
+        "buildingId": "building.hub",
+        "frame": {
+          "x": 32,
+          "y": 608,
+          "w": 512,
+          "h": 512
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-facility-research-core@2x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.settlement.mvp.outpost-01": {
+        "buildingId": "settlement.mvp.outpost-01",
+        "frame": {
+          "x": 608,
+          "y": 608,
+          "w": 512,
+          "h": 512
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-settlement-mvp-outpost-01@2x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.building.fireseed.scouting-outpost": {
+        "buildingId": "building.fireseed.scouting-outpost",
+        "frame": {
+          "x": 1184,
+          "y": 608,
+          "w": 512,
+          "h": 512
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-fireseed-scouting-outpost@2x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.building.fireseed.palisade-fence": {
+        "buildingId": "building.fireseed.palisade-fence",
+        "frame": {
+          "x": 1760,
+          "y": 608,
+          "w": 512,
+          "h": 512
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-building-fireseed-palisade-fence@2x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      },
+      "asset.ui.build-catalog.building.belt.card-art": {
+        "buildingId": "building.belt",
+        "frame": {
+          "x": 2336,
+          "y": 608,
+          "w": 512,
+          "h": 512
+        },
+        "individual": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/cards/asset-ui-build-catalog-building-belt-card-art@2x.png",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      }
+    }
+  },
+  "atlases": {
+    "world-body@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/body@1x.png",
+      "sha256": "cea6ebe86c0043bd605e94fe9fe0d39bcbcdf424ac6eaa8c722bac6fd0696d68",
+      "size": [
+        880,
+        352
+      ]
+    },
+    "world-contact-shadow@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/contact-shadow@1x.png",
+      "sha256": "e6c09ece1a1d752bf4d49496712284d4563d66aee187d03198ebf77363a88359",
+      "size": [
+        880,
+        352
+      ]
+    },
+    "world-emissive@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/emissive@1x.png",
+      "sha256": "b1c2db5544f577aac98bf538b48155dc83b0a2b29ee4c318ae57dbeb5c6a625d",
+      "size": [
+        880,
+        352
+      ]
+    },
+    "world-body@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/body@2x.png",
+      "sha256": "905c3e42b9596c7c0cf671845de5ecd75d1736eb270238558f49c71652755eb9",
+      "size": [
+        1760,
+        704
+      ]
+    },
+    "world-contact-shadow@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/contact-shadow@2x.png",
+      "sha256": "9301e47e16b97eaeaa2a77d2bf6dded34d08d3a1185cb4d633ec68957ba5c25f",
+      "size": [
+        1760,
+        704
+      ]
+    },
+    "world-emissive@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/emissive@2x.png",
+      "sha256": "c7acdae7979d942b7a09cf0e42a7b8d44528d4572aa14dac38ed1082c94b16a7",
+      "size": [
+        1760,
+        704
+      ]
+    },
+    "catalog-body@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/body@1x.png",
+      "sha256": "ef60d667a9a5f591d9b89e63e0df046a8517622ad750226e97ca21e16b9972ec",
+      "size": [
+        1440,
+        576
+      ]
+    },
+    "catalog-body@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/body@2x.png",
+      "sha256": "67a596148fcbade676d4c403bbd545544ef91a2ba9f98a5e5cd0ba8731736215",
+      "size": [
+        2880,
+        1152
+      ]
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-steam-native-resource-design-v1",
+  "role": "body",
+  "status": "production-current-runtime-publication",
+  "runtimePublication": true,
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.world.resource-node.steam.tar-sand",
+    "asset.world.resource-node.steam.graphite",
+    "asset.world.resource-node.steam.sulfur-crystal",
+    "asset.world.resource-node.steam.hot-spring-brine",
+    "asset.world.resource-node.steam.iron-rich-clay"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/body/body@1x.png",
+        "sha256": "d244784a7b7a2f3dc120d3ce2a2eca61a1d7d30838b5b95b6590f8ecf938c930",
+        "size": [
+          320,
+          64
+        ]
+      },
+      "densityScale": 1,
+      "logicalFrameSize": [
+        56,
+        56
+      ],
+      "padding": 4,
+      "cellSize": [
+        64,
+        64
+      ],
+      "frames": [
+        {
+          "stableAssetId": "asset.world.resource-node.steam.tar-sand",
+          "resourceNodeId": "resource-node.steam.tar-sand",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/body/frames/asset.world.resource-node.steam.tar-sand@1x.png",
+          "sha256": "efc2b651788c4d87247c5390756144dc4de37d0999f4b81b0d41cba35ec6ecdb",
+          "rect": [
+            4,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.graphite",
+          "resourceNodeId": "resource-node.steam.graphite",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/body/frames/asset.world.resource-node.steam.graphite@1x.png",
+          "sha256": "7758d384e1247913c714c8744cb3dad2351d98264ece95a293c4fd2a8e7de71c",
+          "rect": [
+            68,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.sulfur-crystal",
+          "resourceNodeId": "resource-node.steam.sulfur-crystal",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/body/frames/asset.world.resource-node.steam.sulfur-crystal@1x.png",
+          "sha256": "6727111ed29e34b37932230994ec51c6142a08269eb950facb9740828e86896c",
+          "rect": [
+            132,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.hot-spring-brine",
+          "resourceNodeId": "resource-node.steam.hot-spring-brine",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/body/frames/asset.world.resource-node.steam.hot-spring-brine@1x.png",
+          "sha256": "6dc1826bb0348267af8a2fd64461790d990d940adfe2169efd10b34efcd4f645",
+          "rect": [
+            196,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.iron-rich-clay",
+          "resourceNodeId": "resource-node.steam.iron-rich-clay",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/body/frames/asset.world.resource-node.steam.iron-rich-clay@1x.png",
+          "sha256": "1a7cfb289e714310381f2130aeb5c866e16cdc2efdc0eadc4acf36204b9c4cca",
+          "rect": [
+            260,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/body/body@2x.png",
+        "sha256": "8e59a2b6712d74aeba511f94d525c001075397afe9e106946c32940b87c7a217",
+        "size": [
+          640,
+          128
+        ]
+      },
+      "densityScale": 2,
+      "logicalFrameSize": [
+        56,
+        56
+      ],
+      "padding": 8,
+      "cellSize": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "stableAssetId": "asset.world.resource-node.steam.tar-sand",
+          "resourceNodeId": "resource-node.steam.tar-sand",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/body/frames/asset.world.resource-node.steam.tar-sand@2x.png",
+          "sha256": "955d6e8a843c060bcaa497b337b93da1b5ef485de4263e73887125a6186a4cc7",
+          "rect": [
+            8,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.graphite",
+          "resourceNodeId": "resource-node.steam.graphite",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/body/frames/asset.world.resource-node.steam.graphite@2x.png",
+          "sha256": "bc6a243ebdf355904747712bc3fd28f51e580932d1854045677ca1831a88a30a",
+          "rect": [
+            136,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.sulfur-crystal",
+          "resourceNodeId": "resource-node.steam.sulfur-crystal",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/body/frames/asset.world.resource-node.steam.sulfur-crystal@2x.png",
+          "sha256": "5cacc5339d9b280d5be217d07d0af17edab305653b1f9a3b28f0fae9836e5d8f",
+          "rect": [
+            264,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.hot-spring-brine",
+          "resourceNodeId": "resource-node.steam.hot-spring-brine",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/body/frames/asset.world.resource-node.steam.hot-spring-brine@2x.png",
+          "sha256": "c0eb8647409fdff2cff0ee39db9fc4c461975e8e709b108a5a814ca8c7beef8f",
+          "rect": [
+            392,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.iron-rich-clay",
+          "resourceNodeId": "resource-node.steam.iron-rich-clay",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/body/frames/asset.world.resource-node.steam.iron-rich-clay@2x.png",
+          "sha256": "c47b820d205676c50c7bc62bed48a6b34c4bb37aeba83044259ed96235fa14ad",
+          "rect": [
+            520,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  }
+}

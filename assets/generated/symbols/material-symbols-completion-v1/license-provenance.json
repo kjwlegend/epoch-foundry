@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "buildId": "material-symbols-completion-v1",
+  "runtimeApproved": false,
+  "cleanRoom": true,
+  "externalSourcesUsed": false,
+  "attributionRequired": false,
+  "licensePolicy": "Internal original deterministic SVG geometry; project use, modification, redistribution, and commercial release permitted.",
+  "sourceFamilies": [
+    {
+      "sourceSetId": "source.items.material-items-v1",
+      "licenseRef": "license.internal-material-items-v1",
+      "sourceRoot": "assets/source/sprites/items/material-items-v1",
+      "provenanceFile": "assets/source/sprites/items/material-items-v1/provenance.md",
+      "provenanceSha256": "1a89f028c8c8e5f4e637e9a3d422a4c0a738d27f614d34e0930a771339221484",
+      "authoringMethod": "original-deterministic-vector-geometry",
+      "originalInternalWork": true,
+      "externalAttributionRequired": false,
+      "permittedUse": [
+        "use",
+        "modify",
+        "build",
+        "redistribute",
+        "commercial-release"
+      ]
+    },
+    {
+      "sourceSetId": "source.ui.material-symbols-v1.ports-status",
+      "licenseRef": "license.internal-material-symbols-v1-ports-status",
+      "sourceRoot": "assets/source/ui/material-symbols-v1/ports-status",
+      "provenanceFile": "assets/source/ui/material-symbols-v1/ports-status/provenance.md",
+      "provenanceSha256": "6fd3ed6dceaaa50a503c63112f64e17af0016efe26e7ca7b7d8a7b7414ac5902",
+      "authoringMethod": "original-deterministic-svg",
+      "originalInternalWork": true,
+      "externalAttributionRequired": false,
+      "permittedUse": [
+        "use",
+        "modify",
+        "build",
+        "redistribute",
+        "commercial-release"
+      ]
+    },
+    {
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "sourceRoot": "assets/source/ui/material-symbols-v1/catalog-actions-tech",
+      "provenanceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/provenance.md",
+      "provenanceSha256": "da6c52a79fe7dc825377ded8183231ffda2cde0de76b04b6f3be3ca12a1a60e8",
+      "authoringMethod": "original-deterministic-svg",
+      "originalInternalWork": true,
+      "externalAttributionRequired": false,
+      "permittedUse": [
+        "use",
+        "modify",
+        "build",
+        "redistribute",
+        "commercial-release"
+      ]
+    }
+  ]
+}

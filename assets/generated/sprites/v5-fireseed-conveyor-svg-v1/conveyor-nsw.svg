@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="224" viewBox="0 0 56 56" preserveAspectRatio="none">
+<title>Epoch Foundry Fireseed conveyor</title>
+<g fill="none" stroke-linecap="square" stroke-linejoin="miter" shape-rendering="geometricPrecision">
+<g data-layer="ground-shadow" stroke="#3e2b20" stroke-width="38" opacity="0.18"><path d="M 28 -4 L 28 28"/><path d="M 28 60 L 28 28"/><path d="M -4 28 L 28 28"/></g>
+<g data-layer="wood-border" stroke="#8f623d" stroke-width="36" opacity="0.50"><path d="M 28 -4 L 28 28"/><path d="M 28 60 L 28 28"/><path d="M -4 28 L 28 28"/></g>
+<g data-layer="wood-inlay" stroke="#c29158" stroke-width="30" opacity="0.50"><path d="M 28 -4 L 28 28"/><path d="M 28 60 L 28 28"/><path d="M -4 28 L 28 28"/></g>
+<g data-layer="belt-bed" stroke="#29302f" stroke-width="24" opacity="0.84"><path d="M 28 -4 L 28 28"/><path d="M 28 60 L 28 28"/><path d="M -4 28 L 28 28"/></g>
+<g data-layer="belt-surface" stroke="#48504d" stroke-width="18" opacity="0.72"><path d="M 28 -4 L 28 28"/><path d="M 28 60 L 28 28"/><path d="M -4 28 L 28 28"/></g>
+</g>
+</svg>

@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-fireseed-world-resource-nodes-v1",
+  "status": "ag05-consumable-later-era-four-wsi",
+  "scopeClassification": "later-era-four-forest-superseded",
+  "productCatalogCoverageKeyCount": 42,
+  "fullRuntimeAssetCoverageComplete": false,
+  "stableFrameOrder": [
+    "asset.world.resource-node.coal-layer",
+    "asset.world.resource-node.iron-surface",
+    "asset.world.resource-node.copper-vein",
+    "asset.world.resource-node.gold-surface"
+  ],
+  "compactIconStableFrameOrder": [
+    "asset.world.resource-node.coal-layer.compact-icon",
+    "asset.world.resource-node.iron-surface.compact-icon",
+    "asset.world.resource-node.copper-vein.compact-icon",
+    "asset.world.resource-node.gold-surface.compact-icon"
+  ],
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "bodyShadowSeparated": true,
+  "frames": [
+    {
+      "resourceNodeId": "resource-node.coal-layer",
+      "outputItemId": "item.coal",
+      "stableAssetId": "asset.world.resource-node.coal-layer",
+      "canonicalId": "resource-node.coal-layer",
+      "bodyMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.coal-layer.body.png",
+      "contactShadowMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.coal-layer.contact-shadow.png",
+      "compactIcon": {
+        "stableAssetId": "asset.world.resource-node.coal-layer.compact-icon",
+        "master": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.coal-layer.compact-icon.body.png"
+      },
+      "sourceChroma": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/sources/chroma/asset.world.resource-node.coal-layer.chroma.png",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        56,
+        56
+      ],
+      "logicalSize": [
+        112,
+        112
+      ],
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.coal-layer.body@1x.png",
+            "sha256": "2f6fa19d3ae5e272841a40b1cbe898bee2d881f3506c61b6f720fb0701f21993"
+          },
+          "contactShadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.coal-layer.contact-shadow@1x.png",
+            "sha256": "bc1471cd0a9aafe285492d15f12d791573873f0bf862857c839008c949f79003"
+          },
+          "atlasRect": {
+            "x": 4,
+            "y": 4,
+            "w": 112,
+            "h": 112
+          },
+          "cell": [
+            120,
+            120
+          ],
+          "padding": 4,
+          "compactIcon": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.coal-layer.compact-icon@1x.png",
+            "sha256": "8599ce47ff28a9078a689c1b027862f72295bc94d79df9eda3c65d331b01bbb9",
+            "atlasRect": {
+              "x": 4,
+              "y": 4,
+              "w": 48,
+              "h": 48
+            },
+            "cell": [
+              56,
+              56
+            ],
+            "padding": 4
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.coal-layer.body@2x.png",
+            "sha256": "023aa21273e1d4bf87fba66b2adfe10a4375e020e27fa72a6fccbb75dcd9130b"
+          },
+          "contactShadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.coal-layer.contact-shadow@2x.png",
+            "sha256": "d5b8461455225d9e703cc9b090d023188d19372c57bdd8bf3a787e841385f726"
+          },
+          "atlasRect": {
+            "x": 8,
+            "y": 8,
+            "w": 224,
+            "h": 224
+          },
+          "cell": [
+            240,
+            240
+          ],
+          "padding": 8,
+          "compactIcon": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.coal-layer.compact-icon@2x.png",
+            "sha256": "4d93e863777fd10779fb2baa57962db9e00852e6e88965c741f72b416fdf27e5",
+            "atlasRect": {
+              "x": 8,
+              "y": 8,
+              "w": 96,
+              "h": 96
+            },
+            "cell": [
+              112,
+              112
+            ],
+            "padding": 8
+          }
+        }
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.iron-surface",
+      "outputItemId": "item.iron-ore",
+      "stableAssetId": "asset.world.resource-node.iron-surface",
+      "canonicalId": "resource-node.iron-surface",
+      "bodyMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.iron-surface.body.png",
+      "contactShadowMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.iron-surface.contact-shadow.png",
+      "compactIcon": {
+        "stableAssetId": "asset.world.resource-node.iron-surface.compact-icon",
+        "master": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.iron-surface.compact-icon.body.png"
+      },
+      "sourceChroma": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/sources/chroma/asset.world.resource-node.iron-surface.chroma.png",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        56,
+        56
+      ],
+      "logicalSize": [
+        112,
+        112
+      ],
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.iron-surface.body@1x.png",
+            "sha256": "45f4c8098b0b26c9033e44018e9871e0089ead2b52c530d31205d31a3033ee08"
+          },
+          "contactShadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.iron-surface.contact-shadow@1x.png",
+            "sha256": "fd438a86b960e53260054ee820b50f25b9d9ca3e1715595f3a9981559db208e8"
+          },
+          "atlasRect": {
+            "x": 124,
+            "y": 4,
+            "w": 112,
+            "h": 112
+          },
+          "cell": [
+            120,
+            120
+          ],
+          "padding": 4,
+          "compactIcon": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.iron-surface.compact-icon@1x.png",
+            "sha256": "9b62e9e729d69127bf03e3762a2e393799bac81d7e06554aa0ce98b6f39dcace",
+            "atlasRect": {
+              "x": 60,
+              "y": 4,
+              "w": 48,
+              "h": 48
+            },
+            "cell": [
+              56,
+              56
+            ],
+            "padding": 4
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.iron-surface.body@2x.png",
+            "sha256": "618a2edb7b7f63b5b3178fd90d4d8fab627bb62cbb6de79632936ae927aaaeea"
+          },
+          "contactShadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.iron-surface.contact-shadow@2x.png",
+            "sha256": "58f66d7a51d772eb3c69914b047afb5a289fb559a192ec0b0a9ee04fc443ac07"
+          },
+          "atlasRect": {
+            "x": 248,
+            "y": 8,
+            "w": 224,
+            "h": 224
+          },
+          "cell": [
+            240,
+            240
+          ],
+          "padding": 8,
+          "compactIcon": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.iron-surface.compact-icon@2x.png",
+            "sha256": "93415ed4692c97f81a53a472cc2c31375d0939b0849aa06c6bf4a3f9b030eced",
+            "atlasRect": {
+              "x": 120,
+              "y": 8,
+              "w": 96,
+              "h": 96
+            },
+            "cell": [
+              112,
+              112
+            ],
+            "padding": 8
+          }
+        }
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.copper-vein",
+      "outputItemId": "item.copper-ore",
+      "stableAssetId": "asset.world.resource-node.copper-vein",
+      "canonicalId": "resource-node.copper-vein",
+      "bodyMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.copper-vein.body.png",
+      "contactShadowMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.copper-vein.contact-shadow.png",
+      "compactIcon": {
+        "stableAssetId": "asset.world.resource-node.copper-vein.compact-icon",
+        "master": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.copper-vein.compact-icon.body.png"
+      },
+      "sourceChroma": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/sources/chroma/asset.world.resource-node.copper-vein.chroma.png",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        56,
+        56
+      ],
+      "logicalSize": [
+        112,
+        112
+      ],
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.copper-vein.body@1x.png",
+            "sha256": "00b322015d753eab84ae04e12e9614988cfd5e8da205bbda580d99620a978a2d"
+          },
+          "contactShadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.copper-vein.contact-shadow@1x.png",
+            "sha256": "1aa929ff2ff1d5cbe0f58090f6585e00b3b260225691d7df83af9907a3e27790"
+          },
+          "atlasRect": {
+            "x": 244,
+            "y": 4,
+            "w": 112,
+            "h": 112
+          },
+          "cell": [
+            120,
+            120
+          ],
+          "padding": 4,
+          "compactIcon": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.copper-vein.compact-icon@1x.png",
+            "sha256": "feb49f0090fadc03c58eb157a7a0ab1bb45e9c6ada073b88aec987c0d7360e04",
+            "atlasRect": {
+              "x": 116,
+              "y": 4,
+              "w": 48,
+              "h": 48
+            },
+            "cell": [
+              56,
+              56
+            ],
+            "padding": 4
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.copper-vein.body@2x.png",
+            "sha256": "c18e3f4b50f33baa9a24729c64d9f532c380122a44d81b76ae93bdb7b8ca65ab"
+          },
+          "contactShadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.copper-vein.contact-shadow@2x.png",
+            "sha256": "a84ff38aeba1912d1e022d52f61e02f181fd9524ed2e1cf65cd2417ad23399d3"
+          },
+          "atlasRect": {
+            "x": 488,
+            "y": 8,
+            "w": 224,
+            "h": 224
+          },
+          "cell": [
+            240,
+            240
+          ],
+          "padding": 8,
+          "compactIcon": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.copper-vein.compact-icon@2x.png",
+            "sha256": "81dbee48adcd5863487cd2c1f37a73e8962a69306a2c9963e900c3e27aed46ac",
+            "atlasRect": {
+              "x": 232,
+              "y": 8,
+              "w": 96,
+              "h": 96
+            },
+            "cell": [
+              112,
+              112
+            ],
+            "padding": 8
+          }
+        }
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.gold-surface",
+      "outputItemId": "item.gold-ore",
+      "stableAssetId": "asset.world.resource-node.gold-surface",
+      "canonicalId": "resource-node.gold-surface",
+      "bodyMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.gold-surface.body.png",
+      "contactShadowMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.gold-surface.contact-shadow.png",
+      "compactIcon": {
+        "stableAssetId": "asset.world.resource-node.gold-surface.compact-icon",
+        "master": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.gold-surface.compact-icon.body.png"
+      },
+      "sourceChroma": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/sources/chroma/asset.world.resource-node.gold-surface.chroma.png",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        56,
+        56
+      ],
+      "logicalSize": [
+        112,
+        112
+      ],
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.gold-surface.body@1x.png",
+            "sha256": "4609d7e9375140aa4fda28d0e20a77ea40d18f15f663c348f8e0564305cbc5f3"
+          },
+          "contactShadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.gold-surface.contact-shadow@1x.png",
+            "sha256": "0e467196778a977e523adf6796b8df04b2c6f2fd68aaab2bc944cf361d34d0f9"
+          },
+          "atlasRect": {
+            "x": 364,
+            "y": 4,
+            "w": 112,
+            "h": 112
+          },
+          "cell": [
+            120,
+            120
+          ],
+          "padding": 4,
+          "compactIcon": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.gold-surface.compact-icon@1x.png",
+            "sha256": "533a3f4ad2bc0c359061e2f63bd819a3b024d47bf02867b91d8af88353c42565",
+            "atlasRect": {
+              "x": 172,
+              "y": 4,
+              "w": 48,
+              "h": 48
+            },
+            "cell": [
+              56,
+              56
+            ],
+            "padding": 4
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "body": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.gold-surface.body@2x.png",
+            "sha256": "4e082f41e71a39565f722935667f43845d39c0735e247eb83507f1f47d9aafe2"
+          },
+          "contactShadow": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/frames/asset.world.resource-node.gold-surface.contact-shadow@2x.png",
+            "sha256": "c9e8e88f94f9238260d95399be717c5287e890201a9e89b4b0ca202e920527c4"
+          },
+          "atlasRect": {
+            "x": 728,
+            "y": 8,
+            "w": 224,
+            "h": 224
+          },
+          "cell": [
+            240,
+            240
+          ],
+          "padding": 8,
+          "compactIcon": {
+            "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.gold-surface.compact-icon@2x.png",
+            "sha256": "867c5dc9cb4324bcc957a85ec23ed859a9c691b86a14a49963f2b52ab430229c",
+            "atlasRect": {
+              "x": 344,
+              "y": 8,
+              "w": 96,
+              "h": 96
+            },
+            "cell": [
+              112,
+              112
+            ],
+            "padding": 8
+          }
+        }
+      }
+    }
+  ],
+  "atlases": {
+    "body@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/body@1x.png",
+      "sha256": "b3bbea6078fa2df9e0a9ef1fcce635b5d0f20d67acd10ebc54d21548ac73aa48",
+      "size": [
+        480,
+        120
+      ]
+    },
+    "contact-shadow@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/contact-shadow@1x.png",
+      "sha256": "6319ec10ee411be2d3bcb5d1ba6adb30f0637d172ce2a37391d9ede22acc466b",
+      "size": [
+        480,
+        120
+      ]
+    },
+    "body@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/body@2x.png",
+      "sha256": "33b0984c637dd1e216280d566590514605536bf8421b6e117ddf94754e06eaa0",
+      "size": [
+        960,
+        240
+      ]
+    },
+    "contact-shadow@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/contact-shadow@2x.png",
+      "sha256": "edf7d4044db05c7de7f5bfb6e380a74b04323d9458a964c84badf695273277fe",
+      "size": [
+        960,
+        240
+      ]
+    }
+  },
+  "compactIconAtlases": {
+    "body@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/compact-icons/body@1x.png",
+      "sha256": "2bb2a70cdba72c04d1511152ec4f1d923395aa94497fdcd314aefe06beb07f34",
+      "size": [
+        224,
+        56
+      ]
+    },
+    "body@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-world-resource-nodes-v1/compact-icons/body@2x.png",
+      "sha256": "00333f769d5ba1ae6e0b6155d28b601deaf5cb510b54f26d246bf769eb075200",
+      "size": [
+        448,
+        112
+      ]
+    }
+  }
+}

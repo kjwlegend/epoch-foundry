@@ -1,0 +1,1594 @@
+{
+  "schemaVersion": 1,
+  "batchId": "MVP-AUDIO-CANDIDATE-001",
+  "status": "candidate-only",
+  "generatedOn": "2026-08-06",
+  "governanceReferences": [
+    {
+      "document": "docs/art/19-v5-audio-music-production.md",
+      "sections": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "7",
+        "11.2",
+        "11.3",
+        "12",
+        "13",
+        "15"
+      ],
+      "role": "existing event-family, aggregation, lifecycle, candidate-music, loop, manifest, approved-scope, and non-goal boundaries"
+    }
+  ],
+  "batchEvidence": {
+    "brief": "assets/source/audio/mvp-candidates-brief.md",
+    "parameters": "assets/source/audio/mvp-candidates-params.json",
+    "role": "candidate-batch evidence only; neither file is product authority"
+  },
+  "contracts": [
+    "CONTRACT-V5-AUDIO-001",
+    "CONTRACT-V5-AUDIO-002"
+  ],
+  "generator": {
+    "path": "tools/audio/generate-candidates.mjs",
+    "version": "audio-candidate-synth-v1",
+    "runtime": "Node.js >=24 built-in modules only",
+    "deterministic": true,
+    "sourceHash": "sha256:ca82dcf57e310ae51a22d2ec2eb3cffffa2cdef080f266e59ea0dd7112bb5b1c",
+    "modules": [
+      {
+        "path": "tools/audio/mvp-audio-synthesis.mjs",
+        "role": "candidate synthesis and deterministic sample generation",
+        "sourceHash": "sha256:a7efde0f9a7d8d46dbed01b54c33a3bb45d9358c8acd16b054ac604b0ce300cb"
+      },
+      {
+        "path": "tools/audio/mvp-audio-wave-evidence.mjs",
+        "role": "PCM WAV read/write and technical evidence validation",
+        "sourceHash": "sha256:44c9e3cd6a3832145f3d4945d073f5ad5f53cabb3f45f22013b7485d4effaa99"
+      }
+    ],
+    "regeneration": "node tools/audio/generate-candidates.mjs",
+    "verification": "node tools/audio/verify-candidates.mjs",
+    "verifierSourceHash": "sha256:8981295c96ba9482c6ecd8c6e8e1999709887e338ff49545a5110d73b07fa294"
+  },
+  "technicalDefaults": {
+    "fadeInMs": 2,
+    "fadeOutMs": 12,
+    "targetPeak": 0.82,
+    "loopTargetPeak": 0.62
+  },
+  "provenance": {
+    "audioBytes": "Generated locally by the repo-owned deterministic procedural synthesizer executed by Node.js.",
+    "externalAudioSources": false,
+    "externalGenerativeAudioService": false,
+    "modelGeneratedAudioBytesOrSamples": false,
+    "authoringAssistance": "GPT-5.6 Luna xhigh in Codex assisted authoring of the synthesis code and parameters; it did not output audio bytes or samples. Node.js deterministic execution produced the WAV bytes."
+  },
+  "externalSources": [],
+  "runtimePolicy": {
+    "runtimeApproved": false,
+    "runtimeConsumer": null,
+    "missingAssetsMustFailOpenForGameStartup": true,
+    "webIntegration": false
+  },
+  "cues": [
+    {
+      "cueId": "audio.ui.building.place",
+      "status": "candidate-only",
+      "optional": false,
+      "identity": {
+        "domain": "building",
+        "entity": "building",
+        "material": null,
+        "event": "building.placed",
+        "era": "fireseed/frontier",
+        "purpose": "successful legal placement confirmation"
+      },
+      "source": {
+        "kind": "internal-procedural-synthesis",
+        "author": "Epoch Foundry audio production / AG-07 worker",
+        "date": "2026-08-06",
+        "url": null,
+        "sourceHash": "sha256:56d9fb1003d0dc249910e158d52b22f12a3606b39bad4cd72aecfab99d002ce3",
+        "externalSources": [],
+        "provenance": {
+          "audioBytes": "Generated locally by the repo-owned deterministic procedural synthesizer executed by Node.js.",
+          "externalAudioSources": false,
+          "externalGenerativeAudioService": false,
+          "modelGeneratedAudioBytesOrSamples": false,
+          "authoringAssistance": "GPT-5.6 Luna xhigh in Codex assisted authoring of the synthesis code and parameters; it did not output audio bytes or samples. Node.js deterministic execution produced the WAV bytes."
+        },
+        "modificationChain": [
+          "source parameters -> deterministic Node.js synthesis -> 24-bit PCM WAV"
+        ]
+      },
+      "tool": {
+        "generator": "tools/audio/generate-candidates.mjs",
+        "generatorVersion": "audio-candidate-synth-v1",
+        "runtime": "Node.js >=24, built-in modules only",
+        "preset": "place",
+        "generationId": null
+      },
+      "license": {
+        "licenseRef": "assets/licenses/audio/mvp-procedural-original.md",
+        "commercialUse": true,
+        "modification": true,
+        "embedding": "candidate evidence only; no Runtime consumer",
+        "attribution": "not required for internal original synthesis",
+        "aiDisclosure": "GPT-5.6 Luna xhigh in Codex assisted authoring of synthesis code and parameters; no model-generated audio bytes or samples and no external generative audio service were used",
+        "reviewedBy": "AG-07 worker self-audit pending Owner + AG-11 review"
+      },
+      "playback": {
+        "gainDb": -8,
+        "pitchRangeSemitones": 0,
+        "spatialRule": "UI confirmation; centered"
+      },
+      "concurrency": {
+        "group": "ui-confirmation",
+        "windowMs": 120,
+        "maxVoices": 3,
+        "retrigger": "same cue minimum 45ms",
+        "cooldownMs": 45,
+        "steal": "oldest same-group candidate",
+        "drop": "newest after cap",
+        "batchKey": "tick+buildingId+anchor"
+      },
+      "routing": {
+        "bus": "UI",
+        "priority": 3,
+        "ducking": "none",
+        "sideChain": null,
+        "offscreen": "not applicable"
+      },
+      "lifecycle": {
+        "gesture": "candidate is inert source evidence; Runtime gesture policy remains CONTRACT-V5-AUDIO-001",
+        "mute": "candidate is not scheduled and cannot bypass mute",
+        "pause": "candidate is not scheduled and cannot alter simulation",
+        "speed": "candidate has no simulation speed coupling",
+        "blur": "candidate has no browser lifecycle behavior",
+        "destroy": "candidate has no live audio node",
+        "recoveryFailure": "missing or unreadable candidate must not affect game startup or domain state"
+      },
+      "accessibility": {
+        "visualEquivalent": "legal occupied grid cells, placement outline, building name",
+        "caption": "Building placed",
+        "monoFoldDown": "one-shot is mono; loop seam is measured after stereo readback",
+        "reducedRepetition": "same event aggregation contract remains authoritative; this candidate does not schedule playback",
+        "reducedStimulus": "optional tail may be omitted; visual/text result remains unchanged"
+      },
+      "acceptance": {
+        "runtimeApproved": false,
+        "runtimeConsumer": null,
+        "denseScene": "not tested in Runtime; static candidate only",
+        "deviceReview": "pending Owner listening review",
+        "fatigueReview": "pending Owner listening review"
+      },
+      "file": "assets/generated/audio/mvp-20260806/audio.ui.building.place.candidate.wav",
+      "kind": "one-shot",
+      "technical": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "loopStart": null,
+        "loopEnd": null,
+        "runtimeCodec": "WAV source master only; no Runtime export"
+      },
+      "metrics": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "frames": 8640,
+        "durationMs": 180,
+        "finite": true,
+        "clippedSamples": 0,
+        "peak": 0.365290403,
+        "peakDbfs": -8.747,
+        "rms": 0.103524535,
+        "dcOffsetByChannel": [
+          -0.000007969
+        ],
+        "dcOffsetMax": 0.000007969,
+        "leadingNearSilenceMs": 0.542,
+        "trailingNearSilenceMs": 15.667,
+        "firstSampleAbs": 0,
+        "lastSampleAbs": 0,
+        "fadePass": true,
+        "oneShotPass": true
+      },
+      "fileSha256": "sha256:b716cdbb20ea0a69a3b7f84d96391d241f71cdeb846cfb6d9f445e82c98aa046"
+    },
+    {
+      "cueId": "audio.ui.building.invalid",
+      "status": "candidate-only",
+      "optional": false,
+      "identity": {
+        "domain": "building",
+        "entity": "building",
+        "material": null,
+        "event": "placement.command.rejected",
+        "era": "fireseed/frontier",
+        "purpose": "explicit placement rejection after a real command attempt"
+      },
+      "source": {
+        "kind": "internal-procedural-synthesis",
+        "author": "Epoch Foundry audio production / AG-07 worker",
+        "date": "2026-08-06",
+        "url": null,
+        "sourceHash": "sha256:56d9fb1003d0dc249910e158d52b22f12a3606b39bad4cd72aecfab99d002ce3",
+        "externalSources": [],
+        "provenance": {
+          "audioBytes": "Generated locally by the repo-owned deterministic procedural synthesizer executed by Node.js.",
+          "externalAudioSources": false,
+          "externalGenerativeAudioService": false,
+          "modelGeneratedAudioBytesOrSamples": false,
+          "authoringAssistance": "GPT-5.6 Luna xhigh in Codex assisted authoring of the synthesis code and parameters; it did not output audio bytes or samples. Node.js deterministic execution produced the WAV bytes."
+        },
+        "modificationChain": [
+          "source parameters -> deterministic Node.js synthesis -> 24-bit PCM WAV"
+        ]
+      },
+      "tool": {
+        "generator": "tools/audio/generate-candidates.mjs",
+        "generatorVersion": "audio-candidate-synth-v1",
+        "runtime": "Node.js >=24, built-in modules only",
+        "preset": "invalid",
+        "generationId": null
+      },
+      "license": {
+        "licenseRef": "assets/licenses/audio/mvp-procedural-original.md",
+        "commercialUse": true,
+        "modification": true,
+        "embedding": "candidate evidence only; no Runtime consumer",
+        "attribution": "not required for internal original synthesis",
+        "aiDisclosure": "GPT-5.6 Luna xhigh in Codex assisted authoring of synthesis code and parameters; no model-generated audio bytes or samples and no external generative audio service were used",
+        "reviewedBy": "AG-07 worker self-audit pending Owner + AG-11 review"
+      },
+      "playback": {
+        "gainDb": -7,
+        "pitchRangeSemitones": 0,
+        "spatialRule": "World alert; selected area"
+      },
+      "concurrency": {
+        "group": "alerts",
+        "windowMs": 500,
+        "maxVoices": 2,
+        "retrigger": "explicit attempt only",
+        "cooldownMs": 120,
+        "steal": "oldest alert",
+        "drop": "newest after cap",
+        "batchKey": "commandId"
+      },
+      "routing": {
+        "bus": "World SFX / Alerts",
+        "priority": 1,
+        "ducking": "brief music duck candidate",
+        "sideChain": "music",
+        "offscreen": "HUD still reports authoritative result"
+      },
+      "lifecycle": {
+        "gesture": "candidate is inert source evidence; Runtime gesture policy remains CONTRACT-V5-AUDIO-001",
+        "mute": "candidate is not scheduled and cannot bypass mute",
+        "pause": "candidate is not scheduled and cannot alter simulation",
+        "speed": "candidate has no simulation speed coupling",
+        "blur": "candidate has no browser lifecycle behavior",
+        "destroy": "candidate has no live audio node",
+        "recoveryFailure": "missing or unreadable candidate must not affect game startup or domain state"
+      },
+      "accessibility": {
+        "visualEquivalent": "rejected outline, first reason and recovery action",
+        "caption": "Placement rejected",
+        "monoFoldDown": "one-shot is mono; loop seam is measured after stereo readback",
+        "reducedRepetition": "same event aggregation contract remains authoritative; this candidate does not schedule playback",
+        "reducedStimulus": "optional tail may be omitted; visual/text result remains unchanged"
+      },
+      "acceptance": {
+        "runtimeApproved": false,
+        "runtimeConsumer": null,
+        "denseScene": "not tested in Runtime; static candidate only",
+        "deviceReview": "pending Owner listening review",
+        "fatigueReview": "pending Owner listening review"
+      },
+      "file": "assets/generated/audio/mvp-20260806/audio.ui.building.invalid.candidate.wav",
+      "kind": "one-shot",
+      "technical": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "loopStart": null,
+        "loopEnd": null,
+        "runtimeCodec": "WAV source master only; no Runtime export"
+      },
+      "metrics": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "frames": 12480,
+        "durationMs": 260,
+        "finite": true,
+        "clippedSamples": 0,
+        "peak": 0.264541388,
+        "peakDbfs": -11.55,
+        "rms": 0.115245142,
+        "dcOffsetByChannel": [
+          -0.000077236
+        ],
+        "dcOffsetMax": 0.000077236,
+        "leadingNearSilenceMs": 0.375,
+        "trailingNearSilenceMs": 41.104,
+        "firstSampleAbs": 0,
+        "lastSampleAbs": 0,
+        "fadePass": true,
+        "oneShotPass": true
+      },
+      "fileSha256": "sha256:a15dd1d2b5d1f7da2ff72d4f06f03016fc0fdefb038dab056a515e35d3d0beff"
+    },
+    {
+      "cueId": "audio.machine.wood-processing.complete",
+      "status": "candidate-only",
+      "optional": false,
+      "identity": {
+        "domain": "machine",
+        "entity": "wood-processing",
+        "material": "wood",
+        "event": "recipe.completed",
+        "era": "fireseed",
+        "purpose": "wood-to-wood-board processing completion"
+      },
+      "source": {
+        "kind": "internal-procedural-synthesis",
+        "author": "Epoch Foundry audio production / AG-07 worker",
+        "date": "2026-08-06",
+        "url": null,
+        "sourceHash": "sha256:56d9fb1003d0dc249910e158d52b22f12a3606b39bad4cd72aecfab99d002ce3",
+        "externalSources": [],
+        "provenance": {
+          "audioBytes": "Generated locally by the repo-owned deterministic procedural synthesizer executed by Node.js.",
+          "externalAudioSources": false,
+          "externalGenerativeAudioService": false,
+          "modelGeneratedAudioBytesOrSamples": false,
+          "authoringAssistance": "GPT-5.6 Luna xhigh in Codex assisted authoring of the synthesis code and parameters; it did not output audio bytes or samples. Node.js deterministic execution produced the WAV bytes."
+        },
+        "modificationChain": [
+          "source parameters -> deterministic Node.js synthesis -> 24-bit PCM WAV"
+        ]
+      },
+      "tool": {
+        "generator": "tools/audio/generate-candidates.mjs",
+        "generatorVersion": "audio-candidate-synth-v1",
+        "runtime": "Node.js >=24, built-in modules only",
+        "preset": "woodComplete",
+        "generationId": null
+      },
+      "license": {
+        "licenseRef": "assets/licenses/audio/mvp-procedural-original.md",
+        "commercialUse": true,
+        "modification": true,
+        "embedding": "candidate evidence only; no Runtime consumer",
+        "attribution": "not required for internal original synthesis",
+        "aiDisclosure": "GPT-5.6 Luna xhigh in Codex assisted authoring of synthesis code and parameters; no model-generated audio bytes or samples and no external generative audio service were used",
+        "reviewedBy": "AG-07 worker self-audit pending Owner + AG-11 review"
+      },
+      "playback": {
+        "gainDb": -9,
+        "pitchRangeSemitones": 0,
+        "spatialRule": "visible selected machine or grouped machine area"
+      },
+      "concurrency": {
+        "group": "machines",
+        "windowMs": 160,
+        "maxVoices": 3,
+        "retrigger": "same machine minimum 100ms",
+        "cooldownMs": 100,
+        "steal": "oldest machine cue",
+        "drop": "aggregate by tick",
+        "batchKey": "tick+buildingId+anchor+recipeId"
+      },
+      "routing": {
+        "bus": "World SFX / Machines",
+        "priority": 4,
+        "ducking": "none",
+        "sideChain": null,
+        "offscreen": "grouped/off"
+      },
+      "lifecycle": {
+        "gesture": "candidate is inert source evidence; Runtime gesture policy remains CONTRACT-V5-AUDIO-001",
+        "mute": "candidate is not scheduled and cannot bypass mute",
+        "pause": "candidate is not scheduled and cannot alter simulation",
+        "speed": "candidate has no simulation speed coupling",
+        "blur": "candidate has no browser lifecycle behavior",
+        "destroy": "candidate has no live audio node",
+        "recoveryFailure": "missing or unreadable candidate must not affect game startup or domain state"
+      },
+      "accessibility": {
+        "visualEquivalent": "completed processing state, wood board output and output port",
+        "caption": "Wood processing complete",
+        "monoFoldDown": "one-shot is mono; loop seam is measured after stereo readback",
+        "reducedRepetition": "same event aggregation contract remains authoritative; this candidate does not schedule playback",
+        "reducedStimulus": "optional tail may be omitted; visual/text result remains unchanged"
+      },
+      "acceptance": {
+        "runtimeApproved": false,
+        "runtimeConsumer": null,
+        "denseScene": "not tested in Runtime; static candidate only",
+        "deviceReview": "pending Owner listening review",
+        "fatigueReview": "pending Owner listening review"
+      },
+      "file": "assets/generated/audio/mvp-20260806/audio.machine.wood-processing.complete.candidate.wav",
+      "kind": "one-shot",
+      "technical": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "loopStart": null,
+        "loopEnd": null,
+        "runtimeCodec": "WAV source master only; no Runtime export"
+      },
+      "metrics": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "frames": 20160,
+        "durationMs": 420,
+        "finite": true,
+        "clippedSamples": 0,
+        "peak": 0.266533375,
+        "peakDbfs": -11.485,
+        "rms": 0.077473399,
+        "dcOffsetByChannel": [
+          -8.41e-7
+        ],
+        "dcOffsetMax": 8.41e-7,
+        "leadingNearSilenceMs": 15.167,
+        "trailingNearSilenceMs": 31.083,
+        "firstSampleAbs": 0,
+        "lastSampleAbs": 0,
+        "fadePass": true,
+        "oneShotPass": true
+      },
+      "fileSha256": "sha256:f699d29f537dd7f445a0c54d7b49c604a32a85d92959a874db10b0b81a448637"
+    },
+    {
+      "cueId": "audio.civilization.headquarters.complete",
+      "status": "candidate-only",
+      "optional": false,
+      "identity": {
+        "domain": "civilization",
+        "entity": "headquarters",
+        "material": null,
+        "event": "headquarters.level-completed",
+        "era": "fireseed/frontier",
+        "purpose": "headquarters level completion milestone"
+      },
+      "source": {
+        "kind": "internal-procedural-synthesis",
+        "author": "Epoch Foundry audio production / AG-07 worker",
+        "date": "2026-08-06",
+        "url": null,
+        "sourceHash": "sha256:56d9fb1003d0dc249910e158d52b22f12a3606b39bad4cd72aecfab99d002ce3",
+        "externalSources": [],
+        "provenance": {
+          "audioBytes": "Generated locally by the repo-owned deterministic procedural synthesizer executed by Node.js.",
+          "externalAudioSources": false,
+          "externalGenerativeAudioService": false,
+          "modelGeneratedAudioBytesOrSamples": false,
+          "authoringAssistance": "GPT-5.6 Luna xhigh in Codex assisted authoring of the synthesis code and parameters; it did not output audio bytes or samples. Node.js deterministic execution produced the WAV bytes."
+        },
+        "modificationChain": [
+          "source parameters -> deterministic Node.js synthesis -> 24-bit PCM WAV"
+        ]
+      },
+      "tool": {
+        "generator": "tools/audio/generate-candidates.mjs",
+        "generatorVersion": "audio-candidate-synth-v1",
+        "runtime": "Node.js >=24, built-in modules only",
+        "preset": "headquartersComplete",
+        "generationId": null
+      },
+      "license": {
+        "licenseRef": "assets/licenses/audio/mvp-procedural-original.md",
+        "commercialUse": true,
+        "modification": true,
+        "embedding": "candidate evidence only; no Runtime consumer",
+        "attribution": "not required for internal original synthesis",
+        "aiDisclosure": "GPT-5.6 Luna xhigh in Codex assisted authoring of synthesis code and parameters; no model-generated audio bytes or samples and no external generative audio service were used",
+        "reviewedBy": "AG-07 worker self-audit pending Owner + AG-11 review"
+      },
+      "playback": {
+        "gainDb": -6,
+        "pitchRangeSemitones": 0,
+        "spatialRule": "milestone center with short tail"
+      },
+      "concurrency": {
+        "group": "milestone",
+        "windowMs": 800,
+        "maxVoices": 1,
+        "retrigger": "once per project event",
+        "cooldownMs": 800,
+        "steal": "none",
+        "drop": "duplicate event",
+        "batchKey": "eventId"
+      },
+      "routing": {
+        "bus": "World SFX / Construction",
+        "priority": 2,
+        "ducking": "brief machines/music duck candidate",
+        "sideChain": "machines+music",
+        "offscreen": "HUD milestone remains visible"
+      },
+      "lifecycle": {
+        "gesture": "candidate is inert source evidence; Runtime gesture policy remains CONTRACT-V5-AUDIO-001",
+        "mute": "candidate is not scheduled and cannot bypass mute",
+        "pause": "candidate is not scheduled and cannot alter simulation",
+        "speed": "candidate has no simulation speed coupling",
+        "blur": "candidate has no browser lifecycle behavior",
+        "destroy": "candidate has no live audio node",
+        "recoveryFailure": "missing or unreadable candidate must not affect game startup or domain state"
+      },
+      "accessibility": {
+        "visualEquivalent": "HQ structure, level and completion text",
+        "caption": "Headquarters level complete",
+        "monoFoldDown": "one-shot is mono; loop seam is measured after stereo readback",
+        "reducedRepetition": "same event aggregation contract remains authoritative; this candidate does not schedule playback",
+        "reducedStimulus": "optional tail may be omitted; visual/text result remains unchanged"
+      },
+      "acceptance": {
+        "runtimeApproved": false,
+        "runtimeConsumer": null,
+        "denseScene": "not tested in Runtime; static candidate only",
+        "deviceReview": "pending Owner listening review",
+        "fatigueReview": "pending Owner listening review"
+      },
+      "file": "assets/generated/audio/mvp-20260806/audio.civilization.headquarters.complete.candidate.wav",
+      "kind": "one-shot",
+      "technical": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "loopStart": null,
+        "loopEnd": null,
+        "runtimeCodec": "WAV source master only; no Runtime export"
+      },
+      "metrics": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "frames": 36480,
+        "durationMs": 760,
+        "finite": true,
+        "clippedSamples": 0,
+        "peak": 0.273171306,
+        "peakDbfs": -11.271,
+        "rms": 0.098013015,
+        "dcOffsetByChannel": [
+          -1e-8
+        ],
+        "dcOffsetMax": 1e-8,
+        "leadingNearSilenceMs": 20.021,
+        "trailingNearSilenceMs": 2.438,
+        "firstSampleAbs": 0,
+        "lastSampleAbs": 0,
+        "fadePass": true,
+        "oneShotPass": true
+      },
+      "fileSha256": "sha256:5982ea31090cc8ba6e5c85cb2259c2af24fd746e53c5b716ff2d2ec686ce6981"
+    },
+    {
+      "cueId": "audio.civilization.outpost.complete",
+      "status": "candidate-only",
+      "optional": false,
+      "identity": {
+        "domain": "civilization",
+        "entity": "outpost",
+        "material": null,
+        "event": "settlement.stage-completed",
+        "era": "frontier",
+        "purpose": "first outpost stage completion milestone"
+      },
+      "source": {
+        "kind": "internal-procedural-synthesis",
+        "author": "Epoch Foundry audio production / AG-07 worker",
+        "date": "2026-08-06",
+        "url": null,
+        "sourceHash": "sha256:56d9fb1003d0dc249910e158d52b22f12a3606b39bad4cd72aecfab99d002ce3",
+        "externalSources": [],
+        "provenance": {
+          "audioBytes": "Generated locally by the repo-owned deterministic procedural synthesizer executed by Node.js.",
+          "externalAudioSources": false,
+          "externalGenerativeAudioService": false,
+          "modelGeneratedAudioBytesOrSamples": false,
+          "authoringAssistance": "GPT-5.6 Luna xhigh in Codex assisted authoring of the synthesis code and parameters; it did not output audio bytes or samples. Node.js deterministic execution produced the WAV bytes."
+        },
+        "modificationChain": [
+          "source parameters -> deterministic Node.js synthesis -> 24-bit PCM WAV"
+        ]
+      },
+      "tool": {
+        "generator": "tools/audio/generate-candidates.mjs",
+        "generatorVersion": "audio-candidate-synth-v1",
+        "runtime": "Node.js >=24, built-in modules only",
+        "preset": "outpostComplete",
+        "generationId": null
+      },
+      "license": {
+        "licenseRef": "assets/licenses/audio/mvp-procedural-original.md",
+        "commercialUse": true,
+        "modification": true,
+        "embedding": "candidate evidence only; no Runtime consumer",
+        "attribution": "not required for internal original synthesis",
+        "aiDisclosure": "GPT-5.6 Luna xhigh in Codex assisted authoring of synthesis code and parameters; no model-generated audio bytes or samples and no external generative audio service were used",
+        "reviewedBy": "AG-07 worker self-audit pending Owner + AG-11 review"
+      },
+      "playback": {
+        "gainDb": -7,
+        "pitchRangeSemitones": 0,
+        "spatialRule": "milestone center with shorter tail than HQ"
+      },
+      "concurrency": {
+        "group": "milestone",
+        "windowMs": 800,
+        "maxVoices": 1,
+        "retrigger": "once per project event",
+        "cooldownMs": 800,
+        "steal": "none",
+        "drop": "duplicate event",
+        "batchKey": "eventId"
+      },
+      "routing": {
+        "bus": "World SFX / Construction",
+        "priority": 2,
+        "ducking": "brief machines/music duck candidate",
+        "sideChain": "machines+music",
+        "offscreen": "HUD milestone remains visible"
+      },
+      "lifecycle": {
+        "gesture": "candidate is inert source evidence; Runtime gesture policy remains CONTRACT-V5-AUDIO-001",
+        "mute": "candidate is not scheduled and cannot bypass mute",
+        "pause": "candidate is not scheduled and cannot alter simulation",
+        "speed": "candidate has no simulation speed coupling",
+        "blur": "candidate has no browser lifecycle behavior",
+        "destroy": "candidate has no live audio node",
+        "recoveryFailure": "missing or unreadable candidate must not affect game startup or domain state"
+      },
+      "accessibility": {
+        "visualEquivalent": "outpost structure, stage and completion text",
+        "caption": "Outpost stage complete",
+        "monoFoldDown": "one-shot is mono; loop seam is measured after stereo readback",
+        "reducedRepetition": "same event aggregation contract remains authoritative; this candidate does not schedule playback",
+        "reducedStimulus": "optional tail may be omitted; visual/text result remains unchanged"
+      },
+      "acceptance": {
+        "runtimeApproved": false,
+        "runtimeConsumer": null,
+        "denseScene": "not tested in Runtime; static candidate only",
+        "deviceReview": "pending Owner listening review",
+        "fatigueReview": "pending Owner listening review"
+      },
+      "file": "assets/generated/audio/mvp-20260806/audio.civilization.outpost.complete.candidate.wav",
+      "kind": "one-shot",
+      "technical": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "loopStart": null,
+        "loopEnd": null,
+        "runtimeCodec": "WAV source master only; no Runtime export"
+      },
+      "metrics": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "frames": 29760,
+        "durationMs": 620,
+        "finite": true,
+        "clippedSamples": 0,
+        "peak": 0.277444005,
+        "peakDbfs": -11.136,
+        "rms": 0.084413893,
+        "dcOffsetByChannel": [
+          -0.000001814
+        ],
+        "dcOffsetMax": 0.000001814,
+        "leadingNearSilenceMs": 20.021,
+        "trailingNearSilenceMs": 2.375,
+        "firstSampleAbs": 0,
+        "lastSampleAbs": 0,
+        "fadePass": true,
+        "oneShotPass": true
+      },
+      "fileSha256": "sha256:7693c6cdd6eb899c696f0ee384db53354026ed7737234dc0ed506f85e70784e7"
+    },
+    {
+      "cueId": "audio.civilization.supply.qualified",
+      "status": "candidate-only",
+      "optional": false,
+      "identity": {
+        "domain": "civilization",
+        "entity": "settlement-supply",
+        "material": null,
+        "event": "settlement.supply-qualified",
+        "era": "frontier",
+        "purpose": "supply rate crosses qualification edge"
+      },
+      "source": {
+        "kind": "internal-procedural-synthesis",
+        "author": "Epoch Foundry audio production / AG-07 worker",
+        "date": "2026-08-06",
+        "url": null,
+        "sourceHash": "sha256:56d9fb1003d0dc249910e158d52b22f12a3606b39bad4cd72aecfab99d002ce3",
+        "externalSources": [],
+        "provenance": {
+          "audioBytes": "Generated locally by the repo-owned deterministic procedural synthesizer executed by Node.js.",
+          "externalAudioSources": false,
+          "externalGenerativeAudioService": false,
+          "modelGeneratedAudioBytesOrSamples": false,
+          "authoringAssistance": "GPT-5.6 Luna xhigh in Codex assisted authoring of the synthesis code and parameters; it did not output audio bytes or samples. Node.js deterministic execution produced the WAV bytes."
+        },
+        "modificationChain": [
+          "source parameters -> deterministic Node.js synthesis -> 24-bit PCM WAV"
+        ]
+      },
+      "tool": {
+        "generator": "tools/audio/generate-candidates.mjs",
+        "generatorVersion": "audio-candidate-synth-v1",
+        "runtime": "Node.js >=24, built-in modules only",
+        "preset": "supplyQualified",
+        "generationId": null
+      },
+      "license": {
+        "licenseRef": "assets/licenses/audio/mvp-procedural-original.md",
+        "commercialUse": true,
+        "modification": true,
+        "embedding": "candidate evidence only; no Runtime consumer",
+        "attribution": "not required for internal original synthesis",
+        "aiDisclosure": "GPT-5.6 Luna xhigh in Codex assisted authoring of synthesis code and parameters; no model-generated audio bytes or samples and no external generative audio service were used",
+        "reviewedBy": "AG-07 worker self-audit pending Owner + AG-11 review"
+      },
+      "playback": {
+        "gainDb": -8,
+        "pitchRangeSemitones": 0,
+        "spatialRule": "delivery/milestone center"
+      },
+      "concurrency": {
+        "group": "delivery",
+        "windowMs": 800,
+        "maxVoices": 1,
+        "retrigger": "state edge only",
+        "cooldownMs": 800,
+        "steal": "none",
+        "drop": "same tick if era qualified exists",
+        "batchKey": "settlementId+stateEdge"
+      },
+      "routing": {
+        "bus": "World SFX / Delivery",
+        "priority": 2,
+        "ducking": "none",
+        "sideChain": null,
+        "offscreen": "HUD summary"
+      },
+      "lifecycle": {
+        "gesture": "candidate is inert source evidence; Runtime gesture policy remains CONTRACT-V5-AUDIO-001",
+        "mute": "candidate is not scheduled and cannot bypass mute",
+        "pause": "candidate is not scheduled and cannot alter simulation",
+        "speed": "candidate has no simulation speed coupling",
+        "blur": "candidate has no browser lifecycle behavior",
+        "destroy": "candidate has no live audio node",
+        "recoveryFailure": "missing or unreadable candidate must not affect game startup or domain state"
+      },
+      "accessibility": {
+        "visualEquivalent": "supply state, current/target rate and qualification text",
+        "caption": "Supply target reached",
+        "monoFoldDown": "one-shot is mono; loop seam is measured after stereo readback",
+        "reducedRepetition": "same event aggregation contract remains authoritative; this candidate does not schedule playback",
+        "reducedStimulus": "optional tail may be omitted; visual/text result remains unchanged"
+      },
+      "acceptance": {
+        "runtimeApproved": false,
+        "runtimeConsumer": null,
+        "denseScene": "not tested in Runtime; static candidate only",
+        "deviceReview": "pending Owner listening review",
+        "fatigueReview": "pending Owner listening review"
+      },
+      "file": "assets/generated/audio/mvp-20260806/audio.civilization.supply.qualified.candidate.wav",
+      "kind": "one-shot",
+      "technical": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "loopStart": null,
+        "loopEnd": null,
+        "runtimeCodec": "WAV source master only; no Runtime export"
+      },
+      "metrics": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "frames": 18720,
+        "durationMs": 390,
+        "finite": true,
+        "clippedSamples": 0,
+        "peak": 0.212890744,
+        "peakDbfs": -13.437,
+        "rms": 0.068869682,
+        "dcOffsetByChannel": [
+          0.000019334
+        ],
+        "dcOffsetMax": 0.000019334,
+        "leadingNearSilenceMs": 0.771,
+        "trailingNearSilenceMs": 21.813,
+        "firstSampleAbs": 0,
+        "lastSampleAbs": 0,
+        "fadePass": true,
+        "oneShotPass": true
+      },
+      "fileSha256": "sha256:abe6972d9056607433b69b7ef71c1199b29fd78e88d9204eb9331cce2c0e0691"
+    },
+    {
+      "cueId": "audio.civilization.supply.interrupted",
+      "status": "candidate-only",
+      "optional": false,
+      "identity": {
+        "domain": "civilization",
+        "entity": "settlement-supply",
+        "material": null,
+        "event": "settlement.supply-lost",
+        "era": "frontier",
+        "purpose": "grace period expiry exposes sustained supply interruption"
+      },
+      "source": {
+        "kind": "internal-procedural-synthesis",
+        "author": "Epoch Foundry audio production / AG-07 worker",
+        "date": "2026-08-06",
+        "url": null,
+        "sourceHash": "sha256:56d9fb1003d0dc249910e158d52b22f12a3606b39bad4cd72aecfab99d002ce3",
+        "externalSources": [],
+        "provenance": {
+          "audioBytes": "Generated locally by the repo-owned deterministic procedural synthesizer executed by Node.js.",
+          "externalAudioSources": false,
+          "externalGenerativeAudioService": false,
+          "modelGeneratedAudioBytesOrSamples": false,
+          "authoringAssistance": "GPT-5.6 Luna xhigh in Codex assisted authoring of the synthesis code and parameters; it did not output audio bytes or samples. Node.js deterministic execution produced the WAV bytes."
+        },
+        "modificationChain": [
+          "source parameters -> deterministic Node.js synthesis -> 24-bit PCM WAV"
+        ]
+      },
+      "tool": {
+        "generator": "tools/audio/generate-candidates.mjs",
+        "generatorVersion": "audio-candidate-synth-v1",
+        "runtime": "Node.js >=24, built-in modules only",
+        "preset": "supplyInterrupted",
+        "generationId": null
+      },
+      "license": {
+        "licenseRef": "assets/licenses/audio/mvp-procedural-original.md",
+        "commercialUse": true,
+        "modification": true,
+        "embedding": "candidate evidence only; no Runtime consumer",
+        "attribution": "not required for internal original synthesis",
+        "aiDisclosure": "GPT-5.6 Luna xhigh in Codex assisted authoring of synthesis code and parameters; no model-generated audio bytes or samples and no external generative audio service were used",
+        "reviewedBy": "AG-07 worker self-audit pending Owner + AG-11 review"
+      },
+      "playback": {
+        "gainDb": -7,
+        "pitchRangeSemitones": 0,
+        "spatialRule": "alert at settlement/HUD summary"
+      },
+      "concurrency": {
+        "group": "alerts",
+        "windowMs": 500,
+        "maxVoices": 2,
+        "retrigger": "edge only",
+        "cooldownMs": 1500,
+        "steal": "oldest alert",
+        "drop": "continuous state does not repeat",
+        "batchKey": "settlementId+graceExpiry"
+      },
+      "routing": {
+        "bus": "World SFX / Alerts",
+        "priority": 1,
+        "ducking": "brief music duck candidate",
+        "sideChain": "music",
+        "offscreen": "HUD summary"
+      },
+      "lifecycle": {
+        "gesture": "candidate is inert source evidence; Runtime gesture policy remains CONTRACT-V5-AUDIO-001",
+        "mute": "candidate is not scheduled and cannot bypass mute",
+        "pause": "candidate is not scheduled and cannot alter simulation",
+        "speed": "candidate has no simulation speed coupling",
+        "blur": "candidate has no browser lifecycle behavior",
+        "destroy": "candidate has no live audio node",
+        "recoveryFailure": "missing or unreadable candidate must not affect game startup or domain state"
+      },
+      "accessibility": {
+        "visualEquivalent": "interruption reason, grace expiry and recovery action",
+        "caption": "Supply interrupted",
+        "monoFoldDown": "one-shot is mono; loop seam is measured after stereo readback",
+        "reducedRepetition": "same event aggregation contract remains authoritative; this candidate does not schedule playback",
+        "reducedStimulus": "optional tail may be omitted; visual/text result remains unchanged"
+      },
+      "acceptance": {
+        "runtimeApproved": false,
+        "runtimeConsumer": null,
+        "denseScene": "not tested in Runtime; static candidate only",
+        "deviceReview": "pending Owner listening review",
+        "fatigueReview": "pending Owner listening review"
+      },
+      "file": "assets/generated/audio/mvp-20260806/audio.civilization.supply.interrupted.candidate.wav",
+      "kind": "one-shot",
+      "technical": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "loopStart": null,
+        "loopEnd": null,
+        "runtimeCodec": "WAV source master only; no Runtime export"
+      },
+      "metrics": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "frames": 17280,
+        "durationMs": 360,
+        "finite": true,
+        "clippedSamples": 0,
+        "peak": 0.288743377,
+        "peakDbfs": -10.79,
+        "rms": 0.109876723,
+        "dcOffsetByChannel": [
+          -0.00005716
+        ],
+        "dcOffsetMax": 0.00005716,
+        "leadingNearSilenceMs": 0.479,
+        "trailingNearSilenceMs": 50.813,
+        "firstSampleAbs": 0,
+        "lastSampleAbs": 0,
+        "fadePass": true,
+        "oneShotPass": true
+      },
+      "fileSha256": "sha256:7f1580b5b3d96285b23e7fc471dc36c9e1b76b0b30575921f1a34fc5e67e4f38"
+    },
+    {
+      "cueId": "audio.civilization.era.qualified",
+      "status": "candidate-only",
+      "optional": false,
+      "identity": {
+        "domain": "era",
+        "entity": "era-transition",
+        "material": null,
+        "event": "era.qualified",
+        "era": "frontier",
+        "purpose": "all qualification conditions complete; confirmation is available"
+      },
+      "source": {
+        "kind": "internal-procedural-synthesis",
+        "author": "Epoch Foundry audio production / AG-07 worker",
+        "date": "2026-08-06",
+        "url": null,
+        "sourceHash": "sha256:56d9fb1003d0dc249910e158d52b22f12a3606b39bad4cd72aecfab99d002ce3",
+        "externalSources": [],
+        "provenance": {
+          "audioBytes": "Generated locally by the repo-owned deterministic procedural synthesizer executed by Node.js.",
+          "externalAudioSources": false,
+          "externalGenerativeAudioService": false,
+          "modelGeneratedAudioBytesOrSamples": false,
+          "authoringAssistance": "GPT-5.6 Luna xhigh in Codex assisted authoring of the synthesis code and parameters; it did not output audio bytes or samples. Node.js deterministic execution produced the WAV bytes."
+        },
+        "modificationChain": [
+          "source parameters -> deterministic Node.js synthesis -> 24-bit PCM WAV"
+        ]
+      },
+      "tool": {
+        "generator": "tools/audio/generate-candidates.mjs",
+        "generatorVersion": "audio-candidate-synth-v1",
+        "runtime": "Node.js >=24, built-in modules only",
+        "preset": "eraQualified",
+        "generationId": null
+      },
+      "license": {
+        "licenseRef": "assets/licenses/audio/mvp-procedural-original.md",
+        "commercialUse": true,
+        "modification": true,
+        "embedding": "candidate evidence only; no Runtime consumer",
+        "attribution": "not required for internal original synthesis",
+        "aiDisclosure": "GPT-5.6 Luna xhigh in Codex assisted authoring of synthesis code and parameters; no model-generated audio bytes or samples and no external generative audio service were used",
+        "reviewedBy": "AG-07 worker self-audit pending Owner + AG-11 review"
+      },
+      "playback": {
+        "gainDb": -6,
+        "pitchRangeSemitones": 0,
+        "spatialRule": "milestone center"
+      },
+      "concurrency": {
+        "group": "milestone",
+        "windowMs": 800,
+        "maxVoices": 1,
+        "retrigger": "state edge only",
+        "cooldownMs": 800,
+        "steal": "none",
+        "drop": "supply-qualified same tick is suppressed",
+        "batchKey": "eraId+stateEdge"
+      },
+      "routing": {
+        "bus": "World SFX / Milestone",
+        "priority": 2,
+        "ducking": "brief machines/music duck candidate",
+        "sideChain": "machines+music",
+        "offscreen": "HUD qualification remains visible"
+      },
+      "lifecycle": {
+        "gesture": "candidate is inert source evidence; Runtime gesture policy remains CONTRACT-V5-AUDIO-001",
+        "mute": "candidate is not scheduled and cannot bypass mute",
+        "pause": "candidate is not scheduled and cannot alter simulation",
+        "speed": "candidate has no simulation speed coupling",
+        "blur": "candidate has no browser lifecycle behavior",
+        "destroy": "candidate has no live audio node",
+        "recoveryFailure": "missing or unreadable candidate must not affect game startup or domain state"
+      },
+      "accessibility": {
+        "visualEquivalent": "four conditions, qualification state and enabled confirm button",
+        "caption": "Era qualification ready",
+        "monoFoldDown": "one-shot is mono; loop seam is measured after stereo readback",
+        "reducedRepetition": "same event aggregation contract remains authoritative; this candidate does not schedule playback",
+        "reducedStimulus": "optional tail may be omitted; visual/text result remains unchanged"
+      },
+      "acceptance": {
+        "runtimeApproved": false,
+        "runtimeConsumer": null,
+        "denseScene": "not tested in Runtime; static candidate only",
+        "deviceReview": "pending Owner listening review",
+        "fatigueReview": "pending Owner listening review"
+      },
+      "file": "assets/generated/audio/mvp-20260806/audio.civilization.era.qualified.candidate.wav",
+      "kind": "one-shot",
+      "technical": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "loopStart": null,
+        "loopEnd": null,
+        "runtimeCodec": "WAV source master only; no Runtime export"
+      },
+      "metrics": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "frames": 32640,
+        "durationMs": 680,
+        "finite": true,
+        "clippedSamples": 0,
+        "peak": 0.230815768,
+        "peakDbfs": -12.735,
+        "rms": 0.074291186,
+        "dcOffsetByChannel": [
+          -2e-9
+        ],
+        "dcOffsetMax": 2e-9,
+        "leadingNearSilenceMs": 20.042,
+        "trailingNearSilenceMs": 82.417,
+        "firstSampleAbs": 0,
+        "lastSampleAbs": 0,
+        "fadePass": true,
+        "oneShotPass": true
+      },
+      "fileSha256": "sha256:43b1708536dc6de6d83325f2ca11385c7c6d5047c6799e27a6a4335309470448"
+    },
+    {
+      "cueId": "audio.ui.era.confirmed",
+      "status": "candidate-only",
+      "optional": false,
+      "identity": {
+        "domain": "era",
+        "entity": "era-transition",
+        "material": null,
+        "event": "era.transition-authorized",
+        "era": "frontier",
+        "purpose": "successful transition authorization submission"
+      },
+      "source": {
+        "kind": "internal-procedural-synthesis",
+        "author": "Epoch Foundry audio production / AG-07 worker",
+        "date": "2026-08-06",
+        "url": null,
+        "sourceHash": "sha256:56d9fb1003d0dc249910e158d52b22f12a3606b39bad4cd72aecfab99d002ce3",
+        "externalSources": [],
+        "provenance": {
+          "audioBytes": "Generated locally by the repo-owned deterministic procedural synthesizer executed by Node.js.",
+          "externalAudioSources": false,
+          "externalGenerativeAudioService": false,
+          "modelGeneratedAudioBytesOrSamples": false,
+          "authoringAssistance": "GPT-5.6 Luna xhigh in Codex assisted authoring of the synthesis code and parameters; it did not output audio bytes or samples. Node.js deterministic execution produced the WAV bytes."
+        },
+        "modificationChain": [
+          "source parameters -> deterministic Node.js synthesis -> 24-bit PCM WAV"
+        ]
+      },
+      "tool": {
+        "generator": "tools/audio/generate-candidates.mjs",
+        "generatorVersion": "audio-candidate-synth-v1",
+        "runtime": "Node.js >=24, built-in modules only",
+        "preset": "eraConfirmed",
+        "generationId": null
+      },
+      "license": {
+        "licenseRef": "assets/licenses/audio/mvp-procedural-original.md",
+        "commercialUse": true,
+        "modification": true,
+        "embedding": "candidate evidence only; no Runtime consumer",
+        "attribution": "not required for internal original synthesis",
+        "aiDisclosure": "GPT-5.6 Luna xhigh in Codex assisted authoring of synthesis code and parameters; no model-generated audio bytes or samples and no external generative audio service were used",
+        "reviewedBy": "AG-07 worker self-audit pending Owner + AG-11 review"
+      },
+      "playback": {
+        "gainDb": -7,
+        "pitchRangeSemitones": 0,
+        "spatialRule": "UI confirmation; centered"
+      },
+      "concurrency": {
+        "group": "ui-confirmation",
+        "windowMs": 120,
+        "maxVoices": 3,
+        "retrigger": "successful submission only",
+        "cooldownMs": 80,
+        "steal": "oldest same-group candidate",
+        "drop": "newest after cap",
+        "batchKey": "eventId"
+      },
+      "routing": {
+        "bus": "UI",
+        "priority": 1,
+        "ducking": "none",
+        "sideChain": null,
+        "offscreen": "not applicable"
+      },
+      "lifecycle": {
+        "gesture": "candidate is inert source evidence; Runtime gesture policy remains CONTRACT-V5-AUDIO-001",
+        "mute": "candidate is not scheduled and cannot bypass mute",
+        "pause": "candidate is not scheduled and cannot alter simulation",
+        "speed": "candidate has no simulation speed coupling",
+        "blur": "candidate has no browser lifecycle behavior",
+        "destroy": "candidate has no live audio node",
+        "recoveryFailure": "missing or unreadable candidate must not affect game startup or domain state"
+      },
+      "accessibility": {
+        "visualEquivalent": "confirmed result, submitted state and focus feedback",
+        "caption": "Era transition confirmed",
+        "monoFoldDown": "one-shot is mono; loop seam is measured after stereo readback",
+        "reducedRepetition": "same event aggregation contract remains authoritative; this candidate does not schedule playback",
+        "reducedStimulus": "optional tail may be omitted; visual/text result remains unchanged"
+      },
+      "acceptance": {
+        "runtimeApproved": false,
+        "runtimeConsumer": null,
+        "denseScene": "not tested in Runtime; static candidate only",
+        "deviceReview": "pending Owner listening review",
+        "fatigueReview": "pending Owner listening review"
+      },
+      "file": "assets/generated/audio/mvp-20260806/audio.ui.era.confirmed.candidate.wav",
+      "kind": "one-shot",
+      "technical": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "loopStart": null,
+        "loopEnd": null,
+        "runtimeCodec": "WAV source master only; no Runtime export"
+      },
+      "metrics": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "frames": 12960,
+        "durationMs": 270,
+        "finite": true,
+        "clippedSamples": 0,
+        "peak": 0.185002089,
+        "peakDbfs": -14.656,
+        "rms": 0.060133264,
+        "dcOffsetByChannel": [
+          0.000010634
+        ],
+        "dcOffsetMax": 0.000010634,
+        "leadingNearSilenceMs": 0.646,
+        "trailingNearSilenceMs": 20.958,
+        "firstSampleAbs": 0,
+        "lastSampleAbs": 0,
+        "fadePass": true,
+        "oneShotPass": true
+      },
+      "fileSha256": "sha256:6f9f3d5b83aa59f2715001e618df8f6ce3a72c73bf5552afd426bf6e67251538"
+    },
+    {
+      "cueId": "audio.civilization.era.activated",
+      "status": "candidate-only",
+      "optional": false,
+      "identity": {
+        "domain": "era",
+        "entity": "era-transition",
+        "material": null,
+        "event": "era.activated",
+        "era": "frontier",
+        "purpose": "authoritative active era change after confirmation"
+      },
+      "source": {
+        "kind": "internal-procedural-synthesis",
+        "author": "Epoch Foundry audio production / AG-07 worker",
+        "date": "2026-08-06",
+        "url": null,
+        "sourceHash": "sha256:56d9fb1003d0dc249910e158d52b22f12a3606b39bad4cd72aecfab99d002ce3",
+        "externalSources": [],
+        "provenance": {
+          "audioBytes": "Generated locally by the repo-owned deterministic procedural synthesizer executed by Node.js.",
+          "externalAudioSources": false,
+          "externalGenerativeAudioService": false,
+          "modelGeneratedAudioBytesOrSamples": false,
+          "authoringAssistance": "GPT-5.6 Luna xhigh in Codex assisted authoring of the synthesis code and parameters; it did not output audio bytes or samples. Node.js deterministic execution produced the WAV bytes."
+        },
+        "modificationChain": [
+          "source parameters -> deterministic Node.js synthesis -> 24-bit PCM WAV"
+        ]
+      },
+      "tool": {
+        "generator": "tools/audio/generate-candidates.mjs",
+        "generatorVersion": "audio-candidate-synth-v1",
+        "runtime": "Node.js >=24, built-in modules only",
+        "preset": "eraActivated",
+        "generationId": null
+      },
+      "license": {
+        "licenseRef": "assets/licenses/audio/mvp-procedural-original.md",
+        "commercialUse": true,
+        "modification": true,
+        "embedding": "candidate evidence only; no Runtime consumer",
+        "attribution": "not required for internal original synthesis",
+        "aiDisclosure": "GPT-5.6 Luna xhigh in Codex assisted authoring of synthesis code and parameters; no model-generated audio bytes or samples and no external generative audio service were used",
+        "reviewedBy": "AG-07 worker self-audit pending Owner + AG-11 review"
+      },
+      "playback": {
+        "gainDb": -6,
+        "pitchRangeSemitones": 0,
+        "spatialRule": "milestone center with bounded tail"
+      },
+      "concurrency": {
+        "group": "milestone",
+        "windowMs": 800,
+        "maxVoices": 1,
+        "retrigger": "eventId once",
+        "cooldownMs": 800,
+        "steal": "none",
+        "drop": "duplicate eventId",
+        "batchKey": "eventId"
+      },
+      "routing": {
+        "bus": "World SFX / Milestone",
+        "priority": 2,
+        "ducking": "brief machines/music duck candidate",
+        "sideChain": "machines+music",
+        "offscreen": "HUD active era remains visible"
+      },
+      "lifecycle": {
+        "gesture": "candidate is inert source evidence; Runtime gesture policy remains CONTRACT-V5-AUDIO-001",
+        "mute": "candidate is not scheduled and cannot bypass mute",
+        "pause": "candidate is not scheduled and cannot alter simulation",
+        "speed": "candidate has no simulation speed coupling",
+        "blur": "candidate has no browser lifecycle behavior",
+        "destroy": "candidate has no live audio node",
+        "recoveryFailure": "missing or unreadable candidate must not affect game startup or domain state"
+      },
+      "accessibility": {
+        "visualEquivalent": "active era, Frontier HUD and world presentation change",
+        "caption": "Era activated",
+        "monoFoldDown": "one-shot is mono; loop seam is measured after stereo readback",
+        "reducedRepetition": "same event aggregation contract remains authoritative; this candidate does not schedule playback",
+        "reducedStimulus": "optional tail may be omitted; visual/text result remains unchanged"
+      },
+      "acceptance": {
+        "runtimeApproved": false,
+        "runtimeConsumer": null,
+        "denseScene": "not tested in Runtime; static candidate only",
+        "deviceReview": "pending Owner listening review",
+        "fatigueReview": "pending Owner listening review"
+      },
+      "file": "assets/generated/audio/mvp-20260806/audio.civilization.era.activated.candidate.wav",
+      "kind": "one-shot",
+      "technical": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "loopStart": null,
+        "loopEnd": null,
+        "runtimeCodec": "WAV source master only; no Runtime export"
+      },
+      "metrics": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "frames": 44160,
+        "durationMs": 920,
+        "finite": true,
+        "clippedSamples": 0,
+        "peak": 0.24645853,
+        "peakDbfs": -12.165,
+        "rms": 0.083672823,
+        "dcOffsetByChannel": [
+          -2.81e-7
+        ],
+        "dcOffsetMax": 2.81e-7,
+        "leadingNearSilenceMs": 20.021,
+        "trailingNearSilenceMs": 22.688,
+        "firstSampleAbs": 0,
+        "lastSampleAbs": 0,
+        "fadePass": true,
+        "oneShotPass": true
+      },
+      "fileSha256": "sha256:e6bcbd4beb8acf41c22652c66eb54dbeb0b98e0c5f95b631679baa52b06da7db"
+    },
+    {
+      "cueId": "audio.ui.confirm",
+      "status": "candidate-only",
+      "optional": false,
+      "identity": {
+        "domain": "ui",
+        "entity": "structured-success",
+        "material": null,
+        "event": "structured-ui-success-without-specific-domain-cue",
+        "era": "all",
+        "purpose": "generic UI success only when no specific place/era/construction cue exists"
+      },
+      "source": {
+        "kind": "internal-procedural-synthesis",
+        "author": "Epoch Foundry audio production / AG-07 worker",
+        "date": "2026-08-06",
+        "url": null,
+        "sourceHash": "sha256:56d9fb1003d0dc249910e158d52b22f12a3606b39bad4cd72aecfab99d002ce3",
+        "externalSources": [],
+        "provenance": {
+          "audioBytes": "Generated locally by the repo-owned deterministic procedural synthesizer executed by Node.js.",
+          "externalAudioSources": false,
+          "externalGenerativeAudioService": false,
+          "modelGeneratedAudioBytesOrSamples": false,
+          "authoringAssistance": "GPT-5.6 Luna xhigh in Codex assisted authoring of the synthesis code and parameters; it did not output audio bytes or samples. Node.js deterministic execution produced the WAV bytes."
+        },
+        "modificationChain": [
+          "source parameters -> deterministic Node.js synthesis -> 24-bit PCM WAV"
+        ]
+      },
+      "tool": {
+        "generator": "tools/audio/generate-candidates.mjs",
+        "generatorVersion": "audio-candidate-synth-v1",
+        "runtime": "Node.js >=24, built-in modules only",
+        "preset": "uiConfirm",
+        "generationId": null
+      },
+      "license": {
+        "licenseRef": "assets/licenses/audio/mvp-procedural-original.md",
+        "commercialUse": true,
+        "modification": true,
+        "embedding": "candidate evidence only; no Runtime consumer",
+        "attribution": "not required for internal original synthesis",
+        "aiDisclosure": "GPT-5.6 Luna xhigh in Codex assisted authoring of synthesis code and parameters; no model-generated audio bytes or samples and no external generative audio service were used",
+        "reviewedBy": "AG-07 worker self-audit pending Owner + AG-11 review"
+      },
+      "playback": {
+        "gainDb": -9,
+        "pitchRangeSemitones": 0,
+        "spatialRule": "UI confirmation; centered"
+      },
+      "concurrency": {
+        "group": "ui-confirmation",
+        "windowMs": 120,
+        "maxVoices": 3,
+        "retrigger": "same cue minimum 80ms",
+        "cooldownMs": 80,
+        "steal": "oldest same-group candidate",
+        "drop": "suppressed by more specific domain cue",
+        "batchKey": "eventId"
+      },
+      "routing": {
+        "bus": "UI",
+        "priority": 3,
+        "ducking": "none",
+        "sideChain": null,
+        "offscreen": "not applicable"
+      },
+      "lifecycle": {
+        "gesture": "candidate is inert source evidence; Runtime gesture policy remains CONTRACT-V5-AUDIO-001",
+        "mute": "candidate is not scheduled and cannot bypass mute",
+        "pause": "candidate is not scheduled and cannot alter simulation",
+        "speed": "candidate has no simulation speed coupling",
+        "blur": "candidate has no browser lifecycle behavior",
+        "destroy": "candidate has no live audio node",
+        "recoveryFailure": "missing or unreadable candidate must not affect game startup or domain state"
+      },
+      "accessibility": {
+        "visualEquivalent": "button state, notification and focus result",
+        "caption": "Confirmed",
+        "monoFoldDown": "one-shot is mono; loop seam is measured after stereo readback",
+        "reducedRepetition": "same event aggregation contract remains authoritative; this candidate does not schedule playback",
+        "reducedStimulus": "optional tail may be omitted; visual/text result remains unchanged"
+      },
+      "acceptance": {
+        "runtimeApproved": false,
+        "runtimeConsumer": null,
+        "denseScene": "not tested in Runtime; static candidate only",
+        "deviceReview": "pending Owner listening review",
+        "fatigueReview": "pending Owner listening review"
+      },
+      "file": "assets/generated/audio/mvp-20260806/audio.ui.confirm.candidate.wav",
+      "kind": "one-shot",
+      "technical": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "loopStart": null,
+        "loopEnd": null,
+        "runtimeCodec": "WAV source master only; no Runtime export"
+      },
+      "metrics": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 1,
+        "frames": 7200,
+        "durationMs": 150,
+        "finite": true,
+        "clippedSamples": 0,
+        "peak": 0.247460485,
+        "peakDbfs": -12.13,
+        "rms": 0.069739474,
+        "dcOffsetByChannel": [
+          0.000004689
+        ],
+        "dcOffsetMax": 0.000004689,
+        "leadingNearSilenceMs": 0.479,
+        "trailingNearSilenceMs": 15.563,
+        "firstSampleAbs": 0,
+        "lastSampleAbs": 0,
+        "fadePass": true,
+        "oneShotPass": true
+      },
+      "fileSha256": "sha256:e3e0ae727ecee344e5544731a0f71c3d25d0409bbd5251d53af5cc47dcd95693"
+    },
+    {
+      "cueId": "audio.music.epoch-foundry.short-loop.candidate",
+      "status": "candidate-only",
+      "optional": true,
+      "identity": {
+        "domain": "music",
+        "entity": "epoch-foundry",
+        "material": null,
+        "event": "optional-short-loop-candidate",
+        "era": "fireseed-to-frontier direction study",
+        "purpose": "candidate-only musical direction; never required for game startup"
+      },
+      "source": {
+        "kind": "internal-procedural-synthesis",
+        "author": "Epoch Foundry audio production / AG-07 worker",
+        "date": "2026-08-06",
+        "url": null,
+        "sourceHash": "sha256:56d9fb1003d0dc249910e158d52b22f12a3606b39bad4cd72aecfab99d002ce3",
+        "externalSources": [],
+        "provenance": {
+          "audioBytes": "Generated locally by the repo-owned deterministic procedural synthesizer executed by Node.js.",
+          "externalAudioSources": false,
+          "externalGenerativeAudioService": false,
+          "modelGeneratedAudioBytesOrSamples": false,
+          "authoringAssistance": "GPT-5.6 Luna xhigh in Codex assisted authoring of the synthesis code and parameters; it did not output audio bytes or samples. Node.js deterministic execution produced the WAV bytes."
+        },
+        "modificationChain": [
+          "source parameters -> deterministic Node.js synthesis -> 24-bit PCM WAV"
+        ]
+      },
+      "tool": {
+        "generator": "tools/audio/generate-candidates.mjs",
+        "generatorVersion": "audio-candidate-synth-v1",
+        "runtime": "Node.js >=24, built-in modules only",
+        "preset": "procedural-dorian-motif",
+        "generationId": null
+      },
+      "license": {
+        "licenseRef": "assets/licenses/audio/mvp-procedural-original.md",
+        "commercialUse": true,
+        "modification": true,
+        "embedding": "candidate evidence only; no Runtime consumer",
+        "attribution": "not required for internal original synthesis",
+        "aiDisclosure": "GPT-5.6 Luna xhigh in Codex assisted authoring of synthesis code and parameters; no model-generated audio bytes or samples and no external generative audio service were used",
+        "reviewedBy": "AG-07 worker self-audit pending Owner + AG-11 review"
+      },
+      "playback": {
+        "gainDb": -18,
+        "pitchRangeSemitones": 0,
+        "spatialRule": "not routed; review artifact only"
+      },
+      "concurrency": {
+        "group": "music",
+        "windowMs": null,
+        "maxVoices": 1,
+        "retrigger": "manual review only",
+        "cooldownMs": null,
+        "steal": "none",
+        "drop": "not applicable",
+        "batchKey": null
+      },
+      "routing": {
+        "bus": "Music (candidate-only)",
+        "priority": null,
+        "ducking": "not implemented",
+        "sideChain": null,
+        "offscreen": "not applicable"
+      },
+      "lifecycle": {
+        "gesture": "candidate is inert source evidence; Runtime gesture policy remains CONTRACT-V5-AUDIO-001",
+        "mute": "candidate is not scheduled and cannot bypass mute",
+        "pause": "candidate is not scheduled and cannot alter simulation",
+        "speed": "candidate has no simulation speed coupling",
+        "blur": "candidate has no browser lifecycle behavior",
+        "destroy": "candidate has no live audio node",
+        "recoveryFailure": "missing or unreadable candidate must not affect game startup or domain state"
+      },
+      "accessibility": {
+        "visualEquivalent": "no gameplay meaning; visual state remains authoritative",
+        "caption": "Optional candidate music loop; not Runtime-approved",
+        "monoFoldDown": "one-shot is mono; loop seam is measured after stereo readback",
+        "reducedRepetition": "same event aggregation contract remains authoritative; this candidate does not schedule playback",
+        "reducedStimulus": "optional tail may be omitted; visual/text result remains unchanged"
+      },
+      "acceptance": {
+        "runtimeApproved": false,
+        "runtimeConsumer": null,
+        "denseScene": "not tested in Runtime; static candidate only",
+        "deviceReview": "pending Owner listening review",
+        "fatigueReview": "pending Owner listening review"
+      },
+      "file": "assets/generated/audio/mvp-20260806/audio.music.epoch-foundry.short-loop.candidate.wav",
+      "kind": "loop",
+      "technical": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 2,
+        "loopStart": 0,
+        "loopEnd": 274286,
+        "loopSamples": 274286,
+        "bpm": 84,
+        "meter": "4/4",
+        "beatsPerBar": 4,
+        "bars": 2,
+        "durationFormula": "bars * beatsPerBar * 60 / bpm",
+        "durationDerivation": {
+          "bpm": 84,
+          "beatsPerBar": 4,
+          "bars": 2,
+          "seconds": 5.714285714,
+          "frames": 274286
+        },
+        "tonalCenter": "D Dorian direction study",
+        "runtimeCodec": "WAV source master only; no Runtime export"
+      },
+      "metrics": {
+        "sampleRate": 48000,
+        "bitDepth": 24,
+        "channels": 2,
+        "frames": 274286,
+        "durationMs": 5714.292,
+        "finite": true,
+        "clippedSamples": 0,
+        "peak": 0.272127271,
+        "peakDbfs": -11.305,
+        "rms": 0.077439823,
+        "dcOffsetByChannel": [
+          0,
+          0
+        ],
+        "dcOffsetMax": 0,
+        "leadingNearSilenceMs": 0,
+        "trailingNearSilenceMs": 0,
+        "firstSampleAbs": 0.113401771,
+        "lastSampleAbs": 0.111461639,
+        "loopStartSample": 0,
+        "loopEndSample": 274286,
+        "loopSeamMaxAbsDiff": 0.001940131,
+        "loopSeamSlopeJump": 0.000095606,
+        "loopSeamPass": true
+      },
+      "fileSha256": "sha256:44e299000ae53230f639151a8b0b69a6c26ea6eca5d189192a6f6dabdca31c71"
+    }
+  ]
+}

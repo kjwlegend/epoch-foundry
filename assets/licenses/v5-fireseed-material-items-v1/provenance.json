@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-fireseed-material-items-v1",
+  "classification": "imagegen-final-authority-production-library",
+  "sourceProvider": "OpenAI built-in ImageGen",
+  "author": "AG-06 visual art direction and OpenAI ImageGen",
+  "generatedAt": "2026-08-14",
+  "license": "project-generated; external redistribution terms are not asserted by this manifest",
+  "promptRecord": {
+    "path": "assets/source/sprites/v5-fireseed-material-items-v1/prompts/fireseed-material-items-prompts.md",
+    "sha256": "b4efd9d6577ec380d26ef4a7788aebd0c72e73eb04e9d8d4626c6f1ef9b5c2cd"
+  },
+  "authority": {
+    "path": "outputs/v5-tech-tree-master-20260812/V5-全量材料科技建筑与配方总表.xlsx",
+    "sha256": "b6b2b96412c54133506716dd08c7452a27f5e54d66b66acbf2537020c86b548d"
+  },
+  "visualDirection": "Fireseed: hand-hewn wood, stone, fired clay, woven fiber, resin and restrained ember accents; no Frontier dressed iron or later-era machinery.",
+  "productionMethod": "27 independent built-in ImageGen calls, workspace-preserved chroma originals, official remove_chroma_key extraction, deterministic 1024 master normalization and direct 1x/2x renders.",
+  "sourceRecords": [
+    {
+      "itemId": "item.fireseed.wood-pulp",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/wood-pulp-chroma.png",
+        "sha256": "6b8769dfd5a1d3137088f80cb20d2c287fedfccf9b30d2600001d77591dcafe6"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/wood-pulp.png",
+        "sha256": "132f95e830f9d3f281b7ce72020b01fcfe7cf25762e18c5376f7b8f2755970d5"
+      }
+    },
+    {
+      "itemId": "item.fireseed.fired-ceramic",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/fired-ceramic-chroma.png",
+        "sha256": "a7a46456b52978f2bf98926556bc230b8d7177dd505168edbe1a8892152d9fe8"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/fired-ceramic.png",
+        "sha256": "b3b50ed181fafe1482d417d65823e19cecd1211328bd80023c116cab7331dec0"
+      }
+    },
+    {
+      "itemId": "item.fireseed.stone-powder",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/stone-powder-chroma.png",
+        "sha256": "47376883357e050d68850080b35901426bcd9e535e71042a03e23f735a3bb7bd"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/stone-powder.png",
+        "sha256": "799869670b71a1181f1b85261cef1b4504e1a911e3e22146eb3de18b8f3ead2b"
+      }
+    },
+    {
+      "itemId": "item.fireseed.plant-resin",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/plant-resin-chroma.png",
+        "sha256": "01265bd1c62f0e037672b044cb8a374140b55a114af10333502f20fe71d7b724"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/plant-resin.png",
+        "sha256": "67849fb53afc610d8d5fa3cc1ed479a7dfb1abbc92f382149d025fb518d271d4"
+      }
+    },
+    {
+      "itemId": "item.fireseed.brine",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/brine-chroma.png",
+        "sha256": "85886505f5ac26224d9f860ec05fbaaec3df5f2983f2d2ee8ce6a59de9d75a86"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/brine.png",
+        "sha256": "085020f7ac3e032b946ab2cc8534789a3ee8fb41ab1de41641108d6ff14ed27a"
+      }
+    },
+    {
+      "itemId": "item.fireseed.timber-beam",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/timber-beam-chroma.png",
+        "sha256": "04aa491e6d6e6cf755f1a25eb7e491bc18e4801fc65066e4b62bc4df2192e6bf"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/timber-beam.png",
+        "sha256": "a0dad90ef4256c728d8555bbf4d13d2fd70539a805b0f93c74a182f5d8a49f66"
+      }
+    },
+    {
+      "itemId": "item.fireseed.braided-rope",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/braided-rope-chroma.png",
+        "sha256": "f312f0b0980f38ebce4d3699a83150e7dcd21e1dbf5d3c8878bf0999dba029e8"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/braided-rope.png",
+        "sha256": "cddd7cd3bfbce33572104b1986a6caf4898b1a6b2e7d80c0fcd11b0a0c552bee"
+      }
+    },
+    {
+      "itemId": "item.fireseed.ceramic-pipe",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/ceramic-pipe-chroma.png",
+        "sha256": "2457edc8e09940e495f8f8dd3cf330e63966b79ede3041a19a78a211d995cbcb"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/ceramic-pipe.png",
+        "sha256": "f7b850f6bb3434e36aec53eea67220aaed6a372e30a70b3508b2eb16def204ab"
+      }
+    },
+    {
+      "itemId": "item.fireseed.flint-blade",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/flint-blade-chroma.png",
+        "sha256": "57c227d3fd7d3931c40389515c02a5732d903c38ee139d49e035a9e8973038c0"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/flint-blade.png",
+        "sha256": "54914d0b36628671f2cae92397d824a29dc06faa941cd973810fbb4ba633e7da"
+      }
+    },
+    {
+      "itemId": "item.fireseed.sealing-mud",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/sealing-mud-chroma.png",
+        "sha256": "9942ec29cddef5b36f186297befc0882698cdfc096fa217aa81871a40a7b6bcd"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/sealing-mud.png",
+        "sha256": "422e17dd4b29d87bb6abe584320a30ff507d047e99457f2621bbf9e5424d154e"
+      }
+    },
+    {
+      "itemId": "item.fireseed.filter-mat",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/filter-mat-chroma.png",
+        "sha256": "4f4f63b2cdf361f894d9c99adc78e550b4a013142dcc654598af790a8dcd0731"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/filter-mat.png",
+        "sha256": "74c1be9c4b46e30994e329ea1295eed26d90ff5753ab2cc324114c57a430c6f9"
+      }
+    },
+    {
+      "itemId": "item.fireseed.crank-shaft",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/crank-shaft-chroma.png",
+        "sha256": "569acfc79182f681d98c824784d00843f036ae8e20b13578ca0051d8532a25e2"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/crank-shaft.png",
+        "sha256": "6829f96df5c3bc788e99717d6aaa8b9f961d8366faaa4473306902cc59543b35"
+      }
+    },
+    {
+      "itemId": "item.fireseed.simple-valve",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/simple-valve-chroma.png",
+        "sha256": "27ef2a2d2a4108805c5e77d24792c47276bd03e54718fd697ad8c2a8f93bc8d8"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/simple-valve.png",
+        "sha256": "a13457c217582c0022ecd2d5757bf4c8ac7029575a32e389cdde9061dad64bb6"
+      }
+    },
+    {
+      "itemId": "item.fireseed.fireseed-filter",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/fireseed-filter-chroma.png",
+        "sha256": "a229e709f73ddce3dded393b8da201fb9132ee561e014cc91f1074bab2c1339a"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/fireseed-filter.png",
+        "sha256": "f9b1da0f9ff22c993117a326e9febb2ce20dc4f7eb44fff0455f052b27cf0f2c"
+      }
+    },
+    {
+      "itemId": "item.fireseed.feed-tray",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/feed-tray-chroma.png",
+        "sha256": "e00bef304458e6a7ff484020dce52aa75fdd41f9298ef0fbec8e2b0712ae1806"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/feed-tray.png",
+        "sha256": "6e22401927240001f5d9ee9b8d1e678426aae4ffd37a5771873747367bc2a642"
+      }
+    },
+    {
+      "itemId": "item.fireseed.sample-cassette",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/sample-cassette-chroma.png",
+        "sha256": "aa07fbc8557e8cca997ef2125114f8db14d69527139be39581fba7e6f26cd998"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/sample-cassette.png",
+        "sha256": "5f2244b1b08e308891bb247b579b038a71cca2e688cd0db2573d55ffb38fdb4d"
+      }
+    },
+    {
+      "itemId": "item.fireseed.fire-lining",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/fire-lining-chroma.png",
+        "sha256": "2544dd50712ec929ed5ffe6b4402be9cb5c420006b922ddf83fa989a0c7921e9"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/fire-lining.png",
+        "sha256": "dd2a0ca79343ec6678618943ee6ef1186672ab65ee1b48b3caa80b5854923be1"
+      }
+    },
+    {
+      "itemId": "item.fireseed.camp-frame",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/camp-frame-chroma.png",
+        "sha256": "11afe1a09c6c6aebca40536d6f0be5822069483ff0c9b32eabe3d77dc6667198"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/camp-frame.png",
+        "sha256": "d4a0e28d3147b67456e8d2751b54f7ab9dd11beb8770aadcbc809728c68f83a2"
+      }
+    },
+    {
+      "itemId": "item.fireseed.outpost-foundation",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/outpost-foundation-chroma.png",
+        "sha256": "d1711721251c8dbd155309dc2edd2d757c5d3a2355adba57af17ffe847a2685c"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/outpost-foundation.png",
+        "sha256": "37141b2290a73558054ab9534c0f466f7b4e9d55a207bc802f135a543a040a96"
+      }
+    },
+    {
+      "itemId": "item.fireseed.fireseed-thermal-core",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/fireseed-thermal-core-chroma.png",
+        "sha256": "f0fe61ff35ea4c75ba6c71df424714c9dec206ccdf564fc8e45cc33b85ae0da1"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/fireseed-thermal-core.png",
+        "sha256": "fb1f44cd0ef4ecd57dd72eca9e0f89c0adfaf0faa17d7b9d5c53a3c11a9ae2d8"
+      }
+    },
+    {
+      "itemId": "item.fireseed.water-pouch-module",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/water-pouch-module-chroma.png",
+        "sha256": "df4abebcdea52947c4668bd2ea7005385e97bd97142a8e3a36496a1e0e37affa"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/water-pouch-module.png",
+        "sha256": "f7e9347fa58608d23aace6bf1e8399b48d2a730cd3995886fe11eef1c9e9347b"
+      }
+    },
+    {
+      "itemId": "item.fireseed.storage-chest-shell",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/storage-chest-shell-chroma.png",
+        "sha256": "70aa7df6e27ab01a0e0322303c66071cfd92893cfe9c5b6cd6521c44a8d37efa"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/storage-chest-shell.png",
+        "sha256": "ae6148b01826672df842804d1d95a10f387d6f998b1f4d99ee108ed879a3558b"
+      }
+    },
+    {
+      "itemId": "item.fireseed.fireseed-core-shell",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/fireseed-core-shell-chroma.png",
+        "sha256": "dd2f71ca7b434a163b1941cebeea0ecfa85dd51e2c042f1e212067fa06b0851c"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/fireseed-core-shell.png",
+        "sha256": "1022c8233d6ccf8072f967b0cbeaf9a1a05d76ad45d9b8030c903f70863799a3"
+      }
+    },
+    {
+      "itemId": "item.fireseed.frontier-chart",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/frontier-chart-chroma.png",
+        "sha256": "0a30afea59a2ff6ae8e5741655847ae0ca7987c4e0c8abb629a97a96ca85043e"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/frontier-chart.png",
+        "sha256": "73829e95a949a33aee07583ab55582a4412b1fb185ee860354a0dc394ff2e53c"
+      }
+    },
+    {
+      "itemId": "item.fireseed.memory-shard",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/memory-shard-chroma.png",
+        "sha256": "5acbb3c307ce0f6f66aec2561e5c99beabf029f2f296d93481fa3f45d9d7e7ff"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/memory-shard.png",
+        "sha256": "32046cba9553e2f167564688258cd48cf04291dfea1299b6da690126c4ee107e"
+      }
+    },
+    {
+      "itemId": "item.fireseed.basic-repair-kit",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/basic-repair-kit-chroma.png",
+        "sha256": "e8c7635b42ad1169d4d87f3a50faa7ee1a33d1496fbf29580b5fa67e38a4d4f9"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/basic-repair-kit.png",
+        "sha256": "0796f11d754cf2ff7cce98bd77cba174bdc352598f3c911c7377cefee5736c55"
+      }
+    },
+    {
+      "itemId": "item.fireseed.settlement-token",
+      "mode": "independent-imagegen-final-authority",
+      "original": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/imagegen/settlement-token-chroma.png",
+        "sha256": "016c84176eca47472205f83eb5431d71b3c3b08aa6b7583144ffd333ea2168ee"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-fireseed-material-items-v1/sources/extracted/settlement-token.png",
+        "sha256": "fa7b632c55d2a9e4f5dbd257f601f4cf9b31e5c7f4fedb04dd3b5a1d7909c611"
+      }
+    }
+  ],
+  "publicationPolicy": "Workbook proposal items are production-ready visual library assets but remain runtimePublication=false until Content/Runtime contracts are accepted."
+}

@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-frontier-native-resource-design-v1",
+  "role": "raw-items",
+  "status": "production-ready",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.item.iron-ore.world",
+    "asset.item.frontier.limestone.world",
+    "asset.item.frontier.quartz-sand.world",
+    "asset.item.frontier.sulfur-clay.world",
+    "asset.item.frontier.hardwood.world",
+    "asset.item.frontier.mineral-fiber.world"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/raw-items/body@1x.png",
+        "sha256": "0c6540b3bc4604bc658326d1c2f0d0b91874fe9856354d86c2d03ef5d6232310",
+        "size": [
+          240,
+          40
+        ]
+      },
+      "densityScale": 1,
+      "logicalFrameSize": [
+        32,
+        32
+      ],
+      "padding": 4,
+      "cellSize": [
+        40,
+        40
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.item.iron-ore.world",
+          "itemId": "item.iron-ore",
+          "resourceNodeId": "resource-node.iron-surface",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/raw-items/frames/asset.item.iron-ore.world@1x.png",
+          "sha256": "56a555c69ca37c9b7b1b2f02f3190ff1894bbf1bbdcbbac5d5a126ac4fb11a4e",
+          "rect": [
+            4,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.limestone.world",
+          "itemId": "item.frontier.limestone",
+          "resourceNodeId": "resource-node.frontier.limestone",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/raw-items/frames/asset.item.frontier.limestone.world@1x.png",
+          "sha256": "45827c523b3d8f317d41049eae9a0d97e5e81a9b13900c74272dc738b262078b",
+          "rect": [
+            44,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.quartz-sand.world",
+          "itemId": "item.frontier.quartz-sand",
+          "resourceNodeId": "resource-node.frontier.quartz-sand",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/raw-items/frames/asset.item.frontier.quartz-sand.world@1x.png",
+          "sha256": "0ef018da016336e5f2ef9a0534490d173ca64ecfe490c9796d01d3c773f6edca",
+          "rect": [
+            84,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.sulfur-clay.world",
+          "itemId": "item.frontier.sulfur-clay",
+          "resourceNodeId": "resource-node.frontier.sulfur-clay",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/raw-items/frames/asset.item.frontier.sulfur-clay.world@1x.png",
+          "sha256": "4f2086cb880d7fc2046c4cf565d9da29f6cae61f5bbbec3f6c1623fa3e8c2042",
+          "rect": [
+            124,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.hardwood.world",
+          "itemId": "item.frontier.hardwood",
+          "resourceNodeId": "resource-node.frontier.hardwood",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/raw-items/frames/asset.item.frontier.hardwood.world@1x.png",
+          "sha256": "efbe82d07e0b58d1fcb18856e55d2b5a10bc6631da575495c5a9e010f1231778",
+          "rect": [
+            164,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.mineral-fiber.world",
+          "itemId": "item.frontier.mineral-fiber",
+          "resourceNodeId": "resource-node.frontier.mineral-fiber",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/raw-items/frames/asset.item.frontier.mineral-fiber.world@1x.png",
+          "sha256": "c2b90bddd21c4041af1f1c3d698a3286c198d906e825fba392e78e3d36c5c91a",
+          "rect": [
+            204,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/raw-items/body@2x.png",
+        "sha256": "20ddf116e2a1c6b8e931f99775bf5ef3c9ea84d23a59e5aea36ae040b907a31c",
+        "size": [
+          480,
+          80
+        ]
+      },
+      "densityScale": 2,
+      "logicalFrameSize": [
+        32,
+        32
+      ],
+      "padding": 8,
+      "cellSize": [
+        80,
+        80
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.item.iron-ore.world",
+          "itemId": "item.iron-ore",
+          "resourceNodeId": "resource-node.iron-surface",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/raw-items/frames/asset.item.iron-ore.world@2x.png",
+          "sha256": "7e7ca88f02fd50534e3fa74d7716e16bbb3b755aefc8f232dd224886cbff2281",
+          "rect": [
+            8,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.limestone.world",
+          "itemId": "item.frontier.limestone",
+          "resourceNodeId": "resource-node.frontier.limestone",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/raw-items/frames/asset.item.frontier.limestone.world@2x.png",
+          "sha256": "be75797101da2da7f6c9869843064dfddeeb1159f8f57bbda0a636bb686dcf53",
+          "rect": [
+            88,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.quartz-sand.world",
+          "itemId": "item.frontier.quartz-sand",
+          "resourceNodeId": "resource-node.frontier.quartz-sand",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/raw-items/frames/asset.item.frontier.quartz-sand.world@2x.png",
+          "sha256": "7b14bd71e1e8d71f966c0ed8a10c701e876d9047aafdcbb7c2368ff485ffcfee",
+          "rect": [
+            168,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.sulfur-clay.world",
+          "itemId": "item.frontier.sulfur-clay",
+          "resourceNodeId": "resource-node.frontier.sulfur-clay",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/raw-items/frames/asset.item.frontier.sulfur-clay.world@2x.png",
+          "sha256": "21f4b3091b9018ef10fee9a6f069427e19199d889648c6ab7ab8387016ba6bb2",
+          "rect": [
+            248,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.hardwood.world",
+          "itemId": "item.frontier.hardwood",
+          "resourceNodeId": "resource-node.frontier.hardwood",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/raw-items/frames/asset.item.frontier.hardwood.world@2x.png",
+          "sha256": "67259bff3d29c39aabfdac689b7731706e66ec8086d7ce5cde5d9514d1ff6a19",
+          "rect": [
+            328,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.mineral-fiber.world",
+          "itemId": "item.frontier.mineral-fiber",
+          "resourceNodeId": "resource-node.frontier.mineral-fiber",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/raw-items/frames/asset.item.frontier.mineral-fiber.world@2x.png",
+          "sha256": "0dfe4fa0b6856000341ec03f1f7ffc819dd6edb9d32c75bd55d486eee7b291b1",
+          "rect": [
+            408,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  }
+}

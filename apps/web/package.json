@@ -1,0 +1,21 @@
+{
+  "name": "@fluxloom/web",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@fluxloom/content": "*",
+    "@fluxloom/sim": "*",
+    "@fontsource-variable/azeret-mono": "^5.2.11",
+    "@fontsource-variable/space-grotesk": "^5.2.10",
+    "pixi.js": "^8.19.0",
+    "preact": "^10.29.7"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.5"
+  }
+}

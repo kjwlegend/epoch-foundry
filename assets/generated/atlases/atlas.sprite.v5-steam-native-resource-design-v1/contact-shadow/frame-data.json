@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-steam-native-resource-design-v1",
+  "role": "contact-shadow",
+  "status": "production-current-runtime-publication",
+  "runtimePublication": true,
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.world.resource-node.steam.tar-sand.contact-shadow",
+    "asset.world.resource-node.steam.graphite.contact-shadow",
+    "asset.world.resource-node.steam.sulfur-crystal.contact-shadow",
+    "asset.world.resource-node.steam.hot-spring-brine.contact-shadow",
+    "asset.world.resource-node.steam.iron-rich-clay.contact-shadow"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/contact-shadow/body@1x.png",
+        "sha256": "003a334b47a6c71ad9ff44309e0c9065e116254232d39be51b66c86f3a514540",
+        "size": [
+          320,
+          64
+        ]
+      },
+      "densityScale": 1,
+      "logicalFrameSize": [
+        56,
+        56
+      ],
+      "padding": 4,
+      "cellSize": [
+        64,
+        64
+      ],
+      "frames": [
+        {
+          "stableAssetId": "asset.world.resource-node.steam.tar-sand.contact-shadow",
+          "resourceNodeId": "resource-node.steam.tar-sand",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.steam.tar-sand.contact-shadow@1x.png",
+          "sha256": "c898098ee0e129fc5592fe1534916b02378984183d9db43a561e3cc2e94fc2b5",
+          "rect": [
+            4,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.graphite.contact-shadow",
+          "resourceNodeId": "resource-node.steam.graphite",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.steam.graphite.contact-shadow@1x.png",
+          "sha256": "ffa7f15da1af6351c75fa1952775bbf00bab858ed5d5dff28a424e4b56fb1b2e",
+          "rect": [
+            68,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.sulfur-crystal.contact-shadow",
+          "resourceNodeId": "resource-node.steam.sulfur-crystal",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.steam.sulfur-crystal.contact-shadow@1x.png",
+          "sha256": "6133502d154c39d2a72b64bed013a02e7d080d32a0fa108eb9bcbacb0433671c",
+          "rect": [
+            132,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.hot-spring-brine.contact-shadow",
+          "resourceNodeId": "resource-node.steam.hot-spring-brine",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.steam.hot-spring-brine.contact-shadow@1x.png",
+          "sha256": "8ed969bd0e2e7908d53c11eaa628de7a8f227a17bfff9a8ec772a1c2a564476a",
+          "rect": [
+            196,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.iron-rich-clay.contact-shadow",
+          "resourceNodeId": "resource-node.steam.iron-rich-clay",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.steam.iron-rich-clay.contact-shadow@1x.png",
+          "sha256": "2a4720bb8d92074f2558a5d1bc6467efa91d89ca291b98806d424da3d02ca566",
+          "rect": [
+            260,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/contact-shadow/body@2x.png",
+        "sha256": "aa1fa80b5203fc2020ec37481d053532582724c1cdc5f8ce0c8710d8931a12c5",
+        "size": [
+          640,
+          128
+        ]
+      },
+      "densityScale": 2,
+      "logicalFrameSize": [
+        56,
+        56
+      ],
+      "padding": 8,
+      "cellSize": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "stableAssetId": "asset.world.resource-node.steam.tar-sand.contact-shadow",
+          "resourceNodeId": "resource-node.steam.tar-sand",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.steam.tar-sand.contact-shadow@2x.png",
+          "sha256": "f68c07af85fb9c729ccdd279761bb19cde996760582873350fb17695df3ca6b1",
+          "rect": [
+            8,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.graphite.contact-shadow",
+          "resourceNodeId": "resource-node.steam.graphite",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.steam.graphite.contact-shadow@2x.png",
+          "sha256": "0632470bb2793d325cdffb98a2602bcb9a835da7d52e70b81839c1d4b7abd2e7",
+          "rect": [
+            136,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.sulfur-crystal.contact-shadow",
+          "resourceNodeId": "resource-node.steam.sulfur-crystal",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.steam.sulfur-crystal.contact-shadow@2x.png",
+          "sha256": "5b247e9aa4899f25ecf3e59250479cd593b02edf1cf42cdbcb5250297518f70f",
+          "rect": [
+            264,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.hot-spring-brine.contact-shadow",
+          "resourceNodeId": "resource-node.steam.hot-spring-brine",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.steam.hot-spring-brine.contact-shadow@2x.png",
+          "sha256": "b31e08d7ef12dd596941973aae3c78e9c8cb9428fcba79593b633ed12b7a59cb",
+          "rect": [
+            392,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.steam.iron-rich-clay.contact-shadow",
+          "resourceNodeId": "resource-node.steam.iron-rich-clay",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.steam.iron-rich-clay.contact-shadow@2x.png",
+          "sha256": "c177bda2d417fc7322c992238182274f6a1b869768676c313d1df0150b239bdc",
+          "rect": [
+            520,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  }
+}

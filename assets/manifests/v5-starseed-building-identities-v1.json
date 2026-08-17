@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-starseed-building-identities-v1",
+  "atlasSetId": "atlas.sprite.v5-starseed-building-identities-v1",
+  "status": "production-ready-starseed-buildings-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "authority": {
+    "path": "docs/game-design/v5/data/starseed-current-executable-v1.json",
+    "sha256": "ee2055f1cbc5203b977ea947bdf20e7d1dd9159da6f541bc318f7db27091a38b",
+    "status": "ACCEPTED-PRODUCT-FREEZE"
+  },
+  "versionContract": {
+    "contentVersion": "materials.8.0.0-fireseed-frontier-steam-electric-automation-planetary-starseed",
+    "rulesetVersion": "materials.8.0.0-fireseed-frontier-steam-electric-automation-planetary-starseed",
+    "scenarioId": "scenario.mvp.fireseed-frontier-steam-electric-automation-planetary-starseed-100x100",
+    "scenarioVersion": 8,
+    "worldGenerationVersion": 11,
+    "technologyCatalogVersion": "technology-path.current-executable.fireseed-frontier-steam-electric-automation-planetary-starseed-v1",
+    "saveSchemaTarget": "SaveGameV12",
+    "assetManifestIds": [
+      "v5-starseed-native-resource-nodes-v1",
+      "v5-starseed-material-items-v1",
+      "v5-starseed-building-identities-v1"
+    ],
+    "exactTupleRequired": true,
+    "mismatchedTuplePolicy": "reject-fail-closed-preserve-raw"
+  },
+  "currentExecutableCount": 14,
+  "holdExcludedBuildingIds": [
+    "building.starseed.stellar-ice-drill",
+    "building.starseed.seed-vault-complex",
+    "building.starseed.starseed-gantry"
+  ],
+  "records": [
+    {
+      "buildingId": "building.starseed.regolith-harvester",
+      "labels": {
+        "zh-CN": "星壤采集器",
+        "en": "Regolith harvester",
+        "localizationKey": "content.building.starseed.regolith-harvester.name"
+      },
+      "buildingType": "采集器",
+      "categoryId": "build-category.gathering",
+      "footprint": [
+        1,
+        1
+      ],
+      "assetSetId": "asset.building.starseed.regolith-harvester",
+      "bodyAssetId": "asset.building.starseed.regolith-harvester.body",
+      "contactShadowAssetId": "asset.building.starseed.regolith-harvester.contact-shadow",
+      "catalogAssetId": "asset.building.starseed.regolith-harvester.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.starseed.regolith-harvester.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.regolith-harvester.body.master-1024.png",
+        "sha256": "8cd8ef869033ea514c6d507f51d72aee4b0596052c9cf6ce21cc08502810fa26"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.regolith-harvester.contact-shadow.master-1024.png",
+        "sha256": "c95bf831e91f1de86cb1f98ed5ec06a58da9174f8b6c7a6da5fa82e5838ec7ce"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.regolith-harvester.catalog-thumbnail.master-1024.png",
+        "sha256": "af6ddbacf955f435dd12b45e95b5fe7f84bf313f171ad2bbd8e5cfe90c8b3cd0"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        28
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.starseed.superconductor-foundry",
+      "labels": {
+        "zh-CN": "超导线材厂",
+        "en": "Superconductor foundry",
+        "localizationKey": "content.building.starseed.superconductor-foundry.name"
+      },
+      "buildingType": "一级加工",
+      "categoryId": "build-category.production",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.starseed.superconductor-foundry",
+      "bodyAssetId": "asset.building.starseed.superconductor-foundry.body",
+      "contactShadowAssetId": "asset.building.starseed.superconductor-foundry.contact-shadow",
+      "catalogAssetId": "asset.building.starseed.superconductor-foundry.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.starseed.superconductor-foundry.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.superconductor-foundry.body.master-1024.png",
+        "sha256": "5b6228eb25c8322c2b3cf7ada4dfbc1cd8af1b932ae4e7cbbd8a635870791fd0"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.superconductor-foundry.contact-shadow.master-1024.png",
+        "sha256": "429ed917f07510f7db9824805f9dcd898669501f409d37b1581f1ec5849498bf"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.superconductor-foundry.catalog-thumbnail.master-1024.png",
+        "sha256": "fbdbfa2ce285e9b7e048a710cf874465458a6a20fe87ef798be71c6162b9a8d9"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.starseed.fusion-pellet-plant",
+      "labels": {
+        "zh-CN": "聚变燃料厂",
+        "en": "Fusion-pellet plant",
+        "localizationKey": "content.building.starseed.fusion-pellet-plant.name"
+      },
+      "buildingType": "一级加工",
+      "categoryId": "build-category.production",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.starseed.fusion-pellet-plant",
+      "bodyAssetId": "asset.building.starseed.fusion-pellet-plant.body",
+      "contactShadowAssetId": "asset.building.starseed.fusion-pellet-plant.contact-shadow",
+      "catalogAssetId": "asset.building.starseed.fusion-pellet-plant.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.starseed.fusion-pellet-plant.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.fusion-pellet-plant.body.master-1024.png",
+        "sha256": "c98722b98bdbe7d03d4ceab4298a53d9d879b71977e1a6f900e5d9bcb7d282a1"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.fusion-pellet-plant.contact-shadow.master-1024.png",
+        "sha256": "78f7c285da40c0eeb8fb95a5f45a8b3e397d52934245b64cb022881758818549"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.fusion-pellet-plant.catalog-thumbnail.master-1024.png",
+        "sha256": "8bd9dee6af1e4bc8f1e038a47f2cf5138ebfd76213cccb91f0723fe3b0d9e4cb"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.starseed.vacuum-ceramic-furnace",
+      "labels": {
+        "zh-CN": "真空陶瓷炉",
+        "en": "Vacuum-ceramic furnace",
+        "localizationKey": "content.building.starseed.vacuum-ceramic-furnace.name"
+      },
+      "buildingType": "专用加工",
+      "categoryId": "build-category.production",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.starseed.vacuum-ceramic-furnace",
+      "bodyAssetId": "asset.building.starseed.vacuum-ceramic-furnace.body",
+      "contactShadowAssetId": "asset.building.starseed.vacuum-ceramic-furnace.contact-shadow",
+      "catalogAssetId": "asset.building.starseed.vacuum-ceramic-furnace.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.starseed.vacuum-ceramic-furnace.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.vacuum-ceramic-furnace.body.master-1024.png",
+        "sha256": "742dcc6c8c86e4664e731ee91aa9b25c4e4d6d055596c37f1088c9698eeb3c31"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.vacuum-ceramic-furnace.contact-shadow.master-1024.png",
+        "sha256": "306c56099c2572356b2bec35b6390c1f8a441f4538729bebd199c4715317bd9c"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.vacuum-ceramic-furnace.catalog-thumbnail.master-1024.png",
+        "sha256": "0e6df22a52be562e4997eed318d10b0b9c6cef908e5032f705eaaa3ee984cc41"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.starseed.genomic-weaver",
+      "labels": {
+        "zh-CN": "基因编织器",
+        "en": "Genomic weaver",
+        "localizationKey": "content.building.starseed.genomic-weaver.name"
+      },
+      "buildingType": "专用加工",
+      "categoryId": "build-category.production",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.starseed.genomic-weaver",
+      "bodyAssetId": "asset.building.starseed.genomic-weaver.body",
+      "contactShadowAssetId": "asset.building.starseed.genomic-weaver.contact-shadow",
+      "catalogAssetId": "asset.building.starseed.genomic-weaver.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.starseed.genomic-weaver.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.genomic-weaver.body.master-1024.png",
+        "sha256": "73f01445d11828142940e2b10f5eff025dff82bf265b2accb8917d4779a120a4"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.genomic-weaver.contact-shadow.master-1024.png",
+        "sha256": "fd49442db83bf44b8852718c6d040494d23ca6ba74cd2466ae3fd19875c692cf"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.genomic-weaver.catalog-thumbnail.master-1024.png",
+        "sha256": "3d5ef6e1d17a2c6f3479c4ca2a4ae95e3a151170a409df7648b9acef3c8dbd13"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.starseed.ark-module-dock",
+      "labels": {
+        "zh-CN": "方舟模块坞",
+        "en": "Ark module dock",
+        "localizationKey": "content.building.starseed.ark-module-dock.name"
+      },
+      "buildingType": "基础组装",
+      "categoryId": "build-category.construction",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.starseed.ark-module-dock",
+      "bodyAssetId": "asset.building.starseed.ark-module-dock.body",
+      "contactShadowAssetId": "asset.building.starseed.ark-module-dock.contact-shadow",
+      "catalogAssetId": "asset.building.starseed.ark-module-dock.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.starseed.ark-module-dock.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.ark-module-dock.body.master-1024.png",
+        "sha256": "8e5b11efab605705e02f60e045db532414a624260765189fb856b5616101be4c"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.ark-module-dock.contact-shadow.master-1024.png",
+        "sha256": "c9f69c1b7c7b8b2e0f3314aa870edafed3428deaca5b50872b012a3491eb981d"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.ark-module-dock.catalog-thumbnail.master-1024.png",
+        "sha256": "190324b1cabe1f9c4ad15256abed57eef61eee15bd982cb2b38b8c7fa3176c04"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.starseed.propulsion-assembly",
+      "labels": {
+        "zh-CN": "推进系统装配场",
+        "en": "Propulsion assembly",
+        "localizationKey": "content.building.starseed.propulsion-assembly.name"
+      },
+      "buildingType": "精密组装",
+      "categoryId": "build-category.construction",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.starseed.propulsion-assembly",
+      "bodyAssetId": "asset.building.starseed.propulsion-assembly.body",
+      "contactShadowAssetId": "asset.building.starseed.propulsion-assembly.contact-shadow",
+      "catalogAssetId": "asset.building.starseed.propulsion-assembly.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.starseed.propulsion-assembly.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.propulsion-assembly.body.master-1024.png",
+        "sha256": "6c312868f32fb1c41518625fb4096d25a7dae60573c5e278225c586dde88ebdc"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.propulsion-assembly.contact-shadow.master-1024.png",
+        "sha256": "4d868c33fa6485ee250323a81d9e29d39a2ec6081b9e08569bcfed7de0e1e806"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.propulsion-assembly.catalog-thumbnail.master-1024.png",
+        "sha256": "b2708970abdbc57a21d24fd5c378e8346198a0d4123e35206476f1cce6315301"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.starseed.archive-synthesizer",
+      "labels": {
+        "zh-CN": "档案合成器",
+        "en": "Archive synthesizer",
+        "localizationKey": "content.building.starseed.archive-synthesizer.name"
+      },
+      "buildingType": "复杂组装",
+      "categoryId": "build-category.construction",
+      "footprint": [
+        3,
+        3
+      ],
+      "assetSetId": "asset.building.starseed.archive-synthesizer",
+      "bodyAssetId": "asset.building.starseed.archive-synthesizer.body",
+      "contactShadowAssetId": "asset.building.starseed.archive-synthesizer.contact-shadow",
+      "catalogAssetId": "asset.building.starseed.archive-synthesizer.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.starseed.archive-synthesizer.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.archive-synthesizer.body.master-1024.png",
+        "sha256": "b95759690567d2733959b570b7d6d915fc7ce9e9f388d845b0b13490b61dfb8d"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.archive-synthesizer.contact-shadow.master-1024.png",
+        "sha256": "6b560a32d6a7b972d7c77be9fba71c6ee36b1c5d15100a0c642c4a32405cfe20"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.archive-synthesizer.catalog-thumbnail.master-1024.png",
+        "sha256": "d20e0d1658b249ade85dd57112b810e165ff570a90e45508eac3d8d548d95de2"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.starseed.navigation-observatory",
+      "labels": {
+        "zh-CN": "导航观测站",
+        "en": "Navigation observatory",
+        "localizationKey": "content.building.starseed.navigation-observatory.name"
+      },
+      "buildingType": "研究设施",
+      "categoryId": "build-category.research",
+      "footprint": [
+        3,
+        3
+      ],
+      "assetSetId": "asset.building.starseed.navigation-observatory",
+      "bodyAssetId": "asset.building.starseed.navigation-observatory.body",
+      "contactShadowAssetId": "asset.building.starseed.navigation-observatory.contact-shadow",
+      "catalogAssetId": "asset.building.starseed.navigation-observatory.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.starseed.navigation-observatory.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.navigation-observatory.body.master-1024.png",
+        "sha256": "a8cf93fbceb724eea4ce60080975f709e2df89b819d0fa08ff3bd9b807972eae"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.navigation-observatory.contact-shadow.master-1024.png",
+        "sha256": "24929792dac86fd1c8da1d2fc1eba1aed3e2298b182016d9d5e0e5d8d1ba290e"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.navigation-observatory.catalog-thumbnail.master-1024.png",
+        "sha256": "9b55e424969246170eb9292bed82e09ad0a58786d8d2d1722a929161d7bcb185"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.starseed.launch-manifold",
+      "labels": {
+        "zh-CN": "发射供给歧管",
+        "en": "Launch supply manifold",
+        "localizationKey": "content.building.starseed.launch-manifold.name"
+      },
+      "buildingType": "基础设施",
+      "categoryId": "build-category.construction",
+      "footprint": [
+        3,
+        3
+      ],
+      "assetSetId": "asset.building.starseed.launch-manifold",
+      "bodyAssetId": "asset.building.starseed.launch-manifold.body",
+      "contactShadowAssetId": "asset.building.starseed.launch-manifold.contact-shadow",
+      "catalogAssetId": "asset.building.starseed.launch-manifold.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.starseed.launch-manifold.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.launch-manifold.body.master-1024.png",
+        "sha256": "e98d87782671f019c08861359ae9a3caf07ba87d2b65b87a027eb7e7db647ad5"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.launch-manifold.contact-shadow.master-1024.png",
+        "sha256": "833cc492e43cc6c1c7796ab3a472e1f60d1f3a5fbb6dd97c5aedd12e56e8d1bf"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.launch-manifold.catalog-thumbnail.master-1024.png",
+        "sha256": "ffe6f333a1827a5a087733f9ed7fd0dd5bc7945ca9fb47907d56f06ade9acee7"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.starseed.extractor-superconductive-ore",
+      "labels": {
+        "zh-CN": "超导矿砂专用采集站",
+        "en": "Superconductive-ore extractor",
+        "localizationKey": "content.building.starseed.extractor-superconductive-ore.name"
+      },
+      "buildingType": "专用采集器",
+      "categoryId": "build-category.gathering",
+      "footprint": [
+        1,
+        1
+      ],
+      "assetSetId": "asset.building.starseed.extractor-superconductive-ore",
+      "bodyAssetId": "asset.building.starseed.extractor-superconductive-ore.body",
+      "contactShadowAssetId": "asset.building.starseed.extractor-superconductive-ore.contact-shadow",
+      "catalogAssetId": "asset.building.starseed.extractor-superconductive-ore.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.starseed.extractor-superconductive-ore.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.extractor-superconductive-ore.body.master-1024.png",
+        "sha256": "cce13ae5d6845f9134730bb6338e7db4389e515c354343000f45d6673e561cd7"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.extractor-superconductive-ore.contact-shadow.master-1024.png",
+        "sha256": "9df2d9708d5d645b703c3eef90a002f95a1428c165b44238c81c092e77c190ea"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.extractor-superconductive-ore.catalog-thumbnail.master-1024.png",
+        "sha256": "3ac6235e5eda16523125084bf155ad0cf77f914dcf6504bf74f4ee6bc27ebd91"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        28
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.starseed.extractor-stellar-ice",
+      "labels": {
+        "zh-CN": "恒星冰专用采集站",
+        "en": "Stellar-ice extractor",
+        "localizationKey": "content.building.starseed.extractor-stellar-ice.name"
+      },
+      "buildingType": "专用采集器",
+      "categoryId": "build-category.gathering",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.starseed.extractor-stellar-ice",
+      "bodyAssetId": "asset.building.starseed.extractor-stellar-ice.body",
+      "contactShadowAssetId": "asset.building.starseed.extractor-stellar-ice.contact-shadow",
+      "catalogAssetId": "asset.building.starseed.extractor-stellar-ice.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.starseed.extractor-stellar-ice.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.extractor-stellar-ice.body.master-1024.png",
+        "sha256": "99fc567972e4a59555c26d025e10766a5c5a14cf91af18802480f429bd19cea1"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.extractor-stellar-ice.contact-shadow.master-1024.png",
+        "sha256": "3479b465ec350ff2ca2d371b78f4d454b72be2e0903b6681e53a36b0a6521f47"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.extractor-stellar-ice.catalog-thumbnail.master-1024.png",
+        "sha256": "74fd9f8cff25c3de9d3f443cb0f7e285cd2d827a9356675fe92d7a32f6c83552"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.starseed.extractor-vacuum-ceramic-dust",
+      "labels": {
+        "zh-CN": "真空陶瓷粉专用采集站",
+        "en": "Vacuum-ceramic-dust extractor",
+        "localizationKey": "content.building.starseed.extractor-vacuum-ceramic-dust.name"
+      },
+      "buildingType": "专用采集器",
+      "categoryId": "build-category.gathering",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.starseed.extractor-vacuum-ceramic-dust",
+      "bodyAssetId": "asset.building.starseed.extractor-vacuum-ceramic-dust.body",
+      "contactShadowAssetId": "asset.building.starseed.extractor-vacuum-ceramic-dust.contact-shadow",
+      "catalogAssetId": "asset.building.starseed.extractor-vacuum-ceramic-dust.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.starseed.extractor-vacuum-ceramic-dust.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.extractor-vacuum-ceramic-dust.body.master-1024.png",
+        "sha256": "67266507c053e1777f24a1abed77d7dc5abd72a60f342f899591a9c18e5b0315"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.extractor-vacuum-ceramic-dust.contact-shadow.master-1024.png",
+        "sha256": "ceaab81a3832093e72be5fc61f5b9d6c0b520612410f1b4cff54154f28900202"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.extractor-vacuum-ceramic-dust.catalog-thumbnail.master-1024.png",
+        "sha256": "525452bc5b79a6552018e3f6f7a9e3d15a0762aeca0aa0d2cdd69e5063926541"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "buildingId": "building.starseed.extractor-archive-culture",
+      "labels": {
+        "zh-CN": "档案菌种专用采集站",
+        "en": "Archive-culture extractor",
+        "localizationKey": "content.building.starseed.extractor-archive-culture.name"
+      },
+      "buildingType": "专用采集器",
+      "categoryId": "build-category.gathering",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.starseed.extractor-archive-culture",
+      "bodyAssetId": "asset.building.starseed.extractor-archive-culture.body",
+      "contactShadowAssetId": "asset.building.starseed.extractor-archive-culture.contact-shadow",
+      "catalogAssetId": "asset.building.starseed.extractor-archive-culture.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.starseed.extractor-archive-culture.catalog-thumbnail",
+      "compactIconPolicy": "catalog-identity-frame-reused-without-duplicate-stable-ID",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.extractor-archive-culture.body.master-1024.png",
+        "sha256": "a7aa2f420ae2f808bafa177cdc611618a58f26a6b32532f9f9c379c7ab309fd6"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.extractor-archive-culture.contact-shadow.master-1024.png",
+        "sha256": "bbc1d952a1ba1e030bf62df40e53cd649dd791a80d5fe601a4e35e77138a05d1"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-starseed-building-identities-v1/masters/asset.building.starseed.extractor-archive-culture.catalog-thumbnail.master-1024.png",
+        "sha256": "934ac240656ed885eb4aeb11bcf0029bb4f8be1cc019b7b23493ab867c0f7659"
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "runtimePublication": true,
+      "ag05Consumable": true
+    }
+  ],
+  "frameData": {
+    "world-body": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-building-identities-v1/world-body/frame-data.json",
+      "sha256": "c2f5e07936b383fe4258147fbcaf32de27d086944aca1ccdd35ade2cadfaf5a6"
+    },
+    "world-contact-shadow": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-building-identities-v1/world-contact-shadow/frame-data.json",
+      "sha256": "952f9d0ec20fb70dd2663d29194f3613f847ca60aeb3e0d8fd6a13eb710a0923"
+    },
+    "catalog-thumbnails": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-building-identities-v1/catalog-thumbnails/frame-data.json",
+      "sha256": "25d4a9dd96455c0399bbae2bc2bf003f12efe253b3965d2217a2cc782b9448c1"
+    }
+  },
+  "contactSheets": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-building-identities-v1/qa/starseed-building-contact-sheet-01-1920x1080.png",
+      "sha256": "276aed6393392fc464b7ce41c6134e417558e79eb251fae8f6f4d7daae39bd54",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-building-identities-v1/qa/starseed-building-contact-sheet-02-1920x1080.png",
+      "sha256": "f78abfb4d13bd8204169f0a1b6b0a3de94acc083f154110d282d64118877a77d",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "worldScaleEvidence": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-starseed-building-identities-v1/qa/starseed-building-world-scale-1920x1080.png",
+    "sha256": "28cdd8573964168d6846fe00f2217ae910e14b2478bfe8822bc1ee5b6dc59a29",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-starseed-building-identities-v1/provenance.json",
+    "sha256": "7b19f91694336e379007434a6855507ca3e83cafa8b64b171acaafcff9012e12"
+  },
+  "qaReportPath": "assets/generated/atlases/atlas.sprite.v5-starseed-building-identities-v1/qa-report.json",
+  "catalogRolePolicy": "packet freezes one catalogAssetId per building; that exact identity serves catalog thumbnail and compact building icon without inventing a second stable ID",
+  "nonGoals": [
+    "HOLD-publication",
+    "launch-operation-state",
+    "survival-or-population-state",
+    "combat",
+    "functional-port-pixels",
+    "filename-inference",
+    "alias",
+    "generic-fallback"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-starseed-native-resource-nodes-v1",
+  "classification": "imagegen-final-authority-production-cutouts",
+  "sourceReviewFamily": "v5-starseed-era-visual-preproduction-v1 (composition guidance only; no pixels copied)",
+  "imagegenCalls": "six independent built-in ImageGen calls; one identity per current natural node",
+  "modificationChain": [
+    "generate one independent transparent built-in ImageGen source per CURRENT natural node",
+    "deterministic alpha-threshold and transparent-RGB cleanup",
+    "normalize independent 1024 body master",
+    "derive separate non-authoritative contact shadow and compact identity icon",
+    "direct 1024 master downsample to independent 1x and 2x frames"
+  ],
+  "authority": {
+    "path": "docs/game-design/v5/data/starseed-current-executable-v1.json",
+    "sha256": "ee2055f1cbc5203b977ea947bdf20e7d1dd9159da6f541bc318f7db27091a38b"
+  },
+  "workbook": {
+    "path": "outputs/v5-tech-tree-master-20260812/V5-全量材料科技建筑与配方总表.xlsx",
+    "declaredSha256": "efdbb1b1989dc7aeb719b5884db44ce98d8de846bc6f2ad2619b36d544b3a3d9",
+    "observedSharedMainSha256": "efdbb1b1989dc7aeb719b5884db44ce98d8de846bc6f2ad2619b36d544b3a3d9",
+    "verificationStatus": "verified"
+  },
+  "sources": [
+    {
+      "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/imagegen/item.starseed.regolith-simulant.imagegen-final-source.png",
+      "sha256": "01f1d80a455e70419bd827a290ca26b37b822e66dac14d725e060c16fb47695b"
+    },
+    {
+      "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/imagegen/item.starseed.helium-3.imagegen-final-source.png",
+      "sha256": "6e1207e2fa0421a6a3de81b60e7e372b36b2d91b535bb22e7e996e5e774c9f40"
+    },
+    {
+      "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/imagegen/item.starseed.superconductive-ore.imagegen-final-source.png",
+      "sha256": "c8e588cb9d0e2bfc54e23e6010d2bf68a76c423ac391954164dbcbeaba58f4ad"
+    },
+    {
+      "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/imagegen/item.starseed.stellar-ice.imagegen-final-source.png",
+      "sha256": "0f21fc4a6b92c2af62287ff1709dc81053aed9a8ed850e438b2460e329134d66"
+    },
+    {
+      "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/imagegen/item.starseed.vacuum-ceramic-dust.imagegen-final-source.png",
+      "sha256": "7caedc08d710b0043a2cf2cb6b55c52bb5dd23befa0d8611e2d806aa897e5f1c"
+    },
+    {
+      "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/imagegen/item.starseed.archive-culture.imagegen-final-source.png",
+      "sha256": "ade99fdc8f1b004a8db3cf1dccb37ba7ab4a0d37040d44e505808dc27bc9e880"
+    }
+  ],
+  "license": "OpenAI built-in ImageGen output produced for this project; project-owned derived production assets",
+  "restrictions": [
+    "no baked ports",
+    "no arrows",
+    "no cargo",
+    "no state icons",
+    "no gameplay range overlay"
+  ]
+}

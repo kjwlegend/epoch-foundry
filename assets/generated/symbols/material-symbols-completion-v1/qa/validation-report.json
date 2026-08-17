@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "validatorVersion": "material-symbols-completion-v1.0.0",
+  "result": "PASS_STATIC_COMPLETION_CANDIDATE",
+  "runtimeApproved": false,
+  "deterministicDoubleBuild": true,
+  "counts": {
+    "sourceSvgFiles": 45,
+    "runtimeSvgFiles": 45,
+    "manifestEntries": 55,
+    "itemSourceFiles": 10,
+    "itemWorldIconEntries": 20,
+    "itemSharedBytePairs": 10,
+    "portStatusEntries": 10,
+    "catalogActionTechEntries": 25
+  },
+  "checks": {
+    "sourceHashesMatch": true,
+    "outputHashesRecorded": true,
+    "stableIdsUnique": true,
+    "catalogIdsRecordedOrNull": true,
+    "contentIdsRecordedOrNull": true,
+    "rolesComplete": true,
+    "itemWorldIconEntriesIndependent": true,
+    "itemWorldIconBytesShared": true,
+    "viewBox24": true,
+    "currentColorOnly": true,
+    "scriptsAbsent": true,
+    "externalReferencesAbsent": true,
+    "fontsAbsent": true,
+    "literalColorsAbsent": true,
+    "forbiddenElementsAbsent": true,
+    "runtimeApprovedFalse": true
+  },
+  "contactSheet": {
+    "file": "qa/contact-sheet.svg",
+    "sha256": "15e5b837c7e6952b3f256c8361604991a34c8d85727c3db270d1c934a89cea5f",
+    "width": 1008,
+    "height": 560,
+    "columns": 9,
+    "rows": 5,
+    "iconCount": 45,
+    "labels": "none; order is recorded below",
+    "order": [
+      "svg/items/item.wood.svg",
+      "svg/items/item.iron-ore.svg",
+      "svg/items/item.copper-ore.svg",
+      "svg/items/item.coal.svg",
+      "svg/items/item.gold-ore.svg",
+      "svg/items/item.iron-plate.svg",
+      "svg/items/item.copper-coil.svg",
+      "svg/items/item.wood-plank.svg",
+      "svg/items/item.carbon-fuel.svg",
+      "svg/items/item.gold-contact.svg",
+      "svg/ports-status/asset.port.input.svg",
+      "svg/ports-status/asset.port.output.svg",
+      "svg/ports-status/asset.port.reversed.svg",
+      "svg/ports-status/asset.status.starved.svg",
+      "svg/ports-status/asset.status.blocked.svg",
+      "svg/ports-status/asset.status.wrong-input.svg",
+      "svg/ports-status/asset.status.wrong-resource.svg",
+      "svg/ports-status/asset.status.locked.svg",
+      "svg/ports-status/asset.status.paused.svg",
+      "svg/ports-status/asset.status.completed.svg",
+      "svg/catalog-actions-tech/asset.ui.category.gathering.svg",
+      "svg/catalog-actions-tech/asset.ui.category.logistics.svg",
+      "svg/catalog-actions-tech/asset.ui.category.production.svg",
+      "svg/catalog-actions-tech/asset.ui.category.facilities.svg",
+      "svg/catalog-actions-tech/asset.ui.group.gathering.general.svg",
+      "svg/catalog-actions-tech/asset.ui.group.gathering.forestry.svg",
+      "svg/catalog-actions-tech/asset.ui.group.gathering.surface-mining.svg",
+      "svg/catalog-actions-tech/asset.ui.group.gathering.deep-mining.svg",
+      "svg/catalog-actions-tech/asset.ui.group.logistics.transport.svg",
+      "svg/catalog-actions-tech/asset.ui.group.logistics.distribution.svg",
+      "svg/catalog-actions-tech/asset.ui.group.logistics.storage.svg",
+      "svg/catalog-actions-tech/asset.ui.group.production.conversion.svg",
+      "svg/catalog-actions-tech/asset.ui.group.production.assembly.svg",
+      "svg/catalog-actions-tech/asset.ui.group.facilities.region.svg",
+      "svg/catalog-actions-tech/asset.ui.group.facilities.recycling.svg",
+      "svg/catalog-actions-tech/asset.ui.action.place.svg",
+      "svg/catalog-actions-tech/asset.ui.action.rotate.svg",
+      "svg/catalog-actions-tech/asset.ui.action.reclaim.svg",
+      "svg/catalog-actions-tech/asset.ui.action.zoom.svg",
+      "svg/catalog-actions-tech/asset.ui.action.return-to-core.svg",
+      "svg/catalog-actions-tech/asset.ui.tech.node.svg",
+      "svg/catalog-actions-tech/asset.ui.tech.prerequisite.svg",
+      "svg/catalog-actions-tech/asset.ui.tech.cost.svg",
+      "svg/catalog-actions-tech/asset.ui.tech.locked.svg",
+      "svg/catalog-actions-tech/asset.ui.tech.completed.svg"
+    ],
+    "externalReferences": false,
+    "fonts": false,
+    "paint": "currentColor"
+  },
+  "runtimeSources": [
+    {
+      "file": "svg/items/item.wood.svg",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.wood.master.svg",
+      "sourceSha256": "4dfd4f1feb2ce29622f63c68e0230336821351750564761bf62f94ae7afd98ca",
+      "outputSha256": "549ac0fe1ff6e2a93ec7b4dd04e1565cf41514b0a1a6e6cb4cf56068f994a9a3",
+      "bytes": 494
+    },
+    {
+      "file": "svg/items/item.iron-ore.svg",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.iron-ore.master.svg",
+      "sourceSha256": "8148d269662f0055812e03002dd6684bee1efac3484592c2bb38138a6cdfd038",
+      "outputSha256": "9b7875c8a68ea24fc5b0d9d143301a08a10a1ade8a304cefc31cfeb8782ca86c",
+      "bytes": 373
+    },
+    {
+      "file": "svg/items/item.copper-ore.svg",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.copper-ore.master.svg",
+      "sourceSha256": "38acf7fde7bc35f7c46c141edd9d7d6c5509ec0f5b1923c02aeedf8fa40860ab",
+      "outputSha256": "17d6bd7be178e5a4bfdcd0fffd66e4c78a0500a319de0fa6082be21b18beaaca",
+      "bytes": 481
+    },
+    {
+      "file": "svg/items/item.coal.svg",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.coal.master.svg",
+      "sourceSha256": "4cd3ab7693cf020c94ebb3939f59ca1c167a6ab17394b3dff4db08d01ae1a5f8",
+      "outputSha256": "7c6f4c68e2d7b78808bfcd704036602fa1e7a4cd840c1cec8ebfba4613a37c08",
+      "bytes": 428
+    },
+    {
+      "file": "svg/items/item.gold-ore.svg",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.gold-ore.master.svg",
+      "sourceSha256": "742ff2a2b47ae562c3155f3fac6e7adb45c0254e3cc3318ff0c17c8e54346879",
+      "outputSha256": "efcb5c3582058023f902102082550f5dee75890d3637369f163c70ace5eb5a41",
+      "bytes": 467
+    },
+    {
+      "file": "svg/items/item.iron-plate.svg",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.iron-plate.master.svg",
+      "sourceSha256": "ff98a6cee1cfc79151afa465255537b95b7693b54312c7a319b4a5ddf564590f",
+      "outputSha256": "09d48764a984b35190030ec549fe83dd7f960ede30fdfcc64102bce500effc77",
+      "bytes": 336
+    },
+    {
+      "file": "svg/items/item.copper-coil.svg",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.copper-coil.master.svg",
+      "sourceSha256": "e21dac256b899769deb1938cc8d2be070b44d659a31d05fffc5e646dc8def844",
+      "outputSha256": "e46435af961ccb1357e80ae9dffd9287d49b87ff22a20552f8e05e5a52d60ed8",
+      "bytes": 442
+    },
+    {
+      "file": "svg/items/item.wood-plank.svg",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.wood-plank.master.svg",
+      "sourceSha256": "c9f4f51b03544775399a0a53c1d68ba7a3df96da0413fb0fdf63e393cd08bfff",
+      "outputSha256": "7b9654823b667bef5ce5dbabaf76c47e0e43f4ceb67d523101130ff316e2326f",
+      "bytes": 275
+    },
+    {
+      "file": "svg/items/item.carbon-fuel.svg",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.carbon-fuel.master.svg",
+      "sourceSha256": "4350ac0ff4f7dfa3e6abdc6f6115743496e1131c0575bf95a937e7d9471a8b44",
+      "outputSha256": "654dd3fe0725407e851556e8c521364dd7aa6b68a17eeeda5ecbfe8d949f38b0",
+      "bytes": 344
+    },
+    {
+      "file": "svg/items/item.gold-contact.svg",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.gold-contact.master.svg",
+      "sourceSha256": "04f7babdf0d40ecec089b9d12a237537d87d8222586f73e6f01e5d0f3b1e4b88",
+      "outputSha256": "017ff5df60a9fe14e93de7c4ab2478a9d7c9fcb68823c8e8b2f67d529c061da8",
+      "bytes": 369
+    },
+    {
+      "file": "svg/ports-status/asset.port.input.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.port.input.master.svg",
+      "sourceSha256": "0336fbb7e46e71639d83121c65eff55e71f8a85e1e07a10da780f84746e90b58",
+      "outputSha256": "43ee0af867deb33d2c65623c0a15692030d490f028d4aed8d8ce92c7da5add36",
+      "bytes": 270
+    },
+    {
+      "file": "svg/ports-status/asset.port.output.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.port.output.master.svg",
+      "sourceSha256": "87814526a5988f6a5c5c886dbb5cd917a0e7dca3d094e20aa441efaa90ecbeb4",
+      "outputSha256": "7a48f851513d1fb371902c58e5605f30016f93414f473925f1369740565266f1",
+      "bytes": 270
+    },
+    {
+      "file": "svg/ports-status/asset.port.reversed.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.port.reversed.master.svg",
+      "sourceSha256": "82d4ecc6a26438f02cb7e22b769e7f3274dd5fdd40eb2edb45513b2de1ee2793",
+      "outputSha256": "be110144c64ab95db97fcb3f24161ff3388054647f37f2ff8382750f604d119b",
+      "bytes": 311
+    },
+    {
+      "file": "svg/ports-status/asset.status.starved.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.status.starved.master.svg",
+      "sourceSha256": "fa21d60305cf554b4d9eb9b5338c66b0c47e25313b093d85fd33d15f5e03b851",
+      "outputSha256": "0d4dac9b1e3152dbbca10f86eab1a281675cc99c7db2bc8a9ace83919f394698",
+      "bytes": 295
+    },
+    {
+      "file": "svg/ports-status/asset.status.blocked.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.status.blocked.master.svg",
+      "sourceSha256": "7f9e1420b798f62dbd52b9282e0dcfbbd131d0e4314a4040541b5dd3224a18e0",
+      "outputSha256": "edf98238d340542a56f9e7e3a57bff03352f55a5fd22181d60e1d7ae0e397c77",
+      "bytes": 300
+    },
+    {
+      "file": "svg/ports-status/asset.status.wrong-input.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.status.wrong-input.master.svg",
+      "sourceSha256": "366ed301ff46c73c473933f9bcd8c342fd0a673060d031c18d077527d18fe6f4",
+      "outputSha256": "3960acb4ee1069197ed8658ea716282b38527f9cb003a0eb73ad395be6018b32",
+      "bytes": 311
+    },
+    {
+      "file": "svg/ports-status/asset.status.wrong-resource.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.status.wrong-resource.master.svg",
+      "sourceSha256": "2239d47fb66729a6841d9933a9048ca5477b915ed517522fa71bf58bca50969e",
+      "outputSha256": "4cfb42e4cdae35eb4b0635831143de95a8edb47651032604324f549cb618b5af",
+      "bytes": 288
+    },
+    {
+      "file": "svg/ports-status/asset.status.locked.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.status.locked.master.svg",
+      "sourceSha256": "e6966ae487c8ad53ac341eeb02627487efc36223d8e8d57c6d2834f3b070559f",
+      "outputSha256": "b16154d5f680c170b7462cdadcdd7821baef87a256fb8ce66ae82aa2edd06afd",
+      "bytes": 331
+    },
+    {
+      "file": "svg/ports-status/asset.status.paused.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.status.paused.master.svg",
+      "sourceSha256": "b6889e07a0ebef3f7339972d851c82f2b72f717a04aa8fc9b23950189371de08",
+      "outputSha256": "ee28f92124aebc7f4d4f82349a8ba0a0942bd6b8c3a4978cd40a1d434e9f0863",
+      "bytes": 244
+    },
+    {
+      "file": "svg/ports-status/asset.status.completed.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.status.completed.master.svg",
+      "sourceSha256": "0f82bf5c10e7875854517bbdb22ee1cab86c59caca923ffe7d0d7224d14736d9",
+      "outputSha256": "a3aa15420f93f734cd8349b4526617c44a2046298757347c218d2f9b62778244",
+      "bytes": 255
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.category.gathering.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.category.gathering.master.svg",
+      "sourceSha256": "3ae3bd8fe6aa5f2cb98bfdb793d47873feac85d09b1fe184ab497cd09cbc7ea2",
+      "outputSha256": "e6acb2f04a8167e002cc9760abf759bdb112c121af40ee584e9ccc92cfe8914a",
+      "bytes": 351
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.category.logistics.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.category.logistics.master.svg",
+      "sourceSha256": "699ccef150cc6ba040dc41f7b88949b66f2278278927398ca56dbb8ac1f4f526",
+      "outputSha256": "8c2d59d16d0385f05d311de5ae6f930bdd582dc7bc069821ff0e44cf949666a3",
+      "bytes": 303
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.category.production.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.category.production.master.svg",
+      "sourceSha256": "a0395de9aba6f5205e445d9677b3cbe3ea5d5e8fafc154156ad4786c747304e5",
+      "outputSha256": "76666b1f3cece83d1142b04625277ffeb3037e3aac82c35c0568b9cb32d53bbc",
+      "bytes": 324
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.category.facilities.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.category.facilities.master.svg",
+      "sourceSha256": "911fa8e697c543e885ba514ade95f54122edc9d86dbc4ad741726aa85bb89534",
+      "outputSha256": "3f68fe1f7b7d171a0d4b0b605b24bfbe659e2e937b5ad54a9654ee5419bc338d",
+      "bytes": 274
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.group.gathering.general.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.gathering.general.master.svg",
+      "sourceSha256": "1bb5985cf75a138dafc8af2d27a8d521c484934d01c82fb80720e6c39d3d829a",
+      "outputSha256": "3e1f711d22082290abcc765da7e7a2f5076aee7e632e14a54ae3554779518488",
+      "bytes": 262
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.group.gathering.forestry.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.gathering.forestry.master.svg",
+      "sourceSha256": "3e2c92085d86e634338575476d0d6c1d9e30466d2141d63e04f4fc0b623ad5ac",
+      "outputSha256": "1f988dab1a4e3f9178a24d216bdd426c8b63da83742a019768d135f7d41429e6",
+      "bytes": 302
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.group.gathering.surface-mining.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.gathering.surface-mining.master.svg",
+      "sourceSha256": "ec3b55bee3f1729f13880f9b79430a4e99e25f4cc4b4fc3e633d0cdadf49863a",
+      "outputSha256": "3d603f85ea5075641ab0bfb12ac0012e3fb45310347f84f1c96fb53f7866c2c8",
+      "bytes": 300
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.group.gathering.deep-mining.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.gathering.deep-mining.master.svg",
+      "sourceSha256": "42b551379c706ffe011683d97bf20e5c5b3378cfcf343950df00f23f8b26d472",
+      "outputSha256": "c5d38de52d7903ba5f8047a94bdf627ccfd120d22d482cd199dcd154ec99e044",
+      "bytes": 253
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.group.logistics.transport.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.logistics.transport.master.svg",
+      "sourceSha256": "11d1fcf4c12428e08b8a7415406390cac36d5e2af790b56858bf07fc8e0bbda9",
+      "outputSha256": "873121fc7b2f4aeea4106c47eef33dcde314c3fb2e3fd6f77abc671be306cbed",
+      "bytes": 294
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.group.logistics.distribution.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.logistics.distribution.master.svg",
+      "sourceSha256": "389d04bbadbba387418d22752ced8ab066cf22ff42a8cbbb7f4765fec5397a49",
+      "outputSha256": "34b903172de79f6a3565785e714dd91ab93bbd112ec8e3f9596c371b845d48f3",
+      "bytes": 407
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.group.logistics.storage.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.logistics.storage.master.svg",
+      "sourceSha256": "349c47f176b4f9e161c47f6588030bf43eb0b2971caf024eb6bbe46bcc7a44cf",
+      "outputSha256": "6793d907cefc33c86e5d999bebede1212b040f386f401fd3f61296ff5be5f8e2",
+      "bytes": 247
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.group.production.conversion.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.production.conversion.master.svg",
+      "sourceSha256": "53cb69dcd39009c0569dbe6411fa6852361f4d1a9bf299337c1aaaf609330d27",
+      "outputSha256": "291ecefdf44b4d6f70266d73d375e17e21f469fcaa40cfb580492996b77267e9",
+      "bytes": 299
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.group.production.assembly.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.production.assembly.master.svg",
+      "sourceSha256": "ee0c022b8efa59cdd1759efa165bf8debdb51bc6fce236c4f76974a64fdd9940",
+      "outputSha256": "4e1ad647adbe0068de210f16340af3ae23e81224f901f5ea1feaba8b110378f7",
+      "bytes": 420
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.group.facilities.region.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.facilities.region.master.svg",
+      "sourceSha256": "3c68c885d1c54b34cc5b8bb0edaaebc341ee81c52f92dcfe64c0064f5531ba0f",
+      "outputSha256": "579ba988f65ac5dd833322b2669978826f818e58535f292a71f5056b2fcb4bba",
+      "bytes": 354
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.group.facilities.recycling.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.facilities.recycling.master.svg",
+      "sourceSha256": "1634d2189b3eeaa87d140896a65f1dba9ba912c779528bd76a4e6dc1579423b4",
+      "outputSha256": "747c6e15384281a07c41fa96e3e2fa1e4631db0096901e3a54059a2e46da5acc",
+      "bytes": 295
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.action.place.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.action.place.master.svg",
+      "sourceSha256": "25596bba58d10028b9d5257a475235d02cfaf2c3bed4f94016b8fdd4693e5e60",
+      "outputSha256": "87f4552bc84bae12baec11d474993d54009eab4fb0f1aee3b7e642eb9b65cf32",
+      "bytes": 261
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.action.rotate.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.action.rotate.master.svg",
+      "sourceSha256": "e88934b16845fb275f20803c8efad1a6b52663cad818aeddf8ecfdc29d847064",
+      "outputSha256": "4336ac568a090ae7f0fadd55f15241500318b503437ca02d2ec92840d05375f1",
+      "bytes": 254
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.action.reclaim.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.action.reclaim.master.svg",
+      "sourceSha256": "a1dfa7ca123b67dd32ba26243fc1c2f310185d34d4a59b172befcfb1f60afd68",
+      "outputSha256": "94ba2d06d363d03a4231dde9763a9908f8bcc8fc93946bc0f87009a337f9e192",
+      "bytes": 285
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.action.zoom.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.action.zoom.master.svg",
+      "sourceSha256": "e4e1e49fa02978ca3df88fc1237c1ae85fbca7589990dda404fa45b09d9436e1",
+      "outputSha256": "210e03a60af48c4ad25c7a607b50842f306f5f1ab841db565a26257ffa9e61cd",
+      "bytes": 240
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.action.return-to-core.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.action.return-to-core.master.svg",
+      "sourceSha256": "1e7016b18fc504de7737726f7d2dbbc2de50f87bc9cffb5bee98ac599078c0ab",
+      "outputSha256": "e1eb11cef600831e791ad561d2b5ca22769200124d8812e07b577f63ab1e362a",
+      "bytes": 281
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.tech.node.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.tech.node.master.svg",
+      "sourceSha256": "9b01dca3f030add798e4c3d3dd4a6277b1b87f453e340fd597bb3ce4b25a91de",
+      "outputSha256": "c4f3b803dccb7f5b794194b55ee26df8974c61fea8a0c26a839cce4309ab8a9b",
+      "bytes": 305
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.tech.prerequisite.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.tech.prerequisite.master.svg",
+      "sourceSha256": "78a0bac1c865118588e89b9bb4d3b5d97c45dfebefc5431194fdebc99bddf1b8",
+      "outputSha256": "fab20159307fb39181f0cfd5510ad62e323712b8d32ea527b06a99a50f7013d7",
+      "bytes": 311
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.tech.cost.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.tech.cost.master.svg",
+      "sourceSha256": "8827ee921d493be32dc6f5d0603f387fae273cdc6fb1d8ec2f713e1391caf7e3",
+      "outputSha256": "10a3d0cd14e359d7adb4f1ee5504eb118be59420f3d9721e204b6ae9f6b29ec8",
+      "bytes": 316
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.tech.locked.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.tech.locked.master.svg",
+      "sourceSha256": "734d4d20a2f1daf6921bbec6cf3751a1b3b2b6d28fb1f731b50ceebeeb877049",
+      "outputSha256": "3d67cd17053381b985385f013fb7705342d0e5637d3e805722bac4012580e79b",
+      "bytes": 303
+    },
+    {
+      "file": "svg/catalog-actions-tech/asset.ui.tech.completed.svg",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.tech.completed.master.svg",
+      "sourceSha256": "615c62cfea16cb020712be0293db779ab37453c4884cf70ad04e7666c9b8e8d1",
+      "outputSha256": "19d9ac3b160a0e7aebe1b3f84011392bcd5f3bf611997440baf9d27b629e6cc4",
+      "bytes": 238
+    }
+  ]
+}

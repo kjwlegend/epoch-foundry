@@ -1,0 +1,66 @@
+.material-glyph {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 auto;
+  overflow: visible;
+  color: var(--text);
+  filter: drop-shadow(1px 1px 0 rgba(0, 0, 0, 0.45));
+}
+
+.material-glyph-fill {
+  fill: currentColor;
+}
+
+.material-glyph-stroke {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.6;
+}
+
+.material-glyph[data-material-id="item.wood"] {
+  color: #9acb78;
+}
+
+.material-glyph[data-material-id="item.iron-ore"] {
+  color: #c5d0d0;
+}
+
+.material-glyph[data-material-id="item.copper-ore"] {
+  color: #df8a5d;
+}
+
+.material-glyph[data-material-id="item.coal"] {
+  color: #8d969a;
+}
+
+.material-glyph[data-material-id="item.gold-ore"] {
+  color: #e7bd51;
+}
+
+.material-glyph[data-material-id="item.wood-plank"] {
+  color: #c8945f;
+}
+
+.material-glyph[data-material-id="item.iron-plate"] {
+  color: #c5d0d0;
+}
+
+.material-glyph[data-material-id="item.copper-coil"] {
+  color: #df8a5d;
+}
+
+.material-glyph[data-material-id="item.carbon-fuel"] {
+  color: #8d969a;
+}
+
+.material-glyph[data-material-id="item.gold-contact"] {
+  color: #e7bd51;
+}
+
+.material-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}

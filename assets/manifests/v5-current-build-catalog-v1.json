@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "v5-current-build-catalog-v1",
+  "familyId": "atlas.sprite.v5-current-build-catalog-v1",
+  "status": "candidate-not-runtime-integrated",
+  "runtimePublication": false,
+  "runtimeIntegration": false,
+  "generatedBy": "assets/source/sprites/v5-current-build-catalog-v1/scripts/build_catalog_assets.py",
+  "atlas": {
+    "body1x": "assets/generated/atlases/atlas.sprite.v5-current-build-catalog-v1/body@1x.png",
+    "body2x": "assets/generated/atlases/atlas.sprite.v5-current-build-catalog-v1/body@2x.png",
+    "frameData": "assets/generated/atlases/atlas.sprite.v5-current-build-catalog-v1/frame-data.json",
+    "contactSheet": "assets/generated/atlases/atlas.sprite.v5-current-build-catalog-v1/contact-sheet-1920x1080.png",
+    "alphaQa": "assets/generated/atlases/atlas.sprite.v5-current-build-catalog-v1/alpha-qa.json",
+    "qaReport": "assets/generated/atlases/atlas.sprite.v5-current-build-catalog-v1/qa-report.json",
+    "hashLedger": "assets/generated/atlases/atlas.sprite.v5-current-build-catalog-v1/hash-ledger.json"
+  },
+  "assets": [
+    {
+      "buildingId": "building.extractor",
+      "contentAssetSetId": "asset.building.extractor.basic",
+      "catalogAssetId": "asset.ui.build-catalog.building.extractor.card-art",
+      "type": "transparent-catalog-card-art",
+      "source": "assets/source/sprites/v5-current-build-catalog-v1/masters/asset.building.extractor.catalog-art.png",
+      "exports": {
+        "1x": "cards/asset-ui-build-catalog-building-extractor-card-art@1x.png",
+        "2x": "cards/asset-ui-build-catalog-building-extractor-card-art@2x.png"
+      },
+      "atlasFrameId": "asset.ui.build-catalog.building.extractor.card-art",
+      "licenseRef": "internal-generated-art-candidate-v5-current-build-catalog-v1"
+    },
+    {
+      "buildingId": "building.extractor.forestry",
+      "contentAssetSetId": "asset.building.extractor.forestry",
+      "catalogAssetId": "asset.ui.build-catalog.building.extractor.forestry.card-art",
+      "type": "transparent-catalog-card-art",
+      "source": "assets/source/sprites/v5-current-build-catalog-v1/masters/asset.building.extractor.forestry.catalog-art.png",
+      "exports": {
+        "1x": "cards/asset-ui-build-catalog-building-extractor-forestry-card-art@1x.png",
+        "2x": "cards/asset-ui-build-catalog-building-extractor-forestry-card-art@2x.png"
+      },
+      "atlasFrameId": "asset.ui.build-catalog.building.extractor.forestry.card-art",
+      "licenseRef": "internal-generated-art-candidate-v5-current-build-catalog-v1"
+    },
+    {
+      "buildingId": "building.extractor.surface-mine",
+      "contentAssetSetId": "asset.building.extractor.surface-mine",
+      "catalogAssetId": "asset.ui.build-catalog.building.extractor.surface-mine.card-art",
+      "type": "transparent-catalog-card-art",
+      "source": "assets/source/sprites/v5-current-build-catalog-v1/masters/asset.building.extractor.surface-mine.catalog-art.png",
+      "exports": {
+        "1x": "cards/asset-ui-build-catalog-building-extractor-surface-mine-card-art@1x.png",
+        "2x": "cards/asset-ui-build-catalog-building-extractor-surface-mine-card-art@2x.png"
+      },
+      "atlasFrameId": "asset.ui.build-catalog.building.extractor.surface-mine.card-art",
+      "licenseRef": "internal-generated-art-candidate-v5-current-build-catalog-v1"
+    },
+    {
+      "buildingId": "building.extractor.deep-mine",
+      "contentAssetSetId": "asset.building.extractor.deep-mine",
+      "catalogAssetId": "asset.ui.build-catalog.building.extractor.deep-mine.card-art",
+      "type": "transparent-catalog-card-art",
+      "source": "assets/source/sprites/v5-current-build-catalog-v1/masters/asset.building.extractor.deep-mine.catalog-art.png",
+      "exports": {
+        "1x": "cards/asset-ui-build-catalog-building-extractor-deep-mine-card-art@1x.png",
+        "2x": "cards/asset-ui-build-catalog-building-extractor-deep-mine-card-art@2x.png"
+      },
+      "atlasFrameId": "asset.ui.build-catalog.building.extractor.deep-mine.card-art",
+      "licenseRef": "internal-generated-art-candidate-v5-current-build-catalog-v1"
+    },
+    {
+      "buildingId": "building.belt",
+      "contentAssetSetId": "asset.building.transport-belt",
+      "catalogAssetId": "asset.ui.build-catalog.building.belt.card-art",
+      "type": "transparent-catalog-card-art",
+      "source": "assets/source/sprites/v5-current-build-catalog-v1/masters/asset.building.transport-belt.catalog-art.png",
+      "exports": {
+        "1x": "cards/asset-ui-build-catalog-building-belt-card-art@1x.png",
+        "2x": "cards/asset-ui-build-catalog-building-belt-card-art@2x.png"
+      },
+      "atlasFrameId": "asset.ui.build-catalog.building.belt.card-art",
+      "licenseRef": "internal-generated-art-candidate-v5-current-build-catalog-v1"
+    },
+    {
+      "buildingId": "building.processor.material-converter",
+      "contentAssetSetId": "asset.building.processor.material-converter",
+      "catalogAssetId": "asset.ui.build-catalog.building.processor.material-converter.card-art",
+      "type": "transparent-catalog-card-art",
+      "source": "assets/source/sprites/v5-current-build-catalog-v1/masters/asset.building.processor.material-converter.catalog-art.png",
+      "exports": {
+        "1x": "cards/asset-ui-build-catalog-building-processor-material-converter-card-art@1x.png",
+        "2x": "cards/asset-ui-build-catalog-building-processor-material-converter-card-art@2x.png"
+      },
+      "atlasFrameId": "asset.ui.build-catalog.building.processor.material-converter.card-art",
+      "licenseRef": "internal-generated-art-candidate-v5-current-build-catalog-v1"
+    }
+  ],
+  "excluded": {
+    "holdLightingBuildings": 9,
+    "fixedOrCandidateObjects": 4
+  }
+}

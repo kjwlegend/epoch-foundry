@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.surface-world",
+  "algorithm": "sha256",
+  "bodyAtlas": "7292ea166ecda38ec1db21d81ee38eced3e88534eafcbd0f8cef7fecfe94b18b",
+  "contactShadowAtlas": "746686d754f5f2edbe5b4a56d6a565b10c9d0d3a848c6abecf8872c7b38d40d9",
+  "frames": [
+    {
+      "frameId": "asset.surface.dirt-path-corner.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-corner.body.png",
+      "shadowMaster": null,
+      "contentHash": "39626f0172b9e01b6951b96fd5a14ff27bce257cccfe2476a11073a9832cd354",
+      "shadowHash": null,
+      "packedFrameHash": "2804f0331667568448f495bd5b2303a6d7e399e13150f3ec8c24f3a30be9cf53"
+    },
+    {
+      "frameId": "asset.surface.dirt-path-cross.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-cross.body.png",
+      "shadowMaster": null,
+      "contentHash": "6c334f2a82effa0afdc95b33ffe528cede49952176e01f4551849ea6c8176761",
+      "shadowHash": null,
+      "packedFrameHash": "35bbad38dd53de07a62c0aa1883953678b922366e39c167774f73a7fbf1bc47c"
+    },
+    {
+      "frameId": "asset.surface.dirt-path-end.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-end.body.png",
+      "shadowMaster": null,
+      "contentHash": "a2f6866e1814209e7f20b2aae66d7ff406dfd9da119e50167c3f94a4f68c6311",
+      "shadowHash": null,
+      "packedFrameHash": "f73220d9cd9a4a798f76444cb0929e1e18d59c7346c0d4a9db66beb0543659f8"
+    },
+    {
+      "frameId": "asset.surface.dirt-path-straight.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-straight.body.png",
+      "shadowMaster": null,
+      "contentHash": "159b67e5bc9e649481b46d2d0e3f4343a12e509c917932b0502a8c8d0a029d64",
+      "shadowHash": null,
+      "packedFrameHash": "ec5d6835a1198f8d8261ce0275549fcb83408057ba20354870b72d622348e7df"
+    },
+    {
+      "frameId": "asset.surface.dirt-path-tee.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-tee.body.png",
+      "shadowMaster": null,
+      "contentHash": "382644c87a6e7e3af1620845ce21d5d1bc19eb7675a71fcbb20ebf24f42fc7a6",
+      "shadowHash": null,
+      "packedFrameHash": "8ff5f82b0e029b4cd8a6542009d7265adc0bf20a597007cd17f15f6f2be71f3f"
+    },
+    {
+      "frameId": "asset.surface.dry-grass-small.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dry-grass-small.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dry-grass-small.contact-shadow.png",
+      "contentHash": "9dc356e7ff063c858c0398a1202762d7353726c3f79f026e52acb2a2fa8fb5cb",
+      "shadowHash": "df9ab028f4205e486fb905435c493d10bbe92dbe422dfb544ba6eef7c5a7e956",
+      "packedFrameHash": "8032353f6179c47bc7c5278799e29376da3cd7e96eff245e115da9e397c252af"
+    },
+    {
+      "frameId": "asset.surface.shoreline.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.shoreline.body.png",
+      "shadowMaster": null,
+      "contentHash": "624649ffeaf68a6baa079c95d955da09f07fccae112a290950545f94d62a1335",
+      "shadowHash": null,
+      "packedFrameHash": "2878909ffb9e81f54a29362401b811722a1a0f1916e687bf260e9dcf8f44465a"
+    },
+    {
+      "frameId": "asset.surface.soil-fracture.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.soil-fracture.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.soil-fracture.contact-shadow.png",
+      "contentHash": "e8123a74c394a02def828c92550c207398ee91a10e88755c9ebc81b16a01414e",
+      "shadowHash": "a9ce11e9b53b098565282d29ede2a456214d3ef7340fa125de62219992c872bd",
+      "packedFrameHash": "6c4f695cfbd5017903f9deab4e4a655fe629693dc80db1d60b061f6ab92c67f2"
+    },
+    {
+      "frameId": "asset.surface.stone-chip.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.stone-chip.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.stone-chip.contact-shadow.png",
+      "contentHash": "b1cdeec487f96e8f9cceaca33d56a54af8705cee33127392050331407a8aa8b9",
+      "shadowHash": "989e653c0a1b9501a96004810d689e911ff28701edee7f070e41f4baddd84632",
+      "packedFrameHash": "ef802cce04edbbbcc8b09da9e24e3914d3459d6a964b147490ec4bd254640ddf"
+    },
+    {
+      "frameId": "asset.surface.warm-ground-base.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.warm-ground-base.body.png",
+      "shadowMaster": null,
+      "contentHash": "1bf7ad5de381330b355ef727e4ba58f619ef679fd225615a91bf1f13b50a7005",
+      "shadowHash": null,
+      "packedFrameHash": "73661ec726e2012bcf116a06ad54256bc4277134f2ac82343d3b8d124d21c5f1"
+    },
+    {
+      "frameId": "asset.surface.warm-ground-wear.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.warm-ground-wear.body.png",
+      "shadowMaster": null,
+      "contentHash": "73b5f4288883d83b06370f3cb30b455663abe13beab02ea4eb488bcb80404a73",
+      "shadowHash": null,
+      "packedFrameHash": "b17c2b5afc528109a289a37a36105af1e6c00620358c45b8825c7fbb0dbe7348"
+    }
+  ]
+}

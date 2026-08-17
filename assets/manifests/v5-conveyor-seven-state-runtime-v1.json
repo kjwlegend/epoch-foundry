@@ -1,0 +1,2117 @@
+{
+  "schemaVersion": 3,
+  "manifestId": "v5-conveyor-seven-state-runtime-v1",
+  "familyId": "v5-conveyor-seven-state-runtime-v1",
+  "status": "ag05-consumable",
+  "publicationStatus": "ag05-consumable",
+  "runtimePublication": false,
+  "runtimeIntegration": false,
+  "ag05Consumable": true,
+  "failClosed": true,
+  "failClosedReason": "Body, topology, full-width continuity and manifest evidence PASS; fail-closed applies to body/manifest while optional contact-shadow remains non-blocking. AG-05 promotion and Runtime integration remain pending.",
+  "failClosedScope": [
+    "body",
+    "manifest"
+  ],
+  "bodyOnlyRuntimeSupported": true,
+  "shadowRequired": false,
+  "shadowQaBlocking": false,
+  "optionalShadowPolicy": {
+    "status": "optional-enhancement",
+    "runtimeMayOmit": true,
+    "runtimeMayIgnore": true,
+    "absenceBlocksPublication": false,
+    "hashFailureBlocksPublication": false,
+    "roundtripFailureBlocksPublication": false,
+    "absenceBlocksIntegration": false,
+    "hashFailureBlocksIntegration": false,
+    "roundtripFailureBlocksIntegration": false
+  },
+  "canonicalId": "building.belt",
+  "contentAssetSetId": "asset.building.transport-belt",
+  "category": "logistics",
+  "projection": "north-up square-grid orthographic",
+  "logicalCell": [
+    56,
+    56
+  ],
+  "sourceMasterSize": [
+    224,
+    224
+  ],
+  "pivot": [
+    28,
+    28
+  ],
+  "anchor": [
+    0.5,
+    0.5
+  ],
+  "runtimeRasterRotation": false,
+  "bodyShadowSeparation": true,
+  "functionalPixelsBaked": false,
+  "topologyDirectionMap": {
+    "straight": {
+      "ns": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.straight.ns",
+        "edgeSet": "ns",
+        "outputDirections": [
+          "n",
+          "s"
+        ]
+      },
+      "ew": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.straight.ew",
+        "edgeSet": "ew",
+        "outputDirections": [
+          "e",
+          "w"
+        ]
+      }
+    },
+    "corner": {
+      "ne": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.corner.ne",
+        "edgeSet": "ne",
+        "outputDirections": [
+          "n",
+          "e"
+        ]
+      },
+      "es": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.corner.es",
+        "edgeSet": "es",
+        "outputDirections": [
+          "e",
+          "s"
+        ]
+      },
+      "sw": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.corner.sw",
+        "edgeSet": "sw",
+        "outputDirections": [
+          "s",
+          "w"
+        ]
+      },
+      "wn": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.corner.wn",
+        "edgeSet": "wn",
+        "outputDirections": [
+          "w",
+          "n"
+        ]
+      }
+    },
+    "merge": {
+      "n": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.n",
+        "edgeMask": "new",
+        "includedEdges": [
+          "n",
+          "e",
+          "w"
+        ],
+        "missingEdge": "s",
+        "outputDirections": [
+          "n"
+        ]
+      },
+      "e": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.e",
+        "edgeMask": "nes",
+        "includedEdges": [
+          "n",
+          "e",
+          "s"
+        ],
+        "missingEdge": "w",
+        "outputDirections": [
+          "e"
+        ]
+      },
+      "s": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.s",
+        "edgeMask": "esw",
+        "includedEdges": [
+          "e",
+          "s",
+          "w"
+        ],
+        "missingEdge": "n",
+        "outputDirections": [
+          "s"
+        ]
+      },
+      "w": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.w",
+        "edgeMask": "nsw",
+        "includedEdges": [
+          "n",
+          "s",
+          "w"
+        ],
+        "missingEdge": "e",
+        "outputDirections": [
+          "w"
+        ]
+      },
+      "cross": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.cross",
+        "edgeMask": "nesw",
+        "includedEdges": [
+          "n",
+          "e",
+          "s",
+          "w"
+        ],
+        "missingEdge": null,
+        "outputDirections": [
+          "n",
+          "e",
+          "s",
+          "w"
+        ]
+      }
+    },
+    "opposed": {
+      "n": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.opposed.n",
+        "outputDirection": "n",
+        "edgeSet": "ns",
+        "outputDirections": [
+          "n"
+        ]
+      },
+      "e": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.opposed.e",
+        "outputDirection": "e",
+        "edgeSet": "ew",
+        "outputDirections": [
+          "e"
+        ]
+      },
+      "s": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.opposed.s",
+        "outputDirection": "s",
+        "edgeSet": "ns",
+        "outputDirections": [
+          "s"
+        ]
+      },
+      "w": {
+        "stableAssetId": "asset.building.transport-belt.v5.fireseed.opposed.w",
+        "outputDirection": "w",
+        "edgeSet": "ew",
+        "outputDirections": [
+          "w"
+        ]
+      }
+    }
+  },
+  "edgeMaskIdentityMap": {
+    "n": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.opposed.n",
+      "topology": "opposed",
+      "edgeSet": "ns",
+      "outputDirections": [
+        "n"
+      ]
+    },
+    "e": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.opposed.e",
+      "topology": "opposed",
+      "edgeSet": "ew",
+      "outputDirections": [
+        "e"
+      ]
+    },
+    "s": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.opposed.s",
+      "topology": "opposed",
+      "edgeSet": "ns",
+      "outputDirections": [
+        "s"
+      ]
+    },
+    "w": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.opposed.w",
+      "topology": "opposed",
+      "edgeSet": "ew",
+      "outputDirections": [
+        "w"
+      ]
+    },
+    "ns": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.straight.ns",
+      "topology": "straight",
+      "edgeSet": "ns",
+      "outputDirections": [
+        "n",
+        "s"
+      ]
+    },
+    "ew": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.straight.ew",
+      "topology": "straight",
+      "edgeSet": "ew",
+      "outputDirections": [
+        "e",
+        "w"
+      ]
+    },
+    "ne": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.corner.ne",
+      "topology": "corner",
+      "edgeSet": "ne",
+      "outputDirections": [
+        "n",
+        "e"
+      ]
+    },
+    "es": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.corner.es",
+      "topology": "corner",
+      "edgeSet": "es",
+      "outputDirections": [
+        "e",
+        "s"
+      ]
+    },
+    "sw": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.corner.sw",
+      "topology": "corner",
+      "edgeSet": "sw",
+      "outputDirections": [
+        "s",
+        "w"
+      ]
+    },
+    "wn": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.corner.wn",
+      "topology": "corner",
+      "edgeSet": "wn",
+      "outputDirections": [
+        "w",
+        "n"
+      ]
+    },
+    "nes": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.e",
+      "topology": "merge",
+      "includedEdges": [
+        "n",
+        "e",
+        "s"
+      ],
+      "missingEdge": "w",
+      "outputDirections": [
+        "e"
+      ]
+    },
+    "nesw": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.cross",
+      "topology": "merge",
+      "includedEdges": [
+        "n",
+        "e",
+        "s",
+        "w"
+      ],
+      "missingEdge": null,
+      "outputDirections": [
+        "n",
+        "e",
+        "s",
+        "w"
+      ]
+    },
+    "new": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.n",
+      "topology": "merge",
+      "includedEdges": [
+        "n",
+        "e",
+        "w"
+      ],
+      "missingEdge": "s",
+      "outputDirections": [
+        "n"
+      ]
+    },
+    "nsw": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.w",
+      "topology": "merge",
+      "includedEdges": [
+        "n",
+        "s",
+        "w"
+      ],
+      "missingEdge": "e",
+      "outputDirections": [
+        "w"
+      ]
+    },
+    "esw": {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.s",
+      "topology": "merge",
+      "includedEdges": [
+        "e",
+        "s",
+        "w"
+      ],
+      "missingEdge": "n",
+      "outputDirections": [
+        "s"
+      ]
+    }
+  },
+  "edgeBandContract": {
+    "logicalBand": [
+      16,
+      40
+    ],
+    "centerline": 28,
+    "boundaryDepthByDensity": {
+      "1x": 4,
+      "2x": 8
+    },
+    "coreByDensity": {
+      "1x": [
+        16,
+        40
+      ],
+      "2x": [
+        32,
+        80
+      ]
+    },
+    "matchingStampByteIdentity": true,
+    "unconnectedBoundaryTransparent": true,
+    "hardwareExclusion": true,
+    "noPerTileEndCaps": true,
+    "fullWidthOpenEdgeExclusion": true
+  },
+  "atlas": {
+    "body": {
+      "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+      "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+    },
+    "contactShadow": {
+      "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+      "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+    },
+    "frameData": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/frame-data.json",
+    "hashLedger": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/hash-ledger.json",
+    "frameByDensity": {
+      "1x": [
+        56,
+        56
+      ],
+      "2x": [
+        112,
+        112
+      ]
+    },
+    "canvasByDensity": {
+      "1x": [
+        256,
+        256
+      ],
+      "2x": [
+        512,
+        512
+      ]
+    },
+    "packedCellByDensity": {
+      "1x": [
+        64,
+        64
+      ],
+      "2x": [
+        128,
+        128
+      ]
+    },
+    "paddingByDensity": {
+      "1x": 4,
+      "2x": 8
+    },
+    "extrusionByDensity": {
+      "1x": 4,
+      "2x": 8
+    },
+    "hashes": {
+      "body@1x.png": "77db763d8fc5dac9fded8d92464fb776e6c77a8176a918ce600a7f6254de1f74",
+      "body@2x.png": "695aab5f5cca65217e03f21a81cdbf7515f78be2569b98afcdd615fd07fefb6e",
+      "contact-shadow@1x.png": "5625a840d19921604c6d0d5eb25b11655c309cbb45521a1c25522a25e4ee2999",
+      "contact-shadow@2x.png": "f11cfe6dd4828c125ce777f24f1ccf41fd16bb7900581a73b9b77bdd6f448913"
+    },
+    "frameDataSha256": "58107172f7bc22631361fd7fbb43cfd989a633622a3603fd9a6c04ae27bb8532",
+    "sourceMasterToDensity": true,
+    "upscaleFrom1x": false,
+    "activeStableFrameCount": 15,
+    "activeAtlas": "main",
+    "inactiveSupplementalEvidence": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/supplemental"
+  },
+  "qa": {
+    "status": "PASS",
+    "report": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/qa-report.json",
+    "hashLedger": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/hash-ledger.json",
+    "contactSheet": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/qa/contact-sheet-imagegen-final.png",
+    "worldComposition": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/qa/world-composition-imagegen-final-1920x1080.png",
+    "priorVisualGate": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/qa/full-width-boundary-post-qa-visual-gate.json",
+    "priorContactShadowPackingFail": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/qa/contact-shadow-direct-parity-pre-repair-fail.json",
+    "historicalFormalRunCount": 1,
+    "correctedFocusedRunCount": 1,
+    "affectedShadowPackingFocusedRunCount": 1,
+    "totalQaRunCount": 3,
+    "rerun": true,
+    "authorization": "Commander immediate continuation affected contact-shadow packing run",
+    "productPolicyOverride": {
+      "type": "metadata-only-adjudication",
+      "qaRerun": false,
+      "bodyOnlyRuntimeSupported": true,
+      "shadowRequired": false,
+      "shadowQaBlocking": false,
+      "failClosedScope": [
+        "body",
+        "manifest"
+      ]
+    }
+  },
+  "stableAssets": [
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.straight.ns",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.straight.ns.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.straight.ns.contact-shadow",
+      "topology": "straight",
+      "facing": "ns",
+      "edgeSet": "ns",
+      "outputDirections": [
+        "n",
+        "s"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.straight.ns.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.straight.ns.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.straight.ns.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.straight.ns.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 4,
+          "y": 4,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 8,
+          "y": 8,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "8ab13b4017fb25f595d042c810bdcfde7d296301ce842654912a1b718b2ecc7e",
+          "2x": "daba81e1dca3d07311a46b5ee897b1ccf49b03c79b91d411bcf77186a233ea6f"
+        },
+        "contactShadow": {
+          "1x": "ad04a9228c8e888c8b398f602408eaaeae4a2deadc10b67aa7201cd170a183d6",
+          "2x": "7b42b4f90670992cc23a06a8a09188c347d1eed342d951f74afc18470ece0340"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "9b813efe67b051d230b5f3a30830b1cd82820fd71199ba7f53c33d74ccdec480",
+        "bodySvg": "b4e3db0bc918366996065d94c90c210e7e5f0170b5d1e6ab44f9bb4d721f238b",
+        "contactShadow": "a792b048601f3cefed24cbad07c477e25e501c02a305d8972172ff5796474b2b",
+        "contactShadowSvg": "64b81ed0215c5c0203a8fde519dfd5e612d77dcdeb424dfe6a78c34610e943ff"
+      },
+      "framePairHash": "aaf1455d2d0a5b817ad4e7a1d563e317a9e569f545a5dcd2ca4ed85a8c7f4bbf",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "n",
+        "s"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/straight.png",
+        "sourceExtractionSha256": "97ff93191e8c52ced61654b022e033dc0cd31e8870828823ad0ba0ee545c76cc",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 30688,
+        "visualSource": "imagegen-final-authority"
+      }
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.straight.ew",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.straight.ew.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.straight.ew.contact-shadow",
+      "topology": "straight",
+      "facing": "ew",
+      "edgeSet": "ew",
+      "outputDirections": [
+        "e",
+        "w"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.straight.ew.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.straight.ew.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.straight.ew.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.straight.ew.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 68,
+          "y": 4,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 136,
+          "y": 8,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "5baf1add608733f8c649af755be72b3e16dbb33bbe7812fd21547e6931f3d832",
+          "2x": "f6b5b90be4c1a55218bc1a4673cb182c4a05dda79687b714c1d8bf62e3c3d2cc"
+        },
+        "contactShadow": {
+          "1x": "dd9e86d7472de2eccfbff98e473a76e107305fee24f8d33a7ce234b31e5d1b23",
+          "2x": "506d7c4730e4283e8637d817f5e828329d8a9fc5c4698e2096d071cbd0139507"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "a5fa68071d1775a26dcac7d02134be56da78d7823efb0e4da969ade63b225cde",
+        "bodySvg": "19f2eaf22cc58ac25eb0e958c9aa77c66e16a25c82af8ab704fd7b4213a77e05",
+        "contactShadow": "2157e76f86fa98655f88c64bbf16903c6d2962e88691716a6f652f2f240fc968",
+        "contactShadowSvg": "989b48a76ed5104c45dea7d05a9a52364e2848ac489bf058c535b91b91213523"
+      },
+      "framePairHash": "a8947c68ce7e655962698c1b717265a5adc3be3e2b42c9e023c449c4e938fa5c",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "e",
+        "w"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/straight.png",
+        "sourceExtractionSha256": "97ff93191e8c52ced61654b022e033dc0cd31e8870828823ad0ba0ee545c76cc",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 30688,
+        "visualSource": "imagegen-final-authority"
+      }
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.corner.ne",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.corner.ne.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.corner.ne.contact-shadow",
+      "topology": "corner",
+      "facing": "ne",
+      "edgeSet": "ne",
+      "outputDirections": [
+        "n",
+        "e"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.ne.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.ne.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.ne.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.ne.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 132,
+          "y": 4,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 264,
+          "y": 8,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 256,
+          "y": 0,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "19463e13aaef904299c728208a72ca7dd8b6c7b39093473687d56ed648732feb",
+          "2x": "55dcfc47e95afcbe198b1e31ade0e04a6a3b59dfd2f6854e6fe143c05878291f"
+        },
+        "contactShadow": {
+          "1x": "7886d65f40b502c779ffd3a3a1b90489cbc4b7e63a08db0904ffca475ed87d75",
+          "2x": "5703db441866087fd5b67a92ab780f4688a560688eb09b8d10e486228412e9c0"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "385734a9805d63f26e49aea496a7a778639e6db410e6306f8438b70a59c4c1b4",
+        "bodySvg": "ddb1285e81db4428c0507749ab4f1180617d8a6a3979eee3ca15757ddf74b626",
+        "contactShadow": "1953c58d2a43835aa2c6894c831c005cb50e88998c7021ae39a5230b2cd1e6ff",
+        "contactShadowSvg": "bea0e8272d330a6bd55c02fae7d1eed2265baec39f01e5cd9997d1fb9aa0b161"
+      },
+      "framePairHash": "41cff16f029aa97721b630fc45e6d4d60e65df653040f007b272bb6f8f64aea6",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "n",
+        "e"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/corners.png",
+        "sourceExtractionSha256": "1c38b4513e4998bf30b5c6367d6f318a28f1533c89cf53eecc7b95b028945be6",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 27344,
+        "visualSource": "imagegen-final-authority"
+      }
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.corner.es",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.corner.es.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.corner.es.contact-shadow",
+      "topology": "corner",
+      "facing": "es",
+      "edgeSet": "es",
+      "outputDirections": [
+        "e",
+        "s"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.es.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.es.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.es.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.es.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 196,
+          "y": 4,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 392,
+          "y": 8,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 384,
+          "y": 0,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "a372f2e1be9bbc243fa73f8ceacc5803d78b4645f911742652a9aa8f0881c52d",
+          "2x": "31d78b1dbad58e6ed452a6438a9bbc9621debf969d1b4139cb61319db9db325f"
+        },
+        "contactShadow": {
+          "1x": "a1e51de4a834e7bd07d5e156ffeae012345f0c43de7a51e0c221c9834b50fe67",
+          "2x": "0dab581590ff1d122206e931d094af76c4f626f466fd3e2107437900557d15b4"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "06dfdc8c01c9f3f6192dba1540b56770c1217dd0c183186efa2e1cf69857b968",
+        "bodySvg": "39a5fe22fc0e3e96454c7949f9ce44faf6046618e8ced3c2ba2c2b65e00f7dbc",
+        "contactShadow": "2cc8b0b9004cece2ff1bd01895076bafa7980c809d1d47d8f2b065c5e99dc78e",
+        "contactShadowSvg": "86f76aae7a1d6cb77f87b949fb13e6282736c2f249468ed809acd8a56f871588"
+      },
+      "framePairHash": "d63c4c244210dcd83cb759173781f6b89573d7ff8c77273b15af98a1be8a8814",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "e",
+        "s"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/corners.png",
+        "sourceExtractionSha256": "1c38b4513e4998bf30b5c6367d6f318a28f1533c89cf53eecc7b95b028945be6",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 26695,
+        "visualSource": "imagegen-final-authority"
+      }
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.corner.sw",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.corner.sw.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.corner.sw.contact-shadow",
+      "topology": "corner",
+      "facing": "sw",
+      "edgeSet": "sw",
+      "outputDirections": [
+        "s",
+        "w"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.sw.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.sw.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.sw.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.sw.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 4,
+          "y": 68,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 8,
+          "y": 136,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 0,
+          "y": 64,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "c09acfad891afe2bcd5eb66ae005453d218953d996370a376155ea80f584fd47",
+          "2x": "e064948f31296225ea6abcabe27648099e528b1104efd370a6ac4dd2a5e76808"
+        },
+        "contactShadow": {
+          "1x": "9f2c259307f56acbac58106d5e5003b532a3b16e3babe4a935de9f6a56abc173",
+          "2x": "c11b5ca0bc5fa9c4d939f6ef32fe87f24a2237f398bb5a6f3617b9bbcec6a2cc"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "561ed52c6c29f17919771f24c0b9068dd15a597cac1fbe551dd2516bc97c8753",
+        "bodySvg": "9987c85b8c3f90f2015d371a048acfd37631c7d00df31a27e36ad49ce67031fa",
+        "contactShadow": "907099c9fb9c7ce65853b40c43cb37c93940ced1afaae34bfbb39c9f16a0459a",
+        "contactShadowSvg": "b1218d004b9fd9270796766958406594b6228ad5a81087a038361ff17331ee2d"
+      },
+      "framePairHash": "a971dc52b695a9c34f46da177fd6a5d69828952ece6e94cd7c120e4e84449ae2",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "s",
+        "w"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/corners.png",
+        "sourceExtractionSha256": "1c38b4513e4998bf30b5c6367d6f318a28f1533c89cf53eecc7b95b028945be6",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 27344,
+        "visualSource": "imagegen-final-authority"
+      }
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.corner.wn",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.corner.wn.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.corner.wn.contact-shadow",
+      "topology": "corner",
+      "facing": "wn",
+      "edgeSet": "wn",
+      "outputDirections": [
+        "w",
+        "n"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.wn.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.wn.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.wn.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.corner.wn.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 68,
+          "y": 68,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 136,
+          "y": 136,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 64,
+          "y": 64,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "1907fab6df01d5b8844238025dbe59c23637397b58a8f60fd82d4254f65dbd43",
+          "2x": "0327d1589e29bc76535cd042896cb9abdcafeb9433f2e14c3132b8c906aa33c3"
+        },
+        "contactShadow": {
+          "1x": "17d6f650586979fd4d6e42893438c2c0e23ecc073cf1f61d790817b733101d1a",
+          "2x": "df778a5cd97a565f5d956dd1c7f1bb1485a3a21d8822fc7a78cdb2c683a35bfa"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "080f9fd1c28bbd9b9982d205217c3df54bc8cc22f5f83d56e71b7453a29c77a5",
+        "bodySvg": "0c25db02f0153a7527bcb64ae8316730e6abd3574a407cba810ec649e240f732",
+        "contactShadow": "b3e458b91fd9cc79cdb92347834cf80566062cf5429279626169aae5b19a4a55",
+        "contactShadowSvg": "078a8e373d0b14e60868a4104824ac7dfde4cb51043d80c7f8b749e167e1c5d6"
+      },
+      "framePairHash": "7ac301278b14e8546aa25ecbfddf468078fae03b0fc57dd915387f555d5bb170",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "w",
+        "n"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/corners.png",
+        "sourceExtractionSha256": "1c38b4513e4998bf30b5c6367d6f318a28f1533c89cf53eecc7b95b028945be6",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 28249,
+        "visualSource": "imagegen-final-authority"
+      }
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.n",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.merge.n.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.merge.n.contact-shadow",
+      "topology": "merge",
+      "facing": "n",
+      "edgeSet": "new",
+      "outputDirections": [
+        "n"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.n.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.n.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.n.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.n.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 132,
+          "y": 68,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 264,
+          "y": 136,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 128,
+          "y": 64,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 256,
+          "y": 128,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "2af2b99feb87c0da889d03de33bc04f291109287d9feb995e8fe1f5236f75066",
+          "2x": "a92c4a3b7c7826a4a89511f58573e2ce7e8e8dd6673ddba675bcc312c95ca545"
+        },
+        "contactShadow": {
+          "1x": "1a5c6e548f7bf839332a8d4875a9a5187a8caab5ad2dc59e9b98e75d29508a7c",
+          "2x": "5dbf0384ed1d5221ded93bf5834acf7a87ad3e8307ba9958e848520431bc6c2a"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "c4bacbececff31ddaa6360a2261b3e215db0817665f4f8bdb5d117af91b8cea7",
+        "bodySvg": "43516bbf8c51e5946346acb822e222768512caa1baa262a6c5263f7ac53ddac3",
+        "contactShadow": "0222aaf5eddf510d4ecedcf05df0de8a298a361323c9110e6b439bfa0bf4eb5a",
+        "contactShadowSvg": "1dd42e867b2e58249027485c5dea3b1ff53dcde8035c9897386bb7196e8d8dba"
+      },
+      "framePairHash": "7fdb15f9ba1585c5c6ea639c059ce5103ae599a9b736042eabb0fd351e9ff7ff",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "n",
+        "e",
+        "w"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/junctions.png",
+        "sourceExtractionSha256": "dfd354b94f65ff44aa3f4c9a529568b12535ccb133a86b440007aed854ec1d7d",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 36716,
+        "visualSource": "imagegen-final-authority"
+      }
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.e",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.merge.e.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.merge.e.contact-shadow",
+      "topology": "merge",
+      "facing": "e",
+      "edgeSet": "nes",
+      "outputDirections": [
+        "e"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.e.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.e.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.e.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.e.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 196,
+          "y": 68,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 392,
+          "y": 136,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 192,
+          "y": 64,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 384,
+          "y": 128,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "03418be3e35cd51814366105e7be5f72a86c34fe0f9cdef56f271a7cd1d3ab85",
+          "2x": "db684a2429b16db247d8a5894d6edd0c247b65f7503d607d3d7c6343848fc97d"
+        },
+        "contactShadow": {
+          "1x": "0ea3a86110d50524e053973076522ecd7ead2518c0715e38b773f805346db818",
+          "2x": "c0efe0d0261fe0cba5e8547bbec657059267a5c1116f80ecbb40711dd3cb970e"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "0b26a41639d766a230fba535414a479eb34bb60104420c564dd542b72fec341f",
+        "bodySvg": "aefb6e360bb4eda2ed33b569a18df52dfa467243dba53063276e591edabd025a",
+        "contactShadow": "ac405d15895efb900150a6ce3f9b078da05ffd93bd85a9ff5d36db2fc1ebad2d",
+        "contactShadowSvg": "e3f37c06b5715eff1c222dacbb84eb2dbd387f481ba4514a732096e0dce078e0"
+      },
+      "framePairHash": "d7d898677eac3f13c22324663ae83220e8d5e4ca0348320771928aca4ccd673b",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "n",
+        "e",
+        "s"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/junctions.png",
+        "sourceExtractionSha256": "dfd354b94f65ff44aa3f4c9a529568b12535ccb133a86b440007aed854ec1d7d",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 36579,
+        "visualSource": "imagegen-final-authority"
+      }
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.s",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.merge.s.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.merge.s.contact-shadow",
+      "topology": "merge",
+      "facing": "s",
+      "edgeSet": "esw",
+      "outputDirections": [
+        "s"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.s.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.s.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.s.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.s.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 4,
+          "y": 132,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 8,
+          "y": 264,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 0,
+          "y": 128,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "1d34e8fe4102a31352f32211dfada831dbc76518ff0226f24429aea095ef6db0",
+          "2x": "6960743f0d5a062bc784cbbf1a39c87ff9d329b72247352c253d023b8114d02d"
+        },
+        "contactShadow": {
+          "1x": "44727532832d5981efe22e246c2faedfe51248ffaf6e67db3a98735b1bb2ff72",
+          "2x": "859b7dcf8d576e1b9f0d2965d527f08936f03fd4d8e31d89712a1146c55a1d5f"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "21e7d0f4cf31eed4e29a7fed1809f90adec44f625da224545b5f77ccde09580d",
+        "bodySvg": "d868b647416f290e4bc2bf332b59cf33811e2a46029f57853d0f78e56677c866",
+        "contactShadow": "07a91b3ce96e4b24da5c396f362af18434a11f7098b12a8ef16cd452909aa3bd",
+        "contactShadowSvg": "c12f2d2eece280464199980fb97b6f030265a3993ddfbbbf9fdac46e64a92afa"
+      },
+      "framePairHash": "7f8582f050c75b560a1071daf93fa8feb077d1ea8837481a7718bdf7dfa4b4e3",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "e",
+        "s",
+        "w"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/junctions.png",
+        "sourceExtractionSha256": "dfd354b94f65ff44aa3f4c9a529568b12535ccb133a86b440007aed854ec1d7d",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 36579,
+        "visualSource": "imagegen-final-authority"
+      }
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.w",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.merge.w.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.merge.w.contact-shadow",
+      "topology": "merge",
+      "facing": "w",
+      "edgeSet": "nsw",
+      "outputDirections": [
+        "w"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.w.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.w.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.w.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.w.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 68,
+          "y": 132,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 136,
+          "y": 264,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 64,
+          "y": 128,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "610bb0d95f12f48ffc2fa38c1875f2f7d14497cd3b57534ca5f51b9a4bc8be5b",
+          "2x": "05a3d1d2197a4adffe30276244b53c2e43565f5a1721d4190e094e5f9bb99010"
+        },
+        "contactShadow": {
+          "1x": "8387f1cbd5f39821dc8121f28fc55a5e6fbace1f50082ba251c4b1296429ef51",
+          "2x": "43ba14e4db46250041fa34609fc3ac60948077da788e80c9a23354834dff2a1b"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "b17d87ef7a34d1b3082696e373d6317faf8aec8864c763de6491935fb23a56a7",
+        "bodySvg": "b944128dfb2cdc685671451c300b4fcda3946077504bceb5c13e001d211496e4",
+        "contactShadow": "f3a393deb7ff05725653fdc52f4fac4057717d80415d06addff5ecda1043fb99",
+        "contactShadowSvg": "6cf13c82e1ad9f7080f189bc72383787c87f8c573d35553319d31937aad40b0e"
+      },
+      "framePairHash": "41101dd70cd4413622d1323006fdcaf29447cace2972622568ae82f655da8a08",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "n",
+        "s",
+        "w"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/junctions.png",
+        "sourceExtractionSha256": "dfd354b94f65ff44aa3f4c9a529568b12535ccb133a86b440007aed854ec1d7d",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 36716,
+        "visualSource": "imagegen-final-authority"
+      }
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.merge.cross",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.merge.cross.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.merge.cross.contact-shadow",
+      "topology": "merge",
+      "facing": "cross",
+      "edgeSet": "nesw",
+      "outputDirections": [
+        "n",
+        "e",
+        "s",
+        "w"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.cross.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.cross.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.cross.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.merge.cross.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 132,
+          "y": 132,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 264,
+          "y": 264,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 128,
+          "y": 128,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 256,
+          "y": 256,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "14a891179b4d458d8c27e918477d8b29fccd60bc9722f0d6b71a47d082b9cf2c",
+          "2x": "29795ff2403f9920f74448b3603829ddaf8dbd57e38c61176caec43cadea5e47"
+        },
+        "contactShadow": {
+          "1x": "d1ab134fd926878deab9d5b90be0d73e43fc4ba81d4b5c9a2856461335e5b8a0",
+          "2x": "d56b9e5d9f1daff16e024d0efa77fa95f8a1c338f9bed73192dd719c141a1aa0"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "ee8a9e98eb596de2dd33d18834747802563ef3bc04bee3893899936c53ec52da",
+        "bodySvg": "b64c95af730310b4a4573174fda92f12dcf8229136865f7d884a9217a55789da",
+        "contactShadow": "8bda6eb17aad521a311230de7b54290178bfbc2138d7868a4f8f1a24093b71fc",
+        "contactShadowSvg": "7c54ec15fccaa61552ee0d7b668a329424ee5377bb19842cf74b4c41391ffa3a"
+      },
+      "framePairHash": "ce89e59d705019c623d001b1e3cb2ca740642139478c6b9699fd4b8b31200856",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "n",
+        "e",
+        "s",
+        "w"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/junctions.png",
+        "sourceExtractionSha256": "dfd354b94f65ff44aa3f4c9a529568b12535ccb133a86b440007aed854ec1d7d",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 42607,
+        "visualSource": "imagegen-final-authority"
+      }
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.opposed.n",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.opposed.n.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.opposed.n.contact-shadow",
+      "topology": "opposed",
+      "facing": "n",
+      "edgeSet": "ns",
+      "outputDirections": [
+        "n"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.n.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.n.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.n.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.n.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 196,
+          "y": 132,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 392,
+          "y": 264,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 192,
+          "y": 128,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 384,
+          "y": 256,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "769056eaaf5adba7100b57e4a0dbe11a98b604fa5bc2142e9ba1c29d3d61e236",
+          "2x": "6d08a335284c267276ff3262a828aac3d4eb7d140008bc816b58fff83a5cf789"
+        },
+        "contactShadow": {
+          "1x": "ad04a9228c8e888c8b398f602408eaaeae4a2deadc10b67aa7201cd170a183d6",
+          "2x": "7b42b4f90670992cc23a06a8a09188c347d1eed342d951f74afc18470ece0340"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "7bbcab692642816cd975993af6878a684069057f20b86e0af238f44e9883ab1e",
+        "bodySvg": "71c84d1ea39d5365ecdb21a925055a0a641a384c59857c62746fa401922f8760",
+        "contactShadow": "a792b048601f3cefed24cbad07c477e25e501c02a305d8972172ff5796474b2b",
+        "contactShadowSvg": "159079ace912eb00cfa9b759d618a48c75b13f858c0975f7e6e4d5b3c821d508"
+      },
+      "framePairHash": "3b39ffebd463290e25e773b49eca1bb576491eeda3abeac6306f0e086f1497fc",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "n",
+        "s"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/opposed.png",
+        "sourceExtractionSha256": "669a9b12f452dc1bf57d669cb19ffcebd9a28a9c44277a567753b6963f50786c",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 30688,
+        "visualSource": "imagegen-final-authority"
+      }
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.opposed.e",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.opposed.e.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.opposed.e.contact-shadow",
+      "topology": "opposed",
+      "facing": "e",
+      "edgeSet": "ew",
+      "outputDirections": [
+        "e"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.e.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.e.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.e.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.e.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 4,
+          "y": 196,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 8,
+          "y": 392,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 0,
+          "y": 192,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 0,
+          "y": 384,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "8c0b877c3cb3dba061812bbe5ececd06cb3a49e29848b5d31f84c42d1f016c0f",
+          "2x": "fac3b6548817467a24a09769c084f4003c6e11b423a99fb9228ea45d606dfc91"
+        },
+        "contactShadow": {
+          "1x": "dd9e86d7472de2eccfbff98e473a76e107305fee24f8d33a7ce234b31e5d1b23",
+          "2x": "506d7c4730e4283e8637d817f5e828329d8a9fc5c4698e2096d071cbd0139507"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "055f47806036a91e03edf17947bc548b50b0f7c48c18ada00430c7a51c37cf85",
+        "bodySvg": "3a473acca4f1f5c280683d0f684d3410bb37b7b16fb75e1c7b2d9443e790e5f0",
+        "contactShadow": "2157e76f86fa98655f88c64bbf16903c6d2962e88691716a6f652f2f240fc968",
+        "contactShadowSvg": "05aec9ed1c07096ecc441500eca1d82da4d1b751e73d7420b262d7ac7c4b9e7e"
+      },
+      "framePairHash": "a2a8d6c426f9d2e6777947d9f7eb65f923d546f0a86ef73c62cfa9a2da16422f",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "e",
+        "w"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/opposed.png",
+        "sourceExtractionSha256": "669a9b12f452dc1bf57d669cb19ffcebd9a28a9c44277a567753b6963f50786c",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 30688,
+        "visualSource": "imagegen-final-authority"
+      }
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.opposed.s",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.opposed.s.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.opposed.s.contact-shadow",
+      "topology": "opposed",
+      "facing": "s",
+      "edgeSet": "ns",
+      "outputDirections": [
+        "s"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.s.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.s.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.s.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.s.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 68,
+          "y": 196,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 136,
+          "y": 392,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 64,
+          "y": 192,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 128,
+          "y": 384,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "4d8c4ec4f7582813fcf14080fdfb199d32625206b724af7faf42c719a555d00e",
+          "2x": "3e37e914188282880617f6e700989808db790295eb103bc1a99f7a99486b3fb3"
+        },
+        "contactShadow": {
+          "1x": "ad04a9228c8e888c8b398f602408eaaeae4a2deadc10b67aa7201cd170a183d6",
+          "2x": "7b42b4f90670992cc23a06a8a09188c347d1eed342d951f74afc18470ece0340"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "c26ffc986c3fdb450ea65abb10e434390ffa77d3aebb7e0fefe0c84c34c43baa",
+        "bodySvg": "183bb2b078e47c68f79dabbb9f989e4bf69d06134536770cb019e9f850e8d515",
+        "contactShadow": "a792b048601f3cefed24cbad07c477e25e501c02a305d8972172ff5796474b2b",
+        "contactShadowSvg": "e56372b48e7df805d27dc553e81f6d0fa442fb6bb16fc002b13fa96c383042bb"
+      },
+      "framePairHash": "81cfbe8736e804c4eb95d4f2b2136d9a70e8466a51bbf75ac9d23c688c0d11af",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "n",
+        "s"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/opposed.png",
+        "sourceExtractionSha256": "669a9b12f452dc1bf57d669cb19ffcebd9a28a9c44277a567753b6963f50786c",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 30688,
+        "visualSource": "imagegen-final-authority"
+      }
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.opposed.w",
+      "bodyFrameId": "asset.building.transport-belt.v5.fireseed.opposed.w.body",
+      "contactShadowFrameId": "asset.building.transport-belt.v5.fireseed.opposed.w.contact-shadow",
+      "topology": "opposed",
+      "facing": "w",
+      "edgeSet": "ew",
+      "outputDirections": [
+        "w"
+      ],
+      "sourceMasterSize": [
+        224,
+        224
+      ],
+      "bodySourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.w.body.svg",
+      "bodySourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.w.body.png",
+      "contactShadowSourceSvg": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.w.contact-shadow.svg",
+      "contactShadowSourceMaster": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/masters/asset.building.transport-belt.v5.fireseed.opposed.w.contact-shadow.png",
+      "atlas": {
+        "body": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/body@2x.png"
+        },
+        "contactShadow": {
+          "1x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@1x.png",
+          "2x": "assets/generated/atlases/atlas.sprite.v5-conveyor-seven-state-runtime-v1/contact-shadow@2x.png"
+        }
+      },
+      "frameRectByDensity": {
+        "1x": {
+          "x": 132,
+          "y": 196,
+          "w": 56,
+          "h": 56
+        },
+        "2x": {
+          "x": 264,
+          "y": 392,
+          "w": 112,
+          "h": 112
+        }
+      },
+      "packedCellByDensity": {
+        "1x": {
+          "x": 128,
+          "y": 192,
+          "w": 64,
+          "h": 64
+        },
+        "2x": {
+          "x": 256,
+          "y": 384,
+          "w": 128,
+          "h": 128
+        }
+      },
+      "hashByDensity": {
+        "body": {
+          "1x": "b818d2ad839026f49356e3e4163e3644eda348114e974c3920515d3292906ec9",
+          "2x": "cecd7256d91ba830692ac8b6dedca45ae530dbd3ddb0d88cff3fcda3701653b7"
+        },
+        "contactShadow": {
+          "1x": "dd9e86d7472de2eccfbff98e473a76e107305fee24f8d33a7ce234b31e5d1b23",
+          "2x": "506d7c4730e4283e8637d817f5e828329d8a9fc5c4698e2096d071cbd0139507"
+        }
+      },
+      "pivotByDensity": {
+        "1x": [
+          28,
+          28
+        ],
+        "2x": [
+          56,
+          56
+        ]
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceHashes": {
+        "body": "01c46e8eb91108ce977ab4d37175fac06d5e22f6b6f05af7e580d0bc9ca8eb4f",
+        "bodySvg": "70aeb74c00600670f28f07f2372a55c3e106172a644d1993d672b3f60b990b54",
+        "contactShadow": "2157e76f86fa98655f88c64bbf16903c6d2962e88691716a6f652f2f240fc968",
+        "contactShadowSvg": "092210defdde6e9afe6e4338f4a2be1a8480d00cdcf9170ee2fd26285b5064e8"
+      },
+      "framePairHash": "6eb5d82f6a4bd8e0a1eebdaffc0a9cf4162ce1c50bb8e7dd187d060624a337e7",
+      "densityScaleByDensity": {
+        "1x": 1,
+        "2x": 2
+      },
+      "sourceMasterToDensity": true,
+      "upscaleFrom1x": false,
+      "visualConnectionEdges": [
+        "e",
+        "w"
+      ],
+      "visualSource": "imagegen-final-authority",
+      "imagegenAuthority": {
+        "sourceExtraction": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/imagegen-final-authority/extracted/opposed.png",
+        "sourceExtractionSha256": "669a9b12f452dc1bf57d669cb19ffcebd9a28a9c44277a567753b6963f50786c",
+        "geometryMask": "canonical-open-edge-alpha-contract",
+        "derivedBodyPixels": 30688,
+        "visualSource": "imagegen-final-authority"
+      }
+    }
+  ],
+  "visualSource": "imagegen-final-authority",
+  "provenancePath": "assets/source/sprites/v5-conveyor-seven-state-runtime-v1/provenance.json",
+  "activeAtlasOnly": true,
+  "atlasHashes": {
+    "body1x": "77db763d8fc5dac9fded8d92464fb776e6c77a8176a918ce600a7f6254de1f74",
+    "body2x": "695aab5f5cca65217e03f21a81cdbf7515f78be2569b98afcdd615fd07fefb6e",
+    "contact-shadow1x": "5625a840d19921604c6d0d5eb25b11655c309cbb45521a1c25522a25e4ee2999",
+    "contact-shadow2x": "f11cfe6dd4828c125ce777f24f1ccf41fd16bb7900581a73b9b77bdd6f448913"
+  },
+  "frameDataSha256": "58107172f7bc22631361fd7fbb43cfd989a633622a3603fd9a6c04ae27bb8532",
+  "stableFrameOrder": [
+    "asset.building.transport-belt.v5.fireseed.straight.ns",
+    "asset.building.transport-belt.v5.fireseed.straight.ew",
+    "asset.building.transport-belt.v5.fireseed.corner.ne",
+    "asset.building.transport-belt.v5.fireseed.corner.es",
+    "asset.building.transport-belt.v5.fireseed.corner.sw",
+    "asset.building.transport-belt.v5.fireseed.corner.wn",
+    "asset.building.transport-belt.v5.fireseed.merge.n",
+    "asset.building.transport-belt.v5.fireseed.merge.e",
+    "asset.building.transport-belt.v5.fireseed.merge.s",
+    "asset.building.transport-belt.v5.fireseed.merge.w",
+    "asset.building.transport-belt.v5.fireseed.merge.cross",
+    "asset.building.transport-belt.v5.fireseed.opposed.n",
+    "asset.building.transport-belt.v5.fireseed.opposed.e",
+    "asset.building.transport-belt.v5.fireseed.opposed.s",
+    "asset.building.transport-belt.v5.fireseed.opposed.w"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.extraction-buildings",
+  "algorithm": "sha256",
+  "bodyAtlas": "fa0fe4a4814a9b666b0316b5a982cc380b98caca4fea8e87535c467ac81b2e61",
+  "contactShadowAtlas": "1474e73a7488de141b54d67ac0842cb20e177bf1248cc4936513c1bd46778a26",
+  "frames": [
+    {
+      "frameId": "asset.building.extractor.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.contact-shadow.png",
+      "contentHash": "f7a75e219570c7b878a754a9d4922c49a62db1e637cd6efd536d89c4a49706cb",
+      "shadowHash": "0ffbf24ca626839089fe55c79eff03e881445753f3ffd9cec2d8e84a3585fded",
+      "packedFrameHash": "748d54bdbfd425439142671ae42fea3ebee74b705f4891198c1af0a551080bd1",
+      "contactShadowFrameHash": "883a8e4cc9ef828ec5ad06c0b8d2ce0a5902a22417ec3ed2fdc7746f8a99917a",
+      "framePairHash": "748d54bdbfd425439142671ae42fea3ebee74b705f4891198c1af0a551080bd1"
+    },
+    {
+      "frameId": "asset.building.extractor.deep-mine.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.deep-mine.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.deep-mine.contact-shadow.png",
+      "contentHash": "e486261224abba7c56a4a127fc0f8ce2b3c05e02daa28d75d0afcd796ae7c224",
+      "shadowHash": "af78ecd656fc0226acc0c13cc45ce5e5d9a439edc648dbba08380aa89dcdf744",
+      "packedFrameHash": "2853e0b95cfdb08e5f07a21aa88aa8c918145f2c706ab7cd00a63b25f1b24dce",
+      "contactShadowFrameHash": "074fb3c06c0d1c8236dab0920e331038962c5ee9896af1af967ee3879acd197a",
+      "framePairHash": "2853e0b95cfdb08e5f07a21aa88aa8c918145f2c706ab7cd00a63b25f1b24dce"
+    },
+    {
+      "frameId": "asset.building.extractor.forestry.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.forestry.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.forestry.contact-shadow.png",
+      "contentHash": "95784f27d1d8da34be49f52a6afd3786fb72d3e5f2666f8aa06c4dea1333e8f8",
+      "shadowHash": "fee382ae7b472c1d389fd9c8e4cc2a680d410466b445d68b56a6ca172c62ad91",
+      "packedFrameHash": "fe3fea93a25fe586293f32acfad1dcdf53b60d3525152a7069cefe673dbe8768",
+      "contactShadowFrameHash": "2e26d71834f5ae58dce72c990fbef8cba836c442e53f4539f7b9c43a7bf93fe2",
+      "framePairHash": "fe3fea93a25fe586293f32acfad1dcdf53b60d3525152a7069cefe673dbe8768"
+    },
+    {
+      "frameId": "asset.building.extractor.surface-mine.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.surface-mine.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.surface-mine.contact-shadow.png",
+      "contentHash": "06365485e408563180c2e28238c198ff78218ffe94eb0a0daa35604d1dcd28d6",
+      "shadowHash": "ce4001ea12cfb16e05431b25d46b3f8ee4354146f249bc421b38a9a1866aa6f1",
+      "packedFrameHash": "144727bd8d3a096fe1fac9d14978b6378ac7d1456c4835ca08bc69c7544c871b",
+      "contactShadowFrameHash": "5adb2a2b550bb73bda65d70d89b77933ec5ac3a82a0dc66a098211ef8ff78c3e",
+      "framePairHash": "144727bd8d3a096fe1fac9d14978b6378ac7d1456c4835ca08bc69c7544c871b"
+    }
+  ]
+}

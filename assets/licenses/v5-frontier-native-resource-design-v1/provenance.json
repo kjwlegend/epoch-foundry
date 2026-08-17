@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-frontier-native-resource-design-v1",
+  "classification": "imagegen-final-authority-production-cutouts",
+  "styleEvolution": "Fireseed continuity with more regular stonework, hardwood discipline, cooler mineral accents, early survey classification; no industrial-era leap",
+  "authorities": {
+    "currentExecutablePacket": {
+      "path": "docs/game-design/v5/data/fireseed-frontier-current-executable-v1.json",
+      "sha256": "cf030b880d87a0f5326a4d8ce4c1ef92b15c7b7f61993ad5f70ade7ff24600f8"
+    },
+    "catalog": {
+      "path": "docs/game-design/v5/31-world-resource-node-catalog.md",
+      "sha256": "afe5eea492095d02b4be63c7b27b058980166b1b412abf936b96ddf749d1a14d"
+    },
+    "workbook": {
+      "path": "outputs/v5-tech-tree-master-20260812/V5-全量材料科技建筑与配方总表.xlsx",
+      "sha256": "90aa5471d4246db21a938e89c939e8087495ebc58700fd8cabc9ee14cd8a7957"
+    }
+  },
+  "sourceRecords": [
+    {
+      "path": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.iron-surface.body.png",
+      "sha256": "8789f2e772cfafd89243c53af1957fd3e746b4a3ca8825a58b6656b0a171c87f"
+    },
+    {
+      "path": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.iron-ore.world.body.png",
+      "sha256": "260c222e916f360c4c258b056f54518243bc23090cd9809dbd9416efe801a931"
+    },
+    {
+      "path": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.iron-ore.icon.body.png",
+      "sha256": "24d915562b99200dbce5e09b57802f39f14590d1353f2e618e811d22c6c68a3e"
+    },
+    {
+      "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/sources/extracted/limestone-triptych.png",
+      "sha256": "beb72f0b7f1b88f363224afdbd0352631e10c469856fcbd3aa7cba1f177f0e34"
+    },
+    {
+      "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/sources/extracted/quartz-sand-triptych.png",
+      "sha256": "806a3f6f937b6f5ea13d5242fc6d8b0e65a159ca0d8e7632cb7acd15c6273027"
+    },
+    {
+      "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/sources/extracted/sulfur-clay-triptych.png",
+      "sha256": "981e7459abf9d0c196673d4dc8f1b1c6ba869cc8a2adde13bd700fa139e12b3b"
+    },
+    {
+      "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/sources/extracted/hardwood-triptych.png",
+      "sha256": "69b4ef678fa7bf919492450c856dae9b8449744ca27cdcd2a5a629fc49027e0f"
+    },
+    {
+      "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/sources/extracted/mineral-fiber-triptych.png",
+      "sha256": "f5b05774890271da57990710417c7f322a63e5319534dc2955530e71d0fe95e5"
+    }
+  ],
+  "records": [
+    {
+      "slug": "iron-ore",
+      "nameZh": "铁矿",
+      "itemId": "item.iron-ore",
+      "resourceNodeId": "resource-node.iron-surface",
+      "resourceNodeIdStatus": "current-executable",
+      "nodeAssetId": "asset.world.resource-node.iron-surface",
+      "sourceMode": "accepted-existing-independent-masters",
+      "visual": "冷灰铁质母岩、银灰断面与深色围岩；沿用已验收当前身份",
+      "itemWorldAssetId": "asset.item.iron-ore.world",
+      "itemIconAssetId": "asset.item.iron-ore.icon",
+      "nodeIconAssetId": "asset.world.resource-node.iron-surface.compact-icon",
+      "shadowAssetId": "asset.world.resource-node.iron-surface.contact-shadow",
+      "masters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.iron-ore.world-node.master-1024.png",
+          "sha256": "8789f2e772cfafd89243c53af1957fd3e746b4a3ca8825a58b6656b0a171c87f"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.iron-ore.raw-item.master-1024.png",
+          "sha256": "260c222e916f360c4c258b056f54518243bc23090cd9809dbd9416efe801a931"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.iron-ore.compact-icon.master-1024.png",
+          "sha256": "24d915562b99200dbce5e09b57802f39f14590d1353f2e618e811d22c6c68a3e"
+        }
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/asset.world.resource-node.iron-surface.contact-shadow.master-1024.png",
+        "sha256": "bbada57a751cf1be9baf157075205bea5ed70516d30f44184d6dbdedd3d4b0bb"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "slug": "limestone",
+      "nameZh": "石灰岩",
+      "itemId": "item.frontier.limestone",
+      "resourceNodeId": "resource-node.frontier.limestone",
+      "resourceNodeIdStatus": "current-executable",
+      "nodeAssetId": "asset.world.resource-node.frontier.limestone",
+      "sourceMode": "independent-imagegen-triptych",
+      "visual": "暖灰白分层石灰岩台地、粉化边缘与浅色碎块",
+      "itemWorldAssetId": "asset.item.frontier.limestone.world",
+      "itemIconAssetId": "asset.item.frontier.limestone.icon",
+      "nodeIconAssetId": "asset.world.resource-node.frontier.limestone.compact-icon",
+      "shadowAssetId": "asset.world.resource-node.frontier.limestone.contact-shadow",
+      "masters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.limestone.world-node.master-1024.png",
+          "sha256": "3f7410f9cb1bffdbba17050f591aaa4e6cdefb2095e01f582ce8b44215226988"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.limestone.raw-item.master-1024.png",
+          "sha256": "113968657ad6eca30f54e083b8f2acfedb5d8f13f090a15369c9fb52d71b503b"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.limestone.compact-icon.master-1024.png",
+          "sha256": "4dfac77b50a43bdd04f086eb79b71aec99bf9cf7877cbd9d71e0920324de421f"
+        }
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/asset.world.resource-node.frontier.limestone.contact-shadow.master-1024.png",
+        "sha256": "3b76394e02a577f287b599f0e747c8a35f685129462a4e4bcc01ff0bb46ea024"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "slug": "quartz-sand",
+      "nameZh": "石英砂",
+      "itemId": "item.frontier.quartz-sand",
+      "resourceNodeId": "resource-node.frontier.quartz-sand",
+      "resourceNodeIdStatus": "current-executable",
+      "nodeAssetId": "asset.world.resource-node.frontier.quartz-sand",
+      "sourceMode": "independent-imagegen-triptych",
+      "visual": "风筛暖沙、乳白石英卵石与可读砂纹；区别于盐晶",
+      "itemWorldAssetId": "asset.item.frontier.quartz-sand.world",
+      "itemIconAssetId": "asset.item.frontier.quartz-sand.icon",
+      "nodeIconAssetId": "asset.world.resource-node.frontier.quartz-sand.compact-icon",
+      "shadowAssetId": "asset.world.resource-node.frontier.quartz-sand.contact-shadow",
+      "masters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.quartz-sand.world-node.master-1024.png",
+          "sha256": "90cbb5484554e4b74932793749a77d1bb2e3ad8c78f65f5491a415a090e772b7"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.quartz-sand.raw-item.master-1024.png",
+          "sha256": "9d09160d708ad4434c02dddd0685e901481846731ef2a46afd4b69d4ce635156"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.quartz-sand.compact-icon.master-1024.png",
+          "sha256": "19a1931b551edc1645bc76cdd68e6b4b61d6edadf7a1f3e431260f423fc05ee2"
+        }
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/asset.world.resource-node.frontier.quartz-sand.contact-shadow.master-1024.png",
+        "sha256": "3aa7f3f764e6fc1f45670f00a773046c1bc7dbae925f12d0ab5ba3aae92488b0"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "slug": "sulfur-clay",
+      "nameZh": "硫质黏土",
+      "itemId": "item.frontier.sulfur-clay",
+      "resourceNodeId": "resource-node.frontier.sulfur-clay",
+      "resourceNodeIdStatus": "current-executable",
+      "nodeAssetId": "asset.world.resource-node.frontier.sulfur-clay",
+      "sourceMode": "independent-imagegen-triptych",
+      "visual": "哑光赭黄黏土、浅硫脉与灰石围边；无金属高光",
+      "itemWorldAssetId": "asset.item.frontier.sulfur-clay.world",
+      "itemIconAssetId": "asset.item.frontier.sulfur-clay.icon",
+      "nodeIconAssetId": "asset.world.resource-node.frontier.sulfur-clay.compact-icon",
+      "shadowAssetId": "asset.world.resource-node.frontier.sulfur-clay.contact-shadow",
+      "masters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.sulfur-clay.world-node.master-1024.png",
+          "sha256": "6528e5a597393fe276085f835c169eadcdeb3486703089c56d9309dd7de717f5"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.sulfur-clay.raw-item.master-1024.png",
+          "sha256": "f8bbbff1cca065cea93e69b1412573dcd5648ceba3964d425c920a9a403bf307"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.sulfur-clay.compact-icon.master-1024.png",
+          "sha256": "da4b9aba02452b1547e06b9f6dc35d74e971331aa3767d9148fb2becd72e0b1d"
+        }
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/asset.world.resource-node.frontier.sulfur-clay.contact-shadow.master-1024.png",
+        "sha256": "325b97b2a180a1f29d71d06ab04fef13d3d33fea182d2293a8a33b9f7b6c2f09"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "slug": "hardwood",
+      "nameZh": "硬木",
+      "itemId": "item.frontier.hardwood",
+      "resourceNodeId": "resource-node.frontier.hardwood",
+      "resourceNodeIdStatus": "current-executable",
+      "nodeAssetId": "asset.world.resource-node.frontier.hardwood",
+      "sourceMode": "independent-imagegen-triptych",
+      "visual": "深红褐成熟硬木林、密直纹理与规整粗加工材",
+      "itemWorldAssetId": "asset.item.frontier.hardwood.world",
+      "itemIconAssetId": "asset.item.frontier.hardwood.icon",
+      "nodeIconAssetId": "asset.world.resource-node.frontier.hardwood.compact-icon",
+      "shadowAssetId": "asset.world.resource-node.frontier.hardwood.contact-shadow",
+      "masters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.hardwood.world-node.master-1024.png",
+          "sha256": "1a6bf8a3d8cbf729a61c649e945d9aa3ab63bee5cdc8d320b30dfc137ba33389"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.hardwood.raw-item.master-1024.png",
+          "sha256": "53002b9b8c67a767e5f6e18b14d4776db7e846c4ef91c55ced9adef6c6866e09"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.hardwood.compact-icon.master-1024.png",
+          "sha256": "2da8848d0de873d86a93471833708373d350ef1b458d30ca6f56d22a5557fae0"
+        }
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/asset.world.resource-node.frontier.hardwood.contact-shadow.master-1024.png",
+        "sha256": "f6cd3e295ae098372123bcdac0edae26a842692ed8cfeb16dc42d6bc778e2220"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "slug": "mineral-fiber",
+      "nameZh": "矿物纤维",
+      "itemId": "item.frontier.mineral-fiber",
+      "resourceNodeId": "resource-node.frontier.mineral-fiber",
+      "resourceNodeIdStatus": "current-executable",
+      "nodeAssetId": "asset.world.resource-node.frontier.mineral-fiber",
+      "sourceMode": "independent-imagegen-triptych",
+      "visual": "深板岩围岩中的蓝灰丝状矿脉；区别于植物纤维",
+      "itemWorldAssetId": "asset.item.frontier.mineral-fiber.world",
+      "itemIconAssetId": "asset.item.frontier.mineral-fiber.icon",
+      "nodeIconAssetId": "asset.world.resource-node.frontier.mineral-fiber.compact-icon",
+      "shadowAssetId": "asset.world.resource-node.frontier.mineral-fiber.contact-shadow",
+      "masters": {
+        "world-node": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.mineral-fiber.world-node.master-1024.png",
+          "sha256": "4ed682c6f0dbf650b33f8dad39edf2ceedaf3c24ee8e5fa9ea244f389a013626"
+        },
+        "raw-item": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.mineral-fiber.raw-item.master-1024.png",
+          "sha256": "3c5b7dd400d2cc5ef0e6aacde6e572519d499b1c25574f401ac47b79b1c64ecf"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/item.frontier.mineral-fiber.compact-icon.master-1024.png",
+          "sha256": "5c7d463e9c981d14ccecf4c48d01f63a78c1d09f9c0f487e7387ea286d63308e"
+        }
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-frontier-native-resource-design-v1/masters/asset.world.resource-node.frontier.mineral-fiber.contact-shadow.master-1024.png",
+        "sha256": "f6cd3e295ae098372123bcdac0edae26a842692ed8cfeb16dc42d6bc778e2220"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    }
+  ],
+  "productionMethod": "five independent ImageGen triptychs copied into workspace, official remove_chroma_key workflow, separate 1024 role masters; accepted iron masters reused; deterministic shadows and direct 1x/2x",
+  "runtimeIdPolicy": "all six exact ResourceNode and consumer asset IDs come from the accepted current-executable packet; no inference, alias, or generic fallback"
+}

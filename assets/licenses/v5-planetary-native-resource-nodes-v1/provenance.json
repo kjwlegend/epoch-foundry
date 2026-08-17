@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-planetary-native-resource-nodes-v1",
+  "classification": "imagegen-final-authority-production-cutouts",
+  "sourceReviewFamily": "v5-planetary-era-visual-preproduction-v1",
+  "imagegenCalls": "six independent built-in ImageGen calls; one identity per current natural node",
+  "modificationChain": [
+    "copy accepted review source bytes into production source family",
+    "deterministic border chroma extraction and transparent-RGB cleanup",
+    "normalize independent 1024 body master",
+    "derive separate non-authoritative contact shadow and compact identity icon",
+    "direct 1024 master downsample to independent 1x and 2x frames"
+  ],
+  "authority": {
+    "path": "docs/game-design/v5/data/planetary-current-executable-v1.json",
+    "sha256": "196feee3d360663f57ce085823d2797f159e6ffbe39647e95aed8a3e13524148"
+  },
+  "workbook": {
+    "path": "outputs/v5-tech-tree-master-20260812/V5-全量材料科技建筑与配方总表.xlsx",
+    "declaredSha256": "a0594aa210924e909bfb390721770d82160acd8567f71e54dbff96bea13cfe66",
+    "observedSharedMainSha256": "8aa0393e6cce5206721065834487bef2d08739360dc7e500fb8b02950f419da5",
+    "verificationStatus": "parallel-byte-drift-non-authoritative-for-this-family"
+  },
+  "sources": [
+    {
+      "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/imagegen/item.planetary.algae-biomass.review-source.png",
+      "sha256": "0f818cdecbfdc9c0bb271d50a8cad07b6f41bff9765ad28047ec264af2cc46ce"
+    },
+    {
+      "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/imagegen/item.planetary.basalt-fiber.review-source.png",
+      "sha256": "c786d24a9c6ac513cc62cc29496fa5dede5013484ca60fbd2a5a494aaa6e5c2e"
+    },
+    {
+      "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/imagegen/item.planetary.titanium-sand.review-source.png",
+      "sha256": "4ba42e2226c543d2213895f3737660a0e43cc07f33c4fb0c701277e05c281a27"
+    },
+    {
+      "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/imagegen/item.planetary.atmospheric-nitrogen.review-source.png",
+      "sha256": "05786182cceb5dd3738d606c36cac5df6f874662b3c281ced673e7d09ceb27af"
+    },
+    {
+      "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/imagegen/item.planetary.saline-water.review-source.png",
+      "sha256": "8c308e3fa937d2bbe52b5f0a16b1cb1ddb77b2a1c590a4ac55885affee5ab72e"
+    },
+    {
+      "path": "assets/source/sprites/v5-planetary-native-resource-nodes-v1/sources/imagegen/item.planetary.microbial-culture.review-source.png",
+      "sha256": "9cfc1b6a540808c9ee954df6c865a6e868f4ef9289496a3614b85154fbfe237a"
+    }
+  ],
+  "license": "OpenAI built-in ImageGen output produced for this project; project-owned derived production assets",
+  "restrictions": [
+    "no baked ports",
+    "no arrows",
+    "no cargo",
+    "no state icons",
+    "no gameplay range overlay"
+  ]
+}

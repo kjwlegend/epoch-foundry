@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-starseed-native-resource-nodes-v1",
+  "atlasSetId": "atlas.sprite.v5-starseed-native-resource-nodes-v1",
+  "status": "production-ready-starseed-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "singleAuthority": true,
+  "authority": {
+    "path": "docs/game-design/v5/data/starseed-current-executable-v1.json",
+    "sha256": "ee2055f1cbc5203b977ea947bdf20e7d1dd9159da6f541bc318f7db27091a38b",
+    "status": "ACCEPTED-PRODUCT-FREEZE"
+  },
+  "versionContract": {
+    "contentVersion": "materials.8.0.0-fireseed-frontier-steam-electric-automation-planetary-starseed",
+    "rulesetVersion": "materials.8.0.0-fireseed-frontier-steam-electric-automation-planetary-starseed",
+    "scenarioId": "scenario.mvp.fireseed-frontier-steam-electric-automation-planetary-starseed-100x100",
+    "scenarioVersion": 8,
+    "worldGenerationVersion": 11,
+    "technologyCatalogVersion": "technology-path.current-executable.fireseed-frontier-steam-electric-automation-planetary-starseed-v1",
+    "saveSchemaTarget": "SaveGameV12",
+    "assetManifestIds": [
+      "v5-starseed-native-resource-nodes-v1",
+      "v5-starseed-material-items-v1",
+      "v5-starseed-building-identities-v1"
+    ],
+    "exactTupleRequired": true,
+    "mismatchedTuplePolicy": "reject-fail-closed-preserve-raw"
+  },
+  "currentCoverageCount": 6,
+  "holdPublishedCount": 0,
+  "records": [
+    {
+      "resourceNodeId": "resource-node.starseed.regolith-simulant",
+      "labels": {
+        "zh-CN": "星壤矿床",
+        "en": "Regolith-simulant deposit"
+      },
+      "outputItemId": "item.starseed.regolith-simulant",
+      "behavior": "source.continuous",
+      "extractionGroupId": "extraction-group.starseed.regolith-simulant",
+      "extractorBuildingId": "building.starseed.regolith-harvester",
+      "extractionProfile": {
+        "intervalTicks": 220,
+        "outputAmount": 1,
+        "coverageMode": "all-authoritative-occupied-anchor-cells-must-match-resource"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "cluster": {
+        "kind": "seeded-regolith-simulant-deposit",
+        "minimumContiguousCells": 2,
+        "maximumContiguousCells": 6
+      },
+      "fixedGuarantee": {
+        "positions": [
+          {
+            "x": -14,
+            "y": -28
+          },
+          {
+            "x": -13,
+            "y": -28
+          }
+        ]
+      },
+      "revealTechnologyId": null,
+      "unlockTechnologyId": "technology.starseed.gather.01-regolith-harvesting",
+      "bootstrapPolicy": "revealed-after-planetary-to-starseed-transition-commit; extraction-locked-until-technology",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assets": {
+        "assetSetId": "asset.world.resource-node.starseed.regolith-simulant",
+        "bodyAssetId": "asset.world.resource-node.starseed.regolith-simulant.body",
+        "contactShadowAssetId": "asset.world.resource-node.starseed.regolith-simulant.contact-shadow",
+        "compactIconAssetId": "asset.world.resource-node.starseed.regolith-simulant.compact-icon",
+        "itemWorldAssetId": "asset.item.starseed.regolith-simulant.world",
+        "itemIconAssetId": "asset.item.starseed.regolith-simulant.icon"
+      },
+      "assetSetId": "asset.world.resource-node.starseed.regolith-simulant",
+      "bodyAssetId": "asset.world.resource-node.starseed.regolith-simulant.body",
+      "contactShadowAssetId": "asset.world.resource-node.starseed.regolith-simulant.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.starseed.regolith-simulant.compact-icon",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.regolith-simulant.body.master-1024.png",
+        "sha256": "28589b1ea7ba583fad8786a1489e8a3a49f539a8e4cf64a79a10ce73f72cff83"
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.regolith-simulant.contact-shadow.master-1024.png",
+        "sha256": "e9a6443e3a0310ae62e474464f8231f24fe3316d7491f98fa26f0826103e43e7"
+      },
+      "compactIconMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.regolith-simulant.compact-icon.master-1024.png",
+        "sha256": "8cdaf084df1c342104d6c75fd445a113c76f01e56415d680868d59e3ee4c4790"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/imagegen/item.starseed.regolith-simulant.imagegen-final-source.png",
+        "sha256": "01f1d80a455e70419bd827a290ca26b37b822e66dac14d725e060c16fb47695b",
+        "extractedPath": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/extracted/item.starseed.regolith-simulant.extracted.png",
+        "extractedSha256": "bcb000414c996e77034118a8854f0099aa9d8624fa896da1eeefce997aafb140",
+        "imagegenFinalAuthority": true
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.starseed.helium-3",
+      "labels": {
+        "zh-CN": "氦三气穴",
+        "en": "Helium-3 pocket"
+      },
+      "outputItemId": "item.starseed.helium-3",
+      "behavior": "source.continuous",
+      "extractionGroupId": "extraction-group.starseed.helium-3",
+      "extractorBuildingId": "building.starseed.regolith-harvester",
+      "extractionProfile": {
+        "intervalTicks": 240,
+        "outputAmount": 1,
+        "coverageMode": "all-authoritative-occupied-anchor-cells-must-match-resource"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "cluster": {
+        "kind": "seeded-helium-three-pocket",
+        "minimumContiguousCells": 2,
+        "maximumContiguousCells": 6
+      },
+      "fixedGuarantee": {
+        "positions": [
+          {
+            "x": -6,
+            "y": -28
+          },
+          {
+            "x": -5,
+            "y": -28
+          }
+        ]
+      },
+      "revealTechnologyId": null,
+      "unlockTechnologyId": "technology.starseed.gather.01-regolith-harvesting",
+      "bootstrapPolicy": "revealed-after-planetary-to-starseed-transition-commit; extraction-locked-until-technology",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assets": {
+        "assetSetId": "asset.world.resource-node.starseed.helium-3",
+        "bodyAssetId": "asset.world.resource-node.starseed.helium-3.body",
+        "contactShadowAssetId": "asset.world.resource-node.starseed.helium-3.contact-shadow",
+        "compactIconAssetId": "asset.world.resource-node.starseed.helium-3.compact-icon",
+        "itemWorldAssetId": "asset.item.starseed.helium-3.world",
+        "itemIconAssetId": "asset.item.starseed.helium-3.icon"
+      },
+      "assetSetId": "asset.world.resource-node.starseed.helium-3",
+      "bodyAssetId": "asset.world.resource-node.starseed.helium-3.body",
+      "contactShadowAssetId": "asset.world.resource-node.starseed.helium-3.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.starseed.helium-3.compact-icon",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.helium-3.body.master-1024.png",
+        "sha256": "46da56dfd100a77383a70c28bf6d5ea45f8a19f072a2d4e3412e2e5854e61007"
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.helium-3.contact-shadow.master-1024.png",
+        "sha256": "7eb02fbf193e314b329f25224ab1f7b54608e1fa2328b672bf813ef2590cce99"
+      },
+      "compactIconMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.helium-3.compact-icon.master-1024.png",
+        "sha256": "abd1a5666d7e2a03ef1e1746070ad1d5e31a5480d3c7630146f4f380d7991af2"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/imagegen/item.starseed.helium-3.imagegen-final-source.png",
+        "sha256": "6e1207e2fa0421a6a3de81b60e7e372b36b2d91b535bb22e7e996e5e774c9f40",
+        "extractedPath": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/extracted/item.starseed.helium-3.extracted.png",
+        "extractedSha256": "d81cf3437f249c664d7a78d57cb05352b0d29f4af793ad5cd6851ebe9df5fed1",
+        "imagegenFinalAuthority": true
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.starseed.superconductive-ore",
+      "labels": {
+        "zh-CN": "超导矿砂脉",
+        "en": "Superconductive-ore seam"
+      },
+      "outputItemId": "item.starseed.superconductive-ore",
+      "behavior": "source.continuous",
+      "extractionGroupId": "extraction-group.starseed.superconductive-ore",
+      "extractorBuildingId": "building.starseed.extractor-superconductive-ore",
+      "extractionProfile": {
+        "intervalTicks": 260,
+        "outputAmount": 1,
+        "coverageMode": "all-authoritative-occupied-anchor-cells-must-match-resource"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "cluster": {
+        "kind": "seeded-superconductive-ore-seam",
+        "minimumContiguousCells": 1,
+        "maximumContiguousCells": 4
+      },
+      "fixedGuarantee": {
+        "positions": [
+          {
+            "x": 0,
+            "y": -28
+          }
+        ]
+      },
+      "revealTechnologyId": "technology.starseed.gather.02-helium-three-extraction",
+      "unlockTechnologyId": "technology.starseed.gather.02-helium-three-extraction",
+      "bootstrapPolicy": "hidden-until-reveal-and-extraction-technology",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assets": {
+        "assetSetId": "asset.world.resource-node.starseed.superconductive-ore",
+        "bodyAssetId": "asset.world.resource-node.starseed.superconductive-ore.body",
+        "contactShadowAssetId": "asset.world.resource-node.starseed.superconductive-ore.contact-shadow",
+        "compactIconAssetId": "asset.world.resource-node.starseed.superconductive-ore.compact-icon",
+        "itemWorldAssetId": "asset.item.starseed.superconductive-ore.world",
+        "itemIconAssetId": "asset.item.starseed.superconductive-ore.icon"
+      },
+      "assetSetId": "asset.world.resource-node.starseed.superconductive-ore",
+      "bodyAssetId": "asset.world.resource-node.starseed.superconductive-ore.body",
+      "contactShadowAssetId": "asset.world.resource-node.starseed.superconductive-ore.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.starseed.superconductive-ore.compact-icon",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.superconductive-ore.body.master-1024.png",
+        "sha256": "e2112285d5c80dc5f100421d699bf1dc8be4dbe1117b026f7e8565ef2002a4ae"
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.superconductive-ore.contact-shadow.master-1024.png",
+        "sha256": "aac7e76021261c04a3983fbe58cd6549aacaec478c07051ae688f104a396c4bd"
+      },
+      "compactIconMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.superconductive-ore.compact-icon.master-1024.png",
+        "sha256": "441489e0c094aed2b9fe704dcf2453574d8999536d57ab60d175ba2e3f8d01bb"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/imagegen/item.starseed.superconductive-ore.imagegen-final-source.png",
+        "sha256": "c8e588cb9d0e2bfc54e23e6010d2bf68a76c423ac391954164dbcbeaba58f4ad",
+        "extractedPath": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/extracted/item.starseed.superconductive-ore.extracted.png",
+        "extractedSha256": "d0b2714ef0b47e9ffc715bc38b88a0fe2851ada8a1c77ba270982ec8d26c9261",
+        "imagegenFinalAuthority": true
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.starseed.stellar-ice",
+      "labels": {
+        "zh-CN": "恒星冰簇",
+        "en": "Stellar-ice cluster"
+      },
+      "outputItemId": "item.starseed.stellar-ice",
+      "behavior": "source.continuous",
+      "extractionGroupId": "extraction-group.starseed.stellar-ice",
+      "extractorBuildingId": "building.starseed.extractor-stellar-ice",
+      "extractionProfile": {
+        "intervalTicks": 280,
+        "outputAmount": 1,
+        "coverageMode": "all-authoritative-occupied-anchor-cells-must-match-resource"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "cluster": {
+        "kind": "seeded-stellar-ice-cluster",
+        "minimumContiguousCells": 2,
+        "maximumContiguousCells": 6
+      },
+      "fixedGuarantee": {
+        "positions": [
+          {
+            "x": -14,
+            "y": -18
+          },
+          {
+            "x": -14,
+            "y": -17
+          }
+        ]
+      },
+      "revealTechnologyId": "technology.starseed.gather.03-superconductive-sorting",
+      "unlockTechnologyId": "technology.starseed.gather.03-superconductive-sorting",
+      "bootstrapPolicy": "hidden-until-reveal-and-extraction-technology",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assets": {
+        "assetSetId": "asset.world.resource-node.starseed.stellar-ice",
+        "bodyAssetId": "asset.world.resource-node.starseed.stellar-ice.body",
+        "contactShadowAssetId": "asset.world.resource-node.starseed.stellar-ice.contact-shadow",
+        "compactIconAssetId": "asset.world.resource-node.starseed.stellar-ice.compact-icon",
+        "itemWorldAssetId": "asset.item.starseed.stellar-ice.world",
+        "itemIconAssetId": "asset.item.starseed.stellar-ice.icon"
+      },
+      "assetSetId": "asset.world.resource-node.starseed.stellar-ice",
+      "bodyAssetId": "asset.world.resource-node.starseed.stellar-ice.body",
+      "contactShadowAssetId": "asset.world.resource-node.starseed.stellar-ice.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.starseed.stellar-ice.compact-icon",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.stellar-ice.body.master-1024.png",
+        "sha256": "572c373182d1b1e38c9b36b2e89f486ead93210aa32375b23b7547d91529efe8"
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.stellar-ice.contact-shadow.master-1024.png",
+        "sha256": "6e38b3ef52bc43961713819dc8e653618787446b1a646bbb52f14f8e06b31430"
+      },
+      "compactIconMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.stellar-ice.compact-icon.master-1024.png",
+        "sha256": "15cc5343421e35f490c756f4d7a688c620b3c8faf6bd05eb6fdff515e2650a71"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/imagegen/item.starseed.stellar-ice.imagegen-final-source.png",
+        "sha256": "0f21fc4a6b92c2af62287ff1709dc81053aed9a8ed850e438b2460e329134d66",
+        "extractedPath": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/extracted/item.starseed.stellar-ice.extracted.png",
+        "extractedSha256": "a3decd3334e35a8e40e6f59a38551037b7df223480099ddd272922bd9b708cc6",
+        "imagegenFinalAuthority": true
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.starseed.vacuum-ceramic-dust",
+      "labels": {
+        "zh-CN": "真空陶瓷粉尘带",
+        "en": "Vacuum-ceramic dust field"
+      },
+      "outputItemId": "item.starseed.vacuum-ceramic-dust",
+      "behavior": "source.continuous",
+      "extractionGroupId": "extraction-group.starseed.vacuum-ceramic-dust",
+      "extractorBuildingId": "building.starseed.extractor-vacuum-ceramic-dust",
+      "extractionProfile": {
+        "intervalTicks": 300,
+        "outputAmount": 1,
+        "coverageMode": "all-authoritative-occupied-anchor-cells-must-match-resource"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "cluster": {
+        "kind": "seeded-vacuum-ceramic-dust-field",
+        "minimumContiguousCells": 2,
+        "maximumContiguousCells": 6
+      },
+      "fixedGuarantee": {
+        "positions": [
+          {
+            "x": -6,
+            "y": -18
+          },
+          {
+            "x": -6,
+            "y": -17
+          }
+        ]
+      },
+      "revealTechnologyId": "technology.starseed.gather.04-stellar-ice-drilling",
+      "unlockTechnologyId": "technology.starseed.gather.04-stellar-ice-drilling",
+      "bootstrapPolicy": "hidden-until-reveal-and-extraction-technology",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assets": {
+        "assetSetId": "asset.world.resource-node.starseed.vacuum-ceramic-dust",
+        "bodyAssetId": "asset.world.resource-node.starseed.vacuum-ceramic-dust.body",
+        "contactShadowAssetId": "asset.world.resource-node.starseed.vacuum-ceramic-dust.contact-shadow",
+        "compactIconAssetId": "asset.world.resource-node.starseed.vacuum-ceramic-dust.compact-icon",
+        "itemWorldAssetId": "asset.item.starseed.vacuum-ceramic-dust.world",
+        "itemIconAssetId": "asset.item.starseed.vacuum-ceramic-dust.icon"
+      },
+      "assetSetId": "asset.world.resource-node.starseed.vacuum-ceramic-dust",
+      "bodyAssetId": "asset.world.resource-node.starseed.vacuum-ceramic-dust.body",
+      "contactShadowAssetId": "asset.world.resource-node.starseed.vacuum-ceramic-dust.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.starseed.vacuum-ceramic-dust.compact-icon",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.vacuum-ceramic-dust.body.master-1024.png",
+        "sha256": "92f9f1d585f66d052cbc8b1d338e4b90156dcd11832433cf275a9f3b9184869b"
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.vacuum-ceramic-dust.contact-shadow.master-1024.png",
+        "sha256": "d9aced21b3dcd1df06c81fc64b6954397f4be14415487cc26d5832483e0320d7"
+      },
+      "compactIconMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.vacuum-ceramic-dust.compact-icon.master-1024.png",
+        "sha256": "74b4146bc78f0d11f5d6ed0c0a16f875d4d57ce99ad7f6be5b073f013b2494d5"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/imagegen/item.starseed.vacuum-ceramic-dust.imagegen-final-source.png",
+        "sha256": "7caedc08d710b0043a2cf2cb6b55c52bb5dd23befa0d8611e2d806aa897e5f1c",
+        "extractedPath": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/extracted/item.starseed.vacuum-ceramic-dust.extracted.png",
+        "extractedSha256": "d6e0e5bc0c4a5abd166566f2c38df687dac362a47702ab796d2bc82533459a8e",
+        "imagegenFinalAuthority": true
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.starseed.archive-culture",
+      "labels": {
+        "zh-CN": "档案菌种床",
+        "en": "Archive-culture bed"
+      },
+      "outputItemId": "item.starseed.archive-culture",
+      "behavior": "source.continuous",
+      "extractionGroupId": "extraction-group.starseed.archive-culture",
+      "extractorBuildingId": "building.starseed.extractor-archive-culture",
+      "extractionProfile": {
+        "intervalTicks": 320,
+        "outputAmount": 1,
+        "coverageMode": "all-authoritative-occupied-anchor-cells-must-match-resource"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "cluster": {
+        "kind": "seeded-archive-culture-bed",
+        "minimumContiguousCells": 4,
+        "maximumContiguousCells": 9
+      },
+      "fixedGuarantee": {
+        "positions": [
+          {
+            "x": -1,
+            "y": -18
+          },
+          {
+            "x": 0,
+            "y": -18
+          },
+          {
+            "x": -1,
+            "y": -17
+          },
+          {
+            "x": 0,
+            "y": -17
+          }
+        ]
+      },
+      "revealTechnologyId": "technology.starseed.gather.05-vacuum-ceramic-powder",
+      "unlockTechnologyId": "technology.starseed.gather.05-vacuum-ceramic-powder",
+      "bootstrapPolicy": "hidden-until-reveal-and-extraction-technology",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "assets": {
+        "assetSetId": "asset.world.resource-node.starseed.archive-culture",
+        "bodyAssetId": "asset.world.resource-node.starseed.archive-culture.body",
+        "contactShadowAssetId": "asset.world.resource-node.starseed.archive-culture.contact-shadow",
+        "compactIconAssetId": "asset.world.resource-node.starseed.archive-culture.compact-icon",
+        "itemWorldAssetId": "asset.item.starseed.archive-culture.world",
+        "itemIconAssetId": "asset.item.starseed.archive-culture.icon"
+      },
+      "assetSetId": "asset.world.resource-node.starseed.archive-culture",
+      "bodyAssetId": "asset.world.resource-node.starseed.archive-culture.body",
+      "contactShadowAssetId": "asset.world.resource-node.starseed.archive-culture.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.starseed.archive-culture.compact-icon",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.archive-culture.body.master-1024.png",
+        "sha256": "e428b949fc5a56f17ffc61e3d960518c783f298fdfdd80b90cd63ebc8817dbb4"
+      },
+      "contactShadowMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.archive-culture.contact-shadow.master-1024.png",
+        "sha256": "feaecfea347d5b7952bd2ae4d90fa0384e21d2650ec8881140e6d27cad31a315"
+      },
+      "compactIconMaster": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/masters/asset.world.resource-node.starseed.archive-culture.compact-icon.master-1024.png",
+        "sha256": "99b2a319e7ba8178ff476448b618f2c53f34a0cfc5a0f9069d30f41d14f15596"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/imagegen/item.starseed.archive-culture.imagegen-final-source.png",
+        "sha256": "ade99fdc8f1b004a8db3cf1dccb37ba7ab4a0d37040d44e505808dc27bc9e880",
+        "extractedPath": "assets/source/sprites/v5-starseed-native-resource-nodes-v1/sources/extracted/item.starseed.archive-culture.extracted.png",
+        "extractedSha256": "ba6c1794beb26a19aa127836f4fd19842d5e75efff2b70acc39de8c9721c814a",
+        "imagegenFinalAuthority": true
+      }
+    }
+  ],
+  "frameData": {
+    "body": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/body/frame-data.json",
+      "sha256": "6eb7aa48c4a912d1edd9de1758085aa398b4d5b4fbd163dfc2bdae3677bb4f93"
+    },
+    "contact-shadow": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/contact-shadow/frame-data.json",
+      "sha256": "b788df76ad21b2f5f6cb254ca88ed5d9c3c8b4bc0f325d34e4a27ebe2659ceb9"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/frame-data.json",
+      "sha256": "b5ccc335ddf3c2e135f827728a3fdcd5301a35ae54cd7107df30880cb38779f9"
+    }
+  },
+  "evidence": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/qa/starseed-native-resource-nodes-contact-sheet-1920x1080.png",
+      "sha256": "79d03d0abb79cfbed1c9884db4aa4f41fc2ccb500037a9c291b7cd32d0252da0",
+      "kind": "production-contact-sheet"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/qa/starseed-native-resource-nodes-world-scale-1920x1080.png",
+      "sha256": "020f2b8aa1379dc8521207ef7262a637bc62785818298dcef01ff89c80682130",
+      "kind": "1920x1080-world-scale"
+    }
+  ],
+  "provenance": {
+    "path": "assets/licenses/v5-starseed-native-resource-nodes-v1/provenance.json",
+    "sha256": "f0156dba5131e7cd8cfbab3d2d80e9fc21cef9fd7e5f3b80b5828a76f5f60bd7"
+  },
+  "publicationBoundary": "asset publication is CURRENT-only and fail-closed; Runtime wiring waits for AG-03 exact tuple and AG-05 integration",
+  "nonGoals": [
+    "item-family-publication",
+    "building-family-publication",
+    "HOLD-publication",
+    "filename-inference",
+    "generic-fallback",
+    "alias"
+  ]
+}

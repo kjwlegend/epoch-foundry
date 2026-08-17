@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-steam-raw-item-identities-v1",
+  "role": "compact-icons",
+  "status": "production-current-runtime-publication",
+  "publicationAssetIdsAvailable": true,
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.item.steam.tar-sand.icon",
+    "asset.item.steam.graphite.icon",
+    "asset.item.steam.sulfur-crystal.icon",
+    "asset.item.steam.hot-spring-brine.icon",
+    "asset.item.steam.iron-rich-clay.icon"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/compact-icons/body@1x.png",
+        "sha256": "fca66f68ab402d0481444f77b1b08427affbb827a4c76b4c2f75f0ed94b7d94f",
+        "size": [
+          280,
+          56
+        ]
+      },
+      "densityScale": 1,
+      "logicalFrameSize": [
+        48,
+        48
+      ],
+      "padding": 4,
+      "cellSize": [
+        56,
+        56
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.item.steam.tar-sand.icon",
+          "publicationAssetId": "asset.item.steam.tar-sand.icon",
+          "itemId": "item.steam.tar-sand",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/compact-icons/frames/item.steam.tar-sand.icon@1x.png",
+          "sha256": "037003d24a204d8af617124c61efd58ab82229c99dc6c76535e47b17d59c337d",
+          "rect": [
+            4,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.graphite.icon",
+          "publicationAssetId": "asset.item.steam.graphite.icon",
+          "itemId": "item.steam.graphite",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/compact-icons/frames/item.steam.graphite.icon@1x.png",
+          "sha256": "fc9a92361fb73fc0054f136a0a83a41a6d32f3977b754182d64fc9b745bccda9",
+          "rect": [
+            60,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.sulfur-crystal.icon",
+          "publicationAssetId": "asset.item.steam.sulfur-crystal.icon",
+          "itemId": "item.steam.sulfur-crystal",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/compact-icons/frames/item.steam.sulfur-crystal.icon@1x.png",
+          "sha256": "1f9d99f59209e8027d55aee5f118222be62d5f0aac9413db500ea5f87a93aadb",
+          "rect": [
+            116,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.hot-spring-brine.icon",
+          "publicationAssetId": "asset.item.steam.hot-spring-brine.icon",
+          "itemId": "item.steam.hot-spring-brine",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/compact-icons/frames/item.steam.hot-spring-brine.icon@1x.png",
+          "sha256": "a824d005266cb9093e3ed952f55f4f6a4b2e897cad09f2beeefee94b2306deaa",
+          "rect": [
+            172,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.iron-rich-clay.icon",
+          "publicationAssetId": "asset.item.steam.iron-rich-clay.icon",
+          "itemId": "item.steam.iron-rich-clay",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/compact-icons/frames/item.steam.iron-rich-clay.icon@1x.png",
+          "sha256": "e9a1ebd51d42b1d5ce3daa10a93ed88fad80eeb28cae0ac5240ada3388390873",
+          "rect": [
+            228,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/compact-icons/body@2x.png",
+        "sha256": "7435b91850a6ea6c0bc989acf6b63b14cfb50d0e5a5d9f218a4306744b54c007",
+        "size": [
+          560,
+          112
+        ]
+      },
+      "densityScale": 2,
+      "logicalFrameSize": [
+        48,
+        48
+      ],
+      "padding": 8,
+      "cellSize": [
+        112,
+        112
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.item.steam.tar-sand.icon",
+          "publicationAssetId": "asset.item.steam.tar-sand.icon",
+          "itemId": "item.steam.tar-sand",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/compact-icons/frames/item.steam.tar-sand.icon@2x.png",
+          "sha256": "34865440839b9c7166485a41ffd4e4382222e1b9156039a3d821d6e548a56e60",
+          "rect": [
+            8,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.graphite.icon",
+          "publicationAssetId": "asset.item.steam.graphite.icon",
+          "itemId": "item.steam.graphite",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/compact-icons/frames/item.steam.graphite.icon@2x.png",
+          "sha256": "7cf300a164076b653b96369beea7c98c9788726e7d1decb9d35380ec056e9337",
+          "rect": [
+            120,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.sulfur-crystal.icon",
+          "publicationAssetId": "asset.item.steam.sulfur-crystal.icon",
+          "itemId": "item.steam.sulfur-crystal",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/compact-icons/frames/item.steam.sulfur-crystal.icon@2x.png",
+          "sha256": "a4e8430493c9380a63a61a23587f86a7240aa5bb7b3a8a672a5dc9cb094aaf27",
+          "rect": [
+            232,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.hot-spring-brine.icon",
+          "publicationAssetId": "asset.item.steam.hot-spring-brine.icon",
+          "itemId": "item.steam.hot-spring-brine",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/compact-icons/frames/item.steam.hot-spring-brine.icon@2x.png",
+          "sha256": "31e7e5585a49da7f761c041e66fc4f6dbf4b439d96d57f13fd8746af41c54d49",
+          "rect": [
+            344,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.iron-rich-clay.icon",
+          "publicationAssetId": "asset.item.steam.iron-rich-clay.icon",
+          "itemId": "item.steam.iron-rich-clay",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/compact-icons/frames/item.steam.iron-rich-clay.icon@2x.png",
+          "sha256": "eeb4d496c7b57244e561b14fc1b2a1aac298b4bc0ffa650c7aa177a8fb1e3df9",
+          "rect": [
+            456,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  }
+}

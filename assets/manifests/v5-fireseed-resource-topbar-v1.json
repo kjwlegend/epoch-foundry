@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-fireseed-resource-topbar-v1",
+  "familyId": "v5-fireseed-resource-topbar-v1",
+  "status": "official-asset-chain-candidate",
+  "runtimePublication": false,
+  "integration": false,
+  "failClosed": true,
+  "referenceReview": {
+    "role": "layout-user-review-authority-only-not-icon-crop-source",
+    "active": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/reports/reference-review/fireseed-resource-topbar-review-corrected-1920x1080.png",
+      "sha256": "1e9b195ba3ad3220ce8bae10691adbbd369886b2db01d1747df99fd92be6264b",
+      "size": [
+        1920,
+        1080
+      ],
+      "topbarHeightPx": 48
+    },
+    "layoutApprovalStatus": "pending-user-review",
+    "ag05LayoutConsumable": false,
+    "runtimeLayoutFrozen": false,
+    "report": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/reports/reference-review/visual-review.json",
+    "provenance": "assets/source/ui/v5-fireseed-resource-topbar-v1/reference-review/prompt-provenance.json"
+  },
+  "runtimeIcons": {
+    "stableFrameOrder": [
+      "asset.item.wood.icon",
+      "asset.item.iron-ore.icon",
+      "asset.item.copper-ore.icon",
+      "asset.item.coal.icon",
+      "asset.item.gold-ore.icon"
+    ],
+    "semanticIdRouting": {
+      "asset.item.wood.icon": {
+        "resource": "wood",
+        "frameIndex": 0
+      },
+      "asset.item.iron-ore.icon": {
+        "resource": "iron-ore",
+        "frameIndex": 1
+      },
+      "asset.item.copper-ore.icon": {
+        "resource": "copper-ore",
+        "frameIndex": 2
+      },
+      "asset.item.coal.icon": {
+        "resource": "coal",
+        "frameIndex": 3
+      },
+      "asset.item.gold-ore.icon": {
+        "resource": "gold-ore",
+        "frameIndex": 4
+      }
+    },
+    "atlas": {
+      "1x": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/body@1x.png",
+        "sha256": "1b3da89b6d85cc5e8e6df88a12cdd32204ecf3345d06e61c82cc92be3753af6a",
+        "size": [
+          200,
+          40
+        ],
+        "cell": [
+          40,
+          40
+        ],
+        "padding": 4,
+        "extrusion": 4
+      },
+      "2x": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/body@2x.png",
+        "sha256": "79666c4254efed68e55abd908bd68fab873e99cfc1b661cad18e1dc7f94ea0da",
+        "size": [
+          400,
+          80
+        ],
+        "cell": [
+          80,
+          80
+        ],
+        "padding": 8,
+        "extrusion": 8
+      }
+    },
+    "frameData": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/runtime-icons/frame-data.json",
+      "sha256": "b7d94ef32e3aa3bd0c47a5dab88a0934439b6e498e2b30fecab8f99604e3f8dc"
+    },
+    "provenance": "assets/source/ui/v5-fireseed-resource-topbar-v1/runtime-cutouts/provenance.json",
+    "ag05IconConsumable": true,
+    "runtimeIntegrated": false,
+    "bodyOnly": true,
+    "contactShadow": "none",
+    "noLowResolutionUpscale": true
+  }
+}

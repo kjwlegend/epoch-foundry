@@ -1,0 +1,1265 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-frontier-material-items-v1",
+  "role": "world-items",
+  "status": "production-current-runtime-publication",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.item.frontier.iron-plate.world",
+    "asset.item.frontier.quicklime.world",
+    "asset.item.frontier.glass-blank.world",
+    "asset.item.frontier.sulfur-compound.world",
+    "asset.item.frontier.hardwood-plank.world",
+    "asset.item.frontier.woven-mineral-cloth.world",
+    "asset.item.frontier.structural-frame.world",
+    "asset.item.frontier.mechanical-part.world",
+    "asset.item.frontier.glass-tube.world",
+    "asset.item.frontier.bearing-set.world",
+    "asset.item.frontier.fastener-set.world",
+    "asset.item.frontier.reinforced-panel.world",
+    "asset.item.frontier.pump-core.world",
+    "asset.item.frontier.gear-train.world",
+    "asset.item.frontier.pressure-seal.world",
+    "asset.item.frontier.survey-lens.world",
+    "asset.item.frontier.buffer-cassette.world",
+    "asset.item.frontier.outpost-service-kit.world",
+    "asset.item.frontier.settlement-beam.world",
+    "asset.item.frontier.service-conduit.world",
+    "asset.item.frontier.water-tank.world",
+    "asset.item.frontier.roadbed-slab.world",
+    "asset.item.frontier.repair-crate.world",
+    "asset.item.frontier.frontier-charter.world",
+    "asset.item.frontier.land-survey-map.world",
+    "asset.item.frontier.workshop-permit.world",
+    "asset.item.frontier.field-medicine-kit.world",
+    "asset.item.frontier.settlement-archive.world"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/body@1x.png",
+        "sha256": "669b1b4b735409779d8c71b0c1b7378f25a6281572eb20c2f406af04115f9da5",
+        "size": [
+          560,
+          80
+        ]
+      },
+      "densityScale": 1,
+      "logicalFrameSize": [
+        32,
+        32
+      ],
+      "padding": 4,
+      "cellSize": [
+        40,
+        40
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.item.frontier.iron-plate.world",
+          "itemId": "item.frontier.iron-plate",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.iron-plate.world@1x.png",
+          "sha256": "78e463ae624e54f5d585b5d447ac56d37f03057c922a2a17ad491cc6d904b2a8",
+          "rect": [
+            4,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.quicklime.world",
+          "itemId": "item.frontier.quicklime",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.quicklime.world@1x.png",
+          "sha256": "e4724babc5cacfd79465b6eb280850e514724a06081c8921057481e11470fdbf",
+          "rect": [
+            44,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.glass-blank.world",
+          "itemId": "item.frontier.glass-blank",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.glass-blank.world@1x.png",
+          "sha256": "966cc2c7e0b454ff1ff35c2ba41a15661c1a03e50302b14090ad8e0f0eeb8ae1",
+          "rect": [
+            84,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.sulfur-compound.world",
+          "itemId": "item.frontier.sulfur-compound",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.sulfur-compound.world@1x.png",
+          "sha256": "35df10951f765fbaaa3456f1268f1f068650df9b1cce49c3fe50a0681694df46",
+          "rect": [
+            124,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.hardwood-plank.world",
+          "itemId": "item.frontier.hardwood-plank",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.hardwood-plank.world@1x.png",
+          "sha256": "526364f4d1021968c510ea9d6ec3f31926c86064c9522ba83bcb4410bfc3e632",
+          "rect": [
+            164,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.woven-mineral-cloth.world",
+          "itemId": "item.frontier.woven-mineral-cloth",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.woven-mineral-cloth.world@1x.png",
+          "sha256": "18f2d10f5a9ec281cbf55f6c5e08c2818103190871aafef46b34b5284a2960e2",
+          "rect": [
+            204,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.structural-frame.world",
+          "itemId": "item.frontier.structural-frame",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.structural-frame.world@1x.png",
+          "sha256": "bdeb90aaf5350e4fc9b85c9171eeed09c1a1c5a73581d375adf819c8912a169d",
+          "rect": [
+            244,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.mechanical-part.world",
+          "itemId": "item.frontier.mechanical-part",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.mechanical-part.world@1x.png",
+          "sha256": "0d12e2092a6f32fd1cf8848bbc458b7407fc96b9b208cf93c46a039507e16a10",
+          "rect": [
+            284,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.glass-tube.world",
+          "itemId": "item.frontier.glass-tube",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.glass-tube.world@1x.png",
+          "sha256": "bff58e756992665bc90800c34d6c7087c8956280a197947f528cf2c531ad1199",
+          "rect": [
+            324,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.bearing-set.world",
+          "itemId": "item.frontier.bearing-set",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.bearing-set.world@1x.png",
+          "sha256": "0e8515d886bf73c449de3156ce95cf1b935bc76a6c9553bd703d0e5b7f6a8b16",
+          "rect": [
+            364,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.fastener-set.world",
+          "itemId": "item.frontier.fastener-set",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.fastener-set.world@1x.png",
+          "sha256": "e86ce1b30d868f5293fc5e1c7426dc1c5374b018cd1d44d9932e463996abcea2",
+          "rect": [
+            404,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.reinforced-panel.world",
+          "itemId": "item.frontier.reinforced-panel",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.reinforced-panel.world@1x.png",
+          "sha256": "ee5d5d4ad21f51cead9fb6ce8d27c50183a7eb5bd6bc2fb07cacfc6e68b49d24",
+          "rect": [
+            444,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.pump-core.world",
+          "itemId": "item.frontier.pump-core",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.pump-core.world@1x.png",
+          "sha256": "b3f944c7e1ed88f29be03926fd09660a92ff746c089b81fb433db4063611a90e",
+          "rect": [
+            484,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.gear-train.world",
+          "itemId": "item.frontier.gear-train",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.gear-train.world@1x.png",
+          "sha256": "df8aacc2de7b10bf83b09574e6cd840bf03643c8b5260e58329c288959be2a08",
+          "rect": [
+            524,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.pressure-seal.world",
+          "itemId": "item.frontier.pressure-seal",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.pressure-seal.world@1x.png",
+          "sha256": "964dcd78e3f009f56eb482f1d3eac537ab7df20d7f7c423a753d318221167b05",
+          "rect": [
+            4,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.survey-lens.world",
+          "itemId": "item.frontier.survey-lens",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.survey-lens.world@1x.png",
+          "sha256": "8f4b8ae59b5d224ff732ffb8013ecb9878eca1354145324fc7c67da3d4570bda",
+          "rect": [
+            44,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.buffer-cassette.world",
+          "itemId": "item.frontier.buffer-cassette",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.buffer-cassette.world@1x.png",
+          "sha256": "2a7771171ca4988d7b3acbcd1c0e6c17ef41f422716ed9126908da973e94caf6",
+          "rect": [
+            84,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.outpost-service-kit.world",
+          "itemId": "item.frontier.outpost-service-kit",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.outpost-service-kit.world@1x.png",
+          "sha256": "574d4ca00cf0d590773dadd5fa210d7aedd9dd199249eb37c6a7b6d4c8575830",
+          "rect": [
+            124,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.settlement-beam.world",
+          "itemId": "item.frontier.settlement-beam",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.settlement-beam.world@1x.png",
+          "sha256": "59db7903d00c56f6080124dc4f974c44b5b1d1d089d147deb84ca67bf9608a32",
+          "rect": [
+            164,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.service-conduit.world",
+          "itemId": "item.frontier.service-conduit",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.service-conduit.world@1x.png",
+          "sha256": "1563c675b9ce32de5d9d8b122ed32d56b30068d36894ea401f4ccd9f99a338ee",
+          "rect": [
+            204,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.water-tank.world",
+          "itemId": "item.frontier.water-tank",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.water-tank.world@1x.png",
+          "sha256": "26d6539a06a9a1412e53b7bfc386428cc61f66a7faabfe0134bf7e06d8645d2e",
+          "rect": [
+            244,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.roadbed-slab.world",
+          "itemId": "item.frontier.roadbed-slab",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.roadbed-slab.world@1x.png",
+          "sha256": "511abd675e852f347f6640f34cfdd8ee03cafd9c9d763f53e479620d20d9698d",
+          "rect": [
+            284,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.repair-crate.world",
+          "itemId": "item.frontier.repair-crate",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.repair-crate.world@1x.png",
+          "sha256": "075ffa9d64ba59d2ef0bdff7481b7e4f812f32a471b637138af379d0d18d575c",
+          "rect": [
+            324,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.frontier-charter.world",
+          "itemId": "item.frontier.frontier-charter",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.frontier-charter.world@1x.png",
+          "sha256": "3df19c0a381ac73cc07af9f5b1a05cdc0a3689016247bc1d9d978126d4911f5c",
+          "rect": [
+            364,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.land-survey-map.world",
+          "itemId": "item.frontier.land-survey-map",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.land-survey-map.world@1x.png",
+          "sha256": "670b41ad1e6d56cb0ad4b87993a9c77ecfba326d1390e21b9c0e6d4e78dc48d9",
+          "rect": [
+            404,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.workshop-permit.world",
+          "itemId": "item.frontier.workshop-permit",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.workshop-permit.world@1x.png",
+          "sha256": "6df0c2ed7e0320313558c7f3487717f580808d5d936d2c31db04c96244394b40",
+          "rect": [
+            444,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.field-medicine-kit.world",
+          "itemId": "item.frontier.field-medicine-kit",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.field-medicine-kit.world@1x.png",
+          "sha256": "a32be6dec85b8af3082f2c6c7b6b84ebeebeb9b3070db2af792290c375ee6992",
+          "rect": [
+            484,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.settlement-archive.world",
+          "itemId": "item.frontier.settlement-archive",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.settlement-archive.world@1x.png",
+          "sha256": "90068a0a6281641beaad1c985b996bf562432cd6c5c11f3da252cc9ab5cdfb80",
+          "rect": [
+            524,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/body@2x.png",
+        "sha256": "a8e235593ef01b6e83f2999b3d395676f49769af248c833e9368742f8bbc3e17",
+        "size": [
+          1120,
+          160
+        ]
+      },
+      "densityScale": 2,
+      "logicalFrameSize": [
+        32,
+        32
+      ],
+      "padding": 8,
+      "cellSize": [
+        80,
+        80
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.item.frontier.iron-plate.world",
+          "itemId": "item.frontier.iron-plate",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.iron-plate.world@2x.png",
+          "sha256": "104336d932ff934f9e249ada2091cea560fa3b9316583641443fccc791bdf0e9",
+          "rect": [
+            8,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.quicklime.world",
+          "itemId": "item.frontier.quicklime",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.quicklime.world@2x.png",
+          "sha256": "f1d00e80cb331350353f649a0c6b0609dceaccdccfdfae886b71aaf6168b2ea2",
+          "rect": [
+            88,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.glass-blank.world",
+          "itemId": "item.frontier.glass-blank",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.glass-blank.world@2x.png",
+          "sha256": "9f6cbe9a0d818e5dd928b864194d6a1f4e917776f0a40541ffb2c322d882e4f3",
+          "rect": [
+            168,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.sulfur-compound.world",
+          "itemId": "item.frontier.sulfur-compound",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.sulfur-compound.world@2x.png",
+          "sha256": "4aef8edcbae6b18df0bbabf661da1fb02c319681bf32a7d50dab862b6afcd209",
+          "rect": [
+            248,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.hardwood-plank.world",
+          "itemId": "item.frontier.hardwood-plank",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.hardwood-plank.world@2x.png",
+          "sha256": "8de0439306f281b3a0ccf900f07924bd47e82d920f79a2115ff5dfe803f2fbb0",
+          "rect": [
+            328,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.woven-mineral-cloth.world",
+          "itemId": "item.frontier.woven-mineral-cloth",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.woven-mineral-cloth.world@2x.png",
+          "sha256": "bccb452d563448b40d28783277775594220fd77ea9695234db47a968f5d94d9d",
+          "rect": [
+            408,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.structural-frame.world",
+          "itemId": "item.frontier.structural-frame",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.structural-frame.world@2x.png",
+          "sha256": "ee80287b109dc2ecd9a1587fa3661c31611e2230d88a005f3c8d7e6415ff2773",
+          "rect": [
+            488,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.mechanical-part.world",
+          "itemId": "item.frontier.mechanical-part",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.mechanical-part.world@2x.png",
+          "sha256": "d4ed9e3f4228f480bd437ef603c2b1ec4fafe2a16f086d97da270befc45f2b02",
+          "rect": [
+            568,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.glass-tube.world",
+          "itemId": "item.frontier.glass-tube",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.glass-tube.world@2x.png",
+          "sha256": "799984cbcc6d184abde26c0a2614f4524a8b38d572bf45fdd29ca34031e1df2d",
+          "rect": [
+            648,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.bearing-set.world",
+          "itemId": "item.frontier.bearing-set",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.bearing-set.world@2x.png",
+          "sha256": "ed4cc20d68ada7c4b9ae70a38f798374ba3efe12b28d95775f93c8693b14b0a4",
+          "rect": [
+            728,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.fastener-set.world",
+          "itemId": "item.frontier.fastener-set",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.fastener-set.world@2x.png",
+          "sha256": "b5965b147311909d4702143ccadf19fe229be63f767c3b5f5c3e69a0ea201b3d",
+          "rect": [
+            808,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.reinforced-panel.world",
+          "itemId": "item.frontier.reinforced-panel",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.reinforced-panel.world@2x.png",
+          "sha256": "26836c14d38bd1decf00761d73e6e8784469f604444b24bf11a1ade5742662e2",
+          "rect": [
+            888,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.pump-core.world",
+          "itemId": "item.frontier.pump-core",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.pump-core.world@2x.png",
+          "sha256": "97bb95b86ee11c51e1bb8e345c844dce4a03490188405179a05f103bbeaba5a5",
+          "rect": [
+            968,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.gear-train.world",
+          "itemId": "item.frontier.gear-train",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.gear-train.world@2x.png",
+          "sha256": "2b1e60b1b08b05c84c5ffc4eb73ff3734f8c8ec5ad3240dd76f596c0c1277b36",
+          "rect": [
+            1048,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.pressure-seal.world",
+          "itemId": "item.frontier.pressure-seal",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.pressure-seal.world@2x.png",
+          "sha256": "4caa03560b86302098c772a8a17443007543659cadb9b88ca3acc1d42e1e3f05",
+          "rect": [
+            8,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.survey-lens.world",
+          "itemId": "item.frontier.survey-lens",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.survey-lens.world@2x.png",
+          "sha256": "9d999f877875f0c00926e5f03f069c2301293fdb5afbf09f7a13fad88f10c074",
+          "rect": [
+            88,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.buffer-cassette.world",
+          "itemId": "item.frontier.buffer-cassette",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.buffer-cassette.world@2x.png",
+          "sha256": "1e13ddd08ddfe6d49d0849c20850855e70dd9d512baf6f4023eb22aede45e681",
+          "rect": [
+            168,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.outpost-service-kit.world",
+          "itemId": "item.frontier.outpost-service-kit",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.outpost-service-kit.world@2x.png",
+          "sha256": "8743071d5da26b60224a9f55e50e61b74451d3858ba9e824cca41189f986be91",
+          "rect": [
+            248,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.settlement-beam.world",
+          "itemId": "item.frontier.settlement-beam",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.settlement-beam.world@2x.png",
+          "sha256": "9601140e41648511e9c1062e409a932bc1e3d737e458d7843dd50d3a0a47ed2f",
+          "rect": [
+            328,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.service-conduit.world",
+          "itemId": "item.frontier.service-conduit",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.service-conduit.world@2x.png",
+          "sha256": "3fbea037370db7b7bad8cc9555065a56ed0d80f0fca453e3b5bdae2f182eee24",
+          "rect": [
+            408,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.water-tank.world",
+          "itemId": "item.frontier.water-tank",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.water-tank.world@2x.png",
+          "sha256": "4e051cd4c89a5bf29a5ec5dc973d7f3ee01fc51cdc152b1a389aa2c5057e794b",
+          "rect": [
+            488,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.roadbed-slab.world",
+          "itemId": "item.frontier.roadbed-slab",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.roadbed-slab.world@2x.png",
+          "sha256": "63e9f1cd4b4fcc34358350f380deae19c66854398348bb17d8ccea7bc827b017",
+          "rect": [
+            568,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.repair-crate.world",
+          "itemId": "item.frontier.repair-crate",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.repair-crate.world@2x.png",
+          "sha256": "751ba796e85766331850961c44f09c534e20fed626e7e5ca4cdec0bb4127f4cc",
+          "rect": [
+            648,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.frontier-charter.world",
+          "itemId": "item.frontier.frontier-charter",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.frontier-charter.world@2x.png",
+          "sha256": "cde8d559637b206ba1ba8aad2dfdfb64056f25a0eb7da175579e0555b7594d80",
+          "rect": [
+            728,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.land-survey-map.world",
+          "itemId": "item.frontier.land-survey-map",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.land-survey-map.world@2x.png",
+          "sha256": "a215bb7f02228941ffb2f07505f1dc77e13604abfb1420eb5e14e371ca97e049",
+          "rect": [
+            808,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.workshop-permit.world",
+          "itemId": "item.frontier.workshop-permit",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.workshop-permit.world@2x.png",
+          "sha256": "9217318039bd321453dd679799ab79f7b5761581b8eee1e386ee0f496a9611e3",
+          "rect": [
+            888,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.field-medicine-kit.world",
+          "itemId": "item.frontier.field-medicine-kit",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.field-medicine-kit.world@2x.png",
+          "sha256": "66149ea1dce8899f1581dc0f399d3269bd9db2846e68b8ccee72826e78f2d308",
+          "rect": [
+            968,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.frontier.settlement-archive.world",
+          "itemId": "item.frontier.settlement-archive",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/world-items/frames/asset.item.frontier.settlement-archive.world@2x.png",
+          "sha256": "4dcbab6505776afd0fe60080f6ea7af0ba43d7c0e094e933d83f244721aae6a0",
+          "rect": [
+            1048,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  }
+}

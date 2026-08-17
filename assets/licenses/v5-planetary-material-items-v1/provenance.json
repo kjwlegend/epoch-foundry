@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-planetary-material-items-v1",
+  "classification": "imagegen-final-authority-production-cutouts",
+  "imagegenSourceCount": 7,
+  "itemCount": 27,
+  "authority": {
+    "path": "docs/game-design/v5/data/planetary-current-executable-v1.json",
+    "sha256": "196feee3d360663f57ce085823d2797f159e6ffbe39647e95aed8a3e13524148"
+  },
+  "workbook": {
+    "path": "outputs/v5-tech-tree-master-20260812/V5-全量材料科技建筑与配方总表.xlsx",
+    "declaredSha256": "a0594aa210924e909bfb390721770d82160acd8567f71e54dbff96bea13cfe66",
+    "observedSharedMainSha256": "efdbb1b1989dc7aeb719b5884db44ce98d8de846bc6f2ad2619b36d544b3a3d9",
+    "verificationStatus": "parallel-byte-drift-non-authoritative-for-this-family"
+  },
+  "modificationChain": [
+    "seven built-in ImageGen production sheets copied byte-for-byte into workspace source",
+    "deterministic quadrant/row isolation and edge-primary cleanup",
+    "independent 1024 world-item and compact-icon masters",
+    "direct master-to-1x and master-to-2x projection with no 1x upscale"
+  ],
+  "license": "OpenAI built-in ImageGen output produced for this project; project-owned derived production assets",
+  "restrictions": [
+    "no labels",
+    "no numbers",
+    "no cargo belt",
+    "no building identity",
+    "no gameplay state"
+  ]
+}

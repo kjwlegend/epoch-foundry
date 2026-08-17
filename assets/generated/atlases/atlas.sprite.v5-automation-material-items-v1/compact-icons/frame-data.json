@@ -1,0 +1,1328 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-automation-material-items-v1",
+  "role": "compact-icons",
+  "status": "production-current-runtime-publication",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.item.automation.rare-earth-ore.icon",
+    "asset.item.automation.cobalt-ore.icon",
+    "asset.item.automation.lithium-brine.icon",
+    "asset.item.automation.optical-crystal.icon",
+    "asset.item.automation.polymer-feedstock.icon",
+    "asset.item.automation.gold-contact.icon",
+    "asset.item.automation.rare-earth-magnet.icon",
+    "asset.item.automation.cobalt-alloy.icon",
+    "asset.item.automation.lithium-cell.icon",
+    "asset.item.automation.optical-glass.icon",
+    "asset.item.automation.polymer-resin.icon",
+    "asset.item.automation.control-circuit.icon",
+    "asset.item.automation.sensor-module.icon",
+    "asset.item.automation.servo-motor.icon",
+    "asset.item.automation.logic-array.icon",
+    "asset.item.automation.memory-wafer.icon",
+    "asset.item.automation.actuator-joint.icon",
+    "asset.item.automation.robot-chassis.icon",
+    "asset.item.automation.machine-vision-core.icon",
+    "asset.item.automation.knowledge-carrier.icon",
+    "asset.item.automation.control-cabinet.icon",
+    "asset.item.automation.data-trunk.icon",
+    "asset.item.automation.autonomy-protocol.icon",
+    "asset.item.automation.production-genome.icon",
+    "asset.item.automation.unattended-zone-license.icon"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/body@1x.png",
+        "sha256": "c87d7ae71d8478a76e40f54a3053d9996cced41f83b9cd42dcf6ea845a7ff675",
+        "size": [
+          448,
+          224
+        ]
+      },
+      "densityScale": 1,
+      "padding": 4,
+      "cellSize": [
+        56,
+        56
+      ],
+      "frames": [
+        {
+          "itemId": "item.automation.rare-earth-ore",
+          "stableFrameId": "asset.item.automation.rare-earth-ore.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.rare-earth-ore.icon@1x.png",
+          "sha256": "6abf3b779f841e08ba6bc1eaaddfb7149105c1a276299d9194726f09d012b664",
+          "rect": [
+            4,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.cobalt-ore",
+          "stableFrameId": "asset.item.automation.cobalt-ore.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.cobalt-ore.icon@1x.png",
+          "sha256": "013b2af79cfb209ea957b384042d680f1ae980716d427c6c0d1d488bbdc48cd7",
+          "rect": [
+            60,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.lithium-brine",
+          "stableFrameId": "asset.item.automation.lithium-brine.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.lithium-brine.icon@1x.png",
+          "sha256": "766c6b72abc2fbc24d02a6373820522e1cae220198624cce7ca46240dae01d36",
+          "rect": [
+            116,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.optical-crystal",
+          "stableFrameId": "asset.item.automation.optical-crystal.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.optical-crystal.icon@1x.png",
+          "sha256": "2b330dd3de815157eaa54efc3c986224dfca9ea8afc4a9baff5cc24fff05443a",
+          "rect": [
+            172,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.polymer-feedstock",
+          "stableFrameId": "asset.item.automation.polymer-feedstock.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.polymer-feedstock.icon@1x.png",
+          "sha256": "f1280727f7820a7343c3219f5d657166cd527ae75771fd1408fc52644fe54395",
+          "rect": [
+            228,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.gold-contact",
+          "stableFrameId": "asset.item.automation.gold-contact.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.gold-contact.icon@1x.png",
+          "sha256": "6f16ab463804657a5c43ee28f83f209ba2e687b962b5c5d8e2a7fdd305f6bd08",
+          "rect": [
+            284,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.rare-earth-magnet",
+          "stableFrameId": "asset.item.automation.rare-earth-magnet.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.rare-earth-magnet.icon@1x.png",
+          "sha256": "1d8ecddacfa3959a87f1c20ed8a04e6e0317bd419a3990f6d0c3754408d2af30",
+          "rect": [
+            340,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.cobalt-alloy",
+          "stableFrameId": "asset.item.automation.cobalt-alloy.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.cobalt-alloy.icon@1x.png",
+          "sha256": "0413e902de68a7c57d875218dfd91cfed894db554c33b6531de2409df961bffa",
+          "rect": [
+            396,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.lithium-cell",
+          "stableFrameId": "asset.item.automation.lithium-cell.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.lithium-cell.icon@1x.png",
+          "sha256": "94e61ff93716e330b1b374db6064eb07a419d2555bdcc0d63e5a2656030c5e76",
+          "rect": [
+            4,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.optical-glass",
+          "stableFrameId": "asset.item.automation.optical-glass.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.optical-glass.icon@1x.png",
+          "sha256": "825ba86e93ac656d943cabc3dd1d1452a49ab684ae96af17a1f69a588fd69f97",
+          "rect": [
+            60,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.polymer-resin",
+          "stableFrameId": "asset.item.automation.polymer-resin.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.polymer-resin.icon@1x.png",
+          "sha256": "306667c1bf1ac811a2414d25d5427d4723592b9309cb22ff67bb6dbfd715dee5",
+          "rect": [
+            116,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.control-circuit",
+          "stableFrameId": "asset.item.automation.control-circuit.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.control-circuit.icon@1x.png",
+          "sha256": "7a95d0264dfe011ae8ed8e17dcdbfea200f3d72b85f19e5e7c35907b527e63b9",
+          "rect": [
+            172,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.sensor-module",
+          "stableFrameId": "asset.item.automation.sensor-module.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.sensor-module.icon@1x.png",
+          "sha256": "53edb72c0c0bde907faab421dde938b2e484e5b14177932ea58f25243b52b3c1",
+          "rect": [
+            228,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.servo-motor",
+          "stableFrameId": "asset.item.automation.servo-motor.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.servo-motor.icon@1x.png",
+          "sha256": "57caf400b7b05e290036277a9f88836fd219441306197db4243191a40fd571f1",
+          "rect": [
+            284,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.logic-array",
+          "stableFrameId": "asset.item.automation.logic-array.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.logic-array.icon@1x.png",
+          "sha256": "2b41534879800f61f35aab41e66e53c762d3dc2f57700b1d221dd9fcd39a087d",
+          "rect": [
+            340,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.memory-wafer",
+          "stableFrameId": "asset.item.automation.memory-wafer.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.memory-wafer.icon@1x.png",
+          "sha256": "98860dbcaf9b92eec0f63b768bea70cc599b0e0f6a3a34da68d01482d1d6066c",
+          "rect": [
+            396,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.actuator-joint",
+          "stableFrameId": "asset.item.automation.actuator-joint.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.actuator-joint.icon@1x.png",
+          "sha256": "e87e6e6fbed07f754af5a63c0c3997c1b031731d51045c0ef9b4b904271a9191",
+          "rect": [
+            4,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.robot-chassis",
+          "stableFrameId": "asset.item.automation.robot-chassis.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.robot-chassis.icon@1x.png",
+          "sha256": "6c6659def51c18fc26b0d26c7ae68842947bafa540abf17f4c10dfbf81aeb32e",
+          "rect": [
+            60,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.machine-vision-core",
+          "stableFrameId": "asset.item.automation.machine-vision-core.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.machine-vision-core.icon@1x.png",
+          "sha256": "cefe9064952d05549010a24da836b415ea0751416027d03ffa7f28a240246617",
+          "rect": [
+            116,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.knowledge-carrier",
+          "stableFrameId": "asset.item.automation.knowledge-carrier.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.knowledge-carrier.icon@1x.png",
+          "sha256": "edbe3600632d68e7e7fd3a881298fdaaeff265e348da680ccb9d10646f2dd8fe",
+          "rect": [
+            172,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.control-cabinet",
+          "stableFrameId": "asset.item.automation.control-cabinet.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.control-cabinet.icon@1x.png",
+          "sha256": "dc767764c7406a1e3d539a237850c99e1d1c57ad509ca4c90243503c1cf38a2d",
+          "rect": [
+            228,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.data-trunk",
+          "stableFrameId": "asset.item.automation.data-trunk.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.data-trunk.icon@1x.png",
+          "sha256": "153bba2d3580aa1f4e6039f1eb1bbcfea913c041de5ecc6971451850346485b5",
+          "rect": [
+            284,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.autonomy-protocol",
+          "stableFrameId": "asset.item.automation.autonomy-protocol.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.autonomy-protocol.icon@1x.png",
+          "sha256": "2d7a3412740640c58ad5239d6f40d4140b4711110080a512c6abe0da5e484ca2",
+          "rect": [
+            340,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.production-genome",
+          "stableFrameId": "asset.item.automation.production-genome.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.production-genome.icon@1x.png",
+          "sha256": "a15d6c832510dcbfcaa86ba09832d1e1379bc94214538a7bd65ef306105ddd99",
+          "rect": [
+            396,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.automation.unattended-zone-license",
+          "stableFrameId": "asset.item.automation.unattended-zone-license.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.unattended-zone-license.icon@1x.png",
+          "sha256": "37d8df6ec8119f40b3a52674e92c459f54ff882f83d19fed841cb74c4d0dd32f",
+          "rect": [
+            4,
+            172,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/body@2x.png",
+        "sha256": "b2bf0fd042882b6b330cd883906dd5e6140b7d0eed282eb44df8eea722bdf391",
+        "size": [
+          896,
+          448
+        ]
+      },
+      "densityScale": 2,
+      "padding": 8,
+      "cellSize": [
+        112,
+        112
+      ],
+      "frames": [
+        {
+          "itemId": "item.automation.rare-earth-ore",
+          "stableFrameId": "asset.item.automation.rare-earth-ore.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.rare-earth-ore.icon@2x.png",
+          "sha256": "c4a88fdbb6b112c19c7256133a813a9b7331ad3a156f86fb07599e0ecf3db8cb",
+          "rect": [
+            8,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.cobalt-ore",
+          "stableFrameId": "asset.item.automation.cobalt-ore.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.cobalt-ore.icon@2x.png",
+          "sha256": "035d2fddbfbd79b294469716ea44f6f3c350f46894496d4ec7084b5fb79bc1ba",
+          "rect": [
+            120,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.lithium-brine",
+          "stableFrameId": "asset.item.automation.lithium-brine.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.lithium-brine.icon@2x.png",
+          "sha256": "e21ad22b13a34159381f6dd9bdf271cdf6df870b9e4be97b907bda528c9a1d39",
+          "rect": [
+            232,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.optical-crystal",
+          "stableFrameId": "asset.item.automation.optical-crystal.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.optical-crystal.icon@2x.png",
+          "sha256": "2bc6c29d7660a48fce3903fa338a58d1681288a229162d22e9285c9e9cbfa497",
+          "rect": [
+            344,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.polymer-feedstock",
+          "stableFrameId": "asset.item.automation.polymer-feedstock.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.polymer-feedstock.icon@2x.png",
+          "sha256": "893bef4fd23ad153413e95f4419e8670538421dce94d30fd44790bee9f5347b6",
+          "rect": [
+            456,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.gold-contact",
+          "stableFrameId": "asset.item.automation.gold-contact.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.gold-contact.icon@2x.png",
+          "sha256": "fac452fc03862977a8ddd9f6ef92b15e1d8f3840c6ed74f615735da4909834fc",
+          "rect": [
+            568,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.rare-earth-magnet",
+          "stableFrameId": "asset.item.automation.rare-earth-magnet.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.rare-earth-magnet.icon@2x.png",
+          "sha256": "585c0586d260799af427c3d2012075f82a5ec8e0e2b083aa7bd207b72a38e186",
+          "rect": [
+            680,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.cobalt-alloy",
+          "stableFrameId": "asset.item.automation.cobalt-alloy.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.cobalt-alloy.icon@2x.png",
+          "sha256": "12f67bae8d10c2d125acb31524283efe8dace7f11a3a15c0be6ad499aa537721",
+          "rect": [
+            792,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.lithium-cell",
+          "stableFrameId": "asset.item.automation.lithium-cell.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.lithium-cell.icon@2x.png",
+          "sha256": "dccfd7e3a9ba6ba3985a276a4f2b53f3ecaaa5213b9ad8daea066a5cdad72863",
+          "rect": [
+            8,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.optical-glass",
+          "stableFrameId": "asset.item.automation.optical-glass.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.optical-glass.icon@2x.png",
+          "sha256": "107ed797ea33006675720314a3c471c7ddd23d256f4c3d9cd70cf1056b55a1d8",
+          "rect": [
+            120,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.polymer-resin",
+          "stableFrameId": "asset.item.automation.polymer-resin.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.polymer-resin.icon@2x.png",
+          "sha256": "050af8fc551fb7c7629360a4e81ba7e3f1276725d464cef67251fe65eb75d5d6",
+          "rect": [
+            232,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.control-circuit",
+          "stableFrameId": "asset.item.automation.control-circuit.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.control-circuit.icon@2x.png",
+          "sha256": "a1099e0f25d442f15115d041ad080f06bae3dd40043472a62052c68dd29340bc",
+          "rect": [
+            344,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.sensor-module",
+          "stableFrameId": "asset.item.automation.sensor-module.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.sensor-module.icon@2x.png",
+          "sha256": "7fb67b03b012875cdbe126b86087d141ee5c4771bbf6d0c99e49498933d6b338",
+          "rect": [
+            456,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.servo-motor",
+          "stableFrameId": "asset.item.automation.servo-motor.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.servo-motor.icon@2x.png",
+          "sha256": "199583eff4e6aece281fb27113c6ca0f918800e60fda08ed168505df409a657a",
+          "rect": [
+            568,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.logic-array",
+          "stableFrameId": "asset.item.automation.logic-array.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.logic-array.icon@2x.png",
+          "sha256": "a174ca35a300a8cb042f8a67f94c6749833ab597b0cf07d181bcc66d3b4cf3f9",
+          "rect": [
+            680,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.memory-wafer",
+          "stableFrameId": "asset.item.automation.memory-wafer.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.memory-wafer.icon@2x.png",
+          "sha256": "e777e05fae6b473a71b2fbae6b7f0c9b8a78e6f6efb26be97955115105673e76",
+          "rect": [
+            792,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.actuator-joint",
+          "stableFrameId": "asset.item.automation.actuator-joint.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.actuator-joint.icon@2x.png",
+          "sha256": "91482737a846e9178217b121376359eededa2d11a40bfc5071e522996359290f",
+          "rect": [
+            8,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.robot-chassis",
+          "stableFrameId": "asset.item.automation.robot-chassis.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.robot-chassis.icon@2x.png",
+          "sha256": "d3d74d7e669eb4b54b1ae80e391666d9f973ddad74a7fe357f7d87e1fbfb39ae",
+          "rect": [
+            120,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.machine-vision-core",
+          "stableFrameId": "asset.item.automation.machine-vision-core.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.machine-vision-core.icon@2x.png",
+          "sha256": "474a1026cf01dcac5114fd59b98c2120b65df33a9ce525eaae54f6ead504395a",
+          "rect": [
+            232,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.knowledge-carrier",
+          "stableFrameId": "asset.item.automation.knowledge-carrier.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.knowledge-carrier.icon@2x.png",
+          "sha256": "400bfcd913ba73015045341d87a19bf12e1ecf78c5caeb611092b727bc4e8713",
+          "rect": [
+            344,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.control-cabinet",
+          "stableFrameId": "asset.item.automation.control-cabinet.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.control-cabinet.icon@2x.png",
+          "sha256": "f31fd244cfbe0e40f8fd8ffeb317351db19e64dac03db2efbc439d73ad917b7c",
+          "rect": [
+            456,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.data-trunk",
+          "stableFrameId": "asset.item.automation.data-trunk.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.data-trunk.icon@2x.png",
+          "sha256": "85f85e1fc593648064b96797325376b9a2c94e31f2e5c79b9e5d7fc8231637f3",
+          "rect": [
+            568,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.autonomy-protocol",
+          "stableFrameId": "asset.item.automation.autonomy-protocol.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.autonomy-protocol.icon@2x.png",
+          "sha256": "34e97885e0cc94835dd6f32c5f322ea960bb8f59983dbfe823c95b1a2a2f947f",
+          "rect": [
+            680,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.production-genome",
+          "stableFrameId": "asset.item.automation.production-genome.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.production-genome.icon@2x.png",
+          "sha256": "3156a89e015ef50f38cdbaae3bf5a486ad620f9204a34acc1a036b0ecce93007",
+          "rect": [
+            792,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.automation.unattended-zone-license",
+          "stableFrameId": "asset.item.automation.unattended-zone-license.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/frames/asset.item.automation.unattended-zone-license.icon@2x.png",
+          "sha256": "f7f7c4d851afafc3ff712ed1af299fadbbe5d2613b207ee2e285b288c6023c4d",
+          "rect": [
+            8,
+            344,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        }
+      ]
+    }
+  }
+}

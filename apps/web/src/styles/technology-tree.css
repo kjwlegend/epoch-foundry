@@ -1,0 +1,696 @@
+.technology-tree-dialog {
+  --technology-ink: #403b31;
+  --technology-muted: #797162;
+  --technology-line: rgba(78, 69, 55, 0.34);
+  --technology-accent: var(--hud-era-accent, #d99417);
+  width: min(1920px, 100vw);
+  height: min(1080px, 100dvh);
+  max-width: none;
+  max-height: none;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  color: var(--technology-ink);
+  background:
+    radial-gradient(circle at 48% 12%, rgba(255,255,255,.72), transparent 32%),
+    linear-gradient(180deg, #f7eddc 0%, #efe0c8 100%);
+  box-shadow: 0 26px 90px rgba(44, 35, 24, .28);
+  overflow: hidden;
+  grid-template-rows: 108px 118px minmax(0, 1fr) 62px;
+}
+
+.technology-tree-dialog[open] { display: grid; }
+.technology-tree-dialog.technology-tree-unavailable {
+  grid-template-rows: 108px minmax(0, 1fr) 62px;
+}
+.technology-tree-authority-unavailable {
+  align-self: center;
+  justify-self: center;
+  width: min(720px, calc(100vw - 64px));
+  padding: 34px;
+  border: 1px solid rgba(147, 99, 29, .36);
+  border-radius: 18px;
+  background: rgba(255, 248, 232, .9);
+  text-align: center;
+  box-shadow: 0 16px 50px rgba(71, 55, 36, .11);
+}
+.technology-tree-authority-unavailable strong { font-size: 24px; }
+.technology-tree-authority-unavailable p {
+  margin: 14px auto;
+  max-width: 590px;
+  color: var(--technology-muted);
+  line-height: 1.6;
+}
+.technology-tree-dialog::backdrop {
+  background: rgba(35, 31, 25, .38);
+  backdrop-filter: blur(3px);
+}
+
+.technology-tree-dialog button,
+.technology-tree-dialog input { font: inherit; color: inherit; }
+
+.technology-tree-header {
+  display: grid;
+  grid-template-columns: minmax(320px, 1fr) minmax(420px, 1.2fr) minmax(460px, 1fr);
+  align-items: center;
+  padding: 12px 22px;
+  border-bottom: 1px solid rgba(88, 77, 61, .24);
+  background: rgba(255, 251, 242, .72);
+}
+
+.technology-tree-tabs,
+.technology-tree-header-actions { display: flex; align-items: center; gap: 8px; }
+.technology-tree-tabs button,
+.technology-tree-header-actions button,
+.technology-tree-header-actions input {
+  min-height: 44px;
+  border: 1px solid rgba(96, 83, 65, .28);
+  border-radius: 12px;
+  background: rgba(255, 252, 244, .78);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.7);
+}
+.technology-tree-tabs button { min-width: 145px; padding: 0 22px; font-weight: 800; }
+.technology-tree-tabs button[aria-selected="true"] {
+  background: linear-gradient(180deg, #f5b53c, #df9414);
+  border-color: #c47a0e;
+  color: #fffaf0;
+}
+.technology-tree-tabs button:disabled { opacity: .54; }
+.technology-tree-heading { text-align: center; line-height: 1.08; }
+.technology-tree-heading > span {
+  color: #a27733;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+.technology-tree-heading h1 { margin: 5px 0 4px; font-size: 26px; }
+.technology-tree-heading p { margin: 0; color: var(--technology-muted); font-size: 13px; }
+.technology-tree-header-actions { justify-content: flex-end; }
+.technology-tree-header-actions input { width: min(250px, 20vw); padding: 0 14px; }
+.technology-tree-header-actions button { min-width: 44px; padding: 0 13px; font-weight: 800; }
+.technology-tree-close { font-size: 24px !important; }
+
+.technology-era-rail {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(120px, 1fr));
+  gap: 12px;
+  align-items: center;
+  padding: 16px 34px 20px;
+  border-bottom: 1px solid rgba(88, 77, 61, .2);
+  background: rgba(245, 235, 219, .76);
+}
+.technology-era-rail button {
+  position: relative;
+  min-height: 72px;
+  padding: 9px 12px 8px 58px;
+  border: 1px solid rgba(96, 83, 65, .24);
+  border-radius: 14px;
+  text-align: left;
+  background: rgba(255, 251, 242, .72);
+}
+.technology-era-rail button::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -13px;
+  width: 13px;
+  height: 1px;
+  background: rgba(95, 80, 61, .35);
+}
+.technology-era-rail button:last-child::after { display: none; }
+.technology-era-rail button > span {
+  position: absolute;
+  left: 10px;
+  top: 11px;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(86, 73, 56, .34);
+  border-radius: 50%;
+  font-weight: 900;
+}
+.technology-era-rail strong,
+.technology-era-rail small { display: block; }
+.technology-era-rail small { margin-top: 5px; color: var(--technology-muted); font-size: 11px; }
+.technology-era-rail button.is-active {
+  border-color: var(--technology-accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--technology-accent) 25%, transparent);
+}
+.technology-era-rail button.is-active > span { background: var(--technology-accent); color: #fff; }
+.technology-era-rail button[data-era-state="locked"],
+.technology-era-rail button[data-era-state="roadmap"] { opacity: .5; }
+
+.technology-tree-main {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 16px;
+  padding: 14px 20px 10px;
+}
+.technology-graph-shell {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid rgba(82, 69, 52, .22);
+  border-radius: 18px;
+  background:
+    linear-gradient(rgba(92,79,62,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(92,79,62,.055) 1px, transparent 1px),
+    rgba(255, 250, 241, .54);
+  background-size: 28px 28px;
+  touch-action: none;
+  cursor: grab;
+}
+.technology-graph-shell:active { cursor: grabbing; }
+.technology-graph {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+.technology-era-field {
+  position: absolute;
+  top: 0;
+  width: 1120px;
+  height: 820px;
+  border-right: 1px dashed rgba(84, 72, 56, .22);
+}
+.technology-era-field > span {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  color: rgba(76, 66, 52, .18);
+  font-size: 42px;
+  font-weight: 900;
+}
+.technology-era-field[data-era-state="roadmap"] { background: rgba(229, 221, 208, .2); }
+.technology-branch-label {
+  position: absolute;
+  left: 24px;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: 54px 112px;
+  grid-template-rows: 28px 30px;
+  align-items: center;
+  width: 184px;
+  pointer-events: none;
+}
+.technology-branch-label > span {
+  grid-row: 1 / 3;
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  font-size: 25px;
+  background-image: var(--technology-branch-medallion-image);
+  background-size: 100% 100%;
+}
+.technology-branch-label strong { padding-left: 8px; font-size: 16px; }
+.technology-branch-label small { padding-left: 8px; color: var(--technology-muted); font-size: 10px; }
+
+.technology-connectors { position: absolute; inset: 0; overflow: visible; }
+.technology-connectors path {
+  fill: none;
+  stroke: rgba(90, 79, 63, .46);
+  stroke-width: 3;
+  vector-effect: non-scaling-stroke;
+}
+.technology-connectors path.is-necessary {
+  stroke: #d18b16;
+  stroke-width: 5;
+  stroke-dasharray: 4 7;
+}
+
+.technology-node {
+  appearance: none;
+  position: absolute;
+  z-index: 4;
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) 18px;
+  align-items: center;
+  width: 128px;
+  min-height: 64px;
+  padding: 7px 8px;
+  border: 0;
+  background-color: transparent;
+  background-image: var(--technology-node-base-image);
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  text-align: left;
+}
+.technology-node.is-completed { background-image: var(--technology-node-available-image); }
+.technology-node.is-researching,
+.technology-node.is-available { background-image: var(--technology-node-researching-image); }
+.technology-node.is-blocked,
+.technology-node.is-roadmap,
+.technology-node.is-hold { background-image: var(--technology-node-locked-image); }
+.technology-node.is-necessary-build {
+  width: 144px;
+  min-height: 72px;
+  background-image: var(--technology-node-necessary-build-image);
+}
+.technology-node.is-era-gate {
+  width: 142px;
+  min-height: 142px;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  padding: 26px 18px;
+  background-image: var(--technology-era-gate-image);
+  text-align: center;
+}
+.technology-node.is-selected { filter: drop-shadow(0 0 7px rgba(215, 144, 21, .75)); }
+.technology-node.is-search-dimmed { opacity: .26; }
+.technology-node-icon { font-size: 22px; text-align: center; }
+.technology-node-copy { min-width: 0; }
+.technology-node-copy strong,
+.technology-node-copy small { display: block; overflow: hidden; text-overflow: ellipsis; }
+.technology-node-copy strong { font-size: 12px; white-space: nowrap; }
+.technology-node-copy small { margin-top: 4px; color: var(--technology-muted); font-size: 9px; }
+.technology-node-status { font-weight: 900; }
+.technology-node.is-roadmap .technology-node-copy strong { font-style: italic; }
+.technology-node.is-blocked,
+.technology-node.is-roadmap,
+.technology-node.is-hold { opacity: .5; }
+.technology-node.is-hold { filter: saturate(.42); }
+.technology-node.is-blocked.is-selected,
+.technology-node.is-roadmap.is-selected,
+.technology-node.is-hold.is-selected {
+  opacity: .5;
+  filter: saturate(.6) drop-shadow(0 0 7px rgba(113, 102, 86, .55));
+}
+.technology-node.is-search-dimmed { opacity: .18; }
+
+.technology-inspector {
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  padding: 2px;
+  border: 20px solid transparent;
+  border-image-source: var(--technology-frame-inspector-image);
+  border-image-slice: var(--technology-frame-inspector-slice) fill;
+  border-image-width: var(--technology-frame-inspector-border);
+  border-image-repeat: stretch;
+  background: #fffaf0;
+  box-shadow: 0 12px 28px rgba(71, 55, 36, .08);
+}
+.technology-inspector-header {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  padding: 6px 5px 14px;
+  border-bottom: 1px solid var(--technology-line);
+}
+.technology-inspector-medallion {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  background: center / 100% 100% no-repeat var(--technology-branch-medallion-image);
+  color: #8c5e18;
+  font-size: 22px;
+}
+.technology-inspector-header > div > span {
+  color: #a06e20;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .1em;
+}
+.technology-inspector h2 { margin: 8px 0; font-size: 24px; }
+.technology-inspector header p { margin: 0; color: var(--technology-muted); }
+.technology-inspector-status {
+  align-self: start;
+  padding: 5px 7px;
+  border: 1px solid rgba(151, 99, 21, .28);
+  border-radius: 999px;
+  color: #9d6818;
+  font-size: 9px;
+  white-space: nowrap;
+}
+.technology-inspector-body { min-height: 0; overflow-y: auto; padding: 16px 5px; }
+.technology-inspector-summary { line-height: 1.55; }
+.technology-inspector-body .technology-authority-note {
+  margin: 8px 0;
+  padding: 8px 10px;
+  border-left: 3px solid rgba(175, 118, 30, .62);
+  background: rgba(232, 217, 191, .42);
+  color: var(--technology-muted);
+  font-size: 11px;
+}
+.technology-inspector-body section { padding: 12px 0; border-top: 1px solid rgba(82,69,52,.14); }
+.technology-inspector-body h3 { margin: 0 0 8px; font-size: 13px; }
+.technology-inspector-body section p { margin: 5px 0; font-size: 12px; }
+.technology-requirement-chip {
+  display: inline-flex;
+  margin: 3px 4px 3px 0;
+  padding: 7px 10px;
+  border: 1px solid rgba(93, 78, 59, .24);
+  border-radius: 999px;
+  background-image: var(--technology-frame-requirement-chip-image);
+  background-size: 100% 100%;
+  font-size: 11px;
+}
+.technology-research-cost {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 7px 10px;
+  align-items: center;
+  padding: 9px 0;
+}
+.technology-research-cost + .technology-research-cost {
+  border-top: 1px solid rgba(93, 78, 59, .1);
+}
+.technology-research-cost-identity {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  gap: 8px;
+  align-items: center;
+  min-width: 0;
+}
+.technology-research-cost-identity > span:last-child {
+  min-width: 0;
+}
+.technology-research-cost-identity strong,
+.technology-research-cost-identity small {
+  display: block;
+}
+.technology-research-cost-identity strong {
+  overflow: hidden;
+  color: var(--technology-ink);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.technology-research-cost-identity small {
+  margin-top: 2px;
+  color: var(--technology-muted);
+  font-size: 8px;
+  letter-spacing: .04em;
+}
+.technology-research-cost-amount {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.technology-published-item-icon,
+.technology-grant-icon {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid rgba(151, 99, 21, .2);
+  border-radius: 9px;
+  background: rgba(255, 250, 240, .58);
+}
+.technology-published-item-icon {
+  width: 36px;
+  height: 36px;
+}
+.technology-research-cost progress,
+.technology-inspector-progress progress {
+  grid-column: 1 / 3;
+  width: 100%;
+  height: 6px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 99px;
+  accent-color: var(--technology-accent);
+}
+.technology-equipment-list {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  min-width: 0;
+}
+.technology-equipment-list.is-compact {
+  margin-top: 5px;
+  gap: 4px;
+}
+.technology-equipment-chip {
+  display: inline-grid;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 5px;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+  padding: 3px 7px 3px 3px;
+  border: 1px solid rgba(142, 103, 47, .18);
+  border-radius: 8px;
+  background: rgba(235, 219, 191, .35);
+  color: var(--technology-muted);
+  font-size: 9px;
+}
+.technology-equipment-list.is-compact .technology-equipment-chip {
+  grid-template-columns: 20px minmax(0, 1fr);
+  padding: 2px 5px 2px 2px;
+  font-size: 8px;
+}
+.technology-equipment-chip > span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.technology-equipment-chip .v5-catalog-visual-sprite,
+.technology-equipment-chip .v5-catalog-visual-unavailable,
+.technology-grant-icon .v5-catalog-visual-sprite,
+.technology-grant-icon .v5-catalog-visual-unavailable {
+  display: block;
+  flex: none;
+}
+.technology-equipment-unavailable {
+  grid-column: 1 / -1;
+  color: var(--technology-muted);
+  font-size: 9px;
+}
+.technology-grant-preview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+.technology-grant-preview > h3,
+.technology-grant-preview > p { grid-column: 1 / -1; }
+.technology-grant-card {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 7px;
+  align-items: center;
+  min-height: 58px;
+  padding: 6px 7px;
+  border: 1px solid rgba(142, 103, 47, .2);
+  border-radius: 10px;
+  background: rgba(246, 232, 208, .48);
+}
+.technology-grant-icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  color: #a66d16;
+}
+.technology-grant-semantic-icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: rgba(222, 195, 151, .24);
+  font-size: 17px;
+}
+.technology-grant-copy { min-width: 0; }
+.technology-grant-card small,
+.technology-grant-card strong { display: block; }
+.technology-grant-card small { color: var(--technology-muted); font-size: 8px; }
+.technology-grant-card strong {
+  margin-top: 2px;
+  overflow-wrap: anywhere;
+  font-size: 10px;
+  line-height: 1.25;
+}
+.technology-inspector-progress {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 10px;
+  border: 1px solid rgba(151, 99, 21, .2);
+  border-radius: 10px;
+  background: rgba(239, 221, 190, .44);
+}
+.technology-inspector footer { display: grid; gap: 6px; padding-top: 14px; }
+.technology-inspector footer button {
+  min-height: 46px;
+  border: 1px solid #bd7410;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #e8a637, #d78515);
+  color: #fffaf0;
+  box-shadow: inset 0 1px rgba(255,255,255,.46), 0 5px 12px rgba(129,78,15,.14);
+  font-weight: 900;
+}
+.technology-inspector footer button:disabled {
+  border-color: rgba(94,78,57,.22);
+  background: rgba(226, 215, 198, .76);
+  color: var(--technology-muted);
+  box-shadow: none;
+}
+.technology-inspector footer small { color: var(--technology-muted); line-height: 1.4; }
+
+.technology-pan-controls {
+  position: absolute;
+  right: 16px;
+  bottom: 14px;
+  z-index: 9;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px;
+  border: 1px solid rgba(91,76,57,.22);
+  border-radius: 12px;
+  background: rgba(255,250,241,.9);
+}
+.technology-pan-controls button,
+.technology-pan-controls output {
+  display: grid;
+  place-items: center;
+  min-width: 48px;
+  min-height: 36px;
+  border: 0;
+  background: transparent;
+  line-height: 1;
+  text-align: center;
+}
+.technology-pan-controls button { min-width: 40px; min-height: 36px; border: 0; background: transparent; }
+.technology-pan-controls button:last-child { min-width: 118px; }
+.technology-manifest-diagnostic,
+.technology-tree-help {
+  position: absolute;
+  z-index: 20;
+  top: 14px;
+  left: 50%;
+  translate: -50% 0;
+  max-width: 640px;
+  padding: 10px 16px;
+  border: 1px solid #b87a20;
+  border-radius: 10px;
+  background: #fff2d5;
+  box-shadow: 0 8px 20px rgba(62,49,31,.14);
+}
+.technology-tree-help { display: grid; gap: 4px; }
+
+.technology-tree-footer {
+  display: grid;
+  grid-template-columns: minmax(560px, 1.3fr) 1fr auto;
+  gap: 20px;
+  align-items: center;
+  padding: 8px 24px;
+  border-top: 1px solid rgba(88,77,61,.2);
+  background: rgba(255, 251, 242, .78);
+  font-size: 11px;
+}
+.technology-legend,
+.technology-shortcuts { display: flex; align-items: center; gap: 12px; }
+.technology-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 8px;
+  border: 1px solid rgba(83,70,53,.18);
+  border-radius: 999px;
+  background-image: var(--technology-frame-legend-pill-image);
+  background-size: 100% 100%;
+}
+.technology-tree-footer p { margin: 0; color: var(--technology-muted); text-align: center; }
+.technology-shortcuts kbd { padding: 3px 6px; border: 1px solid rgba(86,71,53,.28); border-radius: 5px; background: #fffaf0; }
+
+.technology-tree-dialog button:focus-visible,
+.technology-tree-dialog input:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--technology-accent) 72%, white);
+  outline-offset: 2px;
+}
+
+@media (max-height: 840px) {
+  .technology-tree-dialog { grid-template-rows: 92px 92px minmax(0, 1fr) 54px; }
+  .technology-tree-header { padding-block: 6px; }
+  .technology-era-rail { padding-block: 8px; }
+  .technology-era-rail button { min-height: 64px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .technology-graph { transition: none !important; }
+  .technology-node { animation: none !important; }
+}
+
+/* Refined Chronicle density at the authoritative 1920×1080 viewport. */
+.technology-tree-dialog {
+  grid-template-rows: 96px 104px minmax(0, 1fr) 56px;
+  font-size: 12px;
+}
+.technology-tree-dialog.technology-tree-unavailable {
+  grid-template-rows: 96px minmax(0, 1fr) 56px;
+}
+.technology-tree-header { padding: 9px 20px; }
+.technology-tree-tabs button,
+.technology-tree-header-actions button,
+.technology-tree-header-actions input { min-height: 44px; }
+.technology-tree-tabs button { min-width: 128px; padding-inline: 18px; font-size: 12px; }
+.technology-tree-heading > span { font-size: 10px; }
+.technology-tree-heading h1 { margin: 4px 0 3px; font-size: 22px; }
+.technology-tree-heading p { font-size: 11px; }
+.technology-tree-header-actions input { width: min(230px, 19vw); padding-inline: 12px; font-size: 11px; }
+.technology-tree-header-actions button { min-width: 38px; padding-inline: 11px; font-size: 11px; }
+.technology-tree-close { font-size: 20px !important; }
+.technology-era-rail { gap: 10px; padding: 12px 32px 14px; }
+.technology-era-rail button { min-height: 62px; padding: 7px 10px 7px 51px; }
+.technology-era-rail button > span { left: 9px; top: 9px; width: 34px; height: 34px; }
+.technology-era-rail strong { font-size: 12px; }
+.technology-era-rail small { margin-top: 3px; font-size: 9px; }
+.technology-tree-main {
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 12px;
+  padding: 10px 16px 8px;
+}
+.technology-graph-shell { border-radius: 15px; }
+.technology-node {
+  grid-template-columns: 32px minmax(0, 1fr) 16px;
+  width: 116px;
+  min-height: 58px;
+  padding: 6px 7px;
+}
+.technology-node.is-necessary-build { width: 132px; min-height: 64px; }
+.technology-node.is-era-gate {
+  width: 128px;
+  min-height: 128px;
+  padding: 22px 15px;
+}
+.technology-node-icon { font-size: 18px; }
+.technology-node-copy strong { font-size: 10px; }
+.technology-node-copy small { margin-top: 3px; font-size: 8px; }
+.technology-branch-label > span { font-size: 21px; }
+.technology-branch-label strong { font-size: 14px; }
+.technology-branch-label small { font-size: 9px; }
+.technology-inspector { padding: 17px 16px; border-radius: 16px; }
+.technology-inspector header { padding: 4px 4px 12px; }
+.technology-inspector header > span { font-size: 9px; }
+.technology-inspector h2 { margin: 6px 0; font-size: 20px; }
+.technology-inspector header p { font-size: 11px; }
+.technology-inspector-body { padding: 12px 4px; }
+.technology-inspector-body > p { font-size: 11px; line-height: 1.45; }
+.technology-inspector-body .technology-authority-note { padding: 6px 8px; font-size: 9px; }
+.technology-inspector-body section { padding-block: 9px; }
+.technology-inspector-body h3 { margin-bottom: 6px; font-size: 11px; }
+.technology-inspector-body section p { margin-block: 4px; font-size: 10px; }
+.technology-requirement-chip { padding: 5px 8px; font-size: 9px; }
+.technology-inspector-progress { gap: 6px; margin-top: 9px; font-size: 10px; }
+.technology-inspector footer { gap: 5px; padding-top: 10px; }
+.technology-inspector footer button { min-height: 44px; font-size: 11px; }
+.technology-inspector footer small { font-size: 9px; }
+.technology-pan-controls { right: 12px; bottom: 10px; }
+.technology-pan-controls button,
+.technology-pan-controls output { min-width: 44px; min-height: 44px; font-size: 11px; }
+.technology-tree-footer { gap: 16px; padding: 6px 20px; font-size: 9px; }
+.technology-legend,
+.technology-shortcuts { gap: 9px; }
+.technology-legend span { padding: 4px 7px; }

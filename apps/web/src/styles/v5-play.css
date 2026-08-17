@@ -1,0 +1,2336 @@
+:root {
+  --v5-paper: #f2e3c7;
+  --v5-paper-soft: rgba(242, 227, 199, 0.9);
+  --v5-paper-quiet: rgba(242, 227, 199, 0.72);
+  --v5-ink: #3e3325;
+  --v5-muted: #76634b;
+  --v5-brown: #4a4030;
+  --v5-glass: rgba(74, 64, 48, 0.84);
+  --v5-glass-soft: rgba(62, 51, 37, 0.58);
+  --v5-glass-line: rgba(242, 227, 199, 0.28);
+  --v5-gold: #d7a548;
+  --v5-teal: #3c9fa5;
+  --v5-green: #4f8e69;
+  --v5-red: #a44d3f;
+  --v5-line: rgba(62, 51, 37, 0.2);
+  --v5-line-strong: rgba(62, 51, 37, 0.44);
+  --v5-shadow: 0 12px 28px rgba(62, 51, 37, 0.18);
+  --v5-shadow-small: 0 5px 12px rgba(62, 51, 37, 0.16);
+
+  /* Shared warm catalog surface contract. Keep HUD surfaces on the same
+   * material language as the build catalog instead of the legacy green glass. */
+  --v5-panel-fill: #f7e9cf;
+  --v5-panel-raised: #fff4de;
+  --v5-panel-muted: #ead4aa;
+  --v5-panel-border: #c69b58;
+  --v5-panel-focus: #d99b35;
+  --v5-panel-ink: #4b3a2a;
+  --v5-panel-secondary: #765d43;
+  --v5-panel-divider: #d8b77d;
+  --v5-panel-radius: 12px;
+  --v5-panel-shadow: 0 4px 12px rgba(75, 58, 42, 0.18);
+  --v5-ui-font: Inter, "Noto Sans SC", system-ui, sans-serif;
+}
+
+.v5-play-hud {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  color: var(--v5-ink);
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-size: 12px;
+}
+
+.v5-play-hud button,
+.v5-play-hud input,
+.v5-play-hud details,
+.v5-play-hud summary,
+.v5-play-hud a {
+  pointer-events: auto;
+}
+
+.v5-play-hud button {
+  font: inherit;
+}
+
+.v5-play-hud button:focus-visible,
+.v5-play-hud input:focus-visible,
+.v5-play-hud summary:focus-visible {
+  outline: 2px solid var(--v5-teal);
+  outline-offset: 2px;
+}
+
+.v5-kicker {
+  color: var(--v5-muted);
+  font: 9px/1.2 "Azeret Mono", monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* The old full-width header is now a small floating control cluster. */
+.v5-top-bar {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  border: 1px solid var(--v5-glass-line);
+  border-radius: 12px;
+  color: var(--v5-paper);
+  background: var(--v5-glass);
+  box-shadow: 0 8px 18px rgba(26, 23, 18, 0.26);
+  backdrop-filter: blur(10px);
+  pointer-events: auto;
+}
+
+.v5-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.v5-icon-button,
+.v5-settings-button {
+  min-width: 28px;
+  height: 28px;
+  padding: 0 6px;
+  border: 1px solid rgba(242, 227, 199, 0.22);
+  border-radius: 7px;
+  color: var(--v5-paper);
+  background: var(--v5-glass-soft);
+  cursor: pointer;
+  transition: border-color 160ms ease, background 160ms ease, color 160ms ease;
+}
+
+.v5-icon-button {
+  font: 700 12px/1 "Azeret Mono", monospace;
+}
+
+.v5-settings-button {
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.v5-settings-button {
+  color: var(--v5-gold);
+  font-weight: 600;
+}
+
+.v5-icon-button:hover,
+.v5-settings-button:hover,
+.v5-icon-button:focus-visible,
+.v5-settings-button:focus-visible {
+  border-color: var(--v5-gold);
+  background: rgba(215, 165, 72, 0.18);
+  color: var(--v5-paper);
+}
+
+/* The map name is intentionally removed from the visual hierarchy. */
+.v5-play-hud-world-label {
+  display: none;
+}
+
+.solar-calendar-hud {
+  --solar-phase-accent: #f2b24b;
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  display: grid;
+  grid-template-columns: 48px 84px 54px;
+  align-items: center;
+  width: 212px;
+  height: 43px;
+  box-sizing: border-box;
+  padding: 4px 12px;
+  border: 1px solid rgba(102, 83, 58, 0.42);
+  border-radius: 22px;
+  color: #4b3a2a;
+  background:
+    linear-gradient(180deg, rgba(255, 250, 235, 0.97), rgba(242, 224, 190, 0.97));
+  box-shadow:
+    0 0 0 2px rgba(255, 248, 230, 0.66) inset,
+    0 4px 12px rgba(63, 48, 31, 0.18);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.solar-calendar-date,
+.solar-calendar-time {
+  display: grid;
+  align-content: center;
+  min-width: 0;
+}
+
+.solar-calendar-date small,
+.solar-calendar-time small {
+  overflow: hidden;
+  color: #80684d;
+  font: 600 9px/1.1 "Azeret Mono", monospace;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.solar-calendar-date strong,
+.solar-calendar-time strong {
+  color: #443426;
+  font: 700 13px/1.1 "Azeret Mono", monospace;
+  white-space: nowrap;
+}
+
+.solar-calendar-trajectory {
+  width: 84px;
+  height: 28px;
+  overflow: visible;
+}
+
+.solar-calendar-trajectory path {
+  fill: none;
+  stroke: rgba(91, 73, 50, 0.45);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-dasharray: 2 3;
+}
+
+.solar-calendar-trajectory circle {
+  fill: var(--solar-phase-accent);
+  stroke: #fff4da;
+  stroke-width: 2;
+  filter: drop-shadow(0 1px 1px rgba(58, 42, 26, 0.25));
+}
+
+.solar-calendar-hud.is-unavailable {
+  grid-template-columns: 26px 1fr;
+  color: #765d43;
+  opacity: 0.9;
+}
+
+.solar-calendar-hud.is-unavailable strong {
+  font-size: 11px;
+}
+
+@media (max-width: 1180px) {
+  .solar-calendar-hud {
+    top: 72px;
+  }
+}
+
+/* Resource capsules: each card owns its footprint, quantity and live rate. */
+.v5-production-strip {
+  position: absolute;
+  top: 16px;
+  left: 24px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 48px;
+  max-height: 48px;
+  min-height: 48px;
+  pointer-events: auto;
+}
+
+.v5-production-heading {
+  order: 2;
+  display: flex;
+  align-items: center;
+  width: 24px;
+  min-width: 24px;
+  height: 48px;
+}
+
+.v5-production-heading .v5-kicker,
+.v5-production-compact-summary {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.v5-production-toggle {
+  display: grid;
+  width: 24px;
+  height: 24px;
+  place-items: center;
+  border: 1px solid var(--v5-glass-line);
+  border-radius: 50%;
+  color: var(--v5-paper);
+  background: var(--v5-glass);
+  box-shadow: 0 7px 16px rgba(26, 23, 18, 0.26);
+  cursor: pointer;
+  font: 13px/1 "Azeret Mono", monospace;
+}
+
+.v5-production-toggle:hover,
+.v5-production-toggle:focus-visible {
+  border-color: var(--v5-gold);
+  background: rgba(215, 165, 72, 0.22);
+}
+
+.v5-production-chain {
+  order: 1;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 48px;
+  max-height: 48px;
+}
+
+.v5-material-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 94px;
+  min-width: 94px;
+  height: 48px;
+  max-height: 48px;
+  min-height: 48px;
+  box-sizing: border-box;
+  padding: 3px 5px;
+  border: 1px solid var(--v5-glass-line);
+  border-radius: 17px;
+  color: var(--v5-paper);
+  background: var(--v5-glass);
+  box-shadow: 0 7px 16px rgba(26, 23, 18, 0.26);
+  backdrop-filter: blur(8px);
+}
+
+.v5-material-copy {
+  min-width: 0;
+}
+
+.v5-material-name,
+.v5-material-copy strong,
+.v5-material-copy small {
+  display: block;
+}
+
+.v5-material-name {
+  overflow: hidden;
+  color: var(--v5-gold);
+  font: 8px/1 "Azeret Mono", monospace;
+  letter-spacing: 0.06em;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.v5-material-copy strong {
+  margin-top: 1px;
+  color: var(--v5-paper);
+  font: 700 14px/1 "Space Grotesk", system-ui, sans-serif;
+}
+
+.v5-material-copy small {
+  margin-top: 1px;
+  color: rgba(242, 227, 199, 0.84);
+  font: 8px/1 "Azeret Mono", monospace;
+  white-space: nowrap;
+}
+
+.v5-material-icon {
+  position: relative;
+  display: grid;
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+  place-items: center;
+  border: 1px solid currentColor;
+  border-radius: 9px;
+  color: var(--v5-gold);
+}
+
+.v5-material-icon > span,
+.v5-material-icon::before,
+.v5-material-icon::after {
+  display: block;
+  content: "";
+}
+
+.v5-material-icon.is-wood,
+.v5-material-icon.is-coal,
+.v5-material-icon.is-iron,
+.v5-material-icon.is-copper,
+.v5-material-icon.is-gold,
+.v5-material-icon.is-fiber,
+.v5-material-icon.is-clay,
+.v5-material-icon.is-flint,
+.v5-material-icon.is-moss,
+.v5-material-icon.is-salt,
+.v5-material-icon.is-plank {
+  color: var(--v5-panel-secondary);
+  border: 0;
+  background: transparent;
+  transform: none;
+}
+
+.v5-chain-arrow,
+.v5-production-output,
+.v5-production-destination {
+  display: none;
+}
+
+.v5-production-strip.is-compact .v5-material-card {
+  width: 94px;
+  min-width: 94px;
+  height: 48px;
+  max-height: 48px;
+  min-height: 48px;
+  padding: 3px 5px;
+  border-radius: 17px;
+}
+
+.v5-production-strip.is-compact .v5-material-copy {
+  display: block;
+}
+
+.v5-production-strip.is-compact .v5-material-icon {
+  width: 22px;
+  height: 22px;
+  flex-basis: 22px;
+}
+
+/* Bottom build tools are separate paper cards, never a full-width bar. */
+.v5-build-rail {
+  position: absolute;
+  right: auto;
+  bottom: 22px;
+  left: 24px;
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  width: max-content;
+  max-width: calc(100vw - 48px);
+  padding: 0;
+  pointer-events: auto;
+}
+
+.v5-build-rail button,
+.v5-selected-tool {
+  box-sizing: border-box;
+  min-height: 84px;
+  border: 1px solid var(--v5-glass-line);
+  border-radius: 4px;
+  color: var(--v5-paper);
+  background: var(--v5-glass);
+  box-shadow: 0 7px 16px rgba(26, 23, 18, 0.26);
+  cursor: pointer;
+}
+
+.v5-build-rail button:hover,
+.v5-build-rail button:focus-visible {
+  border-color: var(--v5-gold);
+  background: rgba(215, 165, 72, 0.22);
+}
+
+.v5-build-catalog-button {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 7px;
+  width: 102px;
+  min-width: 102px;
+  padding: 10px 9px;
+  text-align: left;
+}
+
+.v5-build-catalog-button.is-active,
+.v5-build-catalog-button.is-guided {
+  border-color: var(--v5-gold);
+  background: #f8d36f;
+  color: var(--v5-ink);
+}
+
+.v5-build-glyph {
+  color: currentColor;
+  font-size: 25px;
+  line-height: 1;
+}
+
+.v5-build-catalog-button small,
+.v5-build-catalog-button strong,
+.v5-selected-tool small,
+.v5-selected-tool strong,
+.v5-tool-button strong,
+.v5-rotate-button small,
+.v5-rotate-button strong {
+  display: block;
+}
+
+.v5-build-catalog-button small,
+.v5-rotate-button small {
+  color: rgba(242, 227, 199, 0.72);
+  font: 9px/1.1 "Azeret Mono", monospace;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.v5-build-catalog-button strong {
+  margin-top: 4px;
+  font-size: 11px;
+  line-height: 1.15;
+}
+
+.v5-build-catalog-button kbd,
+.v5-tool-button kbd {
+  align-self: end;
+  color: rgba(242, 227, 199, 0.7);
+  font: 10px/1 "Azeret Mono", monospace;
+}
+
+.v5-build-separator {
+  display: none;
+}
+
+.v5-tool-button,
+.v5-rotate-button {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  align-items: center;
+  justify-items: center;
+  gap: 4px;
+  width: 86px;
+  min-width: 86px;
+  padding: 9px 7px;
+  font-size: 11px;
+}
+
+.v5-tool-button > span:first-child {
+  display: grid;
+  width: 24px;
+  height: 24px;
+  place-items: center;
+  border: 1px solid var(--v5-glass-line);
+  border-radius: 50%;
+  color: rgba(242, 227, 199, 0.8);
+  font-size: 12px;
+}
+
+.v5-tool-button.is-active {
+  border-color: var(--v5-gold);
+  color: var(--v5-gold);
+  background: rgba(215, 165, 72, 0.14);
+}
+
+.v5-tool-button.is-active > span:first-child {
+  border-color: var(--v5-gold);
+  color: var(--v5-gold);
+}
+
+.v5-tool-button strong {
+  font-size: 11px;
+  line-height: 1.1;
+}
+
+.v5-tool-button kbd {
+  order: 3;
+  margin: 0;
+}
+
+.v5-rotate-button {
+  grid-template-columns: 1fr;
+}
+
+.v5-rotate-button span:first-child {
+  color: var(--v5-gold);
+  font-size: 24px;
+  line-height: 1;
+}
+
+.v5-rotate-button strong {
+  margin-top: 3px;
+  color: var(--v5-paper);
+  font-size: 11px;
+}
+
+.v5-selected-tool {
+  display: grid;
+  align-content: center;
+  width: 130px;
+  min-width: 130px;
+  padding: 9px 10px;
+  cursor: default;
+}
+
+.v5-selected-tool strong {
+  margin-top: 5px;
+  color: var(--v5-gold);
+  font-size: 11px;
+}
+
+/* Civilization paper panel: compact by default, full details on demand. */
+.v5-civilization-hud {
+  position: absolute;
+  top: 76px;
+  right: 3vw;
+  bottom: auto;
+  width: 300px;
+  max-height: calc(100vh - 122px);
+  box-sizing: border-box;
+  overflow: auto;
+  padding: 16px;
+  border: 1px solid rgba(62, 51, 37, 0.25);
+  border-radius: 4px;
+  color: var(--v5-ink);
+  background: rgba(242, 227, 199, 0.95);
+  box-shadow: var(--v5-shadow);
+  backdrop-filter: blur(8px);
+  pointer-events: auto;
+}
+
+.v5-civilization-hud.is-compact {
+  width: 300px;
+  max-height: none;
+}
+
+.v5-civilization-hud.is-expanded {
+  max-height: calc(100vh - 122px);
+}
+
+.v5-civilization-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--v5-line);
+}
+
+.v5-civilization-header h1 {
+  margin: 5px 0 0;
+  color: var(--v5-ink);
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.1;
+}
+
+.v5-civilization-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.v5-civilization-toggle,
+.v5-civilization-hide {
+  display: grid;
+  width: 24px;
+  height: 24px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--v5-line);
+  border-radius: 50%;
+  color: var(--v5-ink);
+  background: transparent;
+  cursor: pointer;
+  font: 13px/1 "Azeret Mono", monospace;
+}
+
+.v5-civilization-toggle:hover,
+.v5-civilization-hide:hover,
+.v5-civilization-toggle:focus-visible,
+.v5-civilization-hide:focus-visible {
+  border-color: var(--v5-gold);
+  background: rgba(215, 165, 72, 0.16);
+}
+
+.v5-civilization-hide {
+  color: var(--v5-muted);
+}
+
+.v5-era-status,
+.v5-condition-count {
+  padding: 4px 5px;
+  border: 1px solid var(--v5-line);
+  color: var(--v5-muted);
+  font: 8px/1 "Azeret Mono", monospace;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.v5-era-status.is-transition-ready,
+.v5-frontier-confirm.is-ready .v5-kicker {
+  color: var(--v5-green);
+}
+
+.v5-civilization-compact-summary {
+  display: grid;
+  gap: 10px;
+  margin-top: 11px;
+}
+
+.v5-compact-gate {
+  display: grid;
+  gap: 4px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--v5-line);
+}
+
+.v5-compact-gate strong {
+  color: var(--v5-ink);
+  font-size: 12px;
+  line-height: 1.25;
+}
+
+.v5-compact-state {
+  color: var(--v5-gold);
+  font-size: 10px;
+}
+
+.v5-compact-state.is-transition-ready {
+  color: var(--v5-green);
+}
+
+.v5-compact-facts {
+  display: grid;
+  gap: 9px;
+}
+
+.v5-compact-facts > span {
+  position: relative;
+  display: grid;
+  grid-template-columns: 84px 1fr;
+  gap: 5px;
+  align-items: baseline;
+  padding-bottom: 7px;
+  border-bottom: 1px solid rgba(62, 51, 37, 0.13);
+}
+
+.v5-compact-facts > span::before {
+  position: absolute;
+  left: 0;
+  display: grid;
+  width: 18px;
+  height: 18px;
+  place-items: center;
+  border: 1px solid var(--v5-line-strong);
+  border-radius: 50%;
+  color: var(--v5-muted);
+  font: 10px/1 "Azeret Mono", monospace;
+}
+
+.v5-compact-facts > span:nth-child(1)::before { content: "⌂"; }
+.v5-compact-facts > span:nth-child(2)::before { content: "⌁"; }
+.v5-compact-facts > span:nth-child(3)::before { content: "◌"; }
+
+.v5-compact-facts > span > small {
+  padding-left: 23px;
+}
+
+.v5-compact-facts small {
+  color: var(--v5-muted);
+  font-size: 10px;
+}
+
+.v5-compact-facts strong {
+  color: var(--v5-ink);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.v5-compact-progress {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: 1px;
+  color: var(--v5-muted);
+  font: 9px/1.2 "Azeret Mono", monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.v5-compact-progress strong {
+  color: var(--v5-ink);
+  font-size: 11px;
+}
+
+.v5-civilization-reopen {
+  position: absolute;
+  top: 76px;
+  right: 3vw;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 31px;
+  padding: 6px 9px;
+  border: 1px solid rgba(62, 51, 37, 0.25);
+  border-radius: 5px;
+  color: var(--v5-ink);
+  background: var(--v5-paper-soft);
+  box-shadow: var(--v5-shadow-small);
+  cursor: pointer;
+  font-size: 10px;
+}
+
+.v5-civilization-reopen:hover,
+.v5-civilization-reopen:focus-visible {
+  border-color: var(--v5-gold);
+}
+
+.v5-unavailable-state,
+.v5-boundary-alert,
+.v5-boundary-unavailable,
+.v5-first-unmet,
+.v5-next-action,
+.v5-construction-panel,
+.v5-frontier-confirm,
+.v5-civilization-summary,
+.v5-condition-panel {
+  margin-top: 12px;
+}
+
+.v5-unavailable-state,
+.v5-boundary-alert,
+.v5-first-unmet,
+.v5-next-action {
+  padding: 10px;
+  border: 1px solid var(--v5-line);
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.v5-unavailable-state strong,
+.v5-unavailable-state p,
+.v5-first-unmet strong,
+.v5-first-unmet span,
+.v5-next-action strong,
+.v5-next-action small {
+  display: block;
+}
+
+.v5-unavailable-state p {
+  margin: 5px 0 0;
+  color: var(--v5-muted);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.v5-boundary-alert {
+  display: flex;
+  gap: 7px;
+  border-color: rgba(164, 77, 63, 0.48);
+  color: var(--v5-red);
+  font-size: 10px;
+}
+
+.v5-boundary-unavailable {
+  color: var(--v5-muted);
+  font-size: 10px;
+}
+
+.v5-civilization-summary {
+  border-top: 1px solid var(--v5-line);
+}
+
+.v5-civilization-summary-row {
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  gap: 4px 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--v5-line);
+  font-size: 10px;
+}
+
+.v5-civilization-summary-row > span {
+  color: var(--v5-muted);
+}
+
+.v5-civilization-summary-row > small {
+  grid-column: 2;
+  color: var(--v5-muted);
+  font-size: 9px;
+  line-height: 1.3;
+}
+
+.v5-civilization-summary-row.is-supply strong {
+  color: var(--v5-teal);
+}
+
+.v5-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.v5-section-heading h2 {
+  margin: 4px 0 0;
+  color: var(--v5-ink);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.v5-condition-list {
+  display: grid;
+  gap: 3px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.v5-condition-list .mvp-requirement-row {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  gap: 7px;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(62, 51, 37, 0.13);
+}
+
+.v5-condition-list .mvp-requirement-content strong,
+.v5-condition-list .mvp-requirement-content small {
+  display: block;
+}
+
+.v5-condition-list .mvp-requirement-content strong {
+  color: var(--v5-ink);
+  font-size: 10px;
+}
+
+.v5-condition-list .mvp-requirement-content small {
+  margin-top: 2px;
+  color: var(--v5-muted);
+  font-size: 9px;
+}
+
+.v5-condition-list .mvp-state-symbol {
+  display: grid;
+  width: 18px;
+  height: 18px;
+  place-items: center;
+  border: 1px solid var(--v5-line-strong);
+  color: var(--v5-muted);
+  font: 10px/1 "Azeret Mono", monospace;
+}
+
+.v5-condition-list .is-complete .mvp-state-symbol {
+  border-color: rgba(79, 142, 105, 0.58);
+  color: var(--v5-green);
+}
+
+.v5-condition-list .is-blocked .mvp-state-symbol {
+  border-color: rgba(164, 77, 63, 0.58);
+  color: var(--v5-red);
+}
+
+.v5-condition-list .mvp-requirement-progress {
+  height: 3px;
+  margin-top: 5px;
+  overflow: hidden;
+  background: rgba(62, 51, 37, 0.13);
+}
+
+.v5-condition-list .mvp-requirement-progress span {
+  display: block;
+  height: 100%;
+  background: var(--v5-teal);
+}
+
+.v5-first-unmet {
+  display: grid;
+  gap: 3px;
+  border-left: 2px solid var(--v5-gold);
+}
+
+.v5-first-unmet strong {
+  color: var(--v5-ink);
+  font-size: 11px;
+}
+
+.v5-first-unmet > span:last-child {
+  color: var(--v5-gold);
+  font-size: 9px;
+}
+
+.v5-next-action {
+  display: grid;
+  gap: 4px;
+  border-left: 2px solid var(--v5-teal);
+}
+
+.v5-next-action strong {
+  color: var(--v5-ink);
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+.v5-next-action small {
+  color: var(--v5-muted);
+  font-size: 9px;
+  line-height: 1.3;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.v5-construction-panel {
+  padding-top: 11px;
+  border-top: 1px solid var(--v5-line);
+}
+
+.v5-construction-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(62, 51, 37, 0.13);
+}
+
+.v5-construction-row strong,
+.v5-construction-row small {
+  display: block;
+}
+
+.v5-construction-row strong {
+  color: var(--v5-ink);
+  font-size: 10px;
+}
+
+.v5-construction-row small {
+  margin-top: 3px;
+  color: var(--v5-muted);
+  font-size: 9px;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.v5-construction-row button,
+.v5-frontier-confirm button,
+.v5-runtime-state button {
+  padding: 6px 8px;
+  border: 1px solid var(--v5-line-strong);
+  border-radius: 4px;
+  color: var(--v5-brown);
+  background: rgba(255, 255, 255, 0.32);
+  cursor: pointer;
+  font-size: 9px;
+}
+
+.v5-construction-row button:hover,
+.v5-frontier-confirm button:hover,
+.v5-runtime-state button:hover,
+.v5-construction-row button:focus-visible,
+.v5-frontier-confirm button:focus-visible,
+.v5-runtime-state button:focus-visible {
+  border-color: var(--v5-gold);
+  background: rgba(215, 165, 72, 0.18);
+}
+
+.v5-construction-row button:disabled,
+.v5-frontier-confirm button:disabled {
+  cursor: not-allowed;
+  opacity: 0.48;
+}
+
+.v5-frontier-confirm {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid var(--v5-line);
+  background: rgba(215, 165, 72, 0.09);
+}
+
+.v5-frontier-confirm strong {
+  display: block;
+  margin-top: 3px;
+  color: var(--v5-ink);
+  font-size: 10px;
+}
+
+.v5-frontier-confirm.is-ready {
+  border-color: rgba(79, 142, 105, 0.56);
+  background: rgba(79, 142, 105, 0.12);
+}
+
+.v5-frontier-confirm.is-ready button {
+  border-color: var(--v5-green);
+  color: var(--v5-green);
+}
+
+.v5-civilization-hud .mvp-civilization-details {
+  margin-top: 11px;
+  border-top: 1px solid var(--v5-line);
+}
+
+.v5-civilization-hud .mvp-civilization-details summary {
+  padding: 10px 0;
+  color: var(--v5-muted);
+  font-size: 10px;
+}
+
+.v5-civilization-hud .mvp-civilization-diagnostics,
+.v5-civilization-hud .mvp-civilization-facts,
+.v5-civilization-hud .mvp-construction-controls,
+.v5-civilization-hud .mvp-all-requirements,
+.v5-civilization-hud .mvp-boundary-details {
+  display: none;
+}
+
+.v5-civilization-hud .mvp-failure-diagnostic {
+  margin-top: 11px;
+  padding: 10px;
+  border: 1px solid rgba(164, 77, 63, 0.5);
+  background: rgba(164, 77, 63, 0.1);
+}
+
+.v5-civilization-hud .mvp-failure-copy strong,
+.v5-civilization-hud .mvp-failure-copy span,
+.v5-civilization-hud .mvp-failure-copy small {
+  display: block;
+}
+
+.v5-civilization-hud .mvp-failure-copy strong {
+  color: var(--v5-red);
+  font-size: 10px;
+}
+
+.v5-civilization-hud .mvp-failure-copy span,
+.v5-civilization-hud .mvp-failure-copy small {
+  margin-top: 4px;
+  color: var(--v5-muted);
+  font-size: 9px;
+  line-height: 1.35;
+}
+
+/* Runtime errors are a centered, light brown-gold toast and never a world mask. */
+.v5-runtime-state {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  z-index: 30;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  width: max-content;
+  max-width: min(430px, calc(100vw - 44px));
+  box-sizing: border-box;
+  padding: 9px 10px;
+  transform: translateX(-50%);
+  border: 1px solid rgba(215, 165, 72, 0.68);
+  border-radius: 10px;
+  color: var(--v5-paper);
+  background: rgba(74, 64, 48, 0.9);
+  box-shadow: var(--v5-shadow-small);
+  pointer-events: auto;
+}
+
+.v5-runtime-state.is-error {
+  border-color: rgba(215, 165, 72, 0.9);
+}
+
+.v5-state-mark {
+  display: grid;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  color: var(--v5-gold);
+  font: 700 12px/1 "Azeret Mono", monospace;
+}
+
+.v5-runtime-state.is-error .v5-state-mark {
+  color: #f0c76e;
+}
+
+.v5-runtime-state strong,
+.v5-runtime-state p {
+  display: block;
+}
+
+.v5-runtime-state strong {
+  color: var(--v5-paper);
+  font-size: 11px;
+}
+
+.v5-runtime-state p {
+  max-width: 280px;
+  margin: 4px 0 0;
+  color: rgba(242, 227, 199, 0.82);
+  font-size: 10px;
+  line-height: 1.35;
+}
+
+.v5-runtime-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 7px;
+}
+
+.v5-runtime-state .v5-runtime-close {
+  width: 25px;
+  height: 25px;
+  padding: 0;
+  border-color: rgba(242, 227, 199, 0.35);
+  color: var(--v5-paper);
+  background: transparent;
+  font-size: 17px;
+  line-height: 1;
+}
+
+.v5-runtime-state .v5-runtime-actions > button:first-child {
+  border-color: rgba(242, 227, 199, 0.42);
+  color: var(--v5-paper);
+  background: rgba(242, 227, 199, 0.14);
+}
+
+/* Desktop reference calibration: 1920x1080 /play composition. */
+.v5-production-strip {
+  top: 23px;
+  left: 23px;
+  gap: 11px;
+}
+
+.v5-production-heading {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  width: 28px;
+  min-width: 28px;
+  height: 28px;
+  opacity: 0;
+}
+
+.v5-production-chain {
+  gap: 11px;
+}
+
+.v5-material-card {
+  width: 124px;
+  min-width: 124px;
+  min-height: 72px;
+  gap: 9px;
+  padding: 10px 11px;
+  border-radius: 18px;
+}
+
+.v5-material-name {
+  font-size: 10px;
+  line-height: 1.1;
+}
+
+.v5-material-copy strong {
+  font-size: 20px;
+}
+
+.v5-material-copy small {
+  margin-top: 5px;
+  font-size: 10px;
+}
+
+.v5-material-icon,
+.v5-material-icon.is-wood,
+.v5-material-icon.is-coal,
+.v5-material-icon.is-iron,
+.v5-material-icon.is-copper,
+.v5-material-icon.is-gold,
+.v5-material-icon.is-plank {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  place-items: center;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  transform: none;
+}
+
+.v5-material-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.v5-civilization-hud,
+.v5-civilization-hud.is-compact {
+  top: 87px;
+  right: 34px;
+  width: 300px;
+  min-height: 446px;
+  padding: 16px;
+  background: rgba(238, 213, 183, 0.95);
+}
+
+.v5-civilization-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.v5-era-symbol {
+  display: grid;
+  width: 20px;
+  height: 20px;
+  place-items: center;
+  color: var(--v5-muted);
+  font-size: 16px;
+  line-height: 1;
+}
+
+.v5-civilization-header {
+  min-height: 42px;
+  padding-bottom: 11px;
+}
+
+.v5-civilization-header h1 {
+  margin-top: 2px;
+  font-size: 18px;
+  line-height: 1.1;
+}
+
+.v5-civilization-header .v5-kicker {
+  font-size: 8px;
+}
+
+.v5-era-status {
+  width: 1px;
+  max-width: 1px;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  opacity: 0;
+}
+
+.v5-civilization-compact-summary {
+  gap: 0;
+  margin-top: 13px;
+}
+
+.v5-compact-gate,
+.v5-compact-facts > span,
+.v5-compact-condition {
+  display: grid;
+  grid-template-columns: 23px 1fr;
+  gap: 9px;
+  align-items: center;
+}
+
+.v5-compact-gate {
+  min-height: 48px;
+  padding-bottom: 10px;
+}
+
+.v5-compact-gate > div,
+.v5-compact-facts > span > span {
+  display: grid;
+  gap: 4px;
+}
+
+.v5-compact-gate strong,
+.v5-compact-facts strong {
+  font-size: 12px;
+}
+
+.v5-compact-gate > div > span,
+.v5-compact-facts small {
+  color: var(--v5-muted);
+  font-size: 10px;
+  line-height: 1.25;
+}
+
+.v5-compact-row-icon {
+  display: grid;
+  width: 20px;
+  height: 20px;
+  place-items: center;
+  box-sizing: border-box;
+  border: 1px solid var(--v5-line-strong);
+  border-radius: 50%;
+  color: var(--v5-muted);
+  font: 11px/1 "Azeret Mono", monospace;
+  font-style: normal;
+}
+
+.v5-compact-facts {
+  display: grid;
+  gap: 0;
+}
+
+.v5-compact-facts > span {
+  min-height: 51px;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(62, 51, 37, 0.16);
+}
+
+.v5-compact-facts > span::before {
+  display: none;
+}
+
+.v5-compact-facts > span > .v5-compact-row-icon {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.v5-compact-conditions {
+  display: grid;
+  gap: 0;
+  margin-top: 11px;
+}
+
+.v5-compact-conditions-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 32px;
+}
+
+.v5-compact-conditions-heading strong {
+  font-size: 12px;
+}
+
+.v5-compact-condition {
+  min-height: 34px;
+  padding-left: 29px;
+  border-bottom: 1px solid rgba(62, 51, 37, 0.12);
+  grid-template-columns: 1fr auto;
+}
+
+.v5-compact-condition strong {
+  color: var(--v5-ink);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.v5-compact-condition span {
+  color: var(--v5-green);
+  font-size: 15px;
+}
+
+.v5-compact-progress {
+  min-height: 37px;
+  padding-top: 10px;
+  font-size: 10px;
+}
+
+.v5-compact-progress strong {
+  font-size: 12px;
+}
+
+.v5-build-rail {
+  bottom: 32px;
+  left: 30px;
+  gap: 10px;
+}
+
+.v5-build-rail button,
+.v5-selected-tool {
+  min-height: 88px;
+  border-radius: 3px;
+}
+
+.v5-build-catalog-button {
+  width: 100px;
+  min-width: 100px;
+}
+
+.v5-tool-button,
+.v5-rotate-button {
+  width: 100px;
+  min-width: 100px;
+}
+
+/*
+ * Ordinary V5 play owns the catalog placement. Retired atlas experiments are
+ * imported earlier in the bundle and must not move the category page back to
+ * the V4 top-left instrument rail.
+ */
+.game-shell[data-v5-play="true"][data-catalog-open="true"]
+  .build-catalog-panel.build-catalog-panel--v5 {
+  inset: auto auto 150px 22px;
+  width: min(900px, calc(100vw - 44px));
+  height: 334px;
+  min-height: 0;
+  max-height: none;
+}
+
+/* Entry cards have no generated group-mask asset. Their owned semantic SVG
+ * remains the truthful building-family illustration instead of a color tile. */
+.game-shell[data-v5-play="true"]
+  .catalog-entry-card
+  svg.catalog-semantic-glyph {
+  display: block !important;
+  color: #96691f;
+  background: transparent;
+}
+
+.v5-runtime-state .v5-runtime-close:hover,
+.v5-runtime-state .v5-runtime-close:focus-visible {
+  border-color: var(--v5-gold);
+  background: rgba(215, 165, 72, 0.18);
+}
+
+/* The ordinary-play production rail is a compact readout, not five cards. */
+.game-shell[data-v5-play="true"] .v5-production-strip {
+  top: 16px;
+  left: 20px;
+  gap: 10px;
+  height: 48px;
+  max-height: 50px;
+  align-items: center;
+}
+
+.game-shell[data-v5-play="true"] .v5-production-heading {
+  position: static;
+  width: 24px;
+  min-width: 24px;
+  height: 24px;
+  opacity: 1;
+}
+
+.game-shell[data-v5-play="true"] .v5-production-toggle {
+  width: 24px;
+  height: 24px;
+  font-size: 11px;
+}
+
+.game-shell[data-v5-play="true"] .v5-production-chain {
+  gap: 10px;
+  height: 48px;
+  max-height: 50px;
+  align-items: center;
+}
+
+.game-shell[data-v5-play="true"] .v5-material-card {
+  width: 96px;
+  min-width: 96px;
+  min-height: 48px;
+  height: 48px;
+  max-height: 48px;
+  box-sizing: border-box;
+  gap: 6px;
+  padding: 4px 7px;
+  border: 1px solid var(--v5-panel-border);
+  border-radius: var(--v5-panel-radius);
+  color: var(--v5-panel-ink);
+  background: var(--v5-panel-fill);
+  box-shadow: var(--v5-panel-shadow);
+  font-family: var(--v5-ui-font);
+}
+
+.game-shell[data-v5-play="true"] .v5-material-icon,
+.game-shell[data-v5-play="true"] .v5-material-icon.is-wood,
+.game-shell[data-v5-play="true"] .v5-material-icon.is-coal,
+.game-shell[data-v5-play="true"] .v5-material-icon.is-iron,
+.game-shell[data-v5-play="true"] .v5-material-icon.is-copper,
+.game-shell[data-v5-play="true"] .v5-material-icon.is-gold,
+.game-shell[data-v5-play="true"] .v5-material-icon.is-fiber,
+.game-shell[data-v5-play="true"] .v5-material-icon.is-clay,
+.game-shell[data-v5-play="true"] .v5-material-icon.is-flint,
+.game-shell[data-v5-play="true"] .v5-material-icon.is-moss,
+.game-shell[data-v5-play="true"] .v5-material-icon.is-salt,
+.game-shell[data-v5-play="true"] .v5-material-icon.is-plank {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+  place-items: center;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  transform: none;
+}
+
+.game-shell[data-v5-play="true"] .v5-material-icon > .v5-catalog-visual-sprite {
+  width: 22px !important;
+  height: 22px !important;
+  flex: 0 0 22px;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  transform: none;
+}
+
+.game-shell[data-v5-play="true"] .v5-material-copy {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: 16px 12px;
+  column-gap: 6px;
+  align-items: baseline;
+}
+
+.game-shell[data-v5-play="true"] .v5-material-name {
+  grid-column: 1 / -1;
+  overflow: hidden;
+  margin: 0;
+  font-size: 9px;
+  line-height: 12px;
+  text-overflow: ellipsis;
+}
+
+.game-shell[data-v5-play="true"] .v5-material-copy strong {
+  margin: 0;
+  color: var(--v5-panel-ink);
+  font-size: 16px;
+  line-height: 16px;
+}
+
+.game-shell[data-v5-play="true"] .v5-material-copy small {
+  margin: 0;
+  color: var(--v5-panel-secondary);
+  font-size: 8px;
+  line-height: 12px;
+}
+
+.game-shell[data-v5-play="true"] .v5-material-name {
+  color: var(--v5-panel-secondary);
+}
+
+.game-shell[data-v5-play="true"] .v5-production-strip.is-compact .v5-material-card {
+  width: 46px;
+  min-width: 46px;
+  min-height: 48px;
+  height: 48px;
+  max-height: 48px;
+  padding: 5px;
+}
+
+/* Keep the five-resource rail and the HQ panel in one warm, readable
+ * surface system. The inherited aliases also recolour inspector sub-panels
+ * that intentionally use the public HUD variables. */
+.game-shell[data-v5-play="true"] {
+  --field: var(--v5-panel-muted);
+  --panel: var(--v5-panel-fill);
+  --panel-raised: var(--v5-panel-raised);
+  --panel-strong: var(--v5-panel-fill);
+  --text: var(--v5-panel-ink);
+  --muted: var(--v5-panel-secondary);
+  --line: rgba(198, 155, 88, 0.48);
+  --line-strong: rgba(198, 155, 88, 0.72);
+  --surface-inset: rgba(234, 212, 170, 0.52);
+  --action: var(--v5-panel-focus);
+  --flow: #5e9d9d;
+  --success: #5d9560;
+  --danger: #ad5a45;
+  --focus: var(--v5-panel-focus);
+  --apricot: var(--v5-panel-focus);
+  --coral: var(--danger);
+  --mint: var(--success);
+  --lavender: var(--flow);
+  --display: var(--v5-ui-font);
+  --shadow-panel: var(--v5-panel-shadow);
+}
+
+.game-shell[data-v5-play="true"] .v5-civilization-hud,
+.game-shell[data-v5-play="true"] .v5-civilization-hud.is-compact {
+  border: 1px solid var(--v5-panel-border);
+  border-radius: var(--v5-panel-radius);
+  color: var(--v5-panel-ink);
+  background: var(--v5-panel-fill);
+  box-shadow: var(--v5-panel-shadow);
+  font-family: var(--v5-ui-font);
+}
+
+.game-shell[data-v5-play="true"] .v5-build-rail {
+  gap: 10px;
+  font-family: var(--v5-ui-font);
+}
+
+.game-shell[data-v5-play="true"] .v5-build-rail button,
+.game-shell[data-v5-play="true"] .v5-build-rail .v5-selected-tool {
+  min-height: 64px;
+  border: 1px solid var(--v5-panel-border);
+  border-radius: var(--v5-panel-radius);
+  color: var(--v5-panel-ink);
+  background: var(--v5-panel-fill);
+  box-shadow: var(--v5-panel-shadow);
+}
+
+.game-shell[data-v5-play="true"] .v5-build-rail button:hover,
+.game-shell[data-v5-play="true"] .v5-build-rail button:focus-visible {
+  border-color: var(--v5-panel-focus);
+  color: var(--v5-panel-ink);
+  background: var(--v5-panel-raised);
+}
+
+.game-shell[data-v5-play="true"] .v5-build-rail .v5-build-catalog-button.is-active,
+.game-shell[data-v5-play="true"] .v5-build-rail .v5-build-catalog-button.is-guided {
+  border-color: var(--v5-panel-focus);
+  color: var(--v5-panel-ink);
+  background: var(--v5-panel-muted);
+}
+
+.game-shell[data-v5-play="true"] .v5-build-rail small,
+.game-shell[data-v5-play="true"] .v5-build-rail kbd {
+  color: var(--v5-panel-secondary);
+}
+
+.game-shell[data-v5-play="true"] .v5-build-rail strong {
+  color: var(--v5-panel-ink);
+}
+
+/* AG-06 civilization chronicle slices. These rules activate only after the
+ * exact manifest, frame data and selected-density atlas have all passed their
+ * hash and geometry gates. Until then, the warm CSS shell above remains the
+ * fail-closed Runtime surface. */
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-strip,
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-top-bar {
+  isolation: isolate;
+  height: 48px;
+  min-height: 48px;
+  max-height: 48px;
+  box-sizing: border-box;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  background-image:
+    var(--chronicle-rail-cap-left-image),
+    var(--chronicle-rail-cap-right-image);
+  background-position: left top, right top;
+  background-size: 24px 48px, 24px 48px;
+  background-repeat: no-repeat, no-repeat;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+/* The tiled rail middle must never paint beneath the transparent cap corners.
+ * Constrain it to the exact space between both 24px end caps so the world,
+ * rather than a rectangular middle tile, remains visible around each curve. */
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  :is(.v5-production-strip, .v5-top-bar)::before {
+  position: absolute;
+  inset: 0 24px;
+  z-index: -1;
+  background: var(--chronicle-rail-middle-image) left top / 16px 48px repeat-x;
+  content: "";
+  pointer-events: none;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-strip {
+  top: 16px;
+  left: 24px;
+  gap: 0;
+  padding: 0 14px;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-chain {
+  gap: 0;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-material-card,
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-strip.is-compact
+  .v5-material-card {
+  width: 94px;
+  min-width: 94px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-material-card:not(:last-child)::after {
+  position: absolute;
+  top: 8px;
+  right: 0;
+  width: 8px;
+  height: 32px;
+  background: var(--chronicle-rail-divider-image) center / 8px 32px no-repeat;
+  content: "";
+  pointer-events: none;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-heading {
+  position: static;
+  width: 28px;
+  min-width: 28px;
+  height: 48px;
+  opacity: 1;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-toggle {
+  width: 28px;
+  height: 28px;
+  box-sizing: border-box;
+  border: 10px solid transparent;
+  border-image-source: var(--chronicle-frame-control-cell-image);
+  border-image-slice: var(--chronicle-frame-control-cell-slice) fill;
+  border-image-width: 10px;
+  border-image-repeat: stretch;
+  border-radius: 0;
+  color: var(--v5-panel-ink);
+  background: transparent;
+  box-shadow: none;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-top-bar {
+  top: 16px;
+  right: 24px;
+  padding: 4px 14px;
+  color: var(--v5-panel-ink);
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-top-actions {
+  gap: 2px;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  :is(.v5-icon-button, .v5-settings-button) {
+  height: 40px;
+  min-width: 40px;
+  box-sizing: border-box;
+  padding: 0 10px;
+  border: 10px solid transparent;
+  border-image-source: var(--chronicle-frame-control-cell-image);
+  border-image-slice: var(--chronicle-frame-control-cell-slice) fill;
+  border-image-width: 10px;
+  border-image-repeat: stretch;
+  border-radius: 0;
+  color: var(--v5-panel-ink);
+  background: transparent;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  :is(.v5-icon-button, .v5-settings-button):hover,
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  :is(.v5-icon-button, .v5-settings-button):focus-visible {
+  color: #6a4308;
+  filter: brightness(1.06);
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-civilization-hud,
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-civilization-hud.is-compact {
+  box-sizing: border-box;
+  padding: 4px;
+  border: 16px solid transparent;
+  border-image-source: var(--chronicle-frame-panel-image);
+  border-image-slice: var(--chronicle-frame-panel-slice) fill;
+  border-image-width: 16px;
+  border-image-repeat: stretch;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-civilization-header {
+  padding-inline: 2px;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-era-symbol {
+  position: relative;
+  isolation: isolate;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  background: var(--chronicle-medallion-era-base-image) center / 40px 40px no-repeat;
+  color: #5e401d;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-era-symbol::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--hud-era-accent);
+  -webkit-mask: var(--chronicle-mask-era-accent-image) center / 40px 40px no-repeat;
+  mask: var(--chronicle-mask-era-accent-image) center / 40px 40px no-repeat;
+  content: "";
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-civilization-compact-summary {
+  position: relative;
+  padding-left: 12px;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-civilization-compact-summary::before {
+  position: absolute;
+  top: 4px;
+  bottom: 8px;
+  left: 2px;
+  width: 4px;
+  background: var(--chronicle-timeline-track-y-image) top / 4px 16px repeat-y;
+  content: "";
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-compact-conditions-heading > .v5-compact-row-icon {
+  border: 0;
+  border-radius: 0;
+  background: var(--chronicle-timeline-section-node-image) center / 12px 12px no-repeat;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-compact-progress {
+  position: relative;
+  padding-bottom: 9px;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-compact-progress::before {
+  position: absolute;
+  right: 0;
+  bottom: 1px;
+  left: 0;
+  height: 4px;
+  background: var(--chronicle-progress-track-image) left / 16px 4px repeat-x;
+  content: "";
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-compact-progress::after {
+  position: absolute;
+  right: 0;
+  bottom: -2px;
+  width: 10px;
+  height: 10px;
+  background: var(--hud-era-accent);
+  -webkit-mask: var(--chronicle-mask-progress-node-active-image) center / 10px 10px no-repeat;
+  mask: var(--chronicle-mask-progress-node-active-image) center / 10px 10px no-repeat;
+  content: "";
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-build-rail {
+  gap: 6px;
+  box-sizing: border-box;
+  min-height: 96px;
+  padding: 6px 10px;
+  border: 28px 18px solid transparent;
+  border-image-source: var(--chronicle-frame-dock-image);
+  border-image-slice: var(--chronicle-frame-dock-slice) fill;
+  border-image-width: 28px 18px;
+  border-image-repeat: stretch;
+  border-radius: 0;
+  background-color: transparent;
+  background-image: var(--chronicle-timeline-track-x-image);
+  background-position: left 50%;
+  background-size: 16px 4px;
+  background-repeat: repeat-x;
+  box-shadow: none;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-build-rail
+  button,
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-build-rail
+  .v5-selected-tool {
+  position: relative;
+  min-height: 64px;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  background-image: var(--chronicle-frame-action-slot-image);
+  background-position: center;
+  background-size: 56px 56px;
+  background-repeat: no-repeat;
+  box-shadow: none;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-build-rail
+  button:is(.is-active, [aria-pressed="true"])::after {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: 52px;
+  height: 52px;
+  transform: translate(-50%, -50%);
+  background: var(--hud-era-accent);
+  -webkit-mask: var(--chronicle-mask-action-slot-active-image) center / 52px 52px no-repeat;
+  mask: var(--chronicle-mask-action-slot-active-image) center / 52px 52px no-repeat;
+  content: "";
+  opacity: 0.62;
+  pointer-events: none;
+}
+
+/* Pixel-calibrated V8 status rail. Six icon/value slots reserve a real
+ * numeric column, so growing totals cannot overlap the icon or escape the
+ * 48px rail. Names and rates remain in the accessible label. */
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-strip {
+  top: 20px;
+  left: 20px;
+  width: min(620px, calc(100vw - 40px));
+  padding: 0 14px;
+  overflow: hidden;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-heading {
+  display: none;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-strip.is-compact {
+  width: 48px;
+  padding: 0;
+  overflow: visible;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-strip.is-compact
+  .v5-production-heading {
+  display: flex;
+  width: 48px;
+  min-width: 48px;
+  order: 1;
+  justify-content: center;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-strip.is-compact
+  :is(.v5-production-chain, .v5-production-era) {
+  display: none;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-chain {
+  flex: 0 0 462px;
+  width: 462px;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-material-card,
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-strip.is-compact
+  .v5-material-card {
+  display: grid;
+  width: 77px;
+  min-width: 77px;
+  grid-template-columns: 28px minmax(42px, 1fr);
+  gap: 3px;
+  justify-items: start;
+  padding: 0 2px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-material-icon,
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-material-icon > .v5-catalog-visual-sprite {
+  width: 28px !important;
+  height: 28px !important;
+  flex: 0 0 28px;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-resource-topbar-icon-sprite {
+  display: block;
+  width: 28px;
+  height: 28px;
+  background-repeat: no-repeat;
+  image-rendering: auto;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-resource-icon-unavailable {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  color: #8f3f2c;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-material-copy {
+  display: block;
+  width: 42px;
+  min-width: 0;
+  max-width: 42px;
+  overflow: hidden;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  :is(.v5-material-name, .v5-material-copy small) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-material-copy strong {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  margin: 0;
+  color: #4d4438;
+  font: 600 11px/20px "Azeret Mono", monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-era {
+  position: relative;
+  display: grid;
+  width: 112px;
+  height: 48px;
+  flex: 0 0 112px;
+  order: 2;
+  box-sizing: border-box;
+  grid-template-columns: 40px minmax(0, 1fr);
+  align-items: center;
+  gap: 6px;
+  padding-left: 8px;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-era::before {
+  position: absolute;
+  top: 8px;
+  left: -4px;
+  width: 8px;
+  height: 32px;
+  background: var(--chronicle-rail-divider-image) center / 8px 32px no-repeat;
+  content: "";
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-era-medallion {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  background: var(--chronicle-medallion-era-base-image) center / 40px 40px no-repeat;
+  color: #5e401d;
+  font-size: 14px;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-era-medallion::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--hud-era-accent);
+  -webkit-mask: var(--chronicle-mask-era-accent-image) center / 40px 40px no-repeat;
+  mask: var(--chronicle-mask-era-accent-image) center / 40px 40px no-repeat;
+  content: "";
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-production-era strong {
+  overflow: hidden;
+  color: var(--hud-era-accent);
+  font: 600 12px/1.2 var(--v5-ui-font);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Pixel-calibrated V8 command dock: the 72px nine-slice keeps eight fixed
+ * action slots. Each slot shows a compact verb below its icon while the
+ * code-owned hotkey stays in a consistent corner. */
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-build-rail {
+  right: auto;
+  bottom: 24px;
+  left: 50%;
+  height: 72px;
+  min-height: 72px;
+  max-height: 72px;
+  padding: 0 20px;
+  transform: translateX(-50%);
+  align-items: center;
+  gap: 0;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-build-rail
+  :is(.v5-build-catalog-button, .v5-tool-button, .v5-rotate-button) {
+  position: relative;
+  display: grid;
+  width: 52px;
+  min-width: 52px;
+  height: 56px;
+  min-height: 56px;
+  max-height: 56px;
+  box-sizing: border-box;
+  grid-template: 28px 12px / 1fr;
+  align-content: center;
+  place-items: center;
+  gap: 0;
+  padding: 4px 4px 3px;
+  color: #4d4438;
+  background-color: transparent;
+  background-image:
+    var(--chronicle-frame-action-slot-image),
+    var(--chronicle-timeline-node-image);
+  background-position: center, center bottom;
+  background-size: 56px 56px, 10px 10px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-build-rail
+  .v5-action-copy {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 44px;
+  min-width: 0;
+  height: 12px;
+  overflow: hidden;
+  grid-area: 2 / 1;
+  color: #4d4438;
+  font: 600 8px/12px var(--v5-ui-font);
+  letter-spacing: 0;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-build-rail
+  .v5-action-copy strong {
+  color: inherit;
+  font: inherit;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-build-rail
+  .v5-action-glyph {
+  z-index: 2;
+  display: block;
+  width: 24px;
+  height: 24px;
+  grid-area: 1 / 1;
+  pointer-events: none;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-action-glyph.is-build {
+  color: #4e463c;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-action-glyph-handle {
+  color: #a36c2f;
+  stroke: currentColor;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-build-rail
+  kbd {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  bottom: auto;
+  z-index: 3;
+  color: #4d4438;
+  font: 600 8px/1 "Azeret Mono", monospace;
+}
+
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-build-rail
+  button:is(.is-active, [aria-pressed="true"])::before,
+.game-shell[data-v5-play="true"]
+  .v5-play-hud.has-chronicle-hud
+  .v5-build-rail
+  .v5-build-catalog-button.is-active::before {
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  width: 12px;
+  height: 10px;
+  transform: translateX(-50%);
+  background: var(--hud-era-accent);
+  -webkit-mask: var(--chronicle-mask-active-diamond-image) center / 12px 10px no-repeat;
+  mask: var(--chronicle-mask-active-diamond-image) center / 12px 10px no-repeat;
+  content: "";
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .v5-play-hud button,
+  .v5-play-hud input {
+    transition: none;
+  }
+}

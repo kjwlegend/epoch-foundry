@@ -1,0 +1,909 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-fireseed-lighting-effects-v1",
+  "status": "ag05-consumable-runtime-effects-only",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.effect.lighting.civilization-hq-hearth.identity",
+    "asset.effect.lighting.civilization-hq-hearth.contact-shadow",
+    "asset.effect.lighting.civilization-hq-hearth.emissive-mask",
+    "asset.effect.lighting.civilization-hq-hearth.local-light-mask",
+    "asset.effect.lighting.civilization-hq-hearth.flame.frame-00",
+    "asset.effect.lighting.civilization-hq-hearth.flame.frame-01",
+    "asset.effect.lighting.civilization-hq-hearth.flame.frame-02",
+    "asset.effect.lighting.civilization-hq-hearth.flame.frame-03",
+    "asset.effect.lighting.civilization-hq-hearth.flame.frame-04",
+    "asset.effect.lighting.civilization-hq-hearth.flame.frame-05",
+    "asset.effect.lighting.civilization-outpost-campfire.identity",
+    "asset.effect.lighting.civilization-outpost-campfire.contact-shadow",
+    "asset.effect.lighting.civilization-outpost-campfire.emissive-mask",
+    "asset.effect.lighting.civilization-outpost-campfire.local-light-mask",
+    "asset.effect.lighting.civilization-outpost-campfire.flame.frame-00",
+    "asset.effect.lighting.civilization-outpost-campfire.flame.frame-01",
+    "asset.effect.lighting.civilization-outpost-campfire.flame.frame-02",
+    "asset.effect.lighting.civilization-outpost-campfire.flame.frame-03",
+    "asset.effect.lighting.civilization-outpost-campfire.flame.frame-04",
+    "asset.effect.lighting.civilization-outpost-campfire.flame.frame-05"
+  ],
+  "profiles": [
+    {
+      "profileId": "lighting-profile.civilization-hq-hearth",
+      "baseId": "asset.effect.lighting.civilization-hq-hearth",
+      "kelvin": 2100,
+      "visualRadiusCells": 5.5,
+      "strength": 0.72,
+      "motion": {
+        "frameCount": 6,
+        "frameDurationMs": 100,
+        "loop": true,
+        "deterministicSequence": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reducedMotionFrame": 2
+      },
+      "anchorIntent": "resolve authoritative carrier anchor/footprint at runtime; do not hard-code HQ/outpost dimensions"
+    },
+    {
+      "profileId": "lighting-profile.civilization-outpost-campfire",
+      "baseId": "asset.effect.lighting.civilization-outpost-campfire",
+      "kelvin": 2000,
+      "visualRadiusCells": 4.5,
+      "strength": 0.68,
+      "motion": {
+        "frameCount": 6,
+        "frameDurationMs": 100,
+        "loop": true,
+        "deterministicSequence": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reducedMotionFrame": 2
+      },
+      "anchorIntent": "resolve authoritative carrier anchor/footprint at runtime; do not hard-code HQ/outpost dimensions"
+    }
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/body@1x.png",
+        "sha256": "07d371373ceebd06d0a89f675d028ef75ad153a1b6b5603c34e11fcc672361c5",
+        "size": [
+          1600,
+          80
+        ]
+      },
+      "cellSize": 80,
+      "padding": 4,
+      "frames": [
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.identity",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.identity@1x.png",
+          "sha256": "0c17db6aa901d78ad405d360e2d9314638703d044c689f2c3b55c15226a238f6",
+          "densityScale": 1,
+          "rect": [
+            4,
+            4,
+            72,
+            72
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            36.0,
+            36.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.contact-shadow",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.contact-shadow@1x.png",
+          "sha256": "2fcfbfba166cbf96a57ff79b091ff7dd5a865172b73954b37a82bbff3f20c9ea",
+          "densityScale": 1,
+          "rect": [
+            84,
+            4,
+            72,
+            72
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            36.0,
+            36.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.emissive-mask",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.emissive-mask@1x.png",
+          "sha256": "25fa96c9b3f4cf3ae35c2ac001b108762773e00d73c25ad4eff3bedc22671e5a",
+          "densityScale": 1,
+          "rect": [
+            164,
+            4,
+            72,
+            72
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            36.0,
+            36.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.local-light-mask",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.local-light-mask@1x.png",
+          "sha256": "d5e13db6dc790ceaf066e5513271de526864700d24ca8f042ef7cb647beb048c",
+          "densityScale": 1,
+          "rect": [
+            244,
+            4,
+            72,
+            72
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            36.0,
+            36.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-00",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.flame.frame-00@1x.png",
+          "sha256": "c4d70ba8d1ff361838ca09432dfe2d93c1ba1fb97b097d4759e53423c5fd19aa",
+          "densityScale": 1,
+          "rect": [
+            324,
+            4,
+            72,
+            72
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            36.0,
+            36.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-01",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.flame.frame-01@1x.png",
+          "sha256": "a16b73f0ec83e2a58a1289b94f8a43566b4cc70613fdacc37edb906e8fdd259d",
+          "densityScale": 1,
+          "rect": [
+            404,
+            4,
+            72,
+            72
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            36.0,
+            36.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-02",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.flame.frame-02@1x.png",
+          "sha256": "375791ecb436ea51a03c3f3affa378702e9c86a89c60fb06820e1e0bc53a36ea",
+          "densityScale": 1,
+          "rect": [
+            484,
+            4,
+            72,
+            72
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            36.0,
+            36.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-03",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.flame.frame-03@1x.png",
+          "sha256": "e270bd8d69dd237a79a905e5ece0aedfa6036ee7de6fca7e1526fd8bbad39a52",
+          "densityScale": 1,
+          "rect": [
+            564,
+            4,
+            72,
+            72
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            36.0,
+            36.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-04",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.flame.frame-04@1x.png",
+          "sha256": "b5d5787af9f8dbb5a1496dd2c05f1a19932e562731e11af91ecf502f99311da4",
+          "densityScale": 1,
+          "rect": [
+            644,
+            4,
+            72,
+            72
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            36.0,
+            36.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-05",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.flame.frame-05@1x.png",
+          "sha256": "c3baf384e0e941440bed5b9a209a7816e0fcfe3ecf1b9a173e2430dd5e37a71e",
+          "densityScale": 1,
+          "rect": [
+            724,
+            4,
+            72,
+            72
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            36.0,
+            36.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.identity",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.identity@1x.png",
+          "sha256": "f2e6a3ef3b2c14f1b89c41ecfeebb46a7f2c84a97c381a8b2dad2b26d58e437a",
+          "densityScale": 1,
+          "rect": [
+            808,
+            8,
+            64,
+            64
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.contact-shadow",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.contact-shadow@1x.png",
+          "sha256": "4358eb9b039935a22d47413c263faebd1199e251788d94bdc6c88bb6d19eb1df",
+          "densityScale": 1,
+          "rect": [
+            888,
+            8,
+            64,
+            64
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.emissive-mask",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.emissive-mask@1x.png",
+          "sha256": "aba21c79cea2db943f193f2852dccd2415a75bbe759330b8d5ff2452bc1eb974",
+          "densityScale": 1,
+          "rect": [
+            968,
+            8,
+            64,
+            64
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.local-light-mask",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.local-light-mask@1x.png",
+          "sha256": "65670268e3a7e60a19c7684411adc5c0973232b899539dc3486c685021af9afa",
+          "densityScale": 1,
+          "rect": [
+            1048,
+            8,
+            64,
+            64
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-00",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.flame.frame-00@1x.png",
+          "sha256": "f3f66f14f0ef1ba83a283a6a50a7d2d037afbb1b976257d41e42fafb47fcf90a",
+          "densityScale": 1,
+          "rect": [
+            1128,
+            8,
+            64,
+            64
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-01",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.flame.frame-01@1x.png",
+          "sha256": "8b548e033b5ed4e66dd994ee6cc19322f938b7525aa9b69db7c29267f80c216b",
+          "densityScale": 1,
+          "rect": [
+            1208,
+            8,
+            64,
+            64
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-02",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.flame.frame-02@1x.png",
+          "sha256": "c8a79715ac238d4551be39453371dcebacc5f4a409208a44a304e964c40b0cc9",
+          "densityScale": 1,
+          "rect": [
+            1288,
+            8,
+            64,
+            64
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-03",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.flame.frame-03@1x.png",
+          "sha256": "3e3e33a5b30b60ef999af0dd65a471a329cf26195c8b8c139128483f65395f70",
+          "densityScale": 1,
+          "rect": [
+            1368,
+            8,
+            64,
+            64
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-04",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.flame.frame-04@1x.png",
+          "sha256": "9823c846cec824118b2fcb67e5e864d2e804bbbe4bedec7d99c1923ac2bcc2c3",
+          "densityScale": 1,
+          "rect": [
+            1448,
+            8,
+            64,
+            64
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-05",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.flame.frame-05@1x.png",
+          "sha256": "ad2ba672e7a044b1d4dc18eaa2da3d2027aacbb5d84f01a3e388263263513ad4",
+          "densityScale": 1,
+          "rect": [
+            1528,
+            8,
+            64,
+            64
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/body@2x.png",
+        "sha256": "95e0a46df3236bbd80c4afbb2d0aa6caa9e496ecf7d08648d27e74607e144e3f",
+        "size": [
+          3200,
+          160
+        ]
+      },
+      "cellSize": 160,
+      "padding": 8,
+      "frames": [
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.identity",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.identity@2x.png",
+          "sha256": "3c1200476b7d60ce44de6f841f36c3fd96970db8fb7dd59697558a33bc6805ec",
+          "densityScale": 2,
+          "rect": [
+            8,
+            8,
+            144,
+            144
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            72.0,
+            72.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.contact-shadow",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.contact-shadow@2x.png",
+          "sha256": "cd8df980fbe6c667cb093eca8163d0e08551c4e0d603d462d5f846c11ce1ac01",
+          "densityScale": 2,
+          "rect": [
+            168,
+            8,
+            144,
+            144
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            72.0,
+            72.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.emissive-mask",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.emissive-mask@2x.png",
+          "sha256": "6e85283652e6f4ab9c9da7c2435b3edb06941b911ac4a9328de85b2ee1c22274",
+          "densityScale": 2,
+          "rect": [
+            328,
+            8,
+            144,
+            144
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            72.0,
+            72.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.local-light-mask",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.local-light-mask@2x.png",
+          "sha256": "1077d84150b6fba0cfd8b559209e77117ee86ba1d0150d85b66c2a83d62e2a71",
+          "densityScale": 2,
+          "rect": [
+            488,
+            8,
+            144,
+            144
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            72.0,
+            72.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-00",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.flame.frame-00@2x.png",
+          "sha256": "9eb501b886a927e8874ef20cec2a9a25ce5bc53b9b0f5918b9d229ef4b9f6a45",
+          "densityScale": 2,
+          "rect": [
+            648,
+            8,
+            144,
+            144
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            72.0,
+            72.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-01",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.flame.frame-01@2x.png",
+          "sha256": "ff77771558f854c410298d9009a22d5628b5e69fd96f9cf6c6c59619ad5e3cea",
+          "densityScale": 2,
+          "rect": [
+            808,
+            8,
+            144,
+            144
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            72.0,
+            72.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-02",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.flame.frame-02@2x.png",
+          "sha256": "04cfb7ff76c2c98e0082c3712e890b55bb83695854dd18f8825f45410b5744b1",
+          "densityScale": 2,
+          "rect": [
+            968,
+            8,
+            144,
+            144
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            72.0,
+            72.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-03",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.flame.frame-03@2x.png",
+          "sha256": "00b3d2b1d80da431882c0f12eb0e1e152fc55bc08f8ecdfe05a7f1dc455efc13",
+          "densityScale": 2,
+          "rect": [
+            1128,
+            8,
+            144,
+            144
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            72.0,
+            72.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-04",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.flame.frame-04@2x.png",
+          "sha256": "8bbf79b31529b09c466152d7795435310c7fe6817d25969645dace0cb8cf054c",
+          "densityScale": 2,
+          "rect": [
+            1288,
+            8,
+            144,
+            144
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            72.0,
+            72.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-hq-hearth.flame.frame-05",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-hq-hearth.flame.frame-05@2x.png",
+          "sha256": "8ba74c89a87a8e1f737bf0a3ceceb7d63680dff780219b0ef889b5d0d8fd0f89",
+          "densityScale": 2,
+          "rect": [
+            1448,
+            8,
+            144,
+            144
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            72.0,
+            72.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.identity",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.identity@2x.png",
+          "sha256": "009ac955bed8875cd5468394073b79043379412e51f8b9f50724368530a23529",
+          "densityScale": 2,
+          "rect": [
+            1616,
+            16,
+            128,
+            128
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.contact-shadow",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.contact-shadow@2x.png",
+          "sha256": "9a52f3a2898d7ef2c3204422447df2d0922250b238bacf6f8a766cc305200ec3",
+          "densityScale": 2,
+          "rect": [
+            1776,
+            16,
+            128,
+            128
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.emissive-mask",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.emissive-mask@2x.png",
+          "sha256": "54e9778c58ef5557caae9f369875939b558f64329650e6ee464cb943b265c7f7",
+          "densityScale": 2,
+          "rect": [
+            1936,
+            16,
+            128,
+            128
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.local-light-mask",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.local-light-mask@2x.png",
+          "sha256": "0b30b12847a1d84c1b6665a9bb9527d1756e0568f2ead0888c5766befd8e1670",
+          "densityScale": 2,
+          "rect": [
+            2096,
+            16,
+            128,
+            128
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-00",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.flame.frame-00@2x.png",
+          "sha256": "789bf82c04609a3b1a508874bb96de7dd5299eb5cc78ced7e55441f0f5d6f977",
+          "densityScale": 2,
+          "rect": [
+            2256,
+            16,
+            128,
+            128
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-01",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.flame.frame-01@2x.png",
+          "sha256": "b3031e1f2a7d5bd62f99b46a94fa0c955af6c90c9e334d19df96de903242d74d",
+          "densityScale": 2,
+          "rect": [
+            2416,
+            16,
+            128,
+            128
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-02",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.flame.frame-02@2x.png",
+          "sha256": "5e3c5befe4e175f26c1a5577ae31ac9f41a5227aa6c210e6b8ca5cbda9a4122f",
+          "densityScale": 2,
+          "rect": [
+            2576,
+            16,
+            128,
+            128
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-03",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.flame.frame-03@2x.png",
+          "sha256": "e448d54c25818fe8e57864e366ce2722f3827bb57d0ef1e95d2c9cb458621dae",
+          "densityScale": 2,
+          "rect": [
+            2736,
+            16,
+            128,
+            128
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-04",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.flame.frame-04@2x.png",
+          "sha256": "03a62ad875b18f6ea6a3e11bfe576af007e768e1ccc931e0e89e04f1233101bb",
+          "densityScale": 2,
+          "rect": [
+            2896,
+            16,
+            128,
+            128
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "stableFrameId": "asset.effect.lighting.civilization-outpost-campfire.flame.frame-05",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frames/asset.effect.lighting.civilization-outpost-campfire.flame.frame-05@2x.png",
+          "sha256": "611a5e1b03355434920bb8dd3d608c517ad825dd357499d7660c8a83558f0f54",
+          "densityScale": 2,
+          "rect": [
+            3056,
+            16,
+            128,
+            128
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        }
+      ]
+    }
+  }
+}

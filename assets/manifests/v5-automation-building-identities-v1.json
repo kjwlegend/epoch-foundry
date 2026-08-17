@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-automation-building-identities-v1",
+  "atlasSetId": "atlas.sprite.v5-automation-building-identities-v1",
+  "status": "production-ready-automation-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "authority": {
+    "path": "docs/game-design/v5/data/automation-current-executable-v1.json",
+    "sha256": "ef9846b559e81372b84db548e960e80e7f1e3c0754c4b245684b9c2821c2f971",
+    "status": "ACCEPTED-PRODUCT-FREEZE"
+  },
+  "currentCoverageCount": 15,
+  "newAtlasRecordCount": 14,
+  "externalDeepMineAuthority": {
+    "manifest": "assets/manifests/v5-imagegen-asset-library-v1.json",
+    "body": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.deep-mine.body.png",
+    "shadow": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/extraction/asset.building.extractor.deep-mine.contact-shadow.png"
+  },
+  "externalDeepMineRoute": {
+    "buildingId": "building.extractor.deep-mine",
+    "labels": {
+      "zh-CN": "深层矿机",
+      "en": null,
+      "localizationKey": "content.building.extractor.deep-mine.name",
+      "englishStatus": "unavailable-in-workbook"
+    },
+    "eraId": "era.automation",
+    "categoryId": "采集",
+    "buildingType": "采集器",
+    "storyZhCN": "深层矿机是自动化时代伸向世界的一只手，把稀土矿从沉默的地层与生境送进文明血脉。",
+    "footprint": {
+      "width": 2,
+      "height": 2,
+      "offsets": [
+        {
+          "right": 0,
+          "back": 0
+        },
+        {
+          "right": 1,
+          "back": 0
+        },
+        {
+          "right": 0,
+          "back": 1
+        },
+        {
+          "right": 1,
+          "back": 1
+        }
+      ],
+      "anchorConvention": "right-0-back-0"
+    },
+    "ports": [
+      {
+        "portId": "output.front",
+        "kind": "output",
+        "side": "front",
+        "offset": {
+          "right": 1,
+          "back": -1
+        },
+        "acceptsItemIds": [
+          "item.automation.rare-earth-ore"
+        ]
+      }
+    ],
+    "rotationRule": "identity-sprite-fixed; authoritative direction, footprint and resolved ports rotate",
+    "behavior": "extract.resource",
+    "supportedRecipeIds": [],
+    "buildCost": [
+      {
+        "itemId": "item.electric.motor-stator",
+        "amount": 6
+      },
+      {
+        "itemId": "item.electric.power-unit",
+        "amount": 4
+      },
+      {
+        "itemId": "item.electric.substation-busbar",
+        "amount": 2
+      }
+    ],
+    "unlockTechnologyId": "technology.automation.gather.01-deep-scanning",
+    "workbookUnlockTechnologyId": "technology.automation.gather.01-deep-scanning",
+    "unlockOverrideReason": null,
+    "productStatus": "CURRENT-EXECUTABLE",
+    "runtimePublicationAllowed": true,
+    "blockers": [],
+    "demolitionRefundPercent": 0,
+    "assets": {
+      "assetSetId": "asset.building.extractor.deep-mine",
+      "bodyAssetId": "asset.building.extractor.deep-mine.body",
+      "contactShadowAssetId": "asset.building.extractor.deep-mine.contact-shadow",
+      "catalogAssetId": "asset.building.extractor.deep-mine.catalog-thumbnail"
+    },
+    "source": {
+      "workbookSheet": "建筑清单",
+      "workbookRow": 57
+    }
+  },
+  "holdExcludedBuildingIds": [
+    "building.automation.chemical-well",
+    "building.automation.remote-maintenance-hub",
+    "building.automation.item-filter-splitter",
+    "building.automation.priority-router",
+    "building.automation.quota-buffer",
+    "building.automation.signal-relay",
+    "building.automation.condition-gate",
+    "building.automation.blueprint-yard"
+  ],
+  "records": [
+    {
+      "buildingId": "building.automation.precision-refiner",
+      "nameZh": "精密精炼机",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.automation.precision-refiner",
+      "bodyAssetId": "asset.building.automation.precision-refiner.body",
+      "shadowAssetId": "asset.building.automation.precision-refiner.contact-shadow",
+      "catalogAssetId": "asset.building.automation.precision-refiner.catalog-thumbnail",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ],
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.precision-refiner.body.master-1024.png",
+        "sha256": "945735c3310cab27dae37ae5362a948cae191d0aba38987e177f74abc65c3275"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.precision-refiner.contact-shadow.master-1024.png",
+        "sha256": "a6b6efc51d307729c6965dc79998feb371da2559c548bdb7d65144b5f631eae4"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.precision-refiner.catalog-thumbnail.master-1024.png",
+        "sha256": "300bfe4d8d3db8b029623caf81feca9fe528514f8375c2970f4d927b2cd3cdcb"
+      }
+    },
+    {
+      "buildingId": "building.automation.magnet-sinterer",
+      "nameZh": "磁材烧结炉",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.automation.magnet-sinterer",
+      "bodyAssetId": "asset.building.automation.magnet-sinterer.body",
+      "shadowAssetId": "asset.building.automation.magnet-sinterer.contact-shadow",
+      "catalogAssetId": "asset.building.automation.magnet-sinterer.catalog-thumbnail",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.magnet-sinterer.body.master-1024.png",
+        "sha256": "e836ad730e1bae43b40a160a4d0f7b50291426d441ad08b6727178fcdcc0fb64"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.magnet-sinterer.contact-shadow.master-1024.png",
+        "sha256": "5136d939ce96b2d6feab9761a9c4f39923bb37fd417e850f2d695524d0762bf6"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.magnet-sinterer.catalog-thumbnail.master-1024.png",
+        "sha256": "bbc976bb256f503485196557a62b1a73d6cc3eca5005dd0863c9613104770cf0"
+      }
+    },
+    {
+      "buildingId": "building.automation.cell-plant",
+      "nameZh": "电芯工厂",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.automation.cell-plant",
+      "bodyAssetId": "asset.building.automation.cell-plant.body",
+      "shadowAssetId": "asset.building.automation.cell-plant.contact-shadow",
+      "catalogAssetId": "asset.building.automation.cell-plant.catalog-thumbnail",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.cell-plant.body.master-1024.png",
+        "sha256": "4d0726b28cb829c3fe03c4cb23574c84db175159fb559a72c95cd1ee1202b537"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.cell-plant.contact-shadow.master-1024.png",
+        "sha256": "a6b6efc51d307729c6965dc79998feb371da2559c548bdb7d65144b5f631eae4"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.cell-plant.catalog-thumbnail.master-1024.png",
+        "sha256": "7e9eae70ff06db477318c202a7be04897f70d9397a01b89a86a080e97b6d39e0"
+      }
+    },
+    {
+      "buildingId": "building.automation.polymer-reactor",
+      "nameZh": "聚合反应器",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.automation.polymer-reactor",
+      "bodyAssetId": "asset.building.automation.polymer-reactor.body",
+      "shadowAssetId": "asset.building.automation.polymer-reactor.contact-shadow",
+      "catalogAssetId": "asset.building.automation.polymer-reactor.catalog-thumbnail",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.polymer-reactor.body.master-1024.png",
+        "sha256": "ad0fc22269a66f7af482d75991616dac2b43aec2e17137090c3ddced1a9b836b"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.polymer-reactor.contact-shadow.master-1024.png",
+        "sha256": "bb7df9698b14b4d4d66e4fe1876bd92a8e181ce73377911dfcdad2d3a336065e"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.polymer-reactor.catalog-thumbnail.master-1024.png",
+        "sha256": "a272770c97cd42dc535d0ead3d0d7152e511e29290aed43086c1afb8504ae90c"
+      }
+    },
+    {
+      "buildingId": "building.automation.circuit-assembler",
+      "nameZh": "线路组装机",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.automation.circuit-assembler",
+      "bodyAssetId": "asset.building.automation.circuit-assembler.body",
+      "shadowAssetId": "asset.building.automation.circuit-assembler.contact-shadow",
+      "catalogAssetId": "asset.building.automation.circuit-assembler.catalog-thumbnail",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.circuit-assembler.body.master-1024.png",
+        "sha256": "cd6a6a92fa22e47b74fb14d1e5acaf68cfe4e330d670b30b54ba2d6545a18779"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.circuit-assembler.contact-shadow.master-1024.png",
+        "sha256": "ac2dffc00e15fcc96c20cc34ba292ea9fa3c58c5740bac5334b4a86b7f311679"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.circuit-assembler.catalog-thumbnail.master-1024.png",
+        "sha256": "9bf59a6b1e67abe4f48a5b9e5f192ee526f6443525994bbc913cc4abe3ed7cc8"
+      }
+    },
+    {
+      "buildingId": "building.automation.mechatronics-bay",
+      "nameZh": "机电装配舱",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.automation.mechatronics-bay",
+      "bodyAssetId": "asset.building.automation.mechatronics-bay.body",
+      "shadowAssetId": "asset.building.automation.mechatronics-bay.contact-shadow",
+      "catalogAssetId": "asset.building.automation.mechatronics-bay.catalog-thumbnail",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.mechatronics-bay.body.master-1024.png",
+        "sha256": "c379daa312729ec915a83cea63e964fe9aa5cac6ea3f301a1f46a0faef6a392a"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.mechatronics-bay.contact-shadow.master-1024.png",
+        "sha256": "e902af1afb3392e05dbcbc0afb14b5cd7941578c3ab919f9377999c67388ac11"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.mechatronics-bay.catalog-thumbnail.master-1024.png",
+        "sha256": "57d0f3c0bd6eb7b27ab24f3a69c8902579fa89038cb02306156638ccf3353908"
+      }
+    },
+    {
+      "buildingId": "building.automation.knowledge-compiler",
+      "nameZh": "知识编译器",
+      "footprint": [
+        3,
+        3
+      ],
+      "assetSetId": "asset.building.automation.knowledge-compiler",
+      "bodyAssetId": "asset.building.automation.knowledge-compiler.body",
+      "shadowAssetId": "asset.building.automation.knowledge-compiler.contact-shadow",
+      "catalogAssetId": "asset.building.automation.knowledge-compiler.catalog-thumbnail",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ],
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.knowledge-compiler.body.master-1024.png",
+        "sha256": "683019eb8b55db2863ad762fa7a52f277e175fae8e4a1bd5a8ab9b31aee34669"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.knowledge-compiler.contact-shadow.master-1024.png",
+        "sha256": "e902af1afb3392e05dbcbc0afb14b5cd7941578c3ab919f9377999c67388ac11"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.knowledge-compiler.catalog-thumbnail.master-1024.png",
+        "sha256": "2ca76c21385e53b971dd4fcc1319b325ed8ec0f097f2b8d8862ba07ed776a732"
+      }
+    },
+    {
+      "buildingId": "building.automation.control-center",
+      "nameZh": "控制中心",
+      "footprint": [
+        3,
+        3
+      ],
+      "assetSetId": "asset.building.automation.control-center",
+      "bodyAssetId": "asset.building.automation.control-center.body",
+      "shadowAssetId": "asset.building.automation.control-center.contact-shadow",
+      "catalogAssetId": "asset.building.automation.control-center.catalog-thumbnail",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ],
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.control-center.body.master-1024.png",
+        "sha256": "3532436c8cda60756fc038cfae17bc7677d93981062cf7b5a553b042e3a2d5ae"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.control-center.contact-shadow.master-1024.png",
+        "sha256": "2890a8e7d9b0bb29d02fe1d70ede36b7dc5e1c536fb0bff5b42675b88a298066"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.control-center.catalog-thumbnail.master-1024.png",
+        "sha256": "1e593b6d897170b8fcebb81d7cbad0c2183d5d9ced65dcd11f1381fc91a73868"
+      }
+    },
+    {
+      "buildingId": "building.automation.automated-depot",
+      "nameZh": "自动仓储中心",
+      "footprint": [
+        3,
+        3
+      ],
+      "assetSetId": "asset.building.automation.automated-depot",
+      "bodyAssetId": "asset.building.automation.automated-depot.body",
+      "shadowAssetId": "asset.building.automation.automated-depot.contact-shadow",
+      "catalogAssetId": "asset.building.automation.automated-depot.catalog-thumbnail",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ],
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.automated-depot.body.master-1024.png",
+        "sha256": "0bd70b2a8f72b43292da0918f4123e1227c9752633d5dfc3cb9bf1835e732ce0"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.automated-depot.contact-shadow.master-1024.png",
+        "sha256": "95ea77e04167709662065d338c1ce7d2f3b0284edac9e1bb61c5ba1cb16e0b8f"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.automated-depot.catalog-thumbnail.master-1024.png",
+        "sha256": "e07ad4c198d955161d76ad15c0b2e54526d596e7cb1ab362880efb89d677c084"
+      }
+    },
+    {
+      "buildingId": "building.automation.autonomy-command",
+      "nameZh": "自治指挥站",
+      "footprint": [
+        3,
+        3
+      ],
+      "assetSetId": "asset.building.automation.autonomy-command",
+      "bodyAssetId": "asset.building.automation.autonomy-command.body",
+      "shadowAssetId": "asset.building.automation.autonomy-command.contact-shadow",
+      "catalogAssetId": "asset.building.automation.autonomy-command.catalog-thumbnail",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ],
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.autonomy-command.body.master-1024.png",
+        "sha256": "455e4bdb1d1884120451de14b72553cac9e4d7da00bc7f34dfc2f72bf61fd90a"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.autonomy-command.contact-shadow.master-1024.png",
+        "sha256": "9b172487343fe838d2ca781bfb1a18ef446a3f4e31fdbd9b0c00afc17739459c"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.autonomy-command.catalog-thumbnail.master-1024.png",
+        "sha256": "18d6a306e07f69ceebc3946db86093cdbd69025d73fe90ab51ae9d9d9f9ba0b2"
+      }
+    },
+    {
+      "buildingId": "building.automation.extractor-cobalt-ore",
+      "nameZh": "钴矿专用采集站",
+      "footprint": [
+        1,
+        1
+      ],
+      "assetSetId": "asset.building.automation.extractor-cobalt-ore",
+      "bodyAssetId": "asset.building.automation.extractor-cobalt-ore.body",
+      "shadowAssetId": "asset.building.automation.extractor-cobalt-ore.contact-shadow",
+      "catalogAssetId": "asset.building.automation.extractor-cobalt-ore.catalog-thumbnail",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        28
+      ],
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.extractor-cobalt-ore.body.master-1024.png",
+        "sha256": "03e3f4b1464c24a7babc4ae86f7d613aef731ec765e08e994093c5f405c78541"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.extractor-cobalt-ore.contact-shadow.master-1024.png",
+        "sha256": "3e1aa8560d5ef6f49e0905a2f65f127e0e3be0cc9ce4448a7c9b8df42346c0d1"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.extractor-cobalt-ore.catalog-thumbnail.master-1024.png",
+        "sha256": "60fb8f67bd6cae79fa1e5516f49dd4899762977d8ee7048c1ae032604685645d"
+      }
+    },
+    {
+      "buildingId": "building.automation.extractor-lithium-brine",
+      "nameZh": "锂盐水专用采集站",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.automation.extractor-lithium-brine",
+      "bodyAssetId": "asset.building.automation.extractor-lithium-brine.body",
+      "shadowAssetId": "asset.building.automation.extractor-lithium-brine.contact-shadow",
+      "catalogAssetId": "asset.building.automation.extractor-lithium-brine.catalog-thumbnail",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ],
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.extractor-lithium-brine.body.master-1024.png",
+        "sha256": "39e3d2d2970da25326f4834a793df4ca5ed508f055dc9bb84f43704d5a5ef9ff"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.extractor-lithium-brine.contact-shadow.master-1024.png",
+        "sha256": "054245d35d42f7fe481d329b5474d1ce670f97086ae5b29c39bbadf9475fd430"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.extractor-lithium-brine.catalog-thumbnail.master-1024.png",
+        "sha256": "ac61463a79ff97534c8fdf01189502aada95b8e465503b33a022024685106608"
+      }
+    },
+    {
+      "buildingId": "building.automation.extractor-optical-crystal",
+      "nameZh": "光学晶体专用采集站",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.automation.extractor-optical-crystal",
+      "bodyAssetId": "asset.building.automation.extractor-optical-crystal.body",
+      "shadowAssetId": "asset.building.automation.extractor-optical-crystal.contact-shadow",
+      "catalogAssetId": "asset.building.automation.extractor-optical-crystal.catalog-thumbnail",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ],
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.extractor-optical-crystal.body.master-1024.png",
+        "sha256": "41fd0b3f0de3962293399877d7c3c0cd0a1594066c7de6da107d7391038c15f2"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.extractor-optical-crystal.contact-shadow.master-1024.png",
+        "sha256": "f7f1d06284b5a59494b8cea845b4f7d9cb5c6c967a842ad6d9fd2e6f12e3cffe"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.extractor-optical-crystal.catalog-thumbnail.master-1024.png",
+        "sha256": "7186a605e59d1f5c831344bd1355bd932b00471eac3fd77dbf7d7cf26c670b22"
+      }
+    },
+    {
+      "buildingId": "building.automation.extractor-polymer-feedstock",
+      "nameZh": "聚合物原料专用采集站",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.automation.extractor-polymer-feedstock",
+      "bodyAssetId": "asset.building.automation.extractor-polymer-feedstock.body",
+      "shadowAssetId": "asset.building.automation.extractor-polymer-feedstock.contact-shadow",
+      "catalogAssetId": "asset.building.automation.extractor-polymer-feedstock.catalog-thumbnail",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ],
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.extractor-polymer-feedstock.body.master-1024.png",
+        "sha256": "8816b30db6a5098889a498b48d683fa81fc3d131605c7d44a112260c971a1e1e"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.extractor-polymer-feedstock.contact-shadow.master-1024.png",
+        "sha256": "fc3b0facdab1c7f8bb4394d608f67071d3d1b4999646bf414d33cd77f961035f"
+      },
+      "catalogMaster": {
+        "path": "assets/source/sprites/v5-automation-building-identities-v1/masters/asset.building.automation.extractor-polymer-feedstock.catalog-thumbnail.master-1024.png",
+        "sha256": "1faa15df2fec3efa4944170bb2ffb19b2e06603dc207feccee7da07f598839d8"
+      }
+    }
+  ],
+  "frameData": {
+    "world-body": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-body/frame-data.json",
+      "sha256": "03f917c106811a971320466e63b52b151f56eb041b8b7011b4c69485ad9e0e09"
+    },
+    "world-contact-shadow": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frame-data.json",
+      "sha256": "7d84827956a7bdec1b104101d89c06ff45666f77aa484796438343eac55d98c7"
+    },
+    "catalog-thumbnails": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/catalog-thumbnails/frame-data.json",
+      "sha256": "510c7502b61305fd6dd7e2d1b4044912c8fbccc2217e21499a38cdc47a8bf577"
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/qa-report.json",
+    "sha256": "a097a741f60744456c9d4ddd8a82ab9419642531b635947da9689a3af5b33951"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/hash-ledger.json",
+    "sha256": "9e3e9ffa4c7ad48722462b178f27be5c615dd5dd7f6213dad2220bde2deeb22d"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-automation-building-identities-v1/provenance.json",
+    "sha256": "93e0783d6ac91057562145f1ab9bca83600765a3c42001ca771996ec43d149d1"
+  },
+  "contactSheets": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/qa/automation-building-contact-sheet-01-1920x1080.png",
+      "sha256": "3baef2584bf824f633e4be75b64c0d8bb5f10e6d175f05f5ca472e3bdc91dbd7",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/qa/automation-building-contact-sheet-02-1920x1080.png",
+      "sha256": "3e20dbbf10798459e5d88c912032c869aab8b1093205df1fc18df0e12f3a4053",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/qa/automation-building-contact-sheet-03-1920x1080.png",
+      "sha256": "9da315bebf505f7be0bebaa69b18a62f63e1f66b4dc54dcd0e104ab3c1f525b4",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "worldScaleEvidence": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/qa/automation-building-world-scale-1920x1080.png",
+    "sha256": "75b0ad845fb610475cd5c018a5901b8b449445e8df209def45fb772f63f283bf",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "holdPublished": false,
+  "noAlias": true,
+  "noGenericFallback": true
+}

@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-fireseed-native-resource-design-v1",
+  "role": "raw-items",
+  "status": "production-consumable",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.item.wood.world",
+    "asset.item.fireseed.fiber-grass.world",
+    "asset.item.fireseed.river-clay.world",
+    "asset.item.fireseed.flint.world",
+    "asset.item.fireseed.moss-gel.world",
+    "asset.item.fireseed.salt-crystal.world"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/body@1x.png",
+        "sha256": "c271a1953b136af74084d509928f2c08978ee26cabda2e55bd76b98fc276494e",
+        "size": [
+          240,
+          40
+        ]
+      },
+      "logicalFrameSize": [
+        32,
+        32
+      ],
+      "densityScale": 1,
+      "padding": 4,
+      "cellSize": [
+        40,
+        40
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.item.wood.world",
+          "resourceNodeId": "resource-node.forest",
+          "itemId": "item.wood",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/frames/asset.item.wood.world@1x.png",
+          "sha256": "063b097ccb4d9ccea6ae7fedab1fa9994065d9ba57637e036b71cf2caaec8655",
+          "densityScale": 1,
+          "rect": [
+            4,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.fireseed.fiber-grass.world",
+          "resourceNodeId": "resource-node.fireseed.fiber-grass",
+          "itemId": "item.fireseed.fiber-grass",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/frames/asset.item.fireseed.fiber-grass.world@1x.png",
+          "sha256": "98253803da05d92f66d9dcb04a7c332105cfb947e77f2b9d81284f4e957cd134",
+          "densityScale": 1,
+          "rect": [
+            44,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.fireseed.river-clay.world",
+          "resourceNodeId": "resource-node.fireseed.river-clay",
+          "itemId": "item.fireseed.river-clay",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/frames/asset.item.fireseed.river-clay.world@1x.png",
+          "sha256": "c744ff8de6250c6c0a513200d5d3cb222586a9240fbdafe28abddabe3164f81a",
+          "densityScale": 1,
+          "rect": [
+            84,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.fireseed.flint.world",
+          "resourceNodeId": "resource-node.fireseed.flint",
+          "itemId": "item.fireseed.flint",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/frames/asset.item.fireseed.flint.world@1x.png",
+          "sha256": "e5e0bc51a77b1777f43370b2cf642bcdcac5e3657a90a8ad371829e08cc7e634",
+          "densityScale": 1,
+          "rect": [
+            124,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.fireseed.moss-gel.world",
+          "resourceNodeId": "resource-node.fireseed.moss-gel",
+          "itemId": "item.fireseed.moss-gel",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/frames/asset.item.fireseed.moss-gel.world@1x.png",
+          "sha256": "feb3d9c4c54f3808477d7decd90245d2017d454b2ddd622ee5b827575c820027",
+          "densityScale": 1,
+          "rect": [
+            164,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.fireseed.salt-crystal.world",
+          "resourceNodeId": "resource-node.fireseed.salt-crystal",
+          "itemId": "item.fireseed.salt-crystal",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/frames/asset.item.fireseed.salt-crystal.world@1x.png",
+          "sha256": "d4549382556b3afe5ac7719bad6d92b05a51feb55fd65da70a59a58dcfaeee53",
+          "densityScale": 1,
+          "rect": [
+            204,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/body@2x.png",
+        "sha256": "11e380a0e53b9eb6ba6e6544668c5af5fbc8249f9935142ece756d062979dab7",
+        "size": [
+          480,
+          80
+        ]
+      },
+      "logicalFrameSize": [
+        32,
+        32
+      ],
+      "densityScale": 2,
+      "padding": 8,
+      "cellSize": [
+        80,
+        80
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.item.wood.world",
+          "resourceNodeId": "resource-node.forest",
+          "itemId": "item.wood",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/frames/asset.item.wood.world@2x.png",
+          "sha256": "145643084e12fda6a5b4e62b97642eb6668014054cfac2a054c23cea51e5f2e5",
+          "densityScale": 2,
+          "rect": [
+            8,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.fireseed.fiber-grass.world",
+          "resourceNodeId": "resource-node.fireseed.fiber-grass",
+          "itemId": "item.fireseed.fiber-grass",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/frames/asset.item.fireseed.fiber-grass.world@2x.png",
+          "sha256": "1219fdac835ebcbee984d0fa7e4555ee349db300fa2b451fbbf775e1d55362ae",
+          "densityScale": 2,
+          "rect": [
+            88,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.fireseed.river-clay.world",
+          "resourceNodeId": "resource-node.fireseed.river-clay",
+          "itemId": "item.fireseed.river-clay",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/frames/asset.item.fireseed.river-clay.world@2x.png",
+          "sha256": "7a42a16de20a0017a37b3a2316951efde0337680c300558ea3f1a996ff12c3ac",
+          "densityScale": 2,
+          "rect": [
+            168,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.fireseed.flint.world",
+          "resourceNodeId": "resource-node.fireseed.flint",
+          "itemId": "item.fireseed.flint",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/frames/asset.item.fireseed.flint.world@2x.png",
+          "sha256": "0fc9aa052e26aab19d2d821499453cdf96fcda15ba7061fe114405bdae4cec15",
+          "densityScale": 2,
+          "rect": [
+            248,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.fireseed.moss-gel.world",
+          "resourceNodeId": "resource-node.fireseed.moss-gel",
+          "itemId": "item.fireseed.moss-gel",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/frames/asset.item.fireseed.moss-gel.world@2x.png",
+          "sha256": "8e5252574d22892a5652228654f3dc187d17c98e68e4fa6e50e37f8d53d53b6c",
+          "densityScale": 2,
+          "rect": [
+            328,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.fireseed.salt-crystal.world",
+          "resourceNodeId": "resource-node.fireseed.salt-crystal",
+          "itemId": "item.fireseed.salt-crystal",
+          "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/raw-items/frames/asset.item.fireseed.salt-crystal.world@2x.png",
+          "sha256": "9fc42faf406102e3a9d748cddb8c8214cdb8876dbaa4016f2fc5199e8e375ea7",
+          "densityScale": 2,
+          "rect": [
+            408,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  }
+}

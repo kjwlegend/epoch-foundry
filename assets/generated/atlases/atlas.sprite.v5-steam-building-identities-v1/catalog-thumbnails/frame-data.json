@@ -1,0 +1,1023 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-steam-building-identities-v1",
+  "role": "catalog-thumbnails",
+  "status": "production-current-only",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/body@1x.png",
+        "sha256": "0540a2749374c3db6643ed031304e19501c389cf579d9d35f8e5851a306eb0c5",
+        "size": [
+          1104,
+          552
+        ]
+      },
+      "densityScale": 1,
+      "padding": 0,
+      "frames": [
+        {
+          "buildingId": "building.steam.heavy-extractor",
+          "stableFrameId": "asset.building.steam.heavy-extractor.catalog-thumbnail",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.heavy-extractor.catalog-thumbnail@1x.png",
+          "sha256": "7945bd8ab121460e411a3b2e61090268c84494891c1d91a1eb957cb00ba326fa",
+          "rect": [
+            28,
+            28,
+            128,
+            128
+          ],
+          "cell": [
+            0,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.coking-oven",
+          "stableFrameId": "asset.building.steam.coking-oven.catalog-thumbnail",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.coking-oven.catalog-thumbnail@1x.png",
+          "sha256": "bd9db2a2c430586ecb63172de1cba93229df84fbdf4535aa6d789347626b9668",
+          "rect": [
+            212,
+            28,
+            128,
+            128
+          ],
+          "cell": [
+            184,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.enzyme-vat",
+          "stableFrameId": "asset.building.steam.enzyme-vat.catalog-thumbnail",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.enzyme-vat.catalog-thumbnail@1x.png",
+          "sha256": "1f09ffbe41d7616f7a719b4378b2b039f84a11265665e3f8665f53d208326a9d",
+          "rect": [
+            396,
+            28,
+            128,
+            128
+          ],
+          "cell": [
+            368,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.catalytic-carbonizer",
+          "stableFrameId": "asset.building.steam.catalytic-carbonizer.catalog-thumbnail",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.catalytic-carbonizer.catalog-thumbnail@1x.png",
+          "sha256": "4cd1c06307375e82271a1810f22c3f1920fb891fcbf5278aa6fbaa681f596306",
+          "rect": [
+            580,
+            28,
+            128,
+            128
+          ],
+          "cell": [
+            552,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.refractory-kiln",
+          "stableFrameId": "asset.building.steam.refractory-kiln.catalog-thumbnail",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.refractory-kiln.catalog-thumbnail@1x.png",
+          "sha256": "a7ac6de422c307837e9b77808b698fa647d64ac55416a2bbacaff402ca67ee7e",
+          "rect": [
+            764,
+            28,
+            128,
+            128
+          ],
+          "cell": [
+            736,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.heavy-press",
+          "stableFrameId": "asset.building.steam.heavy-press.catalog-thumbnail",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.heavy-press.catalog-thumbnail@1x.png",
+          "sha256": "9d9917b6798c86388aa4dee16b1f0909496c9ce0365cd6bc43294bef6fe9a99f",
+          "rect": [
+            948,
+            28,
+            128,
+            128
+          ],
+          "cell": [
+            920,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.boiler-works",
+          "stableFrameId": "asset.building.steam.boiler-works.catalog-thumbnail",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.boiler-works.catalog-thumbnail@1x.png",
+          "sha256": "df073b091b8cc4ca328b14ba6fbe90704364bfb2a7b6691613731687e31d008b",
+          "rect": [
+            28,
+            212,
+            128,
+            128
+          ],
+          "cell": [
+            0,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.turbine-shop",
+          "stableFrameId": "asset.building.steam.turbine-shop.catalog-thumbnail",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.turbine-shop.catalog-thumbnail@1x.png",
+          "sha256": "134246fba4938274c9fb6009c9cdfb1805d78e3ebd19ba68abea6544702a4b7e",
+          "rect": [
+            212,
+            212,
+            128,
+            128
+          ],
+          "cell": [
+            184,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.thermal-institute",
+          "stableFrameId": "asset.building.steam.thermal-institute.catalog-thumbnail",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.thermal-institute.catalog-thumbnail@1x.png",
+          "sha256": "5bc8452b9444b89a1cba9251959705d3e9b6c50506019fced3c40e656d1d0288",
+          "rect": [
+            396,
+            212,
+            128,
+            128
+          ],
+          "cell": [
+            368,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.steam-power-house",
+          "stableFrameId": "asset.building.steam.steam-power-house.catalog-thumbnail",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.steam-power-house.catalog-thumbnail@1x.png",
+          "sha256": "e03a95c1a39e5ded6e250d8d1b82cb43a578002e71f568f983e0c07518e8b75c",
+          "rect": [
+            580,
+            212,
+            128,
+            128
+          ],
+          "cell": [
+            552,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.extractor-graphite",
+          "stableFrameId": "asset.building.steam.extractor-graphite.catalog-thumbnail",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.extractor-graphite.catalog-thumbnail@1x.png",
+          "sha256": "7b613778d5a8b51b4eef452e347c5b9c2095fa05bc35c9b8ac21b5bd0d03be76",
+          "rect": [
+            764,
+            212,
+            128,
+            128
+          ],
+          "cell": [
+            736,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.extractor-sulfur-crystal",
+          "stableFrameId": "asset.building.steam.extractor-sulfur-crystal.catalog-thumbnail",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.extractor-sulfur-crystal.catalog-thumbnail@1x.png",
+          "sha256": "5cd5012e7055fdbd28c61ab7d6aa54dd403700150e50104611e19e3442b1b71b",
+          "rect": [
+            948,
+            212,
+            128,
+            128
+          ],
+          "cell": [
+            920,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.extractor-hot-spring-brine",
+          "stableFrameId": "asset.building.steam.extractor-hot-spring-brine.catalog-thumbnail",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.extractor-hot-spring-brine.catalog-thumbnail@1x.png",
+          "sha256": "900603710b58b0306a8a2c4c6e273019080d75578736aff3349ebede53d18da1",
+          "rect": [
+            28,
+            396,
+            128,
+            128
+          ],
+          "cell": [
+            0,
+            368,
+            184,
+            184
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.extractor-iron-rich-clay",
+          "stableFrameId": "asset.building.steam.extractor-iron-rich-clay.catalog-thumbnail",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.extractor-iron-rich-clay.catalog-thumbnail@1x.png",
+          "sha256": "690b4776ee2a8e2c256028851bfb5ca7808db592fe9cbe3f9ad88af08de8d1fd",
+          "rect": [
+            212,
+            396,
+            128,
+            128
+          ],
+          "cell": [
+            184,
+            368,
+            184,
+            184
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            64.0,
+            64.0
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/body@2x.png",
+        "sha256": "f3972427d22926cba5b25852ec31944f56faed7b9279fc7d4f09888e0d15ec4a",
+        "size": [
+          2208,
+          1104
+        ]
+      },
+      "densityScale": 2,
+      "padding": 0,
+      "frames": [
+        {
+          "buildingId": "building.steam.heavy-extractor",
+          "stableFrameId": "asset.building.steam.heavy-extractor.catalog-thumbnail",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.heavy-extractor.catalog-thumbnail@2x.png",
+          "sha256": "7a318501ea0e4cbe34ee4d0c7a43ee035cc702cfe88e288dfe08f9a31bcf753e",
+          "rect": [
+            56,
+            56,
+            256,
+            256
+          ],
+          "cell": [
+            0,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            128.0,
+            128.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.coking-oven",
+          "stableFrameId": "asset.building.steam.coking-oven.catalog-thumbnail",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.coking-oven.catalog-thumbnail@2x.png",
+          "sha256": "a056bcc0156ed8c4f684789e5b3f46ae89d27cd2c25c3d1176f6268ca7145cfd",
+          "rect": [
+            424,
+            56,
+            256,
+            256
+          ],
+          "cell": [
+            368,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            128.0,
+            128.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.enzyme-vat",
+          "stableFrameId": "asset.building.steam.enzyme-vat.catalog-thumbnail",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.enzyme-vat.catalog-thumbnail@2x.png",
+          "sha256": "2f954437311fe96367e6b3b5bbb705c5d4763b37ce9f9f3843f227400f3bdf92",
+          "rect": [
+            792,
+            56,
+            256,
+            256
+          ],
+          "cell": [
+            736,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            128.0,
+            128.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.catalytic-carbonizer",
+          "stableFrameId": "asset.building.steam.catalytic-carbonizer.catalog-thumbnail",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.catalytic-carbonizer.catalog-thumbnail@2x.png",
+          "sha256": "0cd33ff81e33acc9585808884f78f3d7366185ba2bdf1ec8c77d1e4ad5e27d3a",
+          "rect": [
+            1160,
+            56,
+            256,
+            256
+          ],
+          "cell": [
+            1104,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            128.0,
+            128.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.refractory-kiln",
+          "stableFrameId": "asset.building.steam.refractory-kiln.catalog-thumbnail",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.refractory-kiln.catalog-thumbnail@2x.png",
+          "sha256": "1edf548fa53d3c522112f2cb0071e6b6fba41178769c677ee1fe302029acec25",
+          "rect": [
+            1528,
+            56,
+            256,
+            256
+          ],
+          "cell": [
+            1472,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            128.0,
+            128.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.heavy-press",
+          "stableFrameId": "asset.building.steam.heavy-press.catalog-thumbnail",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.heavy-press.catalog-thumbnail@2x.png",
+          "sha256": "1f5236bead8d3a962cef4607a2a9bc35460249d02aaa9e82f4d18939b1e3b166",
+          "rect": [
+            1896,
+            56,
+            256,
+            256
+          ],
+          "cell": [
+            1840,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            128.0,
+            128.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.boiler-works",
+          "stableFrameId": "asset.building.steam.boiler-works.catalog-thumbnail",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.boiler-works.catalog-thumbnail@2x.png",
+          "sha256": "14705333613693ea3d1663976bebed41cc7490a4b09ce6310657d5ca1a187bab",
+          "rect": [
+            56,
+            424,
+            256,
+            256
+          ],
+          "cell": [
+            0,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            128.0,
+            128.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.turbine-shop",
+          "stableFrameId": "asset.building.steam.turbine-shop.catalog-thumbnail",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.turbine-shop.catalog-thumbnail@2x.png",
+          "sha256": "4c8ea01905a2c018a97dc0b3a9164509ae2771c1f36ccde144cfd2b7c6b8a090",
+          "rect": [
+            424,
+            424,
+            256,
+            256
+          ],
+          "cell": [
+            368,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            128.0,
+            128.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.thermal-institute",
+          "stableFrameId": "asset.building.steam.thermal-institute.catalog-thumbnail",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.thermal-institute.catalog-thumbnail@2x.png",
+          "sha256": "d544f72cb48f78eaa3c409ecdbe51da44197e6c811ef7be29ab6cef5de9ca444",
+          "rect": [
+            792,
+            424,
+            256,
+            256
+          ],
+          "cell": [
+            736,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            128.0,
+            128.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.steam-power-house",
+          "stableFrameId": "asset.building.steam.steam-power-house.catalog-thumbnail",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.steam-power-house.catalog-thumbnail@2x.png",
+          "sha256": "1eb0513bee5f0eb918529af56c8371b3dc4242546dc05e2441abbe7a26b8fbe6",
+          "rect": [
+            1160,
+            424,
+            256,
+            256
+          ],
+          "cell": [
+            1104,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            128.0,
+            128.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.extractor-graphite",
+          "stableFrameId": "asset.building.steam.extractor-graphite.catalog-thumbnail",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.extractor-graphite.catalog-thumbnail@2x.png",
+          "sha256": "c59b7b520c934c2ef47433cd43766578f0c874515fb822057364379d12362527",
+          "rect": [
+            1528,
+            424,
+            256,
+            256
+          ],
+          "cell": [
+            1472,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            128.0,
+            128.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.extractor-sulfur-crystal",
+          "stableFrameId": "asset.building.steam.extractor-sulfur-crystal.catalog-thumbnail",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.extractor-sulfur-crystal.catalog-thumbnail@2x.png",
+          "sha256": "fbc874d7703b7af03ff22380c2c41606b30063321ad7dc825fdbfaaa8c14d15a",
+          "rect": [
+            1896,
+            424,
+            256,
+            256
+          ],
+          "cell": [
+            1840,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            128.0,
+            128.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.extractor-hot-spring-brine",
+          "stableFrameId": "asset.building.steam.extractor-hot-spring-brine.catalog-thumbnail",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.extractor-hot-spring-brine.catalog-thumbnail@2x.png",
+          "sha256": "8f72e8ea4bf7fd4c064645f8d35fb8b971239784012208f86beef98bb84727b1",
+          "rect": [
+            56,
+            792,
+            256,
+            256
+          ],
+          "cell": [
+            0,
+            736,
+            368,
+            368
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            128.0,
+            128.0
+          ]
+        },
+        {
+          "buildingId": "building.steam.extractor-iron-rich-clay",
+          "stableFrameId": "asset.building.steam.extractor-iron-rich-clay.catalog-thumbnail",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/frames/asset.building.steam.extractor-iron-rich-clay.catalog-thumbnail@2x.png",
+          "sha256": "f6866c9f858e32b4e6d8e478ca36ae8d2be7095960167f482d4d4f6e41ec4bdd",
+          "rect": [
+            424,
+            792,
+            256,
+            256
+          ],
+          "cell": [
+            368,
+            736,
+            368,
+            368
+          ],
+          "logicalSize": [
+            128,
+            128
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            128.0,
+            128.0
+          ]
+        }
+      ]
+    }
+  }
+}

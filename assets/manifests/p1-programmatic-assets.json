@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "release": "materials.1.2.0",
+  "rendering": {
+    "format": "programmatic-vector",
+    "nominalCellSize": 56,
+    "anchor": "cell-center",
+    "colorSpace": "srgb",
+    "compression": "source-code-bundled"
+  },
+  "assets": [
+    {
+      "id": "asset.building.transport-belt",
+      "implementation": "apps/web/src/presentation/renderer/machine-drawing.ts",
+      "feedbackImplementation": "apps/web/src/presentation/renderer/machine-feedback-drawing.ts",
+      "directions": ["north", "east", "south", "west"],
+      "states": [
+        "preview",
+        "ready",
+        "moving",
+        "ready-to-output",
+        "disconnected-output",
+        "blocked-output",
+        "selected",
+        "demolition-preview"
+      ],
+      "recognition": "parallel rails with a directional arrow",
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.building.extractor.basic",
+      "implementation": "apps/web/src/presentation/renderer/machine-drawing.ts",
+      "feedbackImplementation": "apps/web/src/presentation/renderer/machine-feedback-drawing.ts",
+      "directions": ["north", "east", "south", "west"],
+      "states": [
+        "preview",
+        "extracting",
+        "ready-to-output",
+        "disconnected-output",
+        "blocked-output",
+        "invalid-placement",
+        "selected",
+        "demolition-preview"
+      ],
+      "recognition": "faceted body with one output arrow",
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.building.extractor.forestry",
+      "implementation": "apps/web/src/presentation/renderer/machine-drawing.ts",
+      "feedbackImplementation": "apps/web/src/presentation/renderer/machine-feedback-drawing.ts",
+      "directions": ["north", "east", "south", "west"],
+      "states": [
+        "preview",
+        "extracting",
+        "ready-to-output",
+        "disconnected-output",
+        "blocked-output",
+        "invalid-placement",
+        "selected",
+        "demolition-preview"
+      ],
+      "recognition": "F3 programmatic extractor fallback; formal forestry silhouette is an F5 gate",
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.building.extractor.surface-mine",
+      "implementation": "apps/web/src/presentation/renderer/machine-drawing.ts",
+      "feedbackImplementation": "apps/web/src/presentation/renderer/machine-feedback-drawing.ts",
+      "directions": ["north", "east", "south", "west"],
+      "states": [
+        "preview",
+        "extracting",
+        "ready-to-output",
+        "disconnected-output",
+        "blocked-output",
+        "invalid-placement",
+        "selected",
+        "demolition-preview"
+      ],
+      "recognition": "F3 programmatic extractor fallback; formal surface-mine silhouette is an F5 gate",
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.building.extractor.deep-mine",
+      "implementation": "apps/web/src/presentation/renderer/machine-drawing.ts",
+      "feedbackImplementation": "apps/web/src/presentation/renderer/machine-feedback-drawing.ts",
+      "directions": ["north", "east", "south", "west"],
+      "states": [
+        "preview",
+        "extracting",
+        "ready-to-output",
+        "disconnected-output",
+        "blocked-output",
+        "invalid-placement",
+        "selected",
+        "demolition-preview"
+      ],
+      "recognition": "F3 programmatic extractor fallback; formal deep-mine silhouette is an F5 gate",
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.building.facility.research-core",
+      "implementation": "apps/web/src/presentation/renderer/machine-drawing.ts",
+      "states": ["idle", "selected", "delivery-rate-inspected"],
+      "directions": ["all"],
+      "recognition": "concentric delivery core",
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.item.wood.icon",
+      "implementation": "apps/web/src/presentation/renderer/item-drawing.ts",
+      "states": ["hud"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.item.wood.world",
+      "implementation": "apps/web/src/presentation/renderer/item-drawing.ts",
+      "states": ["moving"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.item.iron-ore.icon",
+      "implementation": "apps/web/src/presentation/renderer/item-drawing.ts",
+      "states": ["hud"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.item.iron-ore.world",
+      "implementation": "apps/web/src/presentation/renderer/item-drawing.ts",
+      "states": ["moving"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.item.copper-ore.icon",
+      "implementation": "apps/web/src/presentation/renderer/item-drawing.ts",
+      "states": ["hud"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.item.copper-ore.world",
+      "implementation": "apps/web/src/presentation/renderer/item-drawing.ts",
+      "states": ["moving"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.item.coal.icon",
+      "implementation": "apps/web/src/presentation/renderer/item-drawing.ts",
+      "states": ["hud"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.item.coal.world",
+      "implementation": "apps/web/src/presentation/renderer/item-drawing.ts",
+      "states": ["moving"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.item.gold-ore.icon",
+      "implementation": "apps/web/src/presentation/renderer/item-drawing.ts",
+      "states": ["hud"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.item.gold-ore.world",
+      "implementation": "apps/web/src/presentation/renderer/item-drawing.ts",
+      "states": ["moving"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.item.wood-plank.icon",
+      "implementation": "apps/web/src/presentation/renderer/item-drawing.ts",
+      "states": ["hud"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.item.wood-plank.world",
+      "implementation": "apps/web/src/presentation/renderer/item-drawing.ts",
+      "states": ["moving"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.world.resource-node.forest",
+      "implementation": "apps/web/src/presentation/renderer/resource-drawing.ts",
+      "states": ["base", "selected", "invalid"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.world.resource-node.iron-surface",
+      "implementation": "apps/web/src/presentation/renderer/resource-drawing.ts",
+      "states": ["base", "selected", "invalid"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.world.resource-node.copper-vein",
+      "implementation": "apps/web/src/presentation/renderer/resource-drawing.ts",
+      "states": ["base", "selected", "invalid"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.world.resource-node.coal-layer",
+      "implementation": "apps/web/src/presentation/renderer/resource-drawing.ts",
+      "states": ["base", "selected", "invalid"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.world.resource-node.gold-surface",
+      "implementation": "apps/web/src/presentation/renderer/resource-drawing.ts",
+      "states": ["base", "selected", "invalid"],
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.world.resource-node.gold-deep",
+      "implementation": "apps/web/src/presentation/renderer/resource-drawing.ts",
+      "states": ["base", "selected", "invalid"],
+      "recognition": "F3 programmatic deep-resource fallback; formal deep marker is an F5 gate",
+      "license": "project-original-code"
+    },
+    {
+      "id": "asset.building.processor.material-converter",
+      "implementation": "apps/web/src/presentation/renderer/machine-drawing.ts",
+      "feedbackImplementation": "apps/web/src/presentation/renderer/machine-feedback-drawing.ts",
+      "directions": ["north", "east", "south", "west"],
+      "states": [
+        "preview",
+        "waiting-input",
+        "processing",
+        "ready-to-output",
+        "disconnected-output",
+        "blocked-output",
+        "invalid-input",
+        "selected",
+        "demolition-preview"
+      ],
+      "recognition": "clipped processor body, recessed input, arrow output",
+      "license": "project-original-code"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "asset.feedback.ports-and-status",
+      "implementation": "apps/web/src/presentation/renderer/machine-feedback-drawing.ts",
+      "states": [
+        "input-port",
+        "output-port",
+        "waiting-input",
+        "processing",
+        "disconnected-output",
+        "blocked-output",
+        "invalid-input"
+      ],
+      "acceptance": "shape glyph and text remain available without color"
+    },
+    {
+      "id": "asset.feedback.tutorial-focus",
+      "implementation": "apps/web/src/presentation/renderer/layers/tutorial-layer.ts",
+      "states": ["resource", "converter", "hub", "throughput"],
+      "acceptance": "focus ring does not cover machine ports"
+    }
+  ],
+  "audio": [
+    {
+      "id": "audio.p1.synth-cues",
+      "implementation": "apps/web/src/presentation/audio/synth-audio.ts",
+      "format": "web-audio-oscillator",
+      "events": [
+        "building.placed",
+        "building.input-rejected",
+        "building.output-blocked",
+        "building.output-unblocked",
+        "recipe.started",
+        "recipe.completed",
+        "item.delivered",
+        "objective.rate-qualified",
+        "objective.rate-grace-started",
+        "objective.rate-recovered",
+        "objective.rate-reset",
+        "objective.completed"
+      ],
+      "controls": ["master-volume", "mute"],
+      "rateLimited": true,
+      "license": "project-original-code"
+    }
+  ]
+}

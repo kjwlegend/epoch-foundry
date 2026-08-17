@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-electric-material-items-v1",
+  "atlasSetId": "atlas.sprite.v5-electric-material-items-v1",
+  "status": "production-ready-electric-materials-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "runtimePublicationScope": "exact-29-new-current-items-plus-external-copper",
+  "authority": {
+    "path": "docs/game-design/v5/data/electric-current-executable-v1.json",
+    "sha256": "332fb71bbc27f4c03ea585e73fe134248ad433e1c50f7e83d39e44e0bf916b95",
+    "status": "ACCEPTED-PRODUCT-FREEZE"
+  },
+  "recordCount": 29,
+  "currentExecutableCount": 30,
+  "externalCopperAuthority": {
+    "itemId": "item.copper-ore",
+    "worldAssetId": "asset.item.copper-ore.world",
+    "iconAssetId": "asset.item.copper-ore.icon",
+    "catalogAssetId": "asset.item.copper-ore.catalog-thumbnail",
+    "manifest": "assets/manifests/v5-imagegen-asset-library-v1.json"
+  },
+  "holdExcludedItemIds": [
+    "item.electric.emergency-power-pack",
+    "item.electric.grid-permit",
+    "item.electric.lighting-module",
+    "item.electric.surge-arrestor"
+  ],
+  "styleEvolution": "Steam craft evolves into Electric through cleaner copper conductors, pale porcelain, mica insulation and graphite housings while retaining hand-built silhouettes; no sci-fi blue, plastic, live power state or modern grid language",
+  "records": [
+    {
+      "itemId": "item.electric.zinc-ore",
+      "nameZh": "锌矿",
+      "worldAssetId": "asset.item.electric.zinc-ore.world",
+      "iconAssetId": "asset.item.electric.zinc-ore.icon",
+      "catalogAssetId": "asset.item.electric.zinc-ore.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.zinc-ore.world.master-1024.png",
+        "sha256": "91f2b8b3adbedbf403fafb8dfa1f49010af4ad32cd0dc9d972d4f3c04e0b676b"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.zinc-ore.icon.master-1024.png",
+        "sha256": "c29fb9e0230abe5d90757b81412e57d6062dd8da0304724a12c3fdbbadc42404"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.nickel-ore",
+      "nameZh": "镍矿",
+      "worldAssetId": "asset.item.electric.nickel-ore.world",
+      "iconAssetId": "asset.item.electric.nickel-ore.icon",
+      "catalogAssetId": "asset.item.electric.nickel-ore.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.nickel-ore.world.master-1024.png",
+        "sha256": "43a2cdb824a0a05deb40dadd63aead902dd62dee2d25f7fb67e6f24beaa2cfe1"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.nickel-ore.icon.master-1024.png",
+        "sha256": "b8e6c32b9adc8a70a1559d6ceeea1c14fee281248a3484fea5b6747762f46530"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.mica",
+      "nameZh": "云母",
+      "worldAssetId": "asset.item.electric.mica.world",
+      "iconAssetId": "asset.item.electric.mica.icon",
+      "catalogAssetId": "asset.item.electric.mica.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.mica.world.master-1024.png",
+        "sha256": "9d92369713535febcb37bfca9761347f317962ba4586f4d26dc2f15bf8e87133"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.mica.icon.master-1024.png",
+        "sha256": "93b8421374be9114a38eab16863ea3bdce0032d32a424949672447225b25b607"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.silver-sand",
+      "nameZh": "银砂",
+      "worldAssetId": "asset.item.electric.silver-sand.world",
+      "iconAssetId": "asset.item.electric.silver-sand.icon",
+      "catalogAssetId": "asset.item.electric.silver-sand.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.silver-sand.world.master-1024.png",
+        "sha256": "5c7382d49e3da5fa7ace96b9e8bbe0ab3c684d741cf2a39e0ac1213398ef45a7"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.silver-sand.icon.master-1024.png",
+        "sha256": "039dc70ba9293de21845c7bea97405cc519a5f0b2ee8afc74515b098077d98a9"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.quartz-crystal",
+      "nameZh": "石英晶体",
+      "worldAssetId": "asset.item.electric.quartz-crystal.world",
+      "iconAssetId": "asset.item.electric.quartz-crystal.icon",
+      "catalogAssetId": "asset.item.electric.quartz-crystal.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.quartz-crystal.world.master-1024.png",
+        "sha256": "f8531d8f9ec68661f2fe34303775dd05f6f4c43d625dcbd0a5c45f2af686015c"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.quartz-crystal.icon.master-1024.png",
+        "sha256": "e150c7987dc32f2de5929e488347bd11381c44741b0806da928a72e47b83fd36"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.copper-wire",
+      "nameZh": "铜线",
+      "worldAssetId": "asset.item.electric.copper-wire.world",
+      "iconAssetId": "asset.item.electric.copper-wire.icon",
+      "catalogAssetId": "asset.item.electric.copper-wire.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.copper-wire.world.master-1024.png",
+        "sha256": "d69923f0e2935f13a526d41cb06ead0c3338781b99aa41ff17d3e5f464e19b49"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.copper-wire.icon.master-1024.png",
+        "sha256": "6f7c9c5aa8a67b05cf3fa14e04f05753834ebc0e31712d260c1a946a4141a703"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.zinc-plate",
+      "nameZh": "锌板",
+      "worldAssetId": "asset.item.electric.zinc-plate.world",
+      "iconAssetId": "asset.item.electric.zinc-plate.icon",
+      "catalogAssetId": "asset.item.electric.zinc-plate.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.zinc-plate.world.master-1024.png",
+        "sha256": "5657229d5fa5806e4b6fd7efb3c94589f8188dc3ae8bee6f3d61458c14ed4acc"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.zinc-plate.icon.master-1024.png",
+        "sha256": "38c67193058130003e2f5428246d65bc51c73cbffecdecb61cee43143630dfb6"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.nickel-ingot",
+      "nameZh": "镍锭",
+      "worldAssetId": "asset.item.electric.nickel-ingot.world",
+      "iconAssetId": "asset.item.electric.nickel-ingot.icon",
+      "catalogAssetId": "asset.item.electric.nickel-ingot.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.nickel-ingot.world.master-1024.png",
+        "sha256": "82e79aa0827fde15503d2342c7016d149eef13bf7bdc7317c4492b30ef6b067e"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.nickel-ingot.icon.master-1024.png",
+        "sha256": "7be1c5eca1962ff90330ec2fd6d7ff17981d84a09c546c6e3f111193284cdca3"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.mica-sheet",
+      "nameZh": "云母片",
+      "worldAssetId": "asset.item.electric.mica-sheet.world",
+      "iconAssetId": "asset.item.electric.mica-sheet.icon",
+      "catalogAssetId": "asset.item.electric.mica-sheet.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.mica-sheet.world.master-1024.png",
+        "sha256": "652d3094bbac5c5812f696f748cf8a2b6071757412ee1c18569c1b438d3bde0d"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.mica-sheet.icon.master-1024.png",
+        "sha256": "24664511cf23c44567f9b02e6b59dcb63b65feb0efa816c6811cf43f4d1f0847"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.silver-contact",
+      "nameZh": "银触点",
+      "worldAssetId": "asset.item.electric.silver-contact.world",
+      "iconAssetId": "asset.item.electric.silver-contact.icon",
+      "catalogAssetId": "asset.item.electric.silver-contact.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.silver-contact.world.master-1024.png",
+        "sha256": "8188d184087820b6475572868caf3492a1eaf42265b9d9bfbda6000e60a99d59"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.silver-contact.icon.master-1024.png",
+        "sha256": "24682202518ea1320e68f8bf40ac424df0ede87a3b0d98430c3a63512616890e"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.silicon-wafer",
+      "nameZh": "硅片",
+      "worldAssetId": "asset.item.electric.silicon-wafer.world",
+      "iconAssetId": "asset.item.electric.silicon-wafer.icon",
+      "catalogAssetId": "asset.item.electric.silicon-wafer.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.silicon-wafer.world.master-1024.png",
+        "sha256": "860a3c3681f45313fc57e2b3059c728e68e399e396b6d54f4551edf2bee342ef"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.silicon-wafer.icon.master-1024.png",
+        "sha256": "fffe002932b8f6dbd97279278f0edc7d030c81fa1627fe0c3e44c7adc2f81629"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.copper-coil",
+      "nameZh": "铜线圈",
+      "worldAssetId": "asset.item.electric.copper-coil.world",
+      "iconAssetId": "asset.item.electric.copper-coil.icon",
+      "catalogAssetId": "asset.item.electric.copper-coil.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.copper-coil.world.master-1024.png",
+        "sha256": "5cd3462dbb289e7267cec614bc51f8bed12d271ef19c797023213b1be98c1372"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.copper-coil.icon.master-1024.png",
+        "sha256": "b94b6d484a49eaae33be9b17fc9fb08ba9f059e7a8a5354602fcdd855810381f"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.capacitor-cell",
+      "nameZh": "电容单元",
+      "worldAssetId": "asset.item.electric.capacitor-cell.world",
+      "iconAssetId": "asset.item.electric.capacitor-cell.icon",
+      "catalogAssetId": "asset.item.electric.capacitor-cell.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.capacitor-cell.world.master-1024.png",
+        "sha256": "1de2bc74539e817315509e385fb10df0f951a117b5c526462aa2eaffcf0eda0b"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.capacitor-cell.icon.master-1024.png",
+        "sha256": "07c95f2b0980f1d7fe60fde58713a6c4bb1f5b31e2dc4e31372e5e3d9b77ca42"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.resistor-pack",
+      "nameZh": "电阻组",
+      "worldAssetId": "asset.item.electric.resistor-pack.world",
+      "iconAssetId": "asset.item.electric.resistor-pack.icon",
+      "catalogAssetId": "asset.item.electric.resistor-pack.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.resistor-pack.world.master-1024.png",
+        "sha256": "c42ca3e893fa810c5395322c9311ff3f3b9949667b7970a04447da517019a74c"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.resistor-pack.icon.master-1024.png",
+        "sha256": "629b488d1cee588a2be123016048e4ce7be08b828bb251fdce13f972ae648899"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.insulated-cable",
+      "nameZh": "绝缘电缆",
+      "worldAssetId": "asset.item.electric.insulated-cable.world",
+      "iconAssetId": "asset.item.electric.insulated-cable.icon",
+      "catalogAssetId": "asset.item.electric.insulated-cable.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.insulated-cable.world.master-1024.png",
+        "sha256": "a0271c57139d92827d9d6b1939c7348c36de708e6786cbfb604f7fd53ac207c8"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.insulated-cable.icon.master-1024.png",
+        "sha256": "1d2c4a8f2150938e152ec672ec7b3e561e9f17cd9e1b94066345d427033e08f7"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.relay-core",
+      "nameZh": "继电器芯",
+      "worldAssetId": "asset.item.electric.relay-core.world",
+      "iconAssetId": "asset.item.electric.relay-core.icon",
+      "catalogAssetId": "asset.item.electric.relay-core.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.relay-core.world.master-1024.png",
+        "sha256": "ad37e92a96d4ffe9857fabef77f864dfdb263ba65a29b66e895387a3719425e7"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.relay-core.icon.master-1024.png",
+        "sha256": "2cd8e2ca8b3a61b91d0e17f6c503e9d4b3b4b2d71d74e967dd3eddbb40cc6883"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.rectifier-plate",
+      "nameZh": "整流板",
+      "worldAssetId": "asset.item.electric.rectifier-plate.world",
+      "iconAssetId": "asset.item.electric.rectifier-plate.icon",
+      "catalogAssetId": "asset.item.electric.rectifier-plate.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.rectifier-plate.world.master-1024.png",
+        "sha256": "c749c3f271ab6512fb7416faedf245d3f61aa5944b042fbbf9b82dcdbaa7adf7"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.rectifier-plate.icon.master-1024.png",
+        "sha256": "71f6834d65d4438c553e0f3c89cbc417f578f08e5e4eff8f416ef17c98213ebb"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.power-unit",
+      "nameZh": "动力单元",
+      "worldAssetId": "asset.item.electric.power-unit.world",
+      "iconAssetId": "asset.item.electric.power-unit.icon",
+      "catalogAssetId": "asset.item.electric.power-unit.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.power-unit.world.master-1024.png",
+        "sha256": "cd3b86ddb75a9063a035df3a2f5ef061a3a7e1a155ef50ca1491f46ffe527284"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.power-unit.icon.master-1024.png",
+        "sha256": "bb7b824393de587865cdb66b683a21a7743fc9da3836c7caeb1d0b08f28e478d"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.motor-stator",
+      "nameZh": "电机定子",
+      "worldAssetId": "asset.item.electric.motor-stator.world",
+      "iconAssetId": "asset.item.electric.motor-stator.icon",
+      "catalogAssetId": "asset.item.electric.motor-stator.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.motor-stator.world.master-1024.png",
+        "sha256": "ef0d00e24e1d0c93165e31f9f1dac3db689812fb5041f1df182acb0ec912a0be"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.motor-stator.icon.master-1024.png",
+        "sha256": "c9f8866c2d526296af4c684e8725ff767e3dbf2570c9169ccf7c12cb58cfaebb"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.transformer-core",
+      "nameZh": "变压器芯",
+      "worldAssetId": "asset.item.electric.transformer-core.world",
+      "iconAssetId": "asset.item.electric.transformer-core.icon",
+      "catalogAssetId": "asset.item.electric.transformer-core.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.transformer-core.world.master-1024.png",
+        "sha256": "1c5ec1226e14a9a525cb702b762009775e62f69a0acf842c6a6f6c08141ff22c"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.transformer-core.icon.master-1024.png",
+        "sha256": "9997c082f3dd5028c82c507d866e1bdf101444ea1094be9c15c2a91267554532"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.switchgear-module",
+      "nameZh": "开关柜模块",
+      "worldAssetId": "asset.item.electric.switchgear-module.world",
+      "iconAssetId": "asset.item.electric.switchgear-module.icon",
+      "catalogAssetId": "asset.item.electric.switchgear-module.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.switchgear-module.world.master-1024.png",
+        "sha256": "6ce21d7f7da2eb80b3b0537d96e6078bf2d20957bc93d87084cb4fae5f62ec57"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.switchgear-module.icon.master-1024.png",
+        "sha256": "6d81b07d176663d22b1307347e75276de712bba833ab0ce3206ccb4f33278481"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.sensor-probe",
+      "nameZh": "传感探头",
+      "worldAssetId": "asset.item.electric.sensor-probe.world",
+      "iconAssetId": "asset.item.electric.sensor-probe.icon",
+      "catalogAssetId": "asset.item.electric.sensor-probe.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.sensor-probe.world.master-1024.png",
+        "sha256": "6ce708540e27bbd1a08c470ac165d77e6fc8a302c54f23ecfb54c954c5e2b677"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.sensor-probe.icon.master-1024.png",
+        "sha256": "a82eeabc1acfb6aa295d8027909417922b03ba8ffc3529d40a9e3227910af8f2"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.grid-meter",
+      "nameZh": "电网计量器",
+      "worldAssetId": "asset.item.electric.grid-meter.world",
+      "iconAssetId": "asset.item.electric.grid-meter.icon",
+      "catalogAssetId": "asset.item.electric.grid-meter.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.grid-meter.world.master-1024.png",
+        "sha256": "380875e386ea90439ad0ea9cb1261fa8a7326cecf73a6912e8a359d488e61d82"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.grid-meter.icon.master-1024.png",
+        "sha256": "d9b432758cf2c5a8844419f2d66bd14427418cca609da03fc71addccdd091903"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.power-conduit",
+      "nameZh": "电力管廊",
+      "worldAssetId": "asset.item.electric.power-conduit.world",
+      "iconAssetId": "asset.item.electric.power-conduit.icon",
+      "catalogAssetId": "asset.item.electric.power-conduit.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.power-conduit.world.master-1024.png",
+        "sha256": "43352d296d057dc05159a0fc5985cdc7aaca9832f338d93db85e860f3b8fd531"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.power-conduit.icon.master-1024.png",
+        "sha256": "6153babb528bf3f0668afca5fab9a5174980ea9169baec32f149f74cf6be6152"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.battery-rack",
+      "nameZh": "蓄电池架",
+      "worldAssetId": "asset.item.electric.battery-rack.world",
+      "iconAssetId": "asset.item.electric.battery-rack.icon",
+      "catalogAssetId": "asset.item.electric.battery-rack.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.battery-rack.world.master-1024.png",
+        "sha256": "987ff39650021978fce467c9aa98951941400a994d06e25a8d0d3a1a65bccb0c"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.battery-rack.icon.master-1024.png",
+        "sha256": "bbb949ac83c704a06772218a4ce22abad4477ce509f983f921ecb0267cd7ed6e"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.substation-busbar",
+      "nameZh": "变电母排",
+      "worldAssetId": "asset.item.electric.substation-busbar.world",
+      "iconAssetId": "asset.item.electric.substation-busbar.icon",
+      "catalogAssetId": "asset.item.electric.substation-busbar.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.substation-busbar.world.master-1024.png",
+        "sha256": "fb1e98537886670e9f79691f6ba3069928bab475fc6a2c0bff625b2f16733250"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.substation-busbar.icon.master-1024.png",
+        "sha256": "a5a58a5357395a346a5498915cf55285759586523040d806696e92339b801a24"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.circuit-textbook",
+      "nameZh": "电路教材",
+      "worldAssetId": "asset.item.electric.circuit-textbook.world",
+      "iconAssetId": "asset.item.electric.circuit-textbook.icon",
+      "catalogAssetId": "asset.item.electric.circuit-textbook.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.circuit-textbook.world.master-1024.png",
+        "sha256": "13fc1767f208827d9b55643825e5a067386ab5f68ff82f490db468d6cdb37752"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.circuit-textbook.icon.master-1024.png",
+        "sha256": "5e260697f59e674ce699398c965546a20465ed40fcb184c03819438aba3eb958"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.city-signal-beacon",
+      "nameZh": "城市信号塔芯",
+      "worldAssetId": "asset.item.electric.city-signal-beacon.world",
+      "iconAssetId": "asset.item.electric.city-signal-beacon.icon",
+      "catalogAssetId": "asset.item.electric.city-signal-beacon.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.city-signal-beacon.world.master-1024.png",
+        "sha256": "d43277f7b437657a5e5354bd6f25e352a75cb6053972b465788bc3126880c614"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.city-signal-beacon.icon.master-1024.png",
+        "sha256": "27ff324b2a85a6cb91a217ee3de9b86b07af3f229676a6c712e06d1190c55f99"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    },
+    {
+      "itemId": "item.electric.electrification-charter",
+      "nameZh": "电气化宪章",
+      "worldAssetId": "asset.item.electric.electrification-charter.world",
+      "iconAssetId": "asset.item.electric.electrification-charter.icon",
+      "catalogAssetId": "asset.item.electric.electrification-charter.catalog-thumbnail",
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.electrification-charter.world.master-1024.png",
+        "sha256": "d482d48d8b71bdb3bcf87ef07c4406275576f01d6ac70a549b42571b00f166fe"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-material-items-v1/masters/item.electric.electrification-charter.icon.master-1024.png",
+        "sha256": "4103a6e815d0dea9a730d78afec96d50462a92e4242c3e5276065c3c879b2267"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true
+    }
+  ],
+  "frameData": {
+    "world-items": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/world-items/frame-data.json",
+      "sha256": "28f9397cbc46468d9e1090ecc825e45bd219fb85ba1b17dec430011df82d993f"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/frame-data.json",
+      "sha256": "4e7e8e3b2c88dad3f96272f07162f8171504505e66a193422c73f0432c6a2fb1"
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/qa-report.json",
+    "sha256": "a5dca5081077ba8458ca1617f353f0525114b4f57331050445b47ab60836202f"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/hash-ledger.json",
+    "sha256": "62fd841a94742e8d2f310e746238cf9dbf54c9eb994d6ee3985bc62d436e7656"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-electric-material-items-v1/provenance.json",
+    "sha256": "96ff5ddb3d7086df340d46c28271061183f2d1c912a92b2f25818684bbc906bc"
+  },
+  "contactSheets": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/qa/electric-material-items-contact-sheet-01-1920x1080.png",
+      "sha256": "79f435febcb1f39943949369f75250aaaacc99d603997430b5478aafad29b66e",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/qa/electric-material-items-contact-sheet-02-1920x1080.png",
+      "sha256": "e453141ceb5ce39aa0b9b29a3bb72105b5fc4c72b473142e7b5c813fc5c69cd3",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/qa/electric-material-items-contact-sheet-03-1920x1080.png",
+      "sha256": "60a878f5dcc91c220ab2b8c0dc11ad70a9fa9c2365e1ef0e5c62ab1f83bb216e",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/qa/electric-material-items-contact-sheet-04-1920x1080.png",
+      "sha256": "d1e5b0478aa3c6a07caa8dbce4a43994ac226214fde8bb457b1414b777a95fad",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "noGenericFallback": true,
+  "noInventedCurrentRuntimeAuthority": true
+}

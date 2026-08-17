@@ -1,0 +1,112 @@
+.tool-button--building {
+  width: 88px;
+  min-width: 88px;
+  grid-template-rows: 27px auto auto auto;
+  align-content: center;
+  gap: 2px;
+  padding: 5px 7px 4px;
+}
+
+.tool-button.is-locked {
+  border-color: color-mix(
+    in srgb,
+    var(--muted) 24%,
+    transparent
+  );
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      transparent 0 6px,
+      rgba(168, 181, 173, 0.035) 6px 8px
+    ),
+    rgba(8, 14, 20, 0.22);
+  cursor: help;
+}
+
+.tool-button.is-locked::before,
+.tool-button.is-locked::after {
+  position: absolute;
+  right: 7px;
+  pointer-events: none;
+  content: "";
+}
+
+.tool-button.is-locked::before {
+  top: 8px;
+  width: 7px;
+  height: 6px;
+  border: 1.5px solid var(--muted);
+  border-bottom: 0;
+  border-radius: 5px 5px 0 0;
+}
+
+.tool-button.is-locked::after {
+  top: 13px;
+  width: 10px;
+  height: 8px;
+  border: 1.5px solid var(--muted);
+  border-radius: 2px;
+}
+
+.tool-button.is-active .tool-glyph {
+  color: var(--apricot);
+  filter: drop-shadow(
+    0 0 7px rgba(225, 185, 90, 0.45)
+  );
+}
+
+.tool-button--building .tool-button-name {
+  width: 100%;
+  overflow: hidden;
+  color: var(--text);
+  font-size: 0.61rem;
+  font-weight: 650;
+  line-height: 1.1;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tool-card-meta {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  overflow: hidden;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.48rem;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.tool-card-meta > span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tool-card-footprint {
+  flex: 0 0 auto;
+  padding-left: 4px;
+  border-left: 1px solid var(--line);
+  color: var(--flow);
+  font-weight: 720;
+}
+
+.tool-card-unlock {
+  width: 100%;
+  overflow: hidden;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.44rem;
+  font-weight: 620;
+  line-height: 1.1;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tool-button.is-locked .tool-glyph {
+  opacity: 0.62;
+}

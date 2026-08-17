@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-steam-native-resource-design-v1",
+  "atlasSetId": "atlas.sprite.v5-steam-native-resource-design-v1",
+  "status": "production-ready-steam-native-resource-nodes-current-runtime-publication",
+  "productionCutout": true,
+  "runtimePublication": true,
+  "ag05Consumable": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "authority": {
+    "path": "docs/game-design/v5/data/steam-current-executable-v1.json",
+    "sha256": "1353569f3b4ef532c38429381d163026ca09842b1b027171c5ecc8ef97d0bea5",
+    "status": "accepted-current-executable-target"
+  },
+  "recordCount": 5,
+  "records": [
+    {
+      "resourceNodeId": "resource-node.steam.tar-sand",
+      "outputItemId": "item.steam.tar-sand",
+      "nameZh": "焦油砂渗层",
+      "assetSetId": "asset.world.resource-node.steam.tar-sand",
+      "contactShadowAssetId": "asset.world.resource-node.steam.tar-sand.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.steam.tar-sand.compact-icon",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.tar-sand.body.master-1024.png",
+        "sha256": "fc116b408d91cbb3280054db5ab6531a8c42ac53fd56321d447547fa828f0933"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.tar-sand.contact-shadow.master-1024.png",
+        "sha256": "b9cc7fc1101102613a56ee96343e34595644a6afb8db366c5f870a741d4d2eb8"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.tar-sand.compact-icon.body.master-1024.png",
+        "sha256": "fec56de5f6317b92590518d3e95faf85b29fac5b571156a51da998b2164c8be0"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true
+    },
+    {
+      "resourceNodeId": "resource-node.steam.graphite",
+      "outputItemId": "item.steam.graphite",
+      "nameZh": "石墨露头",
+      "assetSetId": "asset.world.resource-node.steam.graphite",
+      "contactShadowAssetId": "asset.world.resource-node.steam.graphite.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.steam.graphite.compact-icon",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.graphite.body.master-1024.png",
+        "sha256": "877c01034dc75c929049e9eb750a7a082d9ebd122fd5e3cd7d1042f09d3a23c9"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.graphite.contact-shadow.master-1024.png",
+        "sha256": "57c10f8006d13d7f88c34e6059f328381d9c385413910c5e00f76f1e16d2d454"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.graphite.compact-icon.body.master-1024.png",
+        "sha256": "aa0a50f66e147e6e93349403d83d82a1310e3b639be66caaae3370ab56ffd947"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true
+    },
+    {
+      "resourceNodeId": "resource-node.steam.sulfur-crystal",
+      "outputItemId": "item.steam.sulfur-crystal",
+      "nameZh": "硫晶矿簇",
+      "assetSetId": "asset.world.resource-node.steam.sulfur-crystal",
+      "contactShadowAssetId": "asset.world.resource-node.steam.sulfur-crystal.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.steam.sulfur-crystal.compact-icon",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.sulfur-crystal.body.master-1024.png",
+        "sha256": "f3f7a2d94d7944b7dabe4845698c8cc7eaaa69062ee9528f41141a3477a16de1"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.sulfur-crystal.contact-shadow.master-1024.png",
+        "sha256": "f5fadb6b4ae6ac150cae5a82b21aa27c6debabf374175c649923a040cb0915b3"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.sulfur-crystal.compact-icon.body.master-1024.png",
+        "sha256": "5ceb35f0337716d89de9374647f8d8075eaece90d1bb69ffa2d7a9607abd558e"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true
+    },
+    {
+      "resourceNodeId": "resource-node.steam.hot-spring-brine",
+      "outputItemId": "item.steam.hot-spring-brine",
+      "nameZh": "热泉盐水池",
+      "assetSetId": "asset.world.resource-node.steam.hot-spring-brine",
+      "contactShadowAssetId": "asset.world.resource-node.steam.hot-spring-brine.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.steam.hot-spring-brine.compact-icon",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.hot-spring-brine.body.master-1024.png",
+        "sha256": "9e747d1ce92c1d4477917cd452d7c5b083300a38d5b36440a4dc8588f0590929"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.hot-spring-brine.contact-shadow.master-1024.png",
+        "sha256": "6158c363db86fd99cdf34b39dbe4ca023ee4d2df05f8acba631b68677677f1c4"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.hot-spring-brine.compact-icon.body.master-1024.png",
+        "sha256": "303a0e408d753f9747d57227697098569e956a64a647a4d7f3f378279979fd9b"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true
+    },
+    {
+      "resourceNodeId": "resource-node.steam.iron-rich-clay",
+      "outputItemId": "item.steam.iron-rich-clay",
+      "nameZh": "富铁黏土层",
+      "assetSetId": "asset.world.resource-node.steam.iron-rich-clay",
+      "contactShadowAssetId": "asset.world.resource-node.steam.iron-rich-clay.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.steam.iron-rich-clay.compact-icon",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.iron-rich-clay.body.master-1024.png",
+        "sha256": "b060b96a07afcb023ffb849c3c275f7c82007097c6006e45fd9b2579b3f1e13e"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.iron-rich-clay.contact-shadow.master-1024.png",
+        "sha256": "4fab1c07b25d289a0687dca0bd925e958629ec8565fe6fbaef7f905193bfd5b4"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-native-resource-design-v1/masters/asset.world.resource-node.steam.iron-rich-clay.compact-icon.body.master-1024.png",
+        "sha256": "ebb9f6a32937dff8f8d7291cae404d45d14ca9a6582070b61bf3e8e897b155a5"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true
+    }
+  ],
+  "externalCoalAuthority": {
+    "resourceNodeId": "resource-node.coal-layer",
+    "assetSetId": "asset.world.resource-node.coal-layer",
+    "contactShadowAssetId": "asset.world.resource-node.coal-layer.contact-shadow",
+    "compactIconAssetId": "asset.world.resource-node.coal-layer.compact-icon",
+    "manifest": "assets/manifests/v5-fireseed-world-resource-nodes-v1.json",
+    "bodyMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.coal-layer.body.png",
+    "shadowMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.coal-layer.contact-shadow.png",
+    "iconMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.coal-layer.compact-icon.body.png"
+  },
+  "consumerFrameData": {
+    "body": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/body/frame-data.json",
+      "sha256": "a1a9d96bb4e0ddc156b5432cbc7b1422d09cc992bfb70d7334f1706eaf40f83a"
+    },
+    "contact-shadow": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/contact-shadow/frame-data.json",
+      "sha256": "42a6daeac440695fa66b11d7aa8aaaab614e77a4a4b2a1ad3bc8b8457134f5b9"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/compact-icons/frame-data.json",
+      "sha256": "5dbdf7fca42775bead966e23cc46814afea83e820851fa9480cb4fc4276b6ff5"
+    }
+  },
+  "contactSheet": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/qa/steam-native-resource-nodes-contact-sheet-1920x1080.png",
+    "sha256": "81ad9ef6727f416b3a7fda50692c6f3451d928df91141ae306c0d2ac42cfb2fb"
+  },
+  "styleEvolution": "Frontier geological readability carried into Steam with darker carbon strata, mineral crusts and restrained standardized silhouettes; no building, extractor or modern industrial language",
+  "compactNodeIconUse": "Resource-node HUD/catalog only; never substitute for output-item icons"
+}

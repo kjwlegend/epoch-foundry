@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-fireseed-lighting-effects-v1",
+  "familyId": "v5-fireseed-lighting-effects-v1",
+  "atlasId": "atlas.sprite.v5-fireseed-lighting-effects-v1",
+  "status": "ag05-consumable-runtime-effects-only",
+  "deliverableClass": "production-consumable-presentation-effects",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": false,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "scope": {
+    "runtimeProfiles": [
+      "lighting-profile.civilization-hq-hearth",
+      "lighting-profile.civilization-outpost-campfire"
+    ],
+    "holdCandidatesExcluded": [
+      "building.fireseed.torch",
+      "building.fireseed.campfire"
+    ]
+  },
+  "stableFrameOrder": [
+    "asset.effect.lighting.civilization-hq-hearth.identity",
+    "asset.effect.lighting.civilization-hq-hearth.contact-shadow",
+    "asset.effect.lighting.civilization-hq-hearth.emissive-mask",
+    "asset.effect.lighting.civilization-hq-hearth.local-light-mask",
+    "asset.effect.lighting.civilization-hq-hearth.flame.frame-00",
+    "asset.effect.lighting.civilization-hq-hearth.flame.frame-01",
+    "asset.effect.lighting.civilization-hq-hearth.flame.frame-02",
+    "asset.effect.lighting.civilization-hq-hearth.flame.frame-03",
+    "asset.effect.lighting.civilization-hq-hearth.flame.frame-04",
+    "asset.effect.lighting.civilization-hq-hearth.flame.frame-05",
+    "asset.effect.lighting.civilization-outpost-campfire.identity",
+    "asset.effect.lighting.civilization-outpost-campfire.contact-shadow",
+    "asset.effect.lighting.civilization-outpost-campfire.emissive-mask",
+    "asset.effect.lighting.civilization-outpost-campfire.local-light-mask",
+    "asset.effect.lighting.civilization-outpost-campfire.flame.frame-00",
+    "asset.effect.lighting.civilization-outpost-campfire.flame.frame-01",
+    "asset.effect.lighting.civilization-outpost-campfire.flame.frame-02",
+    "asset.effect.lighting.civilization-outpost-campfire.flame.frame-03",
+    "asset.effect.lighting.civilization-outpost-campfire.flame.frame-04",
+    "asset.effect.lighting.civilization-outpost-campfire.flame.frame-05"
+  ],
+  "frameData": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/frame-data.json",
+    "sha256": "96bfd703b2d4565b57d8ee09c807031c6002c21428151e42f86debda6d8fe230"
+  },
+  "atlases": {
+    "1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/body@1x.png",
+      "sha256": "07d371373ceebd06d0a89f675d028ef75ad153a1b6b5603c34e11fcc672361c5",
+      "size": [
+        1600,
+        80
+      ]
+    },
+    "2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/body@2x.png",
+      "sha256": "95e0a46df3236bbd80c4afbb2d0aa6caa9e496ecf7d08648d27e74607e144e3f",
+      "size": [
+        3200,
+        160
+      ]
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/qa-report.json",
+    "sha256": "ccd369ae36a8db1467113f69179125c5496ac23acd896ba5c915e651e99e0e36"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/hash-ledger.json",
+    "sha256": "c3d552410761dc214115ce6b41e3257f48bccb6cfaa11bbe2cabf570d245a0df"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-fireseed-lighting-effects-v1/provenance.json",
+    "sha256": "e0b16e3147f12201d3e49432ffbbefae0131f02ce3777c7a4dd665aa9b5b9a60"
+  },
+  "contactSheet": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-lighting-effects-v1/qa/fireseed-lighting-effects-motion-contact-sheet-1920x1080.png",
+    "sha256": "643080e85ad82df988c5ace077a1b1af40b284463bde0fae1459e2128844682b"
+  },
+  "contract": {
+    "identityArtNeverIncludesFunctionalRange": true,
+    "presentationMotionOnly": true,
+    "mathRandomAuthorityForbidden": true,
+    "reducedMotionStaticFrame": 2,
+    "localLightOverlap": "max-clarity-not-additive",
+    "nightAmbientFloor": 0.4,
+    "carrierAnchorResolvedFromPublicRuntimeFact": true
+  }
+}

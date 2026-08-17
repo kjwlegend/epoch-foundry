@@ -1,0 +1,913 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-fireseed-specialized-extractors-v1",
+  "atlasId": "atlas.sprite.v5-fireseed-specialized-extractors-v1",
+  "status": "production-consumable",
+  "logicalCellSize": [
+    56,
+    56
+  ],
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "frames": [
+    {
+      "buildingId": "building.fireseed.extractor-river-clay",
+      "assetSetId": "asset.building.fireseed.extractor-river-clay",
+      "identityAssetId": "asset.building.fireseed.extractor-river-clay",
+      "contactShadowAssetId": "asset.building.fireseed.extractor-river-clay.contact-shadow",
+      "catalogThumbnailAssetId": "asset.building.fireseed.extractor-river-clay.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.fireseed.extractor-river-clay.compact-icon",
+      "footprint": [
+        1,
+        1
+      ],
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        28.0,
+        28.0
+      ],
+      "bodyShadowSeparated": true,
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "directFrom1024Master": true,
+          "roles": {
+            "body": {
+              "stableFrameId": "asset.building.fireseed.extractor-river-clay",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-river-clay@1x.png",
+              "sha256": "e754d1fb27d22c83eab0ab5608f35961a78129d23ba16d35a93c94121c9ac49c",
+              "size": [
+                56,
+                56
+              ],
+              "atlasRect": {
+                "x": 32,
+                "y": 32,
+                "w": 56,
+                "h": 56
+              },
+              "atlasCell": {
+                "x": 0,
+                "y": 0,
+                "w": 120,
+                "h": 120
+              }
+            },
+            "contact-shadow": {
+              "stableFrameId": "asset.building.fireseed.extractor-river-clay.contact-shadow",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-river-clay.contact-shadow@1x.png",
+              "sha256": "216755b1316f4cb37daad3f3a0658cf9f964ac57b6509c96e3ed02401b8c0983",
+              "size": [
+                56,
+                56
+              ],
+              "atlasRect": {
+                "x": 32,
+                "y": 32,
+                "w": 56,
+                "h": 56
+              },
+              "atlasCell": {
+                "x": 0,
+                "y": 0,
+                "w": 120,
+                "h": 120
+              }
+            },
+            "catalog-thumbnail": {
+              "stableFrameId": "asset.building.fireseed.extractor-river-clay.catalog-thumbnail",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/catalog/frames/asset.building.fireseed.extractor-river-clay.catalog-thumbnail@1x.png",
+              "sha256": "2abfe6f4c9a0e5210928c51cc41d5bd5d450bf3fd812e1032b5e9c485a8732d7",
+              "size": [
+                144,
+                144
+              ],
+              "atlasRect": {
+                "x": 8,
+                "y": 8,
+                "w": 144,
+                "h": 144
+              },
+              "atlasCell": {
+                "x": 0,
+                "y": 0,
+                "w": 160,
+                "h": 160
+              }
+            },
+            "compact-icon": {
+              "stableFrameId": "asset.building.fireseed.extractor-river-clay.compact-icon",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/icons/frames/asset.building.fireseed.extractor-river-clay.compact-icon@1x.png",
+              "sha256": "d278ff8cc2d4b6bb5fde55892935b85f165c2f9b9aa82ee95a6798c82489fe32",
+              "size": [
+                48,
+                48
+              ],
+              "atlasRect": {
+                "x": 4,
+                "y": 4,
+                "w": 48,
+                "h": 48
+              },
+              "atlasCell": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+              }
+            }
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "directFrom1024Master": true,
+          "roles": {
+            "body": {
+              "stableFrameId": "asset.building.fireseed.extractor-river-clay",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-river-clay@2x.png",
+              "sha256": "e89b9898fcdc7a7a56935e9d1308d1629f3881c0f25967ddacbb2b5e4b5299fd",
+              "size": [
+                112,
+                112
+              ],
+              "atlasRect": {
+                "x": 64,
+                "y": 64,
+                "w": 112,
+                "h": 112
+              },
+              "atlasCell": {
+                "x": 0,
+                "y": 0,
+                "w": 240,
+                "h": 240
+              }
+            },
+            "contact-shadow": {
+              "stableFrameId": "asset.building.fireseed.extractor-river-clay.contact-shadow",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-river-clay.contact-shadow@2x.png",
+              "sha256": "1e580cf8e7773369192a0819200a93274dbe7c3c3a02ad4976f38ff19760df13",
+              "size": [
+                112,
+                112
+              ],
+              "atlasRect": {
+                "x": 64,
+                "y": 64,
+                "w": 112,
+                "h": 112
+              },
+              "atlasCell": {
+                "x": 0,
+                "y": 0,
+                "w": 240,
+                "h": 240
+              }
+            },
+            "catalog-thumbnail": {
+              "stableFrameId": "asset.building.fireseed.extractor-river-clay.catalog-thumbnail",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/catalog/frames/asset.building.fireseed.extractor-river-clay.catalog-thumbnail@2x.png",
+              "sha256": "a4dc5db7c7cf10474865097f3d3129e47c2d7fef38c6a8966045f6aaa1a85301",
+              "size": [
+                288,
+                288
+              ],
+              "atlasRect": {
+                "x": 16,
+                "y": 16,
+                "w": 288,
+                "h": 288
+              },
+              "atlasCell": {
+                "x": 0,
+                "y": 0,
+                "w": 320,
+                "h": 320
+              }
+            },
+            "compact-icon": {
+              "stableFrameId": "asset.building.fireseed.extractor-river-clay.compact-icon",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/icons/frames/asset.building.fireseed.extractor-river-clay.compact-icon@2x.png",
+              "sha256": "0984f066a3471b855ecf577c1f64d67311f7ab291cb561ff2da9112d1b3f8446",
+              "size": [
+                96,
+                96
+              ],
+              "atlasRect": {
+                "x": 8,
+                "y": 8,
+                "w": 96,
+                "h": 96
+              },
+              "atlasCell": {
+                "x": 0,
+                "y": 0,
+                "w": 112,
+                "h": 112
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "buildingId": "building.fireseed.extractor-flint",
+      "assetSetId": "asset.building.fireseed.extractor-flint",
+      "identityAssetId": "asset.building.fireseed.extractor-flint",
+      "contactShadowAssetId": "asset.building.fireseed.extractor-flint.contact-shadow",
+      "catalogThumbnailAssetId": "asset.building.fireseed.extractor-flint.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.fireseed.extractor-flint.compact-icon",
+      "footprint": [
+        1,
+        2
+      ],
+      "logicalSize": [
+        56,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        28.0,
+        56.0
+      ],
+      "bodyShadowSeparated": true,
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "directFrom1024Master": true,
+          "roles": {
+            "body": {
+              "stableFrameId": "asset.building.fireseed.extractor-flint",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-flint@1x.png",
+              "sha256": "3a6388ea0254e89302181316ea4a6bfbb7aee8a82daae30336100fd85cc3ddf5",
+              "size": [
+                56,
+                112
+              ],
+              "atlasRect": {
+                "x": 152,
+                "y": 4,
+                "w": 56,
+                "h": 112
+              },
+              "atlasCell": {
+                "x": 120,
+                "y": 0,
+                "w": 120,
+                "h": 120
+              }
+            },
+            "contact-shadow": {
+              "stableFrameId": "asset.building.fireseed.extractor-flint.contact-shadow",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-flint.contact-shadow@1x.png",
+              "sha256": "0ed1878df37e0d80eeb4af1c4a794f692e6cc6c1c7a13d44b5777423fe13be52",
+              "size": [
+                56,
+                112
+              ],
+              "atlasRect": {
+                "x": 152,
+                "y": 4,
+                "w": 56,
+                "h": 112
+              },
+              "atlasCell": {
+                "x": 120,
+                "y": 0,
+                "w": 120,
+                "h": 120
+              }
+            },
+            "catalog-thumbnail": {
+              "stableFrameId": "asset.building.fireseed.extractor-flint.catalog-thumbnail",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/catalog/frames/asset.building.fireseed.extractor-flint.catalog-thumbnail@1x.png",
+              "sha256": "a169f35ba4c966afec3bded80aa7b74277860da50618b4da8fa734a853ea7a83",
+              "size": [
+                144,
+                144
+              ],
+              "atlasRect": {
+                "x": 168,
+                "y": 8,
+                "w": 144,
+                "h": 144
+              },
+              "atlasCell": {
+                "x": 160,
+                "y": 0,
+                "w": 160,
+                "h": 160
+              }
+            },
+            "compact-icon": {
+              "stableFrameId": "asset.building.fireseed.extractor-flint.compact-icon",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/icons/frames/asset.building.fireseed.extractor-flint.compact-icon@1x.png",
+              "sha256": "a1692c112a86ac3765750c7e89281302709aabd76e9645ec11e9f8ee74943452",
+              "size": [
+                48,
+                48
+              ],
+              "atlasRect": {
+                "x": 60,
+                "y": 4,
+                "w": 48,
+                "h": 48
+              },
+              "atlasCell": {
+                "x": 56,
+                "y": 0,
+                "w": 56,
+                "h": 56
+              }
+            }
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "directFrom1024Master": true,
+          "roles": {
+            "body": {
+              "stableFrameId": "asset.building.fireseed.extractor-flint",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-flint@2x.png",
+              "sha256": "84e89ac0edb18ffd93ef3df7aa7eba4a7dff25147a1648063e35d5657fa36714",
+              "size": [
+                112,
+                224
+              ],
+              "atlasRect": {
+                "x": 304,
+                "y": 8,
+                "w": 112,
+                "h": 224
+              },
+              "atlasCell": {
+                "x": 240,
+                "y": 0,
+                "w": 240,
+                "h": 240
+              }
+            },
+            "contact-shadow": {
+              "stableFrameId": "asset.building.fireseed.extractor-flint.contact-shadow",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-flint.contact-shadow@2x.png",
+              "sha256": "efecfd5b101ddb4ea8d1400d7a112398d141986a35abe2cfb1059d91acfd6d1e",
+              "size": [
+                112,
+                224
+              ],
+              "atlasRect": {
+                "x": 304,
+                "y": 8,
+                "w": 112,
+                "h": 224
+              },
+              "atlasCell": {
+                "x": 240,
+                "y": 0,
+                "w": 240,
+                "h": 240
+              }
+            },
+            "catalog-thumbnail": {
+              "stableFrameId": "asset.building.fireseed.extractor-flint.catalog-thumbnail",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/catalog/frames/asset.building.fireseed.extractor-flint.catalog-thumbnail@2x.png",
+              "sha256": "ce88c6dcf3e58f32925cc2e646ebd32f1145159bf58b8729942e4ca8d85a48d1",
+              "size": [
+                288,
+                288
+              ],
+              "atlasRect": {
+                "x": 336,
+                "y": 16,
+                "w": 288,
+                "h": 288
+              },
+              "atlasCell": {
+                "x": 320,
+                "y": 0,
+                "w": 320,
+                "h": 320
+              }
+            },
+            "compact-icon": {
+              "stableFrameId": "asset.building.fireseed.extractor-flint.compact-icon",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/icons/frames/asset.building.fireseed.extractor-flint.compact-icon@2x.png",
+              "sha256": "4b561036ca024e10bd86998d5bdb8b600d5fb99ac641c3f91d4a20d994186c55",
+              "size": [
+                96,
+                96
+              ],
+              "atlasRect": {
+                "x": 120,
+                "y": 8,
+                "w": 96,
+                "h": 96
+              },
+              "atlasCell": {
+                "x": 112,
+                "y": 0,
+                "w": 112,
+                "h": 112
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "buildingId": "building.fireseed.extractor-moss-gel",
+      "assetSetId": "asset.building.fireseed.extractor-moss-gel",
+      "identityAssetId": "asset.building.fireseed.extractor-moss-gel",
+      "contactShadowAssetId": "asset.building.fireseed.extractor-moss-gel.contact-shadow",
+      "catalogThumbnailAssetId": "asset.building.fireseed.extractor-moss-gel.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.fireseed.extractor-moss-gel.compact-icon",
+      "footprint": [
+        1,
+        2
+      ],
+      "logicalSize": [
+        56,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        28.0,
+        56.0
+      ],
+      "bodyShadowSeparated": true,
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "directFrom1024Master": true,
+          "roles": {
+            "body": {
+              "stableFrameId": "asset.building.fireseed.extractor-moss-gel",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-moss-gel@1x.png",
+              "sha256": "bbc13d9024877b059ad1df4c5f015c9d5848345a4e6ff386e8bcfab9131826be",
+              "size": [
+                56,
+                112
+              ],
+              "atlasRect": {
+                "x": 272,
+                "y": 4,
+                "w": 56,
+                "h": 112
+              },
+              "atlasCell": {
+                "x": 240,
+                "y": 0,
+                "w": 120,
+                "h": 120
+              }
+            },
+            "contact-shadow": {
+              "stableFrameId": "asset.building.fireseed.extractor-moss-gel.contact-shadow",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-moss-gel.contact-shadow@1x.png",
+              "sha256": "530f4b2809ed6e84da844d288688814d497217391ddc6760bb3aae5d5a6e7a6f",
+              "size": [
+                56,
+                112
+              ],
+              "atlasRect": {
+                "x": 272,
+                "y": 4,
+                "w": 56,
+                "h": 112
+              },
+              "atlasCell": {
+                "x": 240,
+                "y": 0,
+                "w": 120,
+                "h": 120
+              }
+            },
+            "catalog-thumbnail": {
+              "stableFrameId": "asset.building.fireseed.extractor-moss-gel.catalog-thumbnail",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/catalog/frames/asset.building.fireseed.extractor-moss-gel.catalog-thumbnail@1x.png",
+              "sha256": "2e0b109aeedaa80e858542fa73f4ef18293ced50999c0232e80c1a0aab1d8674",
+              "size": [
+                144,
+                144
+              ],
+              "atlasRect": {
+                "x": 328,
+                "y": 8,
+                "w": 144,
+                "h": 144
+              },
+              "atlasCell": {
+                "x": 320,
+                "y": 0,
+                "w": 160,
+                "h": 160
+              }
+            },
+            "compact-icon": {
+              "stableFrameId": "asset.building.fireseed.extractor-moss-gel.compact-icon",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/icons/frames/asset.building.fireseed.extractor-moss-gel.compact-icon@1x.png",
+              "sha256": "9bb27199940a01c02b56b43b5e535d343a0b622ac2f3eacf57151f976e243ad4",
+              "size": [
+                48,
+                48
+              ],
+              "atlasRect": {
+                "x": 116,
+                "y": 4,
+                "w": 48,
+                "h": 48
+              },
+              "atlasCell": {
+                "x": 112,
+                "y": 0,
+                "w": 56,
+                "h": 56
+              }
+            }
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "directFrom1024Master": true,
+          "roles": {
+            "body": {
+              "stableFrameId": "asset.building.fireseed.extractor-moss-gel",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-moss-gel@2x.png",
+              "sha256": "985f4130dc07defb21eee1f8d6620ed91fe255e1e589f9fb47c0361c6112d542",
+              "size": [
+                112,
+                224
+              ],
+              "atlasRect": {
+                "x": 544,
+                "y": 8,
+                "w": 112,
+                "h": 224
+              },
+              "atlasCell": {
+                "x": 480,
+                "y": 0,
+                "w": 240,
+                "h": 240
+              }
+            },
+            "contact-shadow": {
+              "stableFrameId": "asset.building.fireseed.extractor-moss-gel.contact-shadow",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-moss-gel.contact-shadow@2x.png",
+              "sha256": "1f5f969be2299634e9369ab0ea2495044a4702e68901b397a07544d00301a5da",
+              "size": [
+                112,
+                224
+              ],
+              "atlasRect": {
+                "x": 544,
+                "y": 8,
+                "w": 112,
+                "h": 224
+              },
+              "atlasCell": {
+                "x": 480,
+                "y": 0,
+                "w": 240,
+                "h": 240
+              }
+            },
+            "catalog-thumbnail": {
+              "stableFrameId": "asset.building.fireseed.extractor-moss-gel.catalog-thumbnail",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/catalog/frames/asset.building.fireseed.extractor-moss-gel.catalog-thumbnail@2x.png",
+              "sha256": "3c1271e1c9914497fa5cbcffe82ac8135b1de6e0165d2b0270a56cc334e097ff",
+              "size": [
+                288,
+                288
+              ],
+              "atlasRect": {
+                "x": 656,
+                "y": 16,
+                "w": 288,
+                "h": 288
+              },
+              "atlasCell": {
+                "x": 640,
+                "y": 0,
+                "w": 320,
+                "h": 320
+              }
+            },
+            "compact-icon": {
+              "stableFrameId": "asset.building.fireseed.extractor-moss-gel.compact-icon",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/icons/frames/asset.building.fireseed.extractor-moss-gel.compact-icon@2x.png",
+              "sha256": "032b5391814f9b8c3358744435f660b391b94752561bf61ebe82f8760a5f4b07",
+              "size": [
+                96,
+                96
+              ],
+              "atlasRect": {
+                "x": 232,
+                "y": 8,
+                "w": 96,
+                "h": 96
+              },
+              "atlasCell": {
+                "x": 224,
+                "y": 0,
+                "w": 112,
+                "h": 112
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "buildingId": "building.fireseed.extractor-salt-crystal",
+      "assetSetId": "asset.building.fireseed.extractor-salt-crystal",
+      "identityAssetId": "asset.building.fireseed.extractor-salt-crystal",
+      "contactShadowAssetId": "asset.building.fireseed.extractor-salt-crystal.contact-shadow",
+      "catalogThumbnailAssetId": "asset.building.fireseed.extractor-salt-crystal.catalog-thumbnail",
+      "compactIconAssetId": "asset.building.fireseed.extractor-salt-crystal.compact-icon",
+      "footprint": [
+        2,
+        2
+      ],
+      "logicalSize": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        56.0,
+        56.0
+      ],
+      "bodyShadowSeparated": true,
+      "densities": {
+        "1x": {
+          "densityScale": 1,
+          "directFrom1024Master": true,
+          "roles": {
+            "body": {
+              "stableFrameId": "asset.building.fireseed.extractor-salt-crystal",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-salt-crystal@1x.png",
+              "sha256": "5d38eb5f36bc14d699d47537d0468b9819d8f57f23df4709f618acd6bb0e0e20",
+              "size": [
+                112,
+                112
+              ],
+              "atlasRect": {
+                "x": 364,
+                "y": 4,
+                "w": 112,
+                "h": 112
+              },
+              "atlasCell": {
+                "x": 360,
+                "y": 0,
+                "w": 120,
+                "h": 120
+              }
+            },
+            "contact-shadow": {
+              "stableFrameId": "asset.building.fireseed.extractor-salt-crystal.contact-shadow",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-salt-crystal.contact-shadow@1x.png",
+              "sha256": "003c1783c9dc5e6ed406f51e3675b367a30caba2802dfa22285a4b4fea3ce2a9",
+              "size": [
+                112,
+                112
+              ],
+              "atlasRect": {
+                "x": 364,
+                "y": 4,
+                "w": 112,
+                "h": 112
+              },
+              "atlasCell": {
+                "x": 360,
+                "y": 0,
+                "w": 120,
+                "h": 120
+              }
+            },
+            "catalog-thumbnail": {
+              "stableFrameId": "asset.building.fireseed.extractor-salt-crystal.catalog-thumbnail",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/catalog/frames/asset.building.fireseed.extractor-salt-crystal.catalog-thumbnail@1x.png",
+              "sha256": "4d5f2fb7e0445ec096229be8462c4cd55adf8e50aae6fa2a9cf964dbf43edf86",
+              "size": [
+                144,
+                144
+              ],
+              "atlasRect": {
+                "x": 488,
+                "y": 8,
+                "w": 144,
+                "h": 144
+              },
+              "atlasCell": {
+                "x": 480,
+                "y": 0,
+                "w": 160,
+                "h": 160
+              }
+            },
+            "compact-icon": {
+              "stableFrameId": "asset.building.fireseed.extractor-salt-crystal.compact-icon",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/icons/frames/asset.building.fireseed.extractor-salt-crystal.compact-icon@1x.png",
+              "sha256": "88579632de4fe21e4f1bfc1e9a464b6f858fec608531ff3cc21abc25ccbd714e",
+              "size": [
+                48,
+                48
+              ],
+              "atlasRect": {
+                "x": 172,
+                "y": 4,
+                "w": 48,
+                "h": 48
+              },
+              "atlasCell": {
+                "x": 168,
+                "y": 0,
+                "w": 56,
+                "h": 56
+              }
+            }
+          }
+        },
+        "2x": {
+          "densityScale": 2,
+          "directFrom1024Master": true,
+          "roles": {
+            "body": {
+              "stableFrameId": "asset.building.fireseed.extractor-salt-crystal",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-salt-crystal@2x.png",
+              "sha256": "5032dcc5985b89db17ff83980ed1bc40c41b5435c1334a756b4ff455e3b1f588",
+              "size": [
+                224,
+                224
+              ],
+              "atlasRect": {
+                "x": 728,
+                "y": 8,
+                "w": 224,
+                "h": 224
+              },
+              "atlasCell": {
+                "x": 720,
+                "y": 0,
+                "w": 240,
+                "h": 240
+              }
+            },
+            "contact-shadow": {
+              "stableFrameId": "asset.building.fireseed.extractor-salt-crystal.contact-shadow",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/frames/asset.building.fireseed.extractor-salt-crystal.contact-shadow@2x.png",
+              "sha256": "be202b2e2813735f54b79c4adf85e231b1ff85fa9d59407472907b15eb08a607",
+              "size": [
+                224,
+                224
+              ],
+              "atlasRect": {
+                "x": 728,
+                "y": 8,
+                "w": 224,
+                "h": 224
+              },
+              "atlasCell": {
+                "x": 720,
+                "y": 0,
+                "w": 240,
+                "h": 240
+              }
+            },
+            "catalog-thumbnail": {
+              "stableFrameId": "asset.building.fireseed.extractor-salt-crystal.catalog-thumbnail",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/catalog/frames/asset.building.fireseed.extractor-salt-crystal.catalog-thumbnail@2x.png",
+              "sha256": "6a16ffcf49811c4deda119bc3b6856701728caceb9bbbdd5d89e9404d6129864",
+              "size": [
+                288,
+                288
+              ],
+              "atlasRect": {
+                "x": 976,
+                "y": 16,
+                "w": 288,
+                "h": 288
+              },
+              "atlasCell": {
+                "x": 960,
+                "y": 0,
+                "w": 320,
+                "h": 320
+              }
+            },
+            "compact-icon": {
+              "stableFrameId": "asset.building.fireseed.extractor-salt-crystal.compact-icon",
+              "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/icons/frames/asset.building.fireseed.extractor-salt-crystal.compact-icon@2x.png",
+              "sha256": "5817e59b836963f3d2f31148da4d30ad9fc1e66214468d0c6bffe44982dab92e",
+              "size": [
+                96,
+                96
+              ],
+              "atlasRect": {
+                "x": 344,
+                "y": 8,
+                "w": 96,
+                "h": 96
+              },
+              "atlasCell": {
+                "x": 336,
+                "y": 0,
+                "w": 112,
+                "h": 112
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "atlases": {
+    "world-body@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/body@1x.png",
+      "sha256": "b36d7faa60b2f7b6d1923a95aff8d952f9ec57cc85daa4c2126cc03339158b0b",
+      "size": [
+        480,
+        120
+      ]
+    },
+    "world-contact-shadow@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/contact-shadow@1x.png",
+      "sha256": "afb3834871b0da4ba6f88f8fea74ae6326316f9cf1b6607c7ee6dac1124c0d68",
+      "size": [
+        480,
+        120
+      ]
+    },
+    "catalog-thumbnail@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/catalog/body@1x.png",
+      "sha256": "c8edaf0e9f1950066a381a7620d905d4089d025d4d5c965f8920a70aef39df10",
+      "size": [
+        640,
+        160
+      ]
+    },
+    "compact-icon@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/icons/body@1x.png",
+      "sha256": "069b920f2f38cd6f6ca73a90c17ece548370fac56a2418c564b101e406350e94",
+      "size": [
+        224,
+        56
+      ]
+    },
+    "world-body@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/body@2x.png",
+      "sha256": "4058229141577410c09176f96ca35680cf067ec4229e261d4c2516fbcd692c17",
+      "size": [
+        960,
+        240
+      ]
+    },
+    "world-contact-shadow@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/world/contact-shadow@2x.png",
+      "sha256": "f886a8794c3e2a2c9caed17f2a48054c2b0dc80a99f3bf8a4bdebde00dad8f4e",
+      "size": [
+        960,
+        240
+      ]
+    },
+    "catalog-thumbnail@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/catalog/body@2x.png",
+      "sha256": "02218517226973ff11dd51910a26c78a886dc67524f1e44d679b32cddd3a46fd",
+      "size": [
+        1280,
+        320
+      ]
+    },
+    "compact-icon@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-specialized-extractors-v1/icons/body@2x.png",
+      "sha256": "db76b3d9ecf916748fa35cf80a03604da3e1f65598fc6227ae0a9c1ad68cd6b6",
+      "size": [
+        448,
+        112
+      ]
+    }
+  }
+}

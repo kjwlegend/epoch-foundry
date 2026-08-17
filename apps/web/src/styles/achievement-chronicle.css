@@ -1,0 +1,304 @@
+.achievement-chronicle-dialog {
+  box-sizing: border-box;
+  width: min(1120px, calc(100vw - 40px));
+  min-height: min(680px, calc(100vh - 40px));
+  max-height: calc(100vh - 40px);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #8d806c;
+  border-radius: 20px;
+  color: #40372c;
+  background: #f7f0e3;
+  box-shadow: 0 28px 80px rgba(28, 23, 18, 0.4), inset 0 0 0 4px #fffaf0;
+}
+
+.achievement-chronicle-dialog::backdrop {
+  background: rgba(28, 24, 19, 0.62);
+  backdrop-filter: blur(3px);
+}
+
+.achievement-chronicle-header {
+  display: flex;
+  min-height: 112px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 24px 18px;
+  border-bottom: 1px solid #c8b99f;
+  background: rgba(255, 252, 245, 0.72);
+}
+
+.achievement-chronicle-header small,
+.achievement-chronicle-unavailable small {
+  color: #9b691f;
+  font: 700 11px/1.2 "Azeret Mono", monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.achievement-chronicle-header h2 {
+  margin: 4px 0 0;
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+.achievement-chronicle-header p {
+  margin: 5px 0 0;
+  color: #766957;
+  font-size: 13px;
+}
+
+.achievement-chronicle-close {
+  width: 52px;
+  height: 52px;
+  border: 1px solid #aa987c;
+  border-radius: 14px;
+  color: #554a3b;
+  background: #fffaf0;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.achievement-chronicle-close:focus-visible,
+.achievement-chronicle-tabs button:focus-visible {
+  outline: 3px solid #d99116;
+  outline-offset: 2px;
+}
+
+.achievement-chronicle-tabs {
+  display: flex;
+  gap: 8px;
+  min-height: 52px;
+  align-items: center;
+  padding: 0 24px;
+  border-bottom: 1px solid #d6c8b1;
+}
+
+.achievement-chronicle-tabs button {
+  min-width: 116px;
+  min-height: 40px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  color: #5e5243;
+  background: transparent;
+  font-weight: 700;
+}
+
+.achievement-chronicle-tabs button[aria-current="page"] {
+  border-color: #d49a39;
+  color: #734b12;
+  background: #f6d993;
+}
+
+.achievement-chronicle-tabs button:disabled {
+  opacity: 0.45;
+}
+
+.achievement-chronicle-unavailable {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 620px);
+  gap: 24px;
+  min-height: 440px;
+  place-content: center;
+  padding: 40px;
+  text-align: left;
+}
+
+.achievement-chronicle-overview,
+.achievement-chronicle-list {
+  box-sizing: border-box;
+  height: min(498px, calc(100vh - 244px));
+  min-height: 0;
+  overflow: auto;
+  padding: 22px 24px;
+}
+
+.achievement-chronicle-summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+  padding: 16px 18px;
+  border: 1px solid #c8b99f;
+  border-radius: 14px;
+  background: rgba(255, 250, 240, 0.72);
+}
+
+.achievement-chronicle-summary > span {
+  color: #d08b1e;
+  font-size: 34px;
+}
+
+.achievement-chronicle-summary strong {
+  display: block;
+  color: #5f3d10;
+  font: 800 28px/1 "Azeret Mono", monospace;
+}
+
+.achievement-chronicle-summary small {
+  color: #796c5a;
+  font-size: 12px;
+}
+
+.achievement-chronicle-categories {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.achievement-chronicle-categories button {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) auto;
+  min-height: 54px;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid #c9b99e;
+  border-radius: 11px;
+  color: #514638;
+  background: #fff9ee;
+  text-align: left;
+  cursor: pointer;
+}
+
+.achievement-category-glyph {
+  color: #bd7914;
+  font-size: 22px;
+  text-align: center;
+}
+
+.achievement-chronicle-categories strong {
+  color: #8a6b3d;
+  font: 700 11px/1 "Azeret Mono", monospace;
+}
+
+.achievement-chronicle-rows {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.achievement-chronicle-rows li {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #d2c4ad;
+  border-radius: 12px;
+  background: rgba(255, 250, 240, 0.78);
+}
+
+.achievement-row-state {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid #baaa91;
+  border-radius: 50%;
+  color: #947b57;
+}
+
+.achievement-row-state.is-completed {
+  border-color: #c8881e;
+  color: #8c5708;
+  background: #f4d896;
+}
+
+.achievement-row-copy > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.achievement-row-copy small {
+  color: #947b57;
+  font: 700 10px/1.2 "Azeret Mono", monospace;
+}
+
+.achievement-row-copy p {
+  margin: 5px 0 0;
+  color: #706351;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.achievement-row-copy em,
+.achievement-chronicle-empty {
+  display: block;
+  margin-top: 7px;
+  color: #8c7658;
+  font-size: 11px;
+  font-style: normal;
+}
+
+.achievement-row-progress {
+  position: relative;
+  height: 14px;
+  margin-top: 8px;
+  overflow: hidden;
+  border-radius: 7px;
+  background: #e2d6c3;
+}
+
+.achievement-row-progress i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: #dea33c;
+}
+
+.achievement-row-progress span {
+  position: relative;
+  display: block;
+  padding-right: 6px;
+  font: 700 9px/14px "Azeret Mono", monospace;
+  text-align: right;
+}
+
+.achievement-chronicle-mark {
+  display: grid;
+  width: 72px;
+  height: 72px;
+  place-items: center;
+  border: 1px solid #bba987;
+  border-radius: 50%;
+  color: #d08b1e;
+  font-size: 38px;
+  background: #fff9ee;
+}
+
+.achievement-chronicle-unavailable h3 {
+  margin: 8px 0 10px;
+  font-size: 24px;
+}
+
+.achievement-chronicle-unavailable p {
+  max-width: 580px;
+  margin: 0;
+  color: #6c604f;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.achievement-chronicle-footer {
+  min-height: 52px;
+  padding: 17px 24px;
+  border-top: 1px solid #d6c8b1;
+  color: #796c5a;
+  text-align: right;
+  font: 600 11px/1.4 "Azeret Mono", monospace;
+}
+
+@media (max-width: 720px) {
+  .achievement-chronicle-unavailable {
+    grid-template-columns: 1fr;
+  }
+
+  .achievement-chronicle-categories {
+    grid-template-columns: 1fr;
+  }
+}

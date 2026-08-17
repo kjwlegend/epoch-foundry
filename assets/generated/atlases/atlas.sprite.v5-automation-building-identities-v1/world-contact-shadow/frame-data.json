@@ -1,0 +1,1047 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-automation-building-identities-v1",
+  "role": "world-contact-shadow",
+  "status": "production-current-runtime-publication",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.building.automation.precision-refiner.contact-shadow",
+    "asset.building.automation.magnet-sinterer.contact-shadow",
+    "asset.building.automation.cell-plant.contact-shadow",
+    "asset.building.automation.polymer-reactor.contact-shadow",
+    "asset.building.automation.circuit-assembler.contact-shadow",
+    "asset.building.automation.mechatronics-bay.contact-shadow",
+    "asset.building.automation.knowledge-compiler.contact-shadow",
+    "asset.building.automation.control-center.contact-shadow",
+    "asset.building.automation.automated-depot.contact-shadow",
+    "asset.building.automation.autonomy-command.contact-shadow",
+    "asset.building.automation.extractor-cobalt-ore.contact-shadow",
+    "asset.building.automation.extractor-lithium-brine.contact-shadow",
+    "asset.building.automation.extractor-optical-crystal.contact-shadow",
+    "asset.building.automation.extractor-polymer-feedstock.contact-shadow"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/body@1x.png",
+        "sha256": "1bde62f1708dcf39b55df739cc98f811cc91ba218141bde064e88daf31f8ff02",
+        "size": [
+          1104,
+          552
+        ]
+      },
+      "densityScale": 1,
+      "padding": 0,
+      "slotSize": [
+        184,
+        184
+      ],
+      "frames": [
+        {
+          "buildingId": "building.automation.precision-refiner",
+          "stableFrameId": "asset.building.automation.precision-refiner.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.precision-refiner.contact-shadow@1x.png",
+          "sha256": "d98040f6190adae67cbc638170178ca50f8c05db1f5cc55e3635d7f291bccb39",
+          "rect": [
+            64,
+            36,
+            56,
+            112
+          ],
+          "cell": [
+            0,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.magnet-sinterer",
+          "stableFrameId": "asset.building.automation.magnet-sinterer.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.magnet-sinterer.contact-shadow@1x.png",
+          "sha256": "3106603da5f8bae5c7e58ef990385b1aa4291ffe46bd7f65da21283966990869",
+          "rect": [
+            220,
+            36,
+            112,
+            112
+          ],
+          "cell": [
+            184,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.cell-plant",
+          "stableFrameId": "asset.building.automation.cell-plant.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.cell-plant.contact-shadow@1x.png",
+          "sha256": "22fee8782e50c36a7b5d2e9d81b31cca14bca3e265669bf4933ec82cfea1d1b9",
+          "rect": [
+            404,
+            36,
+            112,
+            112
+          ],
+          "cell": [
+            368,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.polymer-reactor",
+          "stableFrameId": "asset.building.automation.polymer-reactor.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.polymer-reactor.contact-shadow@1x.png",
+          "sha256": "931be67dc70953479c9d256d23b8a05432280e66a8d345c5f656bbd6d5565e85",
+          "rect": [
+            588,
+            36,
+            112,
+            112
+          ],
+          "cell": [
+            552,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.circuit-assembler",
+          "stableFrameId": "asset.building.automation.circuit-assembler.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.circuit-assembler.contact-shadow@1x.png",
+          "sha256": "198dc3f77b20b86407a533a9ca2b91769bdb68cabd070f9e346460f52cec4d7d",
+          "rect": [
+            772,
+            36,
+            112,
+            112
+          ],
+          "cell": [
+            736,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.mechatronics-bay",
+          "stableFrameId": "asset.building.automation.mechatronics-bay.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.mechatronics-bay.contact-shadow@1x.png",
+          "sha256": "6c173697a2bb131e4bb6e9cb0fa0184a7bac97d49eb729ea1a1d9b23caec5a46",
+          "rect": [
+            956,
+            36,
+            112,
+            112
+          ],
+          "cell": [
+            920,
+            0,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.knowledge-compiler",
+          "stableFrameId": "asset.building.automation.knowledge-compiler.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.knowledge-compiler.contact-shadow@1x.png",
+          "sha256": "c12878ae698ee89b1b5908d109fde4c7c381dc05fe8f21fcabf1002707240bce",
+          "rect": [
+            8,
+            192,
+            168,
+            168
+          ],
+          "cell": [
+            0,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.control-center",
+          "stableFrameId": "asset.building.automation.control-center.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.control-center.contact-shadow@1x.png",
+          "sha256": "55238ba4f69ce8b9f4dde3a605a02ac5cc029793e3d7b39ee010ac48dbea21f5",
+          "rect": [
+            192,
+            192,
+            168,
+            168
+          ],
+          "cell": [
+            184,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.automated-depot",
+          "stableFrameId": "asset.building.automation.automated-depot.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.automated-depot.contact-shadow@1x.png",
+          "sha256": "55238ba4f69ce8b9f4dde3a605a02ac5cc029793e3d7b39ee010ac48dbea21f5",
+          "rect": [
+            376,
+            192,
+            168,
+            168
+          ],
+          "cell": [
+            368,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.autonomy-command",
+          "stableFrameId": "asset.building.automation.autonomy-command.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.autonomy-command.contact-shadow@1x.png",
+          "sha256": "f7857bcedbf5a710efa13443218839b859978c188e218a89c7cf056ac1d469ff",
+          "rect": [
+            560,
+            192,
+            168,
+            168
+          ],
+          "cell": [
+            552,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.extractor-cobalt-ore",
+          "stableFrameId": "asset.building.automation.extractor-cobalt-ore.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.extractor-cobalt-ore.contact-shadow@1x.png",
+          "sha256": "fccc8d8cb572bdea4887371160a1d160b75cfc764d00933d88f6d8496c6b25ba",
+          "rect": [
+            800,
+            248,
+            56,
+            56
+          ],
+          "cell": [
+            736,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.extractor-lithium-brine",
+          "stableFrameId": "asset.building.automation.extractor-lithium-brine.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.extractor-lithium-brine.contact-shadow@1x.png",
+          "sha256": "42f85e8915a2c6de118f3cd4b03a622aeffa4479c4fa85aaa639858907903f31",
+          "rect": [
+            984,
+            220,
+            56,
+            112
+          ],
+          "cell": [
+            920,
+            184,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.extractor-optical-crystal",
+          "stableFrameId": "asset.building.automation.extractor-optical-crystal.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.extractor-optical-crystal.contact-shadow@1x.png",
+          "sha256": "6fbf5faabf25410e03ccce5cd50dbd0f5d92cc76cf1ca452643a4fc2e3ca33a6",
+          "rect": [
+            64,
+            404,
+            56,
+            112
+          ],
+          "cell": [
+            0,
+            368,
+            184,
+            184
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.extractor-polymer-feedstock",
+          "stableFrameId": "asset.building.automation.extractor-polymer-feedstock.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.extractor-polymer-feedstock.contact-shadow@1x.png",
+          "sha256": "6e3df67e3478fd3cf9d92e76e518c8512ed05cb2ddf4381c1e76c70a12860891",
+          "rect": [
+            220,
+            404,
+            112,
+            112
+          ],
+          "cell": [
+            184,
+            368,
+            184,
+            184
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/body@2x.png",
+        "sha256": "8a3df9cd800e7e2f4cf7e31de9d3a60cd2a5066d91a674a3a69186f34439f2d3",
+        "size": [
+          2208,
+          1104
+        ]
+      },
+      "densityScale": 2,
+      "padding": 0,
+      "slotSize": [
+        368,
+        368
+      ],
+      "frames": [
+        {
+          "buildingId": "building.automation.precision-refiner",
+          "stableFrameId": "asset.building.automation.precision-refiner.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.precision-refiner.contact-shadow@2x.png",
+          "sha256": "a066c7479f093cf5aa27929d31a5265f1fa0ca0b6e7ff1dc7fa672400d79f53e",
+          "rect": [
+            128,
+            72,
+            112,
+            224
+          ],
+          "cell": [
+            0,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.magnet-sinterer",
+          "stableFrameId": "asset.building.automation.magnet-sinterer.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.magnet-sinterer.contact-shadow@2x.png",
+          "sha256": "ce40b48459fe0cc1b74bd5d4b2f04cee6f737fcb8e74bb95d1dadb5af849c23c",
+          "rect": [
+            440,
+            72,
+            224,
+            224
+          ],
+          "cell": [
+            368,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.cell-plant",
+          "stableFrameId": "asset.building.automation.cell-plant.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.cell-plant.contact-shadow@2x.png",
+          "sha256": "b3fd7e2dc25d0cd51c672838fe8adeca7893face684daace5acb03e8b37aef0f",
+          "rect": [
+            808,
+            72,
+            224,
+            224
+          ],
+          "cell": [
+            736,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.polymer-reactor",
+          "stableFrameId": "asset.building.automation.polymer-reactor.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.polymer-reactor.contact-shadow@2x.png",
+          "sha256": "52cf63d0816718972365619f7ce9bd1744cddf2b63a7bf83a9a6d6b8080a57df",
+          "rect": [
+            1176,
+            72,
+            224,
+            224
+          ],
+          "cell": [
+            1104,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.circuit-assembler",
+          "stableFrameId": "asset.building.automation.circuit-assembler.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.circuit-assembler.contact-shadow@2x.png",
+          "sha256": "150a117d06b635d82fc5c39b41258b6da79cccba4be27c2a6c2e912e8cd46f0b",
+          "rect": [
+            1544,
+            72,
+            224,
+            224
+          ],
+          "cell": [
+            1472,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.mechatronics-bay",
+          "stableFrameId": "asset.building.automation.mechatronics-bay.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.mechatronics-bay.contact-shadow@2x.png",
+          "sha256": "877fb75f6aecc62d6bc3d8a3768c35821887f6073d0c4a4f089710f995589ffa",
+          "rect": [
+            1912,
+            72,
+            224,
+            224
+          ],
+          "cell": [
+            1840,
+            0,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.knowledge-compiler",
+          "stableFrameId": "asset.building.automation.knowledge-compiler.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.knowledge-compiler.contact-shadow@2x.png",
+          "sha256": "1d12758fa8e7f107c2a001ff079edeead22e1a13965f2f31a8580e2aa54cee68",
+          "rect": [
+            16,
+            384,
+            336,
+            336
+          ],
+          "cell": [
+            0,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.control-center",
+          "stableFrameId": "asset.building.automation.control-center.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.control-center.contact-shadow@2x.png",
+          "sha256": "0c4ba54cbb0ddb0f4f0eb173a351cff2dbba591aedecf0701f09e70e81a58c40",
+          "rect": [
+            384,
+            384,
+            336,
+            336
+          ],
+          "cell": [
+            368,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.automated-depot",
+          "stableFrameId": "asset.building.automation.automated-depot.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.automated-depot.contact-shadow@2x.png",
+          "sha256": "0c4ba54cbb0ddb0f4f0eb173a351cff2dbba591aedecf0701f09e70e81a58c40",
+          "rect": [
+            752,
+            384,
+            336,
+            336
+          ],
+          "cell": [
+            736,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.autonomy-command",
+          "stableFrameId": "asset.building.automation.autonomy-command.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.autonomy-command.contact-shadow@2x.png",
+          "sha256": "7dcbc48ffbb6fb35986aa146b584618d295c149abd7634ef364dfd787605e24f",
+          "rect": [
+            1120,
+            384,
+            336,
+            336
+          ],
+          "cell": [
+            1104,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.extractor-cobalt-ore",
+          "stableFrameId": "asset.building.automation.extractor-cobalt-ore.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.extractor-cobalt-ore.contact-shadow@2x.png",
+          "sha256": "789840c516664168e5147eea6881e69a102445fbea30513638e2c96402a9163b",
+          "rect": [
+            1600,
+            496,
+            112,
+            112
+          ],
+          "cell": [
+            1472,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.extractor-lithium-brine",
+          "stableFrameId": "asset.building.automation.extractor-lithium-brine.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.extractor-lithium-brine.contact-shadow@2x.png",
+          "sha256": "4e08b1d773b84fcac050472abcd42783897b12e64772e77cda82934b9cdabf6a",
+          "rect": [
+            1968,
+            440,
+            112,
+            224
+          ],
+          "cell": [
+            1840,
+            368,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.extractor-optical-crystal",
+          "stableFrameId": "asset.building.automation.extractor-optical-crystal.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.extractor-optical-crystal.contact-shadow@2x.png",
+          "sha256": "28d41b04b52e3a744b0eb306e27e068034cb37a34449ea14fc04c4bc5f9307cd",
+          "rect": [
+            128,
+            808,
+            112,
+            224
+          ],
+          "cell": [
+            0,
+            736,
+            368,
+            368
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.automation.extractor-polymer-feedstock",
+          "stableFrameId": "asset.building.automation.extractor-polymer-feedstock.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/world-contact-shadow/frames/asset.building.automation.extractor-polymer-feedstock.contact-shadow@2x.png",
+          "sha256": "33a9d23a01bc9b208fb50e472f27386a925c55a1de51c3ecb4b56a7a1a241400",
+          "rect": [
+            440,
+            808,
+            224,
+            224
+          ],
+          "cell": [
+            368,
+            736,
+            368,
+            368
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        }
+      ]
+    }
+  }
+}

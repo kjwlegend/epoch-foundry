@@ -1,0 +1,47 @@
+@media (max-width: 780px) {
+  .placement-preview-status {
+    bottom: calc(84px + env(safe-area-inset-bottom));
+    max-width: calc(100vw - 20px);
+    min-height: 40px;
+  }
+
+  .placement-preview-status p {
+    font-size: 0.68rem;
+  }
+
+  .building-inspector {
+    top: auto;
+    right: 10px;
+    bottom: calc(84px + env(safe-area-inset-bottom));
+    width: calc(100vw - 20px);
+    max-height: min(62vh, calc(100vh - 188px));
+    padding: 16px;
+    border-bottom: 3px solid var(--action);
+    clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
+  }
+
+  .building-inspector:has(.local-flow-diagnostic) {
+    max-height: min(
+      78vh,
+      calc(100vh - 112px - env(safe-area-inset-bottom))
+    );
+  }
+
+  .recipe-row {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-height: 580px) and (orientation: landscape) {
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

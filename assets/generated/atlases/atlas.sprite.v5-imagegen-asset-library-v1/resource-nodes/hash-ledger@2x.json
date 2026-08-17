@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.resource-nodes",
+  "category": "resource-nodes",
+  "density": "2x",
+  "algorithm": "sha256",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "frameSize": [
+    224,
+    224
+  ],
+  "canvas": [
+    1024,
+    1024
+  ],
+  "cell": 256,
+  "padding": 16,
+  "downsample": {
+    "algorithm": "Lanczos",
+    "sourceToFrame": "1024x1024 -> 224x224",
+    "upscaleFrom1x": false,
+    "transparentFringeCleanup": "alpha < 2.55/255 set to transparent RGBA zero",
+    "sourceMasterTo2x": true
+  },
+  "bodyAtlas": "36cc7ee0bc140ee338771f36cbdd1695556aa5fa29394df7ab07698fea165ddd",
+  "contactShadowAtlas": "8ceea8f24a80c33d71031adf895100936fb343d53d79373c358eca0847e5c094",
+  "frames": [
+    {
+      "frameId": "asset.world.resource-node.coal-layer.body",
+      "bodyFrameHash": "519ea7964aa3e89d6b7197f7b0b2d2598d84afa7d7e57f2bff8c6d0ab6e5eac4",
+      "contactShadowFrameHash": "45115bd6002a3b26c1d418a7d9dfa8d007833772f8c8ca836c04066675e2af4e",
+      "framePairHash": "a6210c25f80da52d0bf033d0aabfd669bd1717d4582ae7dc526e70dcede8f342"
+    },
+    {
+      "frameId": "asset.world.resource-node.copper-vein.body",
+      "bodyFrameHash": "5b516d352d5fb9cba894b325bac1d49d809c5c26c1a165d733a5eae1582e02be",
+      "contactShadowFrameHash": "4d62af555c26369b615ba01f2f14a5fade0f7e53fd956ee8ad0e417483de71aa",
+      "framePairHash": "911ec8f724dffc25fb974432a34a21f90436f46af4791171d04b2597ad633acb"
+    },
+    {
+      "frameId": "asset.world.resource-node.forest.body",
+      "bodyFrameHash": "390b8c038f429d32b216d9ee8449c63f1607dcadc86496f5f2285f219dd94267",
+      "contactShadowFrameHash": "35f675b764118dd8fd36efd85f0bf3ca6b689e41f8a78a4b9a7c144d76e848b3",
+      "framePairHash": "a562f209fd95526a0afe38f8837b9dbcbc15d7f8695b72913fc52b9395730736"
+    },
+    {
+      "frameId": "asset.world.resource-node.gold-deep.body",
+      "bodyFrameHash": "0fda0c0c1533d2f73a6e055aff5d9f205c2309e280f223aee92399e65fd7a0d0",
+      "contactShadowFrameHash": "d0ee86c784dfc1f735fa1ca3676a21a9400c52a57791a6fa80633f9856cfab82",
+      "framePairHash": "1ee87715781d4d7e4f440775d15684f18a4e11a64855a4633ef0cd58c5ecd17a"
+    },
+    {
+      "frameId": "asset.world.resource-node.gold-surface.body",
+      "bodyFrameHash": "77adaaf1dd8c1f3f9cc0323abc599e04c363207b96706157c4228608ca2e341d",
+      "contactShadowFrameHash": "ffa94e0fe5963961454031e582be553f281d077bf35bfdcb8c189c407255a092",
+      "framePairHash": "48c169fb99ad29c0ac12652e3d8b067f3690afda21149f9fb53f4d96747213f1"
+    },
+    {
+      "frameId": "asset.world.resource-node.iron-surface.body",
+      "bodyFrameHash": "9e7e7d5a5c1553525249087740651f22a3b4b7fd9af4fc7259f1c8bf51596576",
+      "contactShadowFrameHash": "9f787d43c60a0d490249462437ccceb5f2b3f198de0428ca9077e9b94b890a5e",
+      "framePairHash": "334b597993f997f602eaa679d3fd4236a8e757ed5e9d635e7cc9a3df13bdac8a"
+    }
+  ],
+  "densityScale": 2,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "actualLogicalFrameSize": [
+    112,
+    112
+  ],
+  "actualPhysicalFrameSize": [
+    224,
+    224
+  ],
+  "displayDensityContract": {
+    "logicalCellPx": 56,
+    "dpr": 2,
+    "frameLogicalPx": [
+      112,
+      112
+    ],
+    "framePhysicalPx": [
+      224,
+      224
+    ]
+  }
+}

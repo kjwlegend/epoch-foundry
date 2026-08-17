@@ -1,0 +1,290 @@
+.achievement-completion-toast-stack {
+  position: var(--achievement-toast-stack-position);
+  z-index: var(--achievement-toast-stack-z);
+  inset: var(--achievement-toast-stack-inset);
+  pointer-events: var(--achievement-toast-pointer-events);
+}
+
+.achievement-completion-toast-anchor {
+  position: absolute;
+  inset-block-start: var(--achievement-toast-safe-top);
+  inset-inline-start: var(--achievement-toast-anchor-inline-start);
+  inline-size: var(--achievement-toast-pane-preferred);
+  min-inline-size: var(--achievement-toast-pane-minimum);
+  max-inline-size: var(--achievement-toast-pane-maximum);
+  block-size: var(--achievement-toast-pane-block);
+  transform: var(--achievement-toast-anchor-transform);
+  pointer-events: var(--achievement-toast-pointer-events);
+}
+
+.achievement-completion-toast-announcement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.achievement-completion-toast-pane {
+  position: relative;
+  inline-size: 100%;
+  block-size: var(--achievement-toast-pane-block);
+  box-sizing: var(--achievement-toast-pane-box-sizing);
+  overflow: var(--achievement-toast-pane-overflow);
+  color: var(--achievement-toast-ink);
+  font-family: var(--achievement-toast-font-family);
+  pointer-events: var(--achievement-toast-pointer-events);
+  animation:
+    achievement-completion-toast-enter
+      var(--achievement-toast-enter-ms)
+      var(--achievement-toast-enter-easing)
+      both,
+    achievement-completion-toast-exit
+      var(--achievement-toast-exit-ms)
+      var(--achievement-toast-exit-easing)
+      var(--achievement-toast-exit-delay)
+      forwards;
+}
+
+.achievement-completion-toast-shell,
+.achievement-completion-toast-badge-base,
+.achievement-completion-toast-badge-accent,
+.achievement-completion-toast-badge-icon,
+.achievement-completion-toast-halo,
+.achievement-completion-toast-static,
+.achievement-completion-toast-halo-accent,
+.achievement-completion-toast-rail,
+.achievement-completion-toast-status-mark,
+.achievement-completion-toast-copy {
+  position: absolute;
+  display: block;
+  box-sizing: border-box;
+  pointer-events: var(--achievement-toast-pointer-events);
+}
+
+.achievement-completion-toast-shell {
+  inset: 0;
+  border-style: solid;
+  border-width: var(--achievement-toast-shell-width);
+  border-color: transparent;
+  border-image-source: var(--achievement-toast-shell-image);
+  border-image-slice: var(--achievement-toast-shell-slice) fill;
+  border-image-width: var(--achievement-toast-shell-width);
+  border-image-repeat: stretch;
+}
+
+.achievement-completion-toast-badge-base,
+.achievement-completion-toast-badge-accent,
+.achievement-completion-toast-halo,
+.achievement-completion-toast-static,
+.achievement-completion-toast-halo-accent {
+  inset-block-start: var(--achievement-toast-badge-top);
+  inset-inline-start: var(--achievement-toast-badge-left);
+  inline-size: var(--achievement-toast-badge-width);
+  block-size: var(--achievement-toast-badge-height);
+}
+
+.achievement-completion-toast-badge-base,
+.achievement-completion-toast-halo,
+.achievement-completion-toast-static,
+.achievement-completion-toast-status-mark {
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
+.achievement-completion-toast-badge-base {
+  background-image: var(--achievement-toast-badge-image);
+}
+
+.achievement-completion-toast-badge-accent,
+.achievement-completion-toast-halo-accent,
+.achievement-completion-toast-rail {
+  background: var(--achievement-toast-accent);
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: 100% 100%;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: 100% 100%;
+}
+
+.achievement-completion-toast-badge-accent {
+  opacity: var(--achievement-toast-badge-opacity);
+  -webkit-mask-image: var(--achievement-toast-badge-mask);
+  mask-image: var(--achievement-toast-badge-mask);
+}
+
+.achievement-completion-toast-badge-icon {
+  inset-block-start: var(--achievement-toast-icon-top);
+  inset-inline-start: var(--achievement-toast-icon-left);
+  inline-size: var(--achievement-toast-icon-width);
+  block-size: var(--achievement-toast-icon-height);
+  color: var(--achievement-toast-accent);
+}
+
+.achievement-completion-toast-badge-icon svg {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  overflow: visible;
+  fill: var(--achievement-toast-ivory-highlight);
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.achievement-completion-toast-halo {
+  background-image: var(--achievement-toast-halo-image);
+}
+
+.achievement-completion-toast-static {
+  display: none;
+  background-image: var(--achievement-toast-static-image);
+}
+
+.achievement-completion-toast-halo-accent {
+  opacity: var(--achievement-toast-halo-opacity);
+  -webkit-mask-image: var(--achievement-toast-halo-mask);
+  mask-image: var(--achievement-toast-halo-mask);
+}
+
+.achievement-completion-toast-rail {
+  inset-block-start: var(--achievement-toast-rail-top);
+  inset-inline-start: var(--achievement-toast-rail-left);
+  inline-size: var(--achievement-toast-rail-width);
+  block-size: var(--achievement-toast-rail-height);
+  opacity: var(--achievement-toast-rail-opacity);
+  -webkit-mask-image: var(--achievement-toast-rail-mask);
+  mask-image: var(--achievement-toast-rail-mask);
+}
+
+.achievement-completion-toast-status-mark {
+  inset-block-start: var(--achievement-toast-mark-top);
+  inset-inline-start: var(--achievement-toast-mark-left);
+  inline-size: var(--achievement-toast-mark-width);
+  block-size: var(--achievement-toast-mark-height);
+  background-image: var(--achievement-toast-mark-image);
+}
+
+.achievement-completion-toast-copy {
+  inset: var(--achievement-toast-copy-insets);
+  display: grid;
+  min-inline-size: 0;
+  grid-template-rows: var(--achievement-toast-copy-rows);
+  row-gap: var(--achievement-toast-copy-gap);
+}
+
+.achievement-completion-toast-copy > small,
+.achievement-completion-toast-copy > strong,
+.achievement-completion-toast-metadata,
+.achievement-completion-toast-metadata > span {
+  min-inline-size: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.achievement-completion-toast-copy > small {
+  padding-inline-start: var(--achievement-toast-status-relative-start);
+  color: var(--achievement-toast-muted);
+  font-size: var(--achievement-toast-status-size);
+  font-weight: var(--achievement-toast-status-weight);
+  line-height: var(--achievement-toast-status-line);
+  letter-spacing: var(--achievement-toast-status-tracking);
+  white-space: nowrap;
+}
+
+.achievement-completion-toast-copy > strong {
+  display: -webkit-box;
+  color: var(--achievement-toast-ink);
+  font-size: var(--achievement-toast-title-size);
+  font-weight: var(--achievement-toast-title-weight);
+  line-height: var(--achievement-toast-title-line);
+  white-space: normal;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: var(--achievement-toast-title-lines);
+}
+
+.achievement-completion-toast-metadata {
+  display: flex;
+  align-items: baseline;
+  gap: var(--achievement-toast-meta-gap);
+  color: var(--achievement-toast-muted);
+  font-size: var(--achievement-toast-meta-size);
+  font-weight: var(--achievement-toast-meta-weight);
+  line-height: var(--achievement-toast-meta-line);
+  white-space: nowrap;
+}
+
+.achievement-completion-toast-category {
+  max-inline-size: var(--achievement-toast-category-max);
+  flex: 0 1 auto;
+  font-weight: var(--achievement-toast-category-weight);
+}
+
+.achievement-completion-toast-era {
+  max-inline-size: var(--achievement-toast-era-max);
+  flex: 0 1 auto;
+  font-weight: var(--achievement-toast-era-weight);
+}
+
+.achievement-completion-toast-summary {
+  flex: 1 1 0;
+}
+
+.achievement-completion-toast-count {
+  flex: 0 0 auto;
+  margin-inline-start: var(--achievement-toast-count-gap);
+  font-variant-numeric: tabular-nums;
+  font-weight: var(--achievement-toast-count-weight);
+}
+
+@keyframes achievement-completion-toast-enter {
+  from {
+    opacity: 0;
+    transform: translateY(var(--achievement-toast-enter-y));
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes achievement-completion-toast-exit {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes achievement-completion-toast-enter-opacity {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .achievement-completion-toast-pane {
+    transform: none;
+    animation:
+      achievement-completion-toast-enter-opacity
+        var(--achievement-toast-reduced-enter-ms)
+        linear
+        both,
+      achievement-completion-toast-exit
+        var(--achievement-toast-reduced-exit-ms)
+        linear
+        var(--achievement-toast-reduced-exit-delay)
+        forwards !important;
+  }
+
+  .achievement-completion-toast-halo {
+    display: none;
+  }
+
+  .achievement-completion-toast-static {
+    display: block;
+  }
+}

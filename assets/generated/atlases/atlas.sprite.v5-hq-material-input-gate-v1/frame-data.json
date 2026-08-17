@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-hq-material-input-gate-v1",
+  "familyId": "v5-hq-material-input-gate-v1",
+  "status": "production-consumable",
+  "logicalCell": [
+    56,
+    56
+  ],
+  "sourceVectorSize": [
+    224,
+    224
+  ],
+  "sourceMasterToDensity": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.building.hub.material-input-gate.v5.base"
+  ],
+  "frame": {
+    "stableAssetId": "asset.building.hub.material-input-gate.v5.base",
+    "canonicalId": "building.hub",
+    "role": "identity.material-input-gate",
+    "sourceSvg": "assets/source/sprites/v5-hq-material-input-gate-v1/masters/asset.building.hub.material-input-gate.v5.base.svg",
+    "logicalSize": [
+      56,
+      56
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "pivotByDensity": {
+      "1x": [
+        28,
+        28
+      ],
+      "2x": [
+        56,
+        56
+      ]
+    },
+    "atlasRectByDensity": {
+      "1x": {
+        "x": 4,
+        "y": 4,
+        "w": 56,
+        "h": 56
+      },
+      "2x": {
+        "x": 8,
+        "y": 8,
+        "w": 112,
+        "h": 112
+      }
+    },
+    "densities": {
+      "1x": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-hq-material-input-gate-v1/frames/asset-building-hub-material-input-gate-v5-base@1x.png",
+        "sha256": "d8aba1d280670961d9d9eddda153cc7fc06fe8ae439e04313aedc8d44425987f",
+        "pixelSize": [
+          56,
+          56
+        ]
+      },
+      "2x": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-hq-material-input-gate-v1/frames/asset-building-hub-material-input-gate-v5-base@2x.png",
+        "sha256": "4289a2327b85a6425831791e8763e1dcff56abee380376535fcdd445b4794cf3",
+        "pixelSize": [
+          112,
+          112
+        ]
+      }
+    }
+  },
+  "atlas": {
+    "1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-hq-material-input-gate-v1/body@1x.png",
+      "sha256": "4b4dd273ba565ca87fcbf1dfe23d57cf09188d047ffc0b0f84e6c7b73f5d6602",
+      "size": [
+        64,
+        64
+      ],
+      "padding": 4,
+      "extrusion": 4
+    },
+    "2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-hq-material-input-gate-v1/body@2x.png",
+      "sha256": "add4a65e2a490ee3a88b61562b5f7b8fa17f84693f2936d0807fa444986c13c6",
+      "size": [
+        128,
+        128
+      ],
+      "padding": 8,
+      "extrusion": 8
+    }
+  },
+  "rotationContract": {
+    "baseFacing": "n",
+    "materialTravel": "from the named edge toward the headquarters centre",
+    "centerLogical": [
+      28,
+      28
+    ],
+    "clockwiseDegrees": {
+      "n": 0,
+      "e": 90,
+      "s": 180,
+      "w": 270
+    },
+    "losslessVectorRotation": true
+  }
+}

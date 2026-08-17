@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-electric-native-resource-design-v1",
+  "atlasSetId": "atlas.sprite.v5-electric-native-resource-design-v1",
+  "status": "production-ready-electric-native-resource-nodes-current-runtime-publication",
+  "productionCutout": true,
+  "runtimePublication": true,
+  "ag05Consumable": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "authority": {
+    "path": "docs/game-design/v5/data/electric-current-executable-v1.json",
+    "sha256": "332fb71bbc27f4c03ea585e73fe134248ad433e1c50f7e83d39e44e0bf916b95",
+    "status": "ACCEPTED-PRODUCT-FREEZE"
+  },
+  "recordCount": 5,
+  "records": [
+    {
+      "resourceNodeId": "resource-node.electric.zinc-ore",
+      "outputItemId": "item.electric.zinc-ore",
+      "nameZh": "锌矿",
+      "assetSetId": "asset.world.resource-node.electric.zinc-ore",
+      "contactShadowAssetId": "asset.world.resource-node.electric.zinc-ore.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.electric.zinc-ore.compact-icon",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.zinc-ore.body.master-1024.png",
+        "sha256": "a7117826e3269e6fa09bfbe6a0c70d89a816684ea3eb9663dccaf9a91c7b2de9"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.zinc-ore.contact-shadow.master-1024.png",
+        "sha256": "50ae6f82c001e67702be1a1926896ecb77a0b71fbbd041117f2df18d17f35bc1"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.zinc-ore.compact-icon.body.master-1024.png",
+        "sha256": "3c8933082c7656f04f2e11aed31e25d88065593beb0abbec763e88f3ba0ffc5f"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true
+    },
+    {
+      "resourceNodeId": "resource-node.electric.nickel-ore",
+      "outputItemId": "item.electric.nickel-ore",
+      "nameZh": "镍矿",
+      "assetSetId": "asset.world.resource-node.electric.nickel-ore",
+      "contactShadowAssetId": "asset.world.resource-node.electric.nickel-ore.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.electric.nickel-ore.compact-icon",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.nickel-ore.body.master-1024.png",
+        "sha256": "23a5ea048a2e349bab67586ae60714600add0c2ab20d8587128f855d675310bc"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.nickel-ore.contact-shadow.master-1024.png",
+        "sha256": "5899207e67a2b3fa77fa0b9548719b3a7a202030b4653458cbc91ce8853dd9ec"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.nickel-ore.compact-icon.body.master-1024.png",
+        "sha256": "54d6c294d59f261aedaaa36d04bfa8a1109c46cc614cb546cf449097df618577"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true
+    },
+    {
+      "resourceNodeId": "resource-node.electric.mica",
+      "outputItemId": "item.electric.mica",
+      "nameZh": "云母",
+      "assetSetId": "asset.world.resource-node.electric.mica",
+      "contactShadowAssetId": "asset.world.resource-node.electric.mica.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.electric.mica.compact-icon",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.mica.body.master-1024.png",
+        "sha256": "b66e3b2e179a44337f0fd23c7a3375d9c8a17451f593dd2de536d8fabaa7aa1e"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.mica.contact-shadow.master-1024.png",
+        "sha256": "dedcd5acfb866e98aabbdd2e4d12c969840cf10f55acaebab7971514b6dd98eb"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.mica.compact-icon.body.master-1024.png",
+        "sha256": "012852edbcbb7d7c37f45683c9dde17e07e330a5deb1aa9f3e6798bceefeb322"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true
+    },
+    {
+      "resourceNodeId": "resource-node.electric.silver-sand",
+      "outputItemId": "item.electric.silver-sand",
+      "nameZh": "银砂",
+      "assetSetId": "asset.world.resource-node.electric.silver-sand",
+      "contactShadowAssetId": "asset.world.resource-node.electric.silver-sand.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.electric.silver-sand.compact-icon",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.silver-sand.body.master-1024.png",
+        "sha256": "2d7fa25ac3e4dbbef53d729a3aeda655e20a556aa33af813f03f365ddea9ee2d"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.silver-sand.contact-shadow.master-1024.png",
+        "sha256": "84bd54e1313f18a3dcf2afd15cbdd07fb14eb4668c4210e1d75a28ebcfca8dd7"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.silver-sand.compact-icon.body.master-1024.png",
+        "sha256": "b358ea4bd28609070b931f9a5a96d7f414db2478bd7ed91ce89949dd520e0de5"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true
+    },
+    {
+      "resourceNodeId": "resource-node.electric.quartz-crystal",
+      "outputItemId": "item.electric.quartz-crystal",
+      "nameZh": "石英晶簇",
+      "assetSetId": "asset.world.resource-node.electric.quartz-crystal",
+      "contactShadowAssetId": "asset.world.resource-node.electric.quartz-crystal.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.electric.quartz-crystal.compact-icon",
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.quartz-crystal.body.master-1024.png",
+        "sha256": "0f636505bea9f04939ca0f2729031813a63c06a0e6f36a7ddb0a78b2c4a58c1f"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.quartz-crystal.contact-shadow.master-1024.png",
+        "sha256": "e14a5219a7cd85156699f8519862b1448dabef1ef880c8ce10f8f76fd6e7a23b"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-electric-native-resource-design-v1/masters/asset.world.resource-node.electric.quartz-crystal.compact-icon.body.master-1024.png",
+        "sha256": "bccdbe18eb5c1453fdbcac068a19a83b3feb390bdae4c4460a7a7d87cd610cee"
+      },
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true
+    }
+  ],
+  "externalCopperAuthority": {
+    "resourceNodeId": "resource-node.copper-vein",
+    "assetSetId": "asset.world.resource-node.copper-vein",
+    "contactShadowAssetId": "asset.world.resource-node.copper-vein.contact-shadow",
+    "compactIconAssetId": "asset.world.resource-node.copper-vein.compact-icon",
+    "manifest": "assets/manifests/v5-fireseed-world-resource-nodes-v1.json",
+    "bodyMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.copper-vein.body.png",
+    "shadowMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.copper-vein.contact-shadow.png",
+    "iconMaster": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.copper-vein.compact-icon.body.png"
+  },
+  "consumerFrameData": {
+    "body": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/frame-data.json",
+      "sha256": "7f0cae9d359ba6f5f2c3518d9bbd89e7540b9dfa919c6675447071fff4959f05"
+    },
+    "contact-shadow": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/contact-shadow/frame-data.json",
+      "sha256": "07c4ccdafe6704fdfde845a8f7c8cda47ff9039338fa52bfae8282c5c5bccdc4"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/compact-icons/frame-data.json",
+      "sha256": "ef36d61f991db4f14c87b7cd61933bbf9d90e4e710544a3b60d67c7b5f67ce2a"
+    }
+  },
+  "contactSheet": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/qa/electric-native-resource-nodes-contact-sheet-1920x1080.png",
+    "sha256": "74cb8cf9a3f5ad64b4bc347348cb6e6a141f1ff5c095065ebc15134765756b63"
+  },
+  "styleEvolution": "Frontier geological readability evolves into Electric through crystalline layering, conductive mineral contrast and restrained copper-gray accents; no building, extractor, power-grid or modern industrial language",
+  "compactNodeIconUse": "Resource-node HUD/catalog only; never substitute for output-item icons",
+  "noGenericFallback": true,
+  "noAlias": true,
+  "frameData": {
+    "body": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/frame-data.json",
+      "sha256": "7f0cae9d359ba6f5f2c3518d9bbd89e7540b9dfa919c6675447071fff4959f05"
+    },
+    "contact-shadow": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/contact-shadow/frame-data.json",
+      "sha256": "07c4ccdafe6704fdfde845a8f7c8cda47ff9039338fa52bfae8282c5c5bccdc4"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/compact-icons/frame-data.json",
+      "sha256": "ef36d61f991db4f14c87b7cd61933bbf9d90e4e710544a3b60d67c7b5f67ce2a"
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/qa-report.json",
+    "sha256": "60c8ddbd00906b74572c61a35c38a0d005ff83e6e645c9b01392cb25ca011823"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/hash-ledger.json",
+    "sha256": "9fd82344e9f5180f5e3c7e1c45ad54bbec67e8945e34d4c524a16e55f147d85a"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-electric-native-resource-design-v1/provenance.json",
+    "sha256": "028f7acbcc7dfd855cbdd11fe454b52076f7e1ead2878a92bf8db7605feead27"
+  }
+}

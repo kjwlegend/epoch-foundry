@@ -1,0 +1,277 @@
+.v5-play-hud.has-chronicle-hud .current-research-tracker-stack {
+  position: fixed;
+  z-index: 34;
+  top: 112px;
+  left: 24px;
+  display: grid;
+  width: 332px;
+  max-height: calc(100vh - 230px);
+  gap: 8px;
+  overflow-y: auto;
+  pointer-events: auto;
+}
+
+.v5-play-hud.has-chronicle-hud .current-research-tracker {
+  position: relative;
+  display: grid;
+  width: 100%;
+  height: 202px;
+  grid-template-rows: 52px minmax(0, 1fr);
+  padding: 10px 14px 12px;
+  border: 1px solid transparent;
+  border-image-source: var(--chronicle-frame-panel-image);
+  border-image-slice: var(--chronicle-frame-panel-slice) fill;
+  border-image-width: 12px;
+  color: #473621;
+  pointer-events: auto;
+}
+
+.v5-play-hud.has-chronicle-hud .current-research-tracker.is-collapsed {
+  height: 76px;
+  grid-template-rows: 1fr;
+  padding-block: 5px;
+}
+
+.current-research-tracker__header,
+.current-research-tracker__open,
+.current-research-tracker__status-row,
+.current-research-tracker__costs > span {
+  display: flex;
+  align-items: center;
+}
+
+.current-research-tracker__header {
+  min-width: 0;
+  gap: 6px;
+}
+
+.current-research-tracker__open {
+  min-width: 0;
+  flex: 1;
+  gap: 9px;
+  padding: 3px 4px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+
+.current-research-tracker__open > span:last-child {
+  display: grid;
+  min-width: 0;
+}
+
+.current-research-tracker__open small {
+  color: #8b6c3d;
+  font: 600 10px/1.2 var(--mono);
+  letter-spacing: 0.08em;
+}
+
+.current-research-tracker__open strong {
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.current-research-tracker__collapsed-facts,
+.current-research-tracker__collapsed-state,
+.current-research-tracker__collapsed-time,
+.current-research-tracker__collapsed-costs,
+.current-research-tracker__collapsed-costs > span {
+  display: flex;
+  align-items: center;
+}
+
+.current-research-tracker__collapsed-facts {
+  min-width: 0;
+  gap: 7px;
+  overflow: hidden;
+  color: #765d43;
+  font: 9px/1.25 var(--mono);
+}
+
+.current-research-tracker__collapsed-time {
+  flex: 0 0 auto;
+  gap: 3px;
+}
+
+.current-research-tracker__collapsed-state {
+  flex: 0 0 auto;
+  padding: 1px 4px;
+  border-radius: 5px;
+  background: rgba(128, 96, 34, 0.12);
+  color: #765d43;
+}
+
+.current-research-tracker__collapsed-state.is-researching {
+  color: #9b5c00;
+}
+
+.current-research-tracker__collapsed-facts b {
+  color: #43301e;
+}
+
+.current-research-tracker__collapsed-costs {
+  min-width: 0;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.current-research-tracker__collapsed-costs::-webkit-scrollbar {
+  display: none;
+}
+
+.current-research-tracker__collapsed-costs > span {
+  flex: 0 0 auto;
+  gap: 2px;
+  padding: 1px 3px;
+  border: 1px solid rgba(128, 96, 34, 0.24);
+  border-radius: 4px;
+  background: rgba(255, 250, 235, 0.48);
+  white-space: nowrap;
+}
+
+.current-research-tracker__collapsed-costs > span.has-shortage {
+  border-color: rgba(155, 70, 37, 0.5);
+  color: #8d3e25;
+}
+
+.current-research-tracker__glyph {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(157, 108, 35, 0.56);
+  border-radius: 50%;
+  background: rgba(249, 197, 84, 0.2);
+  color: var(--hud-era-accent, #d88a12);
+  font-size: 20px;
+}
+
+.current-research-tracker__collapse {
+  width: 32px;
+  height: 32px;
+  flex: 0 0 auto;
+  border: 1px solid rgba(107, 80, 46, 0.36);
+  border-radius: 5px;
+  background: rgba(255, 251, 239, 0.5);
+  color: #584123;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.current-research-tracker__body {
+  display: grid;
+  min-height: 0;
+  grid-template-rows: 25px 10px minmax(34px, 1fr) auto;
+  gap: 5px;
+}
+
+.current-research-tracker__status-row {
+  justify-content: space-between;
+  gap: 8px;
+  color: #7a6343;
+  font: 11px/1.2 var(--mono);
+}
+
+.current-research-tracker__status-row > span:last-child {
+  display: flex;
+  gap: 5px;
+}
+
+.current-research-tracker__status-row strong {
+  color: #43301e;
+}
+
+.current-research-tracker__state {
+  padding: 3px 7px;
+  border: 1px solid rgba(128, 96, 34, 0.34);
+  border-radius: 10px;
+  background: rgba(245, 227, 191, 0.6);
+  color: #6e5129;
+}
+
+.current-research-tracker__state.is-researching {
+  color: #9b5c00;
+}
+
+.current-research-tracker__progress {
+  position: relative;
+  overflow: hidden;
+  height: 10px;
+  border: 1px solid rgba(111, 83, 47, 0.3);
+  border-radius: 6px;
+  background: var(--chronicle-progress-track-image) left / 16px 4px repeat-x;
+}
+
+.current-research-tracker__progress > span {
+  display: block;
+  height: 100%;
+  max-width: 100%;
+  background: linear-gradient(90deg, var(--hud-era-accent, #d88a12), #efb743);
+}
+
+.current-research-tracker__progress > span::after {
+  display: block;
+  width: 10px;
+  height: 10px;
+  margin-left: auto;
+  background: var(--hud-era-accent, #d88a12);
+  content: "";
+  -webkit-mask: var(--chronicle-mask-progress-node-active-image) center / 10px 10px no-repeat;
+  mask: var(--chronicle-mask-progress-node-active-image) center / 10px 10px no-repeat;
+}
+
+.current-research-tracker__costs {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 6px;
+  overflow: hidden;
+}
+
+.current-research-tracker__costs > span {
+  min-width: 0;
+  gap: 3px;
+  padding: 3px 5px;
+  border: 1px solid rgba(128, 96, 34, 0.24);
+  border-radius: 5px;
+  background: rgba(255, 250, 235, 0.48);
+  font: 10px/1 var(--mono);
+}
+
+.current-research-tracker__costs > span.has-shortage {
+  border-color: rgba(155, 70, 37, 0.5);
+  color: #8d3e25;
+}
+
+.current-research-tracker__costs small {
+  display: none;
+}
+
+.current-research-tracker__pause,
+.current-research-tracker__unavailable {
+  margin: 0;
+  color: #8b4a2f;
+  font: 10px/1.25 var(--mono);
+}
+
+.current-research-tracker__unavailable {
+  padding: 18px 4px;
+}
+
+.current-research-tracker :is(button, [role="progressbar"]):focus-visible {
+  outline: 2px solid var(--hud-era-accent, #d88a12);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .current-research-tracker * {
+    transition: none !important;
+  }
+}

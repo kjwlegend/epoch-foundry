@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-civilization-chronicle-tech-tree-v1",
+  "status": "ag05-consumable",
+  "runtimePublication": false,
+  "ag05Consumable": true,
+  "bodyOnly": true,
+  "atlas": {
+    "1x": {
+      "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/body@1x.png",
+      "sha256": "8c78ece7965185fc75ff946a963dd5298c0979ed6dba3a1328840807fa73574b"
+    },
+    "2x": {
+      "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/body@2x.png",
+      "sha256": "0c2f10e3bec28ea62c8f37a555372581c518ff28115bc5b2b304fe8d1f7b6f75"
+    }
+  },
+  "frameData": {
+    "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frame-data.json",
+    "sha256": "efa38e3afd5e937ab7d3e60dd3c040fafd2768bafe9eef21e65f0dd201f61fec"
+  },
+  "layoutContract": {
+    "oneEraPerPrimaryViewport": true,
+    "supportsPanAndZoom": true,
+    "technologyContentMayBeDense": true,
+    "ordinaryTechnologyRegionNormalizedX": [
+      0.06,
+      0.76
+    ],
+    "mandatoryConstructionCorridorNormalizedX": [
+      0.76,
+      0.88
+    ],
+    "eraProjectGateAnchorNormalizedX": 0.93,
+    "eraProjectGateMustBeRightmost": true,
+    "nextEraContentMustNotBeginInsideCurrentEraViewport": true,
+    "inspectorMustNotDisplaceEraGateIntoCenter": true
+  },
+  "mandatoryConstructionContract": {
+    "semanticName": "necessary-build",
+    "displayName": "必要建造",
+    "purpose": "A required construction path that must be satisfied before the era project can admit progression to the next era.",
+    "authoritativeOwner": "sim-content-era-progression",
+    "uiMayOnlyPresentState": true,
+    "nodeVisual": "double-outline keystone shell with side diamonds",
+    "routeVisual": "continuous paired hairlines with a restrained amber center and repeated diamond markers",
+    "convergenceVisual": "multi-input circular junction before the era project gate",
+    "notColorOnly": true,
+    "mustRemainVisibleWhenDesaturated": true,
+    "completedRouteDoesNotBypassOtherEraConditions": true
+  },
+  "frames": [
+    "ui.tech-tree.branch.medallion",
+    "ui.tech-tree.connector.convergence-hub",
+    "ui.tech-tree.connector.necessary.corner",
+    "ui.tech-tree.connector.necessary.marker",
+    "ui.tech-tree.connector.necessary.track-x",
+    "ui.tech-tree.connector.normal.corner",
+    "ui.tech-tree.connector.normal.endpoint",
+    "ui.tech-tree.connector.normal.track-x",
+    "ui.tech-tree.era-gate",
+    "ui.tech-tree.frame.inspector",
+    "ui.tech-tree.frame.legend-pill",
+    "ui.tech-tree.frame.requirement-chip",
+    "ui.tech-tree.frame.tab",
+    "ui.tech-tree.node.available",
+    "ui.tech-tree.node.base",
+    "ui.tech-tree.node.locked",
+    "ui.tech-tree.node.necessary-build",
+    "ui.tech-tree.node.researching",
+    "ui.tech-tree.status.blocked",
+    "ui.tech-tree.status.completed",
+    "ui.tech-tree.status.required"
+  ],
+  "provenance": {
+    "schemaVersion": 1,
+    "familyId": "v5-civilization-chronicle-tech-tree-v1",
+    "licenseRef": "internal-generated-art",
+    "authority": "imagegen-final-authority-with-deterministic-runtime-slicing",
+    "date": "2026-08-11",
+    "reviewSource": {
+      "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/reports/reference-review/civilization-chronicle-tech-tree-v1-imagegen-source.png",
+      "sha256": "5998e222a95ed61708583dd35640e892359d2f0bba2ae7784b58625df7bfc830"
+    },
+    "componentKitChroma": {
+      "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/imagegen-source/tech-tree-component-kit-chroma.png",
+      "sha256": "b5679491d14f84e2fef7fa74b170f0e8ef719c0135abf866af2a56bcdfe29288",
+      "provider": "openai-built-in-imagegen",
+      "mode": "background-extraction",
+      "background": "flat #00ff00"
+    },
+    "componentKitTransparent": {
+      "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/imagegen-source/tech-tree-component-kit-transparent.png",
+      "sha256": "9080190fac9cec1f7bc056ec4108d2ebdca3abd6a3ab2433775b4dae65c5bc72",
+      "removeChromaKey": {
+        "autoKey": "border",
+        "softMatte": true,
+        "transparentThreshold": 12,
+        "opaqueThreshold": 220,
+        "despill": true
+      }
+    },
+    "promptSummary": "Isolated 4x4 Civilization Chronicle technology-tree component kit on flat green: node shells, branch and era seals, necessary-build node and routes, junction, inspector, tab, requirement chip and legend pill; no text or content icons.",
+    "modificationChain": [
+      "built-in ImageGen component isolation",
+      "local chroma-key removal and despill",
+      "connected-component extraction",
+      "direct master-to-1x/2x resizing",
+      "straight-alpha cleanup",
+      "deterministic atlas packing with padding and extrusion"
+    ]
+  },
+  "qaReport": {
+    "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/qa-report.json",
+    "sha256": "b23465f54c55e4fcdb815c9c86c8b4bb8cd0dd85508969cc59f57e0005050673"
+  }
+}

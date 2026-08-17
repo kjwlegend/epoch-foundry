@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-fireseed-three-four-phase-splitters-v1",
+  "familyId": "v5-fireseed-three-four-phase-splitters-v1",
+  "atlasSetId": "atlas.sprite.v5-fireseed-three-four-phase-splitters-v1",
+  "status": "published-current-buildings-awaiting-runtime-wiring",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "fallback": null,
+  "productPacket": {
+    "path": "docs/game-design/v5/data/three-four-phase-splitters-v1.json",
+    "sha256": "64a432473106ebba78bb20844c5fbdc4350965900113adc1e2ef86164a334263"
+  },
+  "records": [
+    {
+      "buildingId": "building.logistics.three-phase-splitter",
+      "footprint": [
+        1,
+        1
+      ],
+      "assetSetId": "asset.building.logistics.three-phase-splitter",
+      "roles": {
+        "identity": "asset.building.logistics.three-phase-splitter",
+        "contactShadow": "asset.building.logistics.three-phase-splitter.contact-shadow",
+        "catalogThumbnail": "asset.building.logistics.three-phase-splitter.catalog-thumbnail",
+        "compactIcon": "asset.building.logistics.three-phase-splitter.compact-icon"
+      }
+    },
+    {
+      "buildingId": "building.logistics.four-phase-splitter",
+      "footprint": [
+        2,
+        1
+      ],
+      "assetSetId": "asset.building.logistics.four-phase-splitter",
+      "roles": {
+        "identity": "asset.building.logistics.four-phase-splitter",
+        "contactShadow": "asset.building.logistics.four-phase-splitter.contact-shadow",
+        "catalogThumbnail": "asset.building.logistics.four-phase-splitter.catalog-thumbnail",
+        "compactIcon": "asset.building.logistics.four-phase-splitter.compact-icon"
+      }
+    }
+  ],
+  "removedIds": [
+    "building.logistics.precision-splitter",
+    "building.precision-splitter"
+  ],
+  "assetRegistry": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/asset-registry.json",
+    "sha256": "9821493a9492f5e430dda7badb3233b76cac7105a6750d8584d1aa265a5038f8"
+  },
+  "frameData": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/frame-data.json",
+    "sha256": "daf0eabb0228d834076e0fa8fa08ba08f4bf11a752f1321fa76b6fafe92ab3c2"
+  },
+  "atlases": {
+    "world-body@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/body@1x.png",
+      "sha256": "0d22b5859aa6e200d6220f09e677a64e806de1d30c22bb6f64ae4552e16b5bcc",
+      "size": [
+        240,
+        120
+      ]
+    },
+    "world-contact-shadow@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/contact-shadow@1x.png",
+      "sha256": "c2a1926c8b680c547f17f1e2144c9e6e62d015c735ccffb9ce07abdda9cff552",
+      "size": [
+        240,
+        120
+      ]
+    },
+    "catalog-thumbnail@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/catalog/body@1x.png",
+      "sha256": "7bf3896356f439fc1331f9dc81d657dd2b4562c4de0d69e5fae7d5d31269c5b2",
+      "size": [
+        320,
+        160
+      ]
+    },
+    "compact-icon@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/icons/body@1x.png",
+      "sha256": "2ee1642b6b9a4f8646f9e17d84d397b7cf817d45ce75c8bd3fe746ea259c5cf3",
+      "size": [
+        112,
+        56
+      ]
+    },
+    "world-body@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/body@2x.png",
+      "sha256": "bae27500d14b6c73ca706ce7f9c68cee5c534678a65046b5d43baf32bdd5b539",
+      "size": [
+        480,
+        240
+      ]
+    },
+    "world-contact-shadow@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/world/contact-shadow@2x.png",
+      "sha256": "3af58007d1fe4bb7b0ea37fa6523cd16a15154ad36fcd0de92919657b1d6d636",
+      "size": [
+        480,
+        240
+      ]
+    },
+    "catalog-thumbnail@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/catalog/body@2x.png",
+      "sha256": "3e6010be08fdbf88c7cee232bbbe5d3f40e16395659287984302d3228e3ec240",
+      "size": [
+        640,
+        320
+      ]
+    },
+    "compact-icon@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/icons/body@2x.png",
+      "sha256": "15e0434a97a87419f7fda73843d5c900593307638239eeb2e5e128bc5db65fd3",
+      "size": [
+        224,
+        112
+      ]
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/qa-report.json",
+    "sha256": "5d8a9b4bb887fad5c5409bb55759f3de478bcfd344090704be618c8928a7ac3f"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/hash-ledger.json",
+    "sha256": "d437dbf270346db99809d331dfe89797a09601e9118a11a8f53795e572588ca4"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-fireseed-three-four-phase-splitters-v1/provenance.json",
+    "sha256": "640aa196da9d11ceec3a9dacf167900cc2dcef36f46ffd0d7016cae2d9a39e1d"
+  },
+  "contactSheet": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-three-four-phase-splitters-v1/qa/fireseed-three-four-phase-splitters-contact-sheet-1920x1080.png",
+    "sha256": "71f1ce6294ba29232abece4d7eca4586666f3f415f5c8b5a1f1d52e06eb6efda",
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  "integrationContract": "bind exact BuildingDefinition IDs to exact assetSet IDs; identity remains fixed-zero; Runtime draws resolved ports/arrows; no filename inference, precision-splitter alias, fallback, or dual authority"
+}

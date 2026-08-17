@@ -1,0 +1,975 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-frontier-building-identities-v1",
+  "atlasSetId": "atlas.sprite.v5-frontier-building-identities-v1",
+  "status": "production-ready-frontier-buildings-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimePublicationScope": "17-current-executable-records-only",
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "authority": {
+    "path": "docs/game-design/v5/data/fireseed-frontier-current-executable-v1.json",
+    "sha256": "cf030b880d87a0f5326a4d8ce4c1ef92b15c7b7f61993ad5f70ade7ff24600f8",
+    "status": "accepted-current-executable-target"
+  },
+  "recordCount": 18,
+  "currentExecutableCount": 17,
+  "holdCount": 1,
+  "runtimeBindingEligibleCount": 17,
+  "records": [
+    {
+      "buildingId": "building.extractor.surface-mine",
+      "nameZh": "地表矿机",
+      "footprint": [
+        1,
+        2
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.extractor.surface-mine",
+      "shadowAssetId": "asset.building.extractor.surface-mine.contact-shadow",
+      "emissiveAssetId": "asset.building.extractor.surface-mine.emissive",
+      "catalogAssetId": "asset.building.extractor.surface-mine.catalog-thumbnail",
+      "iconAssetId": "asset.building.extractor.surface-mine.compact-icon",
+      "assetSetId": "asset.building.extractor.surface-mine",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.extractor.surface-mine.body.master-1024.png",
+          "sha256": "2e22cde8b243d12c6f43e5eb804a15bb14343427d15f7eb8788e395511729248"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.extractor.surface-mine.contact-shadow.master-1024.png",
+          "sha256": "bd3a11364b2d996354cd7c2919fd4bcd899f05bec8c0ce57571613f9d152d296"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.extractor.surface-mine.emissive.master-1024.png",
+          "sha256": "045aafca4485f5dfe24f165ca9545051804e8bc0e3d184e9704f131d429b65f1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.extractor.surface-mine.catalog-thumbnail.master-1024.png",
+          "sha256": "9dc3926290fb25f61adfeb1927ae5c3b5b51d8df767c12174b8cd5b5008847df"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.extractor.surface-mine.compact-icon.master-1024.png",
+          "sha256": "9dc3926290fb25f61adfeb1927ae5c3b5b51d8df767c12174b8cd5b5008847df"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.frontier.frontier-quarry",
+      "nameZh": "拓荒采石场",
+      "footprint": [
+        2,
+        2
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.frontier-quarry",
+      "shadowAssetId": "asset.building.frontier.frontier-quarry.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.frontier-quarry.emissive",
+      "catalogAssetId": "asset.building.frontier.frontier-quarry.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.frontier-quarry.compact-icon",
+      "assetSetId": "asset.building.frontier.frontier-quarry",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-quarry.body.master-1024.png",
+          "sha256": "7d0d2ff3b46eea52dd371eaad6f7f96d567fc814dd1aec1f71de1a750d694a97"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-quarry.contact-shadow.master-1024.png",
+          "sha256": "6f7aebcddc891f324995f07056d84302a4798c2644596cb0cd431751164c7a9d"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-quarry.emissive.master-1024.png",
+          "sha256": "6b1afe55a2d615f3d43748f6e54862fc5ed1f0d318132d77f434786e4bac44ce"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-quarry.catalog-thumbnail.master-1024.png",
+          "sha256": "0ff3f3538bc0169d4f53a992b57dc7f182a308c2e87e4e8d3ab2c0c32095dcef"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-quarry.compact-icon.master-1024.png",
+          "sha256": "0ff3f3538bc0169d4f53a992b57dc7f182a308c2e87e4e8d3ab2c0c32095dcef"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.frontier.ore-smelter",
+      "nameZh": "矿石冶炼炉",
+      "footprint": [
+        1,
+        2
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.ore-smelter",
+      "shadowAssetId": "asset.building.frontier.ore-smelter.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.ore-smelter.emissive",
+      "catalogAssetId": "asset.building.frontier.ore-smelter.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.ore-smelter.compact-icon",
+      "assetSetId": "asset.building.frontier.ore-smelter",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.ore-smelter.body.master-1024.png",
+          "sha256": "145e9e003ab2d095b2bea094e526d56098c521fbd9b1b45957eb4f7b26d89770"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.ore-smelter.contact-shadow.master-1024.png",
+          "sha256": "685b71493153f963811bf42e245fe628158c5bec1264c7ee011aa0b4b05b1033"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.ore-smelter.emissive.master-1024.png",
+          "sha256": "3076568782b7a3dcea7d7fdae2c964f6bd945501cf6dffc31592eb438258c078"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.ore-smelter.catalog-thumbnail.master-1024.png",
+          "sha256": "524fb1358e5d60706ff230ee7018265746e8fc1996fdf96a79cb92c41bccd3b5"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.ore-smelter.compact-icon.master-1024.png",
+          "sha256": "524fb1358e5d60706ff230ee7018265746e8fc1996fdf96a79cb92c41bccd3b5"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.frontier.lime-kiln",
+      "nameZh": "石灰窑",
+      "footprint": [
+        2,
+        2
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.lime-kiln",
+      "shadowAssetId": "asset.building.frontier.lime-kiln.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.lime-kiln.emissive",
+      "catalogAssetId": "asset.building.frontier.lime-kiln.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.lime-kiln.compact-icon",
+      "assetSetId": "asset.building.frontier.lime-kiln",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.lime-kiln.body.master-1024.png",
+          "sha256": "fc56298391cef59f32bda51855716556e0a4517a602d1972dfa0e0c2f33cf073"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.lime-kiln.contact-shadow.master-1024.png",
+          "sha256": "ae83e7e1afa1e78928cb7b9f53d2bfd889b6a855029ae60edf79a9572b7d7a09"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.lime-kiln.emissive.master-1024.png",
+          "sha256": "ded2e7edd985626e080441eca0725144779004152f1e036af53d35b34b905276"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.lime-kiln.catalog-thumbnail.master-1024.png",
+          "sha256": "681af29107cf6cdfd0e57f378c9223dc0f1f907581e4f03c09446e02a9aefd4e"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.lime-kiln.compact-icon.master-1024.png",
+          "sha256": "681af29107cf6cdfd0e57f378c9223dc0f1f907581e4f03c09446e02a9aefd4e"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.frontier.glassworks",
+      "nameZh": "玻璃工坊",
+      "footprint": [
+        2,
+        2
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.glassworks",
+      "shadowAssetId": "asset.building.frontier.glassworks.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.glassworks.emissive",
+      "catalogAssetId": "asset.building.frontier.glassworks.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.glassworks.compact-icon",
+      "assetSetId": "asset.building.frontier.glassworks",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.glassworks.body.master-1024.png",
+          "sha256": "4b3ce860374094ada53cc15d18ff8dd64ecbd17c32a4f952add9b071f4849e03"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.glassworks.contact-shadow.master-1024.png",
+          "sha256": "1573155a09df50093270f3ce252d70fce14db1d98bda0b26c9874408b1001c09"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.glassworks.emissive.master-1024.png",
+          "sha256": "4fbc201bc90c1dfcda3197dcd3bca239718df6e743f58fc5f5eeb42ee69b4103"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.glassworks.catalog-thumbnail.master-1024.png",
+          "sha256": "03cf6d7c95c053fdfe477ecd19022f097692867b77340db9c109fdecc72ae2d0"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.glassworks.compact-icon.master-1024.png",
+          "sha256": "03cf6d7c95c053fdfe477ecd19022f097692867b77340db9c109fdecc72ae2d0"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.frontier.fiber-loom",
+      "nameZh": "矿纤织机",
+      "footprint": [
+        2,
+        2
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.fiber-loom",
+      "shadowAssetId": "asset.building.frontier.fiber-loom.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.fiber-loom.emissive",
+      "catalogAssetId": "asset.building.frontier.fiber-loom.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.fiber-loom.compact-icon",
+      "assetSetId": "asset.building.frontier.fiber-loom",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.fiber-loom.body.master-1024.png",
+          "sha256": "b81e1cdd8de8452332ffbe9881d1b5081b44aef2379fbde42a5cb868edbd6857"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.fiber-loom.contact-shadow.master-1024.png",
+          "sha256": "dd57972e4001f6d89b976edd64c4831939c394dfd5fd2757cc18bda6d586519d"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.fiber-loom.emissive.master-1024.png",
+          "sha256": "861893b8db311ff53141012c8554f02f15d4f220a08b7802dec2fbabc3ad4f7b"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.fiber-loom.catalog-thumbnail.master-1024.png",
+          "sha256": "b9d4725485245f6a56a2764aecbe493c6552540abe2a2f036fdae850aafd39c5"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.fiber-loom.compact-icon.master-1024.png",
+          "sha256": "b9d4725485245f6a56a2764aecbe493c6552540abe2a2f036fdae850aafd39c5"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.frontier.frame-assembler",
+      "nameZh": "框架组装机",
+      "footprint": [
+        2,
+        2
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.frame-assembler",
+      "shadowAssetId": "asset.building.frontier.frame-assembler.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.frame-assembler.emissive",
+      "catalogAssetId": "asset.building.frontier.frame-assembler.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.frame-assembler.compact-icon",
+      "assetSetId": "asset.building.frontier.frame-assembler",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frame-assembler.body.master-1024.png",
+          "sha256": "9376c6fb0cb86bd11641a86cd009344a3da607485a04ffdcc1e513710d4edf85"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frame-assembler.contact-shadow.master-1024.png",
+          "sha256": "a26e3aa18192df53900df8724a4e91867b4dc0e7485660362659abe82aa20db2"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frame-assembler.emissive.master-1024.png",
+          "sha256": "99f448bc8f5c2fd36e50ce9c3a7d533ceee35bacfc98f436576dafacdd81085f"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frame-assembler.catalog-thumbnail.master-1024.png",
+          "sha256": "6819704d85a11059b43f64ea7deac2c3d0efad9e2f2b827bd7b0f939309dbaa7"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frame-assembler.compact-icon.master-1024.png",
+          "sha256": "6819704d85a11059b43f64ea7deac2c3d0efad9e2f2b827bd7b0f939309dbaa7"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.frontier.mechanical-workshop",
+      "nameZh": "机械工坊",
+      "footprint": [
+        2,
+        2
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.mechanical-workshop",
+      "shadowAssetId": "asset.building.frontier.mechanical-workshop.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.mechanical-workshop.emissive",
+      "catalogAssetId": "asset.building.frontier.mechanical-workshop.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.mechanical-workshop.compact-icon",
+      "assetSetId": "asset.building.frontier.mechanical-workshop",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.mechanical-workshop.body.master-1024.png",
+          "sha256": "07dd8a90fa661b163378432fc5b3ad9f620fca728c60897649b991813d6c3a61"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.mechanical-workshop.contact-shadow.master-1024.png",
+          "sha256": "e072bc46e495d61afe5f34c6201c76c0b9dbbafb9d6d0561de4a884d0a9b5fcb"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.mechanical-workshop.emissive.master-1024.png",
+          "sha256": "1c5780a42ff335a51f756aeceb572d3d986c47968a348c5fdf308f3f3352e043"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.mechanical-workshop.catalog-thumbnail.master-1024.png",
+          "sha256": "80b751bb59ce09f32bcad6fc84b337b8b7594e230badcdf59673559fe04310f9"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.mechanical-workshop.compact-icon.master-1024.png",
+          "sha256": "80b751bb59ce09f32bcad6fc84b337b8b7594e230badcdf59673559fe04310f9"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.frontier.precision-bench",
+      "nameZh": "精密工作台",
+      "footprint": [
+        3,
+        3
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.precision-bench",
+      "shadowAssetId": "asset.building.frontier.precision-bench.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.precision-bench.emissive",
+      "catalogAssetId": "asset.building.frontier.precision-bench.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.precision-bench.compact-icon",
+      "assetSetId": "asset.building.frontier.precision-bench",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.precision-bench.body.master-1024.png",
+          "sha256": "33298273c556c434bcafd02ed62de6e88065e3a79183fde9e74a4cea50be9a11"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.precision-bench.contact-shadow.master-1024.png",
+          "sha256": "0782e7a6b9b0fbe2f543c5b521c1251f1bdf772de9ce43dd0e222b2b39f041b7"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.precision-bench.emissive.master-1024.png",
+          "sha256": "15c423fdfea20f29b07a7e4873b27e1584a72c42c491a734c107dbd440e09638"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.precision-bench.catalog-thumbnail.master-1024.png",
+          "sha256": "28edacb81dc97fd3096aec5543755cbfa5e345faec827f33a3c8efdfb07a70ad"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.precision-bench.compact-icon.master-1024.png",
+          "sha256": "28edacb81dc97fd3096aec5543755cbfa5e345faec827f33a3c8efdfb07a70ad"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ]
+    },
+    {
+      "buildingId": "building.frontier.frontier-laboratory",
+      "nameZh": "拓荒实验室",
+      "footprint": [
+        3,
+        3
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.frontier-laboratory",
+      "shadowAssetId": "asset.building.frontier.frontier-laboratory.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.frontier-laboratory.emissive",
+      "catalogAssetId": "asset.building.frontier.frontier-laboratory.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.frontier-laboratory.compact-icon",
+      "assetSetId": "asset.building.frontier.frontier-laboratory",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-laboratory.body.master-1024.png",
+          "sha256": "ef5072d1ed716853f12d504978db6aff3df981b84331f8c2c629b24c6fa22b47"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-laboratory.contact-shadow.master-1024.png",
+          "sha256": "c42cbec822e2419e46ed5a102eb2642088a8c3de576720dd4dad72c1e66ba87a"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-laboratory.emissive.master-1024.png",
+          "sha256": "3d82508ef92219dfa1a43ee0f977061e167f73a41033caf430d8b00630de3ec7"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-laboratory.catalog-thumbnail.master-1024.png",
+          "sha256": "5b4ceb113062e7afcd3b0d1cd7375cbd7ce7ca4a07f1e5f264782daa94e86c18"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-laboratory.compact-icon.master-1024.png",
+          "sha256": "5b4ceb113062e7afcd3b0d1cd7375cbd7ce7ca4a07f1e5f264782daa94e86c18"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ]
+    },
+    {
+      "buildingId": "building.frontier.settlement-depot",
+      "nameZh": "聚居地仓库",
+      "footprint": [
+        3,
+        3
+      ],
+      "status": "hold-library-only",
+      "bodyAssetId": "asset.building.frontier.settlement-depot",
+      "shadowAssetId": "asset.building.frontier.settlement-depot.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.settlement-depot.emissive",
+      "catalogAssetId": "asset.building.frontier.settlement-depot.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.settlement-depot.compact-icon",
+      "assetSetId": "asset.building.frontier.settlement-depot",
+      "productStatus": "HOLD",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.settlement-depot.body.master-1024.png",
+          "sha256": "369b8a4cae90840f25cc3750cd810dcebe6fc3e09d0c5dbc4c7ead6f50eafc60"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.settlement-depot.contact-shadow.master-1024.png",
+          "sha256": "357cb160536d6eb4420b4fecb59a1270b065d09b385073e11ab0e50905c47886"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.settlement-depot.emissive.master-1024.png",
+          "sha256": "1e5500b9871418b114ef4387ee6b097205b1b6a793122d79db92f7dcb4628431"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.settlement-depot.catalog-thumbnail.master-1024.png",
+          "sha256": "c02326900e8674fea164dff63eb3e7d79a7b25ffe458c6cf27d703f62bc5b46b"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.settlement-depot.compact-icon.master-1024.png",
+          "sha256": "c02326900e8674fea164dff63eb3e7d79a7b25ffe458c6cf27d703f62bc5b46b"
+        }
+      },
+      "runtimeBindingEligible": false,
+      "runtimePublication": false,
+      "ag05Consumable": false,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ]
+    },
+    {
+      "buildingId": "building.frontier.roadworks-yard",
+      "nameZh": "道路工程场",
+      "footprint": [
+        2,
+        2
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.roadworks-yard",
+      "shadowAssetId": "asset.building.frontier.roadworks-yard.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.roadworks-yard.emissive",
+      "catalogAssetId": "asset.building.frontier.roadworks-yard.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.roadworks-yard.compact-icon",
+      "assetSetId": "asset.building.frontier.roadworks-yard",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.roadworks-yard.body.master-1024.png",
+          "sha256": "7da958359390fb7b8d3f67caeddf21d91fe31df6bbf34608c7a0b5d016aa4d17"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.roadworks-yard.contact-shadow.master-1024.png",
+          "sha256": "489e232d24712397b06fa2f460e177215fcafc581665ff194ae596c96ed02aee"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.roadworks-yard.emissive.master-1024.png",
+          "sha256": "088a8a8b7c4eb9f1a46c234747f1455ae6902771b3301aa367bd8d674a027d28"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.roadworks-yard.catalog-thumbnail.master-1024.png",
+          "sha256": "109c22be464b0427c89fdb74d107f3e8a556490e858433c4132b4e25454d8018"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.roadworks-yard.compact-icon.master-1024.png",
+          "sha256": "109c22be464b0427c89fdb74d107f3e8a556490e858433c4132b4e25454d8018"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.frontier.frontier-civic-hall",
+      "nameZh": "拓荒议事厅",
+      "footprint": [
+        3,
+        3
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.frontier-civic-hall",
+      "shadowAssetId": "asset.building.frontier.frontier-civic-hall.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.frontier-civic-hall.emissive",
+      "catalogAssetId": "asset.building.frontier.frontier-civic-hall.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.frontier-civic-hall.compact-icon",
+      "assetSetId": "asset.building.frontier.frontier-civic-hall",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-civic-hall.body.master-1024.png",
+          "sha256": "60f60bcb83fffe9ca565c186ea4e9ce6b5414b48e121f2b655c73dc26f66a1a5"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-civic-hall.contact-shadow.master-1024.png",
+          "sha256": "d43b3dc1942af4c3abb1b3a74868aaf9e52068a8f4586a7c3af51c92455fd8fc"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-civic-hall.emissive.master-1024.png",
+          "sha256": "6fa0b1bb5accaf18c64614c8fc32ed20d259b139fd0835baad1541f56362565d"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-civic-hall.catalog-thumbnail.master-1024.png",
+          "sha256": "125381a2b06d879aae5f9c81fdb7aa282255f8e32e580903aaeef88ef78cdb3b"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.frontier-civic-hall.compact-icon.master-1024.png",
+          "sha256": "125381a2b06d879aae5f9c81fdb7aa282255f8e32e580903aaeef88ef78cdb3b"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ]
+    },
+    {
+      "buildingId": "building.frontier.extractor-quartz-sand",
+      "nameZh": "石英砂专用采集站",
+      "footprint": [
+        1,
+        1
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.extractor-quartz-sand",
+      "shadowAssetId": "asset.building.frontier.extractor-quartz-sand.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.extractor-quartz-sand.emissive",
+      "catalogAssetId": "asset.building.frontier.extractor-quartz-sand.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.extractor-quartz-sand.compact-icon",
+      "assetSetId": "asset.building.frontier.extractor-quartz-sand",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-quartz-sand.body.master-1024.png",
+          "sha256": "65feb7b4434bf7e8fe48b1fa2ca1eee530d542a8af903e54792e063c064ba5e9"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-quartz-sand.contact-shadow.master-1024.png",
+          "sha256": "f6571baaaecec79236fe5bec53924ea6d70bbcfc8fb16e0a60df1da2c4aee088"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-quartz-sand.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-quartz-sand.catalog-thumbnail.master-1024.png",
+          "sha256": "40c11be28ea138b8bc71ef91d7cecd72940e2ba10f0156df2a20e3792de51ecc"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-quartz-sand.compact-icon.master-1024.png",
+          "sha256": "40c11be28ea138b8bc71ef91d7cecd72940e2ba10f0156df2a20e3792de51ecc"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        28
+      ]
+    },
+    {
+      "buildingId": "building.frontier.extractor-sulfur-clay",
+      "nameZh": "硫质黏土专用采集站",
+      "footprint": [
+        1,
+        2
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.extractor-sulfur-clay",
+      "shadowAssetId": "asset.building.frontier.extractor-sulfur-clay.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.extractor-sulfur-clay.emissive",
+      "catalogAssetId": "asset.building.frontier.extractor-sulfur-clay.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.extractor-sulfur-clay.compact-icon",
+      "assetSetId": "asset.building.frontier.extractor-sulfur-clay",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-sulfur-clay.body.master-1024.png",
+          "sha256": "cb20b3a4e434de8b808d4b48c5dc6a98447fca618fdd6d8b6fa35e0acae4cb73"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-sulfur-clay.contact-shadow.master-1024.png",
+          "sha256": "2aa51439f1db6c0904760d29b5c4adbf42119963000b63129cc605700c4174f7"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-sulfur-clay.emissive.master-1024.png",
+          "sha256": "a5631375586f6e4ac16eb7b445a493ef6cd07d97faf648876b51ca2ed5a63856"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-sulfur-clay.catalog-thumbnail.master-1024.png",
+          "sha256": "042359bb29dfc99f27b266e1b4154b3151a7db7d6650cd5021d4e956e4f2c04d"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-sulfur-clay.compact-icon.master-1024.png",
+          "sha256": "042359bb29dfc99f27b266e1b4154b3151a7db7d6650cd5021d4e956e4f2c04d"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.frontier.extractor-hardwood",
+      "nameZh": "硬木专用采集站",
+      "footprint": [
+        1,
+        2
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.extractor-hardwood",
+      "shadowAssetId": "asset.building.frontier.extractor-hardwood.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.extractor-hardwood.emissive",
+      "catalogAssetId": "asset.building.frontier.extractor-hardwood.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.extractor-hardwood.compact-icon",
+      "assetSetId": "asset.building.frontier.extractor-hardwood",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-hardwood.body.master-1024.png",
+          "sha256": "c4fa0305abf7b7cf47d49445a91639c7ba507138fa22b15d7424bdf69750dac1"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-hardwood.contact-shadow.master-1024.png",
+          "sha256": "0887898d35fa48625e30cfa14d4f12bb48b7db46ce62f05a231fb6d72deaec9b"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-hardwood.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-hardwood.catalog-thumbnail.master-1024.png",
+          "sha256": "90042316b315198b40ac024f05fca625f26a0ca86ac0363d7574d8588857fa41"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-hardwood.compact-icon.master-1024.png",
+          "sha256": "90042316b315198b40ac024f05fca625f26a0ca86ac0363d7574d8588857fa41"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.frontier.extractor-mineral-fiber",
+      "nameZh": "矿物纤维专用采集站",
+      "footprint": [
+        2,
+        2
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.extractor-mineral-fiber",
+      "shadowAssetId": "asset.building.frontier.extractor-mineral-fiber.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.extractor-mineral-fiber.emissive",
+      "catalogAssetId": "asset.building.frontier.extractor-mineral-fiber.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.extractor-mineral-fiber.compact-icon",
+      "assetSetId": "asset.building.frontier.extractor-mineral-fiber",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-mineral-fiber.body.master-1024.png",
+          "sha256": "72be619c72b0903730ab049dce875ebfb63ba7cdd086f713d12acb3a282edcc2"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-mineral-fiber.contact-shadow.master-1024.png",
+          "sha256": "ef4be0076b00d1ed8c345dd940b7698eda5ae9288fe16e5f73198ba455c33690"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-mineral-fiber.emissive.master-1024.png",
+          "sha256": "b4fc67404b81e0536ec567415ee7b533c12204d711a33cd511b5e708d49bf32a"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-mineral-fiber.catalog-thumbnail.master-1024.png",
+          "sha256": "5afabf2f7aceb163457192d92a19b875acedfa871c356dad808b59a4bb0757cd"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.extractor-mineral-fiber.compact-icon.master-1024.png",
+          "sha256": "5afabf2f7aceb163457192d92a19b875acedfa871c356dad808b59a4bb0757cd"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.frontier.enclosed-lantern",
+      "nameZh": "封火风灯",
+      "footprint": [
+        1,
+        1
+      ],
+      "status": "current-executable",
+      "bodyAssetId": "asset.building.frontier.enclosed-lantern",
+      "shadowAssetId": "asset.building.frontier.enclosed-lantern.contact-shadow",
+      "emissiveAssetId": "asset.building.frontier.enclosed-lantern.emissive",
+      "catalogAssetId": "asset.building.frontier.enclosed-lantern.catalog-thumbnail",
+      "iconAssetId": "asset.building.frontier.enclosed-lantern.compact-icon",
+      "assetSetId": "asset.building.frontier.enclosed-lantern",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.enclosed-lantern.body.master-1024.png",
+          "sha256": "2b08688e5977538fe6818d126a3fe73f222485194c96aa4d76a2aec278d51ff6"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.enclosed-lantern.contact-shadow.master-1024.png",
+          "sha256": "fafbdcc13da1e94dd4c8783a7c5d31a6588fe1d54cd8b650df811b20a2d2c4fa"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.enclosed-lantern.emissive.master-1024.png",
+          "sha256": "939f3a82242bae5df276b091f134aee0307f96bb6e32c7844c8e373acb833e47"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.enclosed-lantern.catalog-thumbnail.master-1024.png",
+          "sha256": "26e678c66251887f88d1f2e2d00226805671ec5b658fd73d04e83e564e206709"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-frontier-building-identities-v1/masters/asset.building.frontier.enclosed-lantern.compact-icon.master-1024.png",
+          "sha256": "26e678c66251887f88d1f2e2d00226805671ec5b658fd73d04e83e564e206709"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        28
+      ]
+    }
+  ],
+  "frameData": {
+    "world-body": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-body/frame-data.json",
+      "sha256": "3c6dff64719295ff41fb18b93b18c9449e225a80231804a8840c8439511c624b"
+    },
+    "world-contact-shadow": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-contact-shadow/frame-data.json",
+      "sha256": "3118facbe7279729c490260f889274bc9fb9e5599458b298d1ef03fc3d8145d4"
+    },
+    "world-emissive": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/world-emissive/frame-data.json",
+      "sha256": "7a08798b80e2c02920f27620d1ac9bad3e702ce74ffa647ddbb779eeb76bfb73"
+    },
+    "catalog-thumbnails": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/catalog-thumbnails/frame-data.json",
+      "sha256": "2a5770bad338786a0cea6963508e7f399ddb23fcf31dcb747522bd72f05cfb5f"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/compact-icons/frame-data.json",
+      "sha256": "2796d764ebe0a31691f2adedce1c809dc10ad22035e4dbde2bf6f236652fbb17"
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/qa-report.json",
+    "sha256": "5fea633aaf1d98f0f24d46f26c9d23115b00c4092081052b07816f583c4c228f"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/hash-ledger.json",
+    "sha256": "11149d434c3d6b3609932539a3b655ebf5f9f45459b15414025dd3075988ff2b"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-frontier-building-identities-v1/provenance.json",
+    "sha256": "9f3bcb32cb6f164b8e7b201d1573c4ca3943d1f1caaff8f00392233a6d51b8b3"
+  },
+  "contactSheets": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/qa/frontier-building-contact-sheet-01-1920x1080.png",
+      "sha256": "2329567946573c78b1fde334d8895a5e95cf30eecdcb1040e292cc9c74d1a09b",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/qa/frontier-building-contact-sheet-02-1920x1080.png",
+      "sha256": "7b29e7881b2a2860444bbdaee067f8531251350da4c0a2da8b36ee3a2892fa67",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/qa/frontier-building-contact-sheet-03-1920x1080.png",
+      "sha256": "703dbfe1dd92814452b34f00c54d4cdd113be3dc199868b0fbd386476386d69a",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "worldScaleEvidence": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/qa/frontier-building-world-scale-1920x1080.png",
+    "sha256": "d5301e3bab10a81417d1ed64e995d20e20b6893dabb2ef14d10d98c67199ca4f",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "noGenericFallback": true,
+  "noInventedRuntimePublication": true
+}

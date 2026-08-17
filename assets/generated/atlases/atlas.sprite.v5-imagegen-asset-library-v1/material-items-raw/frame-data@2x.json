@@ -1,0 +1,887 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.material-items-raw",
+  "category": "material-items-raw",
+  "density": "2x",
+  "densityScale": 2,
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "runtimeFrameSizeByVariant": {
+    "icon": [
+      112,
+      112
+    ],
+    "world": [
+      224,
+      224
+    ]
+  },
+  "logicalFrameSizeByVariant": {
+    "icon": [
+      56,
+      56
+    ],
+    "world": [
+      112,
+      112
+    ]
+  },
+  "canvas": [
+    1024,
+    1024
+  ],
+  "cell": 256,
+  "padding": 16,
+  "extrusion": 0,
+  "body": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/material-items-raw/body@2x.png",
+  "contactShadow": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/material-items-raw/contact-shadow@2x.png",
+  "runtimePublication": false,
+  "runtimeIntegration": false,
+  "downsample": {
+    "algorithm": "Lanczos",
+    "sourceToFrame": "1024x1024 -> frame@2x",
+    "upscaleFrom1x": false,
+    "transparentFringeCleanup": "alpha <= 2/255 set to transparent RGBA zero"
+  },
+  "frames": [
+    {
+      "frameId": "asset.item.coal.icon.icon",
+      "stableAssetId": "asset.item.coal.icon",
+      "canonicalId": "item.coal",
+      "contentAssetSetId": "asset.item.coal.icon",
+      "category": "material-items-raw",
+      "variant": "icon",
+      "role": "icon",
+      "kind": "item-icon",
+      "density": "2x",
+      "densityScale": 2,
+      "cellRect": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 72,
+        "y": 72,
+        "w": 112,
+        "h": 112
+      },
+      "contactShadowFrameRect": null,
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.coal.icon.body.png",
+      "shadowMaster": null,
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "sourceHash": "f44c5e061cbd7e0c4c30b762ae07b1c5cb8444b727a1c86b0f9663326c4c6e56",
+      "shadowHash": null,
+      "bodyFrameHash": "714869654a6a5165fa9ac8c4db6410ac78c32534dd4f699242f159829172ae6a",
+      "contactShadowFrameHash": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03",
+      "framePairHash": "6f9c9a20a2948b23a65c5c5bfbaca1f5b14ba58e3d24fe999037a19437382e5d",
+      "contentHash": "714869654a6a5165fa9ac8c4db6410ac78c32534dd4f699242f159829172ae6a",
+      "packedFrameHash": "6f9c9a20a2948b23a65c5c5bfbaca1f5b14ba58e3d24fe999037a19437382e5d",
+      "bodyAlphaBounds": [
+        18,
+        19,
+        94,
+        93
+      ],
+      "contactShadowAlphaBounds": null,
+      "alphaBoundsSpace": "frame-local",
+      "sourceMasterTo2x": true,
+      "upscaleFrom1x": false,
+      "cargoDisplayLogicalPx": null,
+      "visualVariant": "icon",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "frameId": "asset.item.coal.world.world",
+      "stableAssetId": "asset.item.coal.world",
+      "canonicalId": "item.coal",
+      "contentAssetSetId": "asset.item.coal.world",
+      "category": "material-items-raw",
+      "variant": "world",
+      "role": "world",
+      "kind": "item-world",
+      "density": "2x",
+      "densityScale": 2,
+      "cellRect": {
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 272,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 272,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.coal.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.coal.world.contact-shadow.png",
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "sourceHash": "2681957e38d153e8d56b13b699249a19ad107e3a3e4e62f6c958745f1aca85f1",
+      "shadowHash": "275a66c5c014d9a50d187b518f9718bacc6bef6a8c2f40c2ac53bbefd96914cf",
+      "bodyFrameHash": "226fed8074e61d105e9878c078d99c91b04c5903bb5f7d2433a2e8628afc7fa1",
+      "contactShadowFrameHash": "fc1a1b1eeac75cdb0586838401f92558bd400a62a3c7246d37fe08ae113a98d7",
+      "framePairHash": "8f0ba7636b120d2d73879135d8e3d93ae7c0a43a6ffe667d6a06099510efb994",
+      "contentHash": "226fed8074e61d105e9878c078d99c91b04c5903bb5f7d2433a2e8628afc7fa1",
+      "packedFrameHash": "8f0ba7636b120d2d73879135d8e3d93ae7c0a43a6ffe667d6a06099510efb994",
+      "bodyAlphaBounds": [
+        41,
+        41,
+        184,
+        183
+      ],
+      "contactShadowAlphaBounds": [
+        44,
+        87,
+        191,
+        148
+      ],
+      "alphaBoundsSpace": "frame-local",
+      "sourceMasterTo2x": true,
+      "upscaleFrom1x": false,
+      "cargoDisplayLogicalPx": [
+        20,
+        24
+      ],
+      "visualVariant": "world",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "frameId": "asset.item.copper-ore.icon.icon",
+      "stableAssetId": "asset.item.copper-ore.icon",
+      "canonicalId": "item.copper-ore",
+      "contentAssetSetId": "asset.item.copper-ore.icon",
+      "category": "material-items-raw",
+      "variant": "icon",
+      "role": "icon",
+      "kind": "item-icon",
+      "density": "2x",
+      "densityScale": 2,
+      "cellRect": {
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 584,
+        "y": 72,
+        "w": 112,
+        "h": 112
+      },
+      "contactShadowFrameRect": null,
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.copper-ore.icon.body.png",
+      "shadowMaster": null,
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "sourceHash": "840e8bbe3d201206e7e0bdc0ccf020c6e3ba4b882d2b32d72cb8284195eda029",
+      "shadowHash": null,
+      "bodyFrameHash": "613bfd77db7ddbbcf008a78d19e3bd057cd613777aed69887248df8990b9aa1f",
+      "contactShadowFrameHash": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03",
+      "framePairHash": "6b5ee034f7cafb771d729fec504f0f2b1e9c9b5dbfdd2d2a4f180b184e2b4296",
+      "contentHash": "613bfd77db7ddbbcf008a78d19e3bd057cd613777aed69887248df8990b9aa1f",
+      "packedFrameHash": "6b5ee034f7cafb771d729fec504f0f2b1e9c9b5dbfdd2d2a4f180b184e2b4296",
+      "bodyAlphaBounds": [
+        20,
+        13,
+        92,
+        98
+      ],
+      "contactShadowAlphaBounds": null,
+      "alphaBoundsSpace": "frame-local",
+      "sourceMasterTo2x": true,
+      "upscaleFrom1x": false,
+      "cargoDisplayLogicalPx": null,
+      "visualVariant": "icon",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "frameId": "asset.item.copper-ore.world.world",
+      "stableAssetId": "asset.item.copper-ore.world",
+      "canonicalId": "item.copper-ore",
+      "contentAssetSetId": "asset.item.copper-ore.world",
+      "category": "material-items-raw",
+      "variant": "world",
+      "role": "world",
+      "kind": "item-world",
+      "density": "2x",
+      "densityScale": 2,
+      "cellRect": {
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 784,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 784,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.copper-ore.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.copper-ore.world.contact-shadow.png",
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "sourceHash": "4cc81e35f50e22ae2d501c601c63f858ea2750ea23e1298032d7f1b1be4f926f",
+      "shadowHash": "73d55046bb55015d3b39f7ebce8034b1c2854338637e4d908528b456e25f838b",
+      "bodyFrameHash": "d533acefa259adbcff106d11b6a68492b9962c917b7c3f57ffb7248441a8dfba",
+      "contactShadowFrameHash": "a20019ad07b2337224202c848329e1457f922639bcd010036861f80e28653d16",
+      "framePairHash": "51fd2569c81d35a9a800fff07928ab2c177f54171e7686100ffdc54eb07f33c3",
+      "contentHash": "d533acefa259adbcff106d11b6a68492b9962c917b7c3f57ffb7248441a8dfba",
+      "packedFrameHash": "51fd2569c81d35a9a800fff07928ab2c177f54171e7686100ffdc54eb07f33c3",
+      "bodyAlphaBounds": [
+        50,
+        32,
+        177,
+        189
+      ],
+      "contactShadowAlphaBounds": [
+        52,
+        84,
+        184,
+        150
+      ],
+      "alphaBoundsSpace": "frame-local",
+      "sourceMasterTo2x": true,
+      "upscaleFrom1x": false,
+      "cargoDisplayLogicalPx": [
+        20,
+        24
+      ],
+      "visualVariant": "world",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "frameId": "asset.item.gold-ore.icon.icon",
+      "stableAssetId": "asset.item.gold-ore.icon",
+      "canonicalId": "item.gold-ore",
+      "contentAssetSetId": "asset.item.gold-ore.icon",
+      "category": "material-items-raw",
+      "variant": "icon",
+      "role": "icon",
+      "kind": "item-icon",
+      "density": "2x",
+      "densityScale": 2,
+      "cellRect": {
+        "x": 0,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 72,
+        "y": 328,
+        "w": 112,
+        "h": 112
+      },
+      "contactShadowFrameRect": null,
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.gold-ore.icon.body.png",
+      "shadowMaster": null,
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "sourceHash": "5241ec943574cc3bb8c85c7c30669772d8cf5ba5aeb9ba890895b6204bf414b7",
+      "shadowHash": null,
+      "bodyFrameHash": "53401d7be83b65d822e8423914228ee1e38685552ca81e61ee1aced611462758",
+      "contactShadowFrameHash": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03",
+      "framePairHash": "57c7eee86476c6f77b7fee2555a67d40e12cab9eb6072b95d5dbf70b1862a5ee",
+      "contentHash": "53401d7be83b65d822e8423914228ee1e38685552ca81e61ee1aced611462758",
+      "packedFrameHash": "57c7eee86476c6f77b7fee2555a67d40e12cab9eb6072b95d5dbf70b1862a5ee",
+      "bodyAlphaBounds": [
+        28,
+        24,
+        85,
+        88
+      ],
+      "contactShadowAlphaBounds": null,
+      "alphaBoundsSpace": "frame-local",
+      "sourceMasterTo2x": true,
+      "upscaleFrom1x": false,
+      "cargoDisplayLogicalPx": null,
+      "visualVariant": "icon",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "frameId": "asset.item.gold-ore.world.world",
+      "stableAssetId": "asset.item.gold-ore.world",
+      "canonicalId": "item.gold-ore",
+      "contentAssetSetId": "asset.item.gold-ore.world",
+      "category": "material-items-raw",
+      "variant": "world",
+      "role": "world",
+      "kind": "item-world",
+      "density": "2x",
+      "densityScale": 2,
+      "cellRect": {
+        "x": 256,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 272,
+        "y": 272,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 272,
+        "y": 272,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.gold-ore.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.gold-ore.world.contact-shadow.png",
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "sourceHash": "b7cbe6935a8f27ab04c3811c32496c625f95069f9510475dbf713a56715fdcd3",
+      "shadowHash": "c2c251ed5f64e7cb1a61aaafb3f8ca08679db47b87828f7b579a4a766d74864f",
+      "bodyFrameHash": "150210ab0d2d6b8d8dc5d5334634bb0c0877b5d7d675ee3eb87a7dfbeac92bc6",
+      "contactShadowFrameHash": "1259a7bc9c3ab79f54655b6d284d047154ece02ae9c4710344ac67f77c85fd8e",
+      "framePairHash": "a84840d39d112e6e89fba8f9eb6468248a928da27ede0231b42069f007c1b605",
+      "contentHash": "150210ab0d2d6b8d8dc5d5334634bb0c0877b5d7d675ee3eb87a7dfbeac92bc6",
+      "packedFrameHash": "a84840d39d112e6e89fba8f9eb6468248a928da27ede0231b42069f007c1b605",
+      "bodyAlphaBounds": [
+        52,
+        56,
+        172,
+        170
+      ],
+      "contactShadowAlphaBounds": [
+        54,
+        93,
+        179,
+        142
+      ],
+      "alphaBoundsSpace": "frame-local",
+      "sourceMasterTo2x": true,
+      "upscaleFrom1x": false,
+      "cargoDisplayLogicalPx": [
+        20,
+        24
+      ],
+      "visualVariant": "world",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "frameId": "asset.item.iron-ore.icon.icon",
+      "stableAssetId": "asset.item.iron-ore.icon",
+      "canonicalId": "item.iron-ore",
+      "contentAssetSetId": "asset.item.iron-ore.icon",
+      "category": "material-items-raw",
+      "variant": "icon",
+      "role": "icon",
+      "kind": "item-icon",
+      "density": "2x",
+      "densityScale": 2,
+      "cellRect": {
+        "x": 512,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 584,
+        "y": 328,
+        "w": 112,
+        "h": 112
+      },
+      "contactShadowFrameRect": null,
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.iron-ore.icon.body.png",
+      "shadowMaster": null,
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "sourceHash": "24d915562b99200dbce5e09b57802f39f14590d1353f2e618e811d22c6c68a3e",
+      "shadowHash": null,
+      "bodyFrameHash": "8c52845324aa84baf5b3129a087ba6a613f956071f18e9bcab952a98cb6e6fc8",
+      "contactShadowFrameHash": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03",
+      "framePairHash": "9551675515e04b394f451c8802f3e6756d63f960bb447b1beefec4d0f60906d0",
+      "contentHash": "8c52845324aa84baf5b3129a087ba6a613f956071f18e9bcab952a98cb6e6fc8",
+      "packedFrameHash": "9551675515e04b394f451c8802f3e6756d63f960bb447b1beefec4d0f60906d0",
+      "bodyAlphaBounds": [
+        11,
+        10,
+        102,
+        102
+      ],
+      "contactShadowAlphaBounds": null,
+      "alphaBoundsSpace": "frame-local",
+      "sourceMasterTo2x": true,
+      "upscaleFrom1x": false,
+      "cargoDisplayLogicalPx": null,
+      "visualVariant": "icon",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "frameId": "asset.item.iron-ore.world.world",
+      "stableAssetId": "asset.item.iron-ore.world",
+      "canonicalId": "item.iron-ore",
+      "contentAssetSetId": "asset.item.iron-ore.world",
+      "category": "material-items-raw",
+      "variant": "world",
+      "role": "world",
+      "kind": "item-world",
+      "density": "2x",
+      "densityScale": 2,
+      "cellRect": {
+        "x": 768,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 784,
+        "y": 272,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 784,
+        "y": 272,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.iron-ore.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.iron-ore.world.contact-shadow.png",
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "sourceHash": "260c222e916f360c4c258b056f54518243bc23090cd9809dbd9416efe801a931",
+      "shadowHash": "dac5be518a6d2916023f6ec50cbf1e712c62657a4a2403b5193244f9bf051e2c",
+      "bodyFrameHash": "0f8aa614d64564a119f5a429b578adf4ec9526254f4a9409230ee9c9700c6c59",
+      "contactShadowFrameHash": "77cfac9aa29cfb4b734756464e20b92642106191787c7f3c16804b467ef13d3a",
+      "framePairHash": "f6d9963f642ceaf34e26e766550bbb92fc696ed073586e7ff5565bc983548359",
+      "contentHash": "0f8aa614d64564a119f5a429b578adf4ec9526254f4a9409230ee9c9700c6c59",
+      "packedFrameHash": "f6d9963f642ceaf34e26e766550bbb92fc696ed073586e7ff5565bc983548359",
+      "bodyAlphaBounds": [
+        36,
+        33,
+        194,
+        186
+      ],
+      "contactShadowAlphaBounds": [
+        38,
+        84,
+        201,
+        149
+      ],
+      "alphaBoundsSpace": "frame-local",
+      "sourceMasterTo2x": true,
+      "upscaleFrom1x": false,
+      "cargoDisplayLogicalPx": [
+        20,
+        24
+      ],
+      "visualVariant": "world",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "frameId": "asset.item.wood-plank.icon.icon",
+      "stableAssetId": "asset.item.wood-plank.icon",
+      "canonicalId": "item.wood-plank",
+      "contentAssetSetId": "asset.item.wood-plank.icon",
+      "category": "material-items-raw",
+      "variant": "icon",
+      "role": "icon",
+      "kind": "item-icon",
+      "density": "2x",
+      "densityScale": 2,
+      "cellRect": {
+        "x": 0,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 72,
+        "y": 584,
+        "w": 112,
+        "h": 112
+      },
+      "contactShadowFrameRect": null,
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood-plank.icon.body.png",
+      "shadowMaster": null,
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "sourceHash": "14e8c392898fd4248fbd3186a3909a60afbdbc19d4f0d1a4f9aa02080505cee2",
+      "shadowHash": null,
+      "bodyFrameHash": "2e2cdf00f567e5f6d3667abad0e103b1f0105cb821052c74355fb168f174a6dc",
+      "contactShadowFrameHash": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03",
+      "framePairHash": "f0f4ca0538c4291b5348affd2d189ae3c17f9dfcfccb3716a3e365e3163c9e74",
+      "contentHash": "2e2cdf00f567e5f6d3667abad0e103b1f0105cb821052c74355fb168f174a6dc",
+      "packedFrameHash": "f0f4ca0538c4291b5348affd2d189ae3c17f9dfcfccb3716a3e365e3163c9e74",
+      "bodyAlphaBounds": [
+        11,
+        25,
+        101,
+        87
+      ],
+      "contactShadowAlphaBounds": null,
+      "alphaBoundsSpace": "frame-local",
+      "sourceMasterTo2x": true,
+      "upscaleFrom1x": false,
+      "cargoDisplayLogicalPx": null,
+      "visualVariant": "icon",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "frameId": "asset.item.wood-plank.world.world",
+      "stableAssetId": "asset.item.wood-plank.world",
+      "canonicalId": "item.wood-plank",
+      "contentAssetSetId": "asset.item.wood-plank.world",
+      "category": "material-items-raw",
+      "variant": "world",
+      "role": "world",
+      "kind": "item-world",
+      "density": "2x",
+      "densityScale": 2,
+      "cellRect": {
+        "x": 256,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 272,
+        "y": 528,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 272,
+        "y": 528,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood-plank.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood-plank.world.contact-shadow.png",
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "sourceHash": "46aeb3797e345a4f720bc013b677e24d7ba04abe27c4636cd1b02168542d07cb",
+      "shadowHash": "93dda973538ec4ef5e62168a4d5efb4f448a705e14b4f209ee8183b4d737be3d",
+      "bodyFrameHash": "78cbe5c8fe78bce0786f36aae8f9cf7d3e2972831a31ef32c0d51999b8858b99",
+      "contactShadowFrameHash": "3a2778264158482a83ffd33c6a857beafad3422f5da08659450bd5f8ed9e788b",
+      "framePairHash": "d2fe26cad02da7c0e80cb0bb3187c72aa9a36c12b6c7879799444fdc5695fb5b",
+      "contentHash": "78cbe5c8fe78bce0786f36aae8f9cf7d3e2972831a31ef32c0d51999b8858b99",
+      "packedFrameHash": "d2fe26cad02da7c0e80cb0bb3187c72aa9a36c12b6c7879799444fdc5695fb5b",
+      "bodyAlphaBounds": [
+        37,
+        51,
+        192,
+        170
+      ],
+      "contactShadowAlphaBounds": [
+        40,
+        92,
+        199,
+        142
+      ],
+      "alphaBoundsSpace": "frame-local",
+      "sourceMasterTo2x": true,
+      "upscaleFrom1x": false,
+      "cargoDisplayLogicalPx": [
+        20,
+        24
+      ],
+      "visualVariant": "world",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "frameId": "asset.item.wood.icon.icon",
+      "stableAssetId": "asset.item.wood.icon",
+      "canonicalId": "item.wood",
+      "contentAssetSetId": "asset.item.wood.icon",
+      "category": "material-items-raw",
+      "variant": "icon",
+      "role": "icon",
+      "kind": "item-icon",
+      "density": "2x",
+      "densityScale": 2,
+      "cellRect": {
+        "x": 512,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 584,
+        "y": 584,
+        "w": 112,
+        "h": 112
+      },
+      "contactShadowFrameRect": null,
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood.icon.body.png",
+      "shadowMaster": null,
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "sourceHash": "911c18cff3913339c79f85e9454f87e15598b7540a17ce25f55786b5e62e6347",
+      "shadowHash": null,
+      "bodyFrameHash": "941e4853ed9bfbf02b64ba17ae04009fb6cd8973612dd6c3e17e46e1e838d722",
+      "contactShadowFrameHash": "14f1295396e497999b3c0ef74d2dd06187bbfcd45bbcfaa56bea239208e7bb03",
+      "framePairHash": "c4313e533e7f328f3b20c48000a4feacb141d69d2bd056fcf43a31dc4930c092",
+      "contentHash": "941e4853ed9bfbf02b64ba17ae04009fb6cd8973612dd6c3e17e46e1e838d722",
+      "packedFrameHash": "c4313e533e7f328f3b20c48000a4feacb141d69d2bd056fcf43a31dc4930c092",
+      "bodyAlphaBounds": [
+        22,
+        22,
+        91,
+        88
+      ],
+      "contactShadowAlphaBounds": null,
+      "alphaBoundsSpace": "frame-local",
+      "sourceMasterTo2x": true,
+      "upscaleFrom1x": false,
+      "cargoDisplayLogicalPx": null,
+      "visualVariant": "icon",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    },
+    {
+      "frameId": "asset.item.wood.world.world",
+      "stableAssetId": "asset.item.wood.world",
+      "canonicalId": "item.wood",
+      "contentAssetSetId": "asset.item.wood.world",
+      "category": "material-items-raw",
+      "variant": "world",
+      "role": "world",
+      "kind": "item-world",
+      "density": "2x",
+      "densityScale": 2,
+      "cellRect": {
+        "x": 768,
+        "y": 512,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 784,
+        "y": 528,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 784,
+        "y": 528,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood.world.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.wood.world.contact-shadow.png",
+      "sourceMasterSize": [
+        1024,
+        1024
+      ],
+      "sourceHash": "f7e5d478d7805d6bab2f2a48544e3ded6e345f9cc3d778d7592d58877da6dc4f",
+      "shadowHash": "a343a04994d12c5446460c345b6bb9e9fbc6a13b1957adc7fe2aa98ef78801ff",
+      "bodyFrameHash": "1108e590a762c17cccc1edcc7504193b897835153a1b51d86cac47e10d74011c",
+      "contactShadowFrameHash": "9389673bbecbeefd1986c34f9324e5d22fd94c363d00189b9490e76d3b5f59ec",
+      "framePairHash": "a12946d35aab965068c00b098b64762b4f2b93ff3d9292a2434ed3a9a8c537a2",
+      "contentHash": "1108e590a762c17cccc1edcc7504193b897835153a1b51d86cac47e10d74011c",
+      "packedFrameHash": "a12946d35aab965068c00b098b64762b4f2b93ff3d9292a2434ed3a9a8c537a2",
+      "bodyAlphaBounds": [
+        41,
+        47,
+        181,
+        170
+      ],
+      "contactShadowAlphaBounds": [
+        44,
+        90,
+        189,
+        143
+      ],
+      "alphaBoundsSpace": "frame-local",
+      "sourceMasterTo2x": true,
+      "upscaleFrom1x": false,
+      "cargoDisplayLogicalPx": [
+        20,
+        24
+      ],
+      "visualVariant": "world",
+      "legacyAliasRelationship": "Content item iconAssetId/worldAssetId",
+      "provenance": "items-ui handoff P0 material pair; current Content item ID",
+      "currentAuthority": true
+    }
+  ],
+  "frameCount": 12,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false
+}

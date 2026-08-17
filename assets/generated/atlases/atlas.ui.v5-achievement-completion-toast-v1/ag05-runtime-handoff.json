@@ -1,0 +1,1108 @@
+{
+  "schemaVersion": 1,
+  "handoffId": "ag06-2-to-ag05-v5-achievement-completion-toast-v1-joint-repair-freeze",
+  "familyId": "v5-achievement-completion-toast-v1",
+  "status": "FROZEN_ORIGINAL_FAMILY_JOINT_REPAIRED",
+  "ag05Consumable": true,
+  "runtimePublication": false,
+  "freezeVerdict": {
+    "decision": "ORIGINAL_FAMILY_JOINT_REPAIRED",
+    "owner": "AG-06-2",
+    "date": "2026-08-15",
+    "runtimeIntegrationClaimed": false,
+    "reason": "The Civilization Chronicle visual family remains authoritative, but the shell's former closed circular opening and the DPR2 use of 1x source-pixel slices produced a visible badge-to-body capsule and duplicate outline. This same-family repair removes the shell ring, starts the ivory body behind the independent frontmost badge, and freezes density-specific source-pixel slices while keeping CSS border widths logical.",
+    "reviewedAgainst": [
+      "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-hud-v1/qa/chronicle-hud-runtime-slices-contact-sheet-1920x1080.png",
+      "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/qa/tech-tree-runtime-cutouts-contact-sheet-1920x1080.png",
+      "assets/source/sprites/v5-achievement-completion-toast-ui-review-v1/reference-captures/current-play-hud-1920x1080.png",
+      "assets/source/sprites/v5-achievement-completion-toast-ui-review-v1/reference-captures/current-technology-tree-1920x1080.png",
+      "assets/source/sprites/v5-achievement-completion-toast-ui-review-v1/reference-captures/current-chronicle-1920x1080.png"
+    ]
+  },
+  "publicationSemantics": {
+    "runtimePublication=false": "This family has not yet been wired into the Web Runtime; it is not a rejection or asset-readiness failure.",
+    "ag05Consumable=true": "This asset batch, manifest and metadata are complete and ready for AG-05 to consume."
+  },
+  "scope": "runtime-asset-only-no-web-sim-content-or-save-changes",
+  "runtimeLayoutAuthority": {
+    "path": "assets/manifests/v5-achievement-completion-toast-v1.json",
+    "jsonPointer": "#/runtimeLayoutContract",
+    "manifestWins": true,
+    "contract": {
+      "authority": "assets/manifests/v5-achievement-completion-toast-v1.json#/runtimeLayoutContract",
+      "units": "CSS-px-at-1x-logical-density",
+      "stack": {
+        "position": "absolute",
+        "inset": 0,
+        "zIndexWithinHudPresentationPlane": 41,
+        "pointerEvents": "none",
+        "visibleToastCount": 1
+      },
+      "anchor": {
+        "inlineStart": "50%",
+        "blockStartFallbackPx": 76,
+        "transform": "translateX(-50%)",
+        "dynamicBlockStart": "max(76px, targetHudSafeBlockEndPx + 12px)",
+        "fallbackSafeBox1920x1080": [
+          740,
+          76,
+          1180,
+          172
+        ],
+        "collisionPolicy": "Suppress the celebration when the Runtime cannot place the complete 440x96 pane without covering the resource strip, solar calendar or current target, top-right controls, civilization panel, minimap, action dock or lower-right notification. Never suppress or discard the Chronicle record."
+      },
+      "pane": {
+        "preferredInlineSizePx": 440,
+        "minimumInlineSizePx": 320,
+        "blockSizePx": 96,
+        "maxInlineSizeCss": "min(440px, calc(100vw - 32px))",
+        "minimumSupportedViewportInlinePx": 352,
+        "boxSizing": "border-box",
+        "overflow": "visible",
+        "fontFamily": "var(--v5-ui-font, Inter, 'Noto Sans SC', system-ui, sans-serif)",
+        "textDirection": "inherit",
+        "pointerEvents": "none"
+      },
+      "nineSlice": {
+        "frameId": "ui.achievement-toast.frame.shell",
+        "manifestInsetOrder": "left-top-right-bottom",
+        "manifestInsetsPx": [
+          96,
+          24,
+          32,
+          24
+        ],
+        "cssBorderImageSliceOrder": "top-right-bottom-left",
+        "cssBorderImageSliceSourcePxByDensity": {
+          "1x": [
+            24,
+            32,
+            24,
+            96
+          ],
+          "2x": [
+            48,
+            64,
+            48,
+            192
+          ]
+        },
+        "cssBorderImageWidthLogicalPx": [
+          24,
+          32,
+          24,
+          96
+        ],
+        "densityProjectionRule": "Multiply every unitless border-image-slice source-pixel value by the selected source density. Never multiply border-image-width; it remains CSS logical px.",
+        "fillCenter": true,
+        "repeat": "stretch",
+        "cornerScaling": "forbidden",
+        "densitySelection": "Render @1x at devicePixelRatio <= 1 and @2x above 1. @1x uses border-image-slice: 24 32 24 96 fill; @2x uses border-image-slice: 48 64 48 192 fill. Both use border-image-width: 24px 32px 24px 96px."
+      },
+      "layersBackToFront": [
+        {
+          "role": "shell",
+          "frameId": "ui.achievement-toast.frame.shell",
+          "topLeft": [
+            0,
+            0
+          ],
+          "size": [
+            440,
+            96
+          ]
+        },
+        {
+          "role": "badge-base",
+          "frameId": "ui.achievement-toast.badge.base",
+          "topLeft": [
+            8,
+            8
+          ],
+          "size": [
+            80,
+            80
+          ]
+        },
+        {
+          "role": "badge-accent",
+          "frameId": "ui.achievement-toast.mask.badge-accent",
+          "topLeft": [
+            8,
+            8
+          ],
+          "size": [
+            80,
+            80
+          ]
+        },
+        {
+          "role": "badge-icon",
+          "source": "authoritative badgeAssetId when available; otherwise an explicitly mapped category glyph; otherwise the neutral generic completion diamond",
+          "topLeft": [
+            28,
+            28
+          ],
+          "size": [
+            40,
+            40
+          ]
+        },
+        {
+          "role": "completion-halo",
+          "normalFrameId": "ui.achievement-toast.completion.halo",
+          "reducedMotionFrameId": "ui.achievement-toast.completion.static",
+          "topLeft": [
+            8,
+            8
+          ],
+          "size": [
+            80,
+            80
+          ]
+        },
+        {
+          "role": "completion-halo-accent",
+          "frameId": "ui.achievement-toast.mask.halo-accent",
+          "topLeft": [
+            8,
+            8
+          ],
+          "size": [
+            80,
+            80
+          ]
+        },
+        {
+          "role": "accent-rail",
+          "frameId": "ui.achievement-toast.mask.rail-accent",
+          "topLeft": [
+            104,
+            74
+          ],
+          "size": [
+            176,
+            8
+          ],
+          "nineSliceInsetsPx": [
+            12,
+            2,
+            12,
+            2
+          ]
+        },
+        {
+          "role": "status-mark",
+          "frameId": "ui.achievement-toast.completion.mote",
+          "topLeft": [
+            104,
+            13
+          ],
+          "size": [
+            14,
+            14
+          ]
+        },
+        {
+          "role": "code-owned-copy",
+          "insets": [
+            104,
+            14,
+            20,
+            14
+          ]
+        }
+      ],
+      "copy": {
+        "gridRowsPx": [
+          12,
+          36,
+          14
+        ],
+        "rowGapPx": 2,
+        "status": {
+          "localizedCopy": {
+            "zhCN": "成就已完成",
+            "en": "Achievement completed"
+          },
+          "fontSizePx": 10,
+          "lineHeightPx": 12,
+          "fontWeight": 800,
+          "letterSpacingEm": 0.08,
+          "markToTextGapPx": 6,
+          "textInlineStartPx": 124,
+          "colorToken": "graphite"
+        },
+        "title": {
+          "fontSizePx": 16,
+          "lineHeightPx": 18,
+          "fontWeight": 800,
+          "maxLines": 2,
+          "minimumFontSizePx": 16,
+          "overflow": "line-clamp-2",
+          "colorToken": "graphiteDark"
+        },
+        "metadata": {
+          "fontSizePx": 11,
+          "lineHeightPx": 14,
+          "fontWeight": 600,
+          "singleLine": true,
+          "itemGapPx": 6,
+          "categoryFontWeight": 700,
+          "eraFontWeight": 600,
+          "categoryPreferredMaxInlinePx": 104,
+          "eraPreferredMaxInlinePx": 76,
+          "countInlineStartGapPx": 8,
+          "countFontWeight": 800,
+          "countFontVariantNumeric": "tabular-nums",
+          "summaryOverflow": "ellipsis-first",
+          "tagOverflow": "ellipsis-after-summary-is-removed",
+          "colorToken": "graphite"
+        }
+      },
+      "contentVariants": {
+        "single": {
+          "title": "authoritative localized row label",
+          "metadataOrder": [
+            "category-label",
+            "era-label",
+            "chronicle-summary"
+          ],
+          "count": null,
+          "chronicleSummary": "single-line; ellipsize before category or era"
+        },
+        "twoToFour": {
+          "title": "first authoritative localized row label in sequenceInTick order",
+          "metadataOrder": [
+            "first-item-category-label",
+            "first-item-era-label",
+            "additional-count"
+          ],
+          "countFormat": {
+            "zhCN": "另有 {count} 项",
+            "en": "{count} more"
+          },
+          "chronicleSummary": "omitted"
+        },
+        "moreThanFour": {
+          "titleFormat": {
+            "zhCN": "本次完成 {count} 项成就",
+            "en": "{count} achievements completed"
+          },
+          "metadataCopy": {
+            "zhCN": "已写入个人纪元志",
+            "en": "Recorded in the Chronicle"
+          },
+          "categoryAndEra": "omitted-because-the-group-may-mix-categories-and-eras",
+          "countFormat": "x{count}",
+          "enumeration": "forbidden"
+        },
+        "hiddenCompleted": {
+          "precondition": "The paired authoritative completed snapshot row discloses the localized title, category and era after completion.",
+          "status": "same fixed achievement-completed status",
+          "title": "authoritative disclosed localized row label",
+          "metadataOrder": [
+            "hidden-chronicle-category-label",
+            "era-label",
+            "chronicle-summary"
+          ],
+          "badge": "authoritative badgeAssetId if disclosed; otherwise explicit hidden-category glyph; otherwise neutral generic completion diamond",
+          "noPreCompletionLeak": true
+        },
+        "hiddenUndisclosedOrUnknown": {
+          "title": {
+            "zhCN": "新成就已记录",
+            "en": "New achievement recorded"
+          },
+          "metadata": {
+            "zhCN": "详情暂不可用",
+            "en": "Details unavailable"
+          },
+          "badge": "neutral generic completion diamond",
+          "forbidden": [
+            "local-catalog-title-lookup",
+            "category-inference",
+            "era-inference",
+            "hidden-condition-disclosure"
+          ]
+        }
+      },
+      "tint": {
+        "bodyFramesTinted": false,
+        "maskMode": "alpha",
+        "maskRepeat": "no-repeat",
+        "blendMode": "normal",
+        "defaultAccentToken": "neutralDefault",
+        "defaultAccentHex": "#B38A50",
+        "maskOpacity": {
+          "ui.achievement-toast.mask.badge-accent": 0.78,
+          "ui.achievement-toast.mask.halo-accent": 0.42,
+          "ui.achievement-toast.mask.rail-accent": 0.72,
+          "ui.achievement-toast.mask.motes-accent": 0
+        },
+        "motesV1RuntimePolicy": "disabled; no particle field",
+        "allowedAccentResolution": "explicit approved category, era or future presentation-tier token only",
+        "fallback": "tokens.neutralDefault",
+        "forbidden": [
+          "tinting-body-atlas",
+          "hue-rotate",
+          "mix-blend-mode",
+          "category-as-rarity",
+          "metric-derived-color",
+          "order-derived-tier"
+        ]
+      },
+      "responsiveAndLocalization": {
+        "primaryViewport": [
+          1920,
+          1080
+        ],
+        "zoom200EffectiveViewport": [
+          960,
+          540
+        ],
+        "titleAlways16Px": true,
+        "titleMaxLines": 2,
+        "metadataAlwaysSingleLine": true,
+        "zhCN": "Keep category and era before Chronicle text; clamp the title to two lines and ellipsize the Chronicle text first.",
+        "en": "Do not shrink the title below 16px; clamp it to two lines and ellipsize Chronicle text before category, era or count.",
+        "screenReader": "Retain the complete authoritative title, category, era, Chronicle sentence and count in one atomic announcement even when visual text is clamped.",
+        "belowMinimumViewport": "Suppress celebration below 352 CSS px inline viewport instead of scaling below the 320px nine-slice minimum."
+      },
+      "cssCustomPropertySources": {
+        "--achievement-toast-accent": "tokens.neutralDefault or an explicit approved accent map",
+        "--achievement-toast-ivory": "tokens.ivory",
+        "--achievement-toast-ivory-highlight": "tokens.ivoryHighlight",
+        "--achievement-toast-sand": "tokens.sand",
+        "--achievement-toast-ink": "tokens.graphiteDark",
+        "--achievement-toast-muted": "tokens.graphite",
+        "--achievement-toast-safe-top": "Runtime safe-area projection; fallback 76px"
+      },
+      "assetFailureFallback": "Keep a code-owned neutral 440x96 shell with identical copy geometry; omit all image and tint layers; never hide the authoritative Chronicle record."
+    }
+  },
+  "consumerPaths": {
+    "manifest": {
+      "path": "assets/manifests/v5-achievement-completion-toast-v1.json",
+      "sha256": "0f71612952ae78aadfc037a387e6c90a6a02fcd991996ee63eb56364f5227449"
+    },
+    "bodyAtlas1x": {
+      "path": "assets/generated/atlases/atlas.ui.v5-achievement-completion-toast-v1/body@1x.png",
+      "sha256": "76cdd9bf2243f6a3a9a70b804c53fd5ec25756ec80040c4c9af8f1c338d72a87"
+    },
+    "bodyAtlas2x": {
+      "path": "assets/generated/atlases/atlas.ui.v5-achievement-completion-toast-v1/body@2x.png",
+      "sha256": "41cc82d6fbc4fecf14a281b5502ecac06a96eb40b532368eb2350ea8334022f1"
+    },
+    "maskAtlas1x": {
+      "path": "assets/generated/atlases/atlas.ui.v5-achievement-completion-toast-v1/mask@1x.png",
+      "sha256": "11146baa8153822c4a70e19debba6e191dc1d6b9b20e0b12e96522289f3da27d"
+    },
+    "maskAtlas2x": {
+      "path": "assets/generated/atlases/atlas.ui.v5-achievement-completion-toast-v1/mask@2x.png",
+      "sha256": "1eadb49f498a402d10f1da7fe2a8b67d452720bd513cafe7b8754501d7f263d4"
+    },
+    "frameData": {
+      "path": "assets/generated/atlases/atlas.ui.v5-achievement-completion-toast-v1/frame-data.json",
+      "sha256": "0b0b2ce32f243339aeefe5508e172201addd7703d5830be5e2feba7a1374a209"
+    },
+    "qaReport": {
+      "path": "assets/generated/atlases/atlas.ui.v5-achievement-completion-toast-v1/qa-report.json",
+      "sha256": "52242d481b46a63033db0ec7fa6b15946a1c12d47ece9a001cb3e921eb74c511",
+      "status": "PASS"
+    },
+    "contactSheet": {
+      "path": "assets/generated/atlases/atlas.ui.v5-achievement-completion-toast-v1/qa/achievement-toast-runtime-cutouts-contact-sheet-1920x1080.png",
+      "sha256": "d461d6f862883d367e6e7067601a7459d6003dd550b261291783b1455031dad3"
+    },
+    "safeAreaEvidence": {
+      "path": "assets/generated/atlases/atlas.ui.v5-achievement-completion-toast-v1/qa/achievement-toast-safe-area-1920x1080.png",
+      "sha256": "49a58066a80710721b71ba88fbdaf685edade8d423409b9247444ba74819d4c1"
+    },
+    "currentRuntimeOverlay1920x1080": {
+      "path": "assets/generated/atlases/atlas.ui.v5-achievement-completion-toast-v1/qa/achievement-toast-current-runtime-overlay-1920x1080.png",
+      "sha256": "3e6d26878af3fe93c3c6933857f16968207fd206efda3abba6fa34dd41c8d8ee"
+    },
+    "joint320And440Dpr1And2": {
+      "path": "assets/generated/atlases/atlas.ui.v5-achievement-completion-toast-v1/qa/achievement-toast-joint-320-440-dpr1-2.png",
+      "sha256": "cc9e41bda450a71186c8b55d8d9be6e55dc6299c0f51c3526113c005a56ee9b1"
+    },
+    "hashLedger": {
+      "path": "assets/generated/atlases/atlas.ui.v5-achievement-completion-toast-v1/hash-ledger.json"
+    }
+  },
+  "stableAssetIds": {
+    "frame": [
+      "ui.achievement-toast.frame.shell"
+    ],
+    "badge": [
+      "ui.achievement-toast.badge.base"
+    ],
+    "completion": [
+      "ui.achievement-toast.completion.halo",
+      "ui.achievement-toast.completion.motes",
+      "ui.achievement-toast.completion.mote",
+      "ui.achievement-toast.completion.static"
+    ],
+    "accentBody": [
+      "ui.achievement-toast.accent.rail"
+    ],
+    "tintMasks": [
+      "ui.achievement-toast.mask.badge-accent",
+      "ui.achievement-toast.mask.halo-accent",
+      "ui.achievement-toast.mask.motes-accent",
+      "ui.achievement-toast.mask.rail-accent"
+    ]
+  },
+  "geometryAndAtlas": {
+    "viewportCssPx": [
+      1920,
+      1080
+    ],
+    "centerX": 960,
+    "fallbackTopY": 76,
+    "fallbackSafeBox": [
+      740,
+      76,
+      1180,
+      172
+    ],
+    "maximumToastLogicalSize": [
+      440,
+      96
+    ],
+    "minimumToastLogicalSize": [
+      320,
+      96
+    ],
+    "frameNineSliceInsetsLogicalLTRB": [
+      96,
+      24,
+      32,
+      24
+    ],
+    "borderImageSliceSourcePxTRBLByDensity": {
+      "1x": [
+        24,
+        32,
+        24,
+        96
+      ],
+      "2x": [
+        48,
+        64,
+        48,
+        192
+      ]
+    },
+    "borderImageWidthLogicalPxTRBL": [
+      24,
+      32,
+      24,
+      96
+    ],
+    "frameAnchor": [
+      0.5,
+      0.0
+    ],
+    "badgeSlotCenter": [
+      48,
+      48
+    ],
+    "badgeSlotSize": [
+      80,
+      80
+    ],
+    "badgeTopLeft": [
+      8,
+      8
+    ],
+    "badgeVisualRightX": 88,
+    "badgeIconSafeBoxWithinBadge": [
+      20,
+      20,
+      60,
+      60
+    ],
+    "contentSafeBox": [
+      104,
+      14,
+      420,
+      82
+    ],
+    "copyInlineStartX": 104,
+    "badgeToCopyGapPx": 16,
+    "minimumBadgeToCopyGapPx": 12,
+    "shellBodyOverlapStartX": 48,
+    "shellIndependentClosedRing": false,
+    "atlasPaddingLogicalPx": 4,
+    "atlasExtrusionLogicalPx": 4,
+    "densities": [
+      1,
+      2
+    ],
+    "frameRotation": false,
+    "straightAlpha": true,
+    "runtimeSafeAreaOwnsPosition": true,
+    "futureTargetHudOffsetPx": 12,
+    "zIndexWithinHudPresentationPlane": 41,
+    "visibleToastCount": 1,
+    "minimumSupportedViewportInlinePx": 352
+  },
+  "contentAndType": {
+    "gridRowsPx": [
+      12,
+      36,
+      14
+    ],
+    "rowGapPx": 2,
+    "status": {
+      "localizedCopy": {
+        "zhCN": "成就已完成",
+        "en": "Achievement completed"
+      },
+      "fontSizePx": 10,
+      "lineHeightPx": 12,
+      "fontWeight": 800,
+      "letterSpacingEm": 0.08,
+      "markToTextGapPx": 6,
+      "textInlineStartPx": 124,
+      "colorToken": "graphite"
+    },
+    "title": {
+      "fontSizePx": 16,
+      "lineHeightPx": 18,
+      "fontWeight": 800,
+      "maxLines": 2,
+      "minimumFontSizePx": 16,
+      "overflow": "line-clamp-2",
+      "colorToken": "graphiteDark"
+    },
+    "metadata": {
+      "fontSizePx": 11,
+      "lineHeightPx": 14,
+      "fontWeight": 600,
+      "singleLine": true,
+      "itemGapPx": 6,
+      "categoryFontWeight": 700,
+      "eraFontWeight": 600,
+      "categoryPreferredMaxInlinePx": 104,
+      "eraPreferredMaxInlinePx": 76,
+      "countInlineStartGapPx": 8,
+      "countFontWeight": 800,
+      "countFontVariantNumeric": "tabular-nums",
+      "summaryOverflow": "ellipsis-first",
+      "tagOverflow": "ellipsis-after-summary-is-removed",
+      "colorToken": "graphite"
+    }
+  },
+  "contentVariants": {
+    "single": {
+      "title": "authoritative localized row label",
+      "metadataOrder": [
+        "category-label",
+        "era-label",
+        "chronicle-summary"
+      ],
+      "count": null,
+      "chronicleSummary": "single-line; ellipsize before category or era"
+    },
+    "twoToFour": {
+      "title": "first authoritative localized row label in sequenceInTick order",
+      "metadataOrder": [
+        "first-item-category-label",
+        "first-item-era-label",
+        "additional-count"
+      ],
+      "countFormat": {
+        "zhCN": "另有 {count} 项",
+        "en": "{count} more"
+      },
+      "chronicleSummary": "omitted"
+    },
+    "moreThanFour": {
+      "titleFormat": {
+        "zhCN": "本次完成 {count} 项成就",
+        "en": "{count} achievements completed"
+      },
+      "metadataCopy": {
+        "zhCN": "已写入个人纪元志",
+        "en": "Recorded in the Chronicle"
+      },
+      "categoryAndEra": "omitted-because-the-group-may-mix-categories-and-eras",
+      "countFormat": "x{count}",
+      "enumeration": "forbidden"
+    },
+    "hiddenCompleted": {
+      "precondition": "The paired authoritative completed snapshot row discloses the localized title, category and era after completion.",
+      "status": "same fixed achievement-completed status",
+      "title": "authoritative disclosed localized row label",
+      "metadataOrder": [
+        "hidden-chronicle-category-label",
+        "era-label",
+        "chronicle-summary"
+      ],
+      "badge": "authoritative badgeAssetId if disclosed; otherwise explicit hidden-category glyph; otherwise neutral generic completion diamond",
+      "noPreCompletionLeak": true
+    },
+    "hiddenUndisclosedOrUnknown": {
+      "title": {
+        "zhCN": "新成就已记录",
+        "en": "New achievement recorded"
+      },
+      "metadata": {
+        "zhCN": "详情暂不可用",
+        "en": "Details unavailable"
+      },
+      "badge": "neutral generic completion diamond",
+      "forbidden": [
+        "local-catalog-title-lookup",
+        "category-inference",
+        "era-inference",
+        "hidden-condition-disclosure"
+      ]
+    }
+  },
+  "cssNineSliceAndTint": {
+    "nineSlice": {
+      "frameId": "ui.achievement-toast.frame.shell",
+      "manifestInsetOrder": "left-top-right-bottom",
+      "manifestInsetsPx": [
+        96,
+        24,
+        32,
+        24
+      ],
+      "cssBorderImageSliceOrder": "top-right-bottom-left",
+      "cssBorderImageSliceSourcePxByDensity": {
+        "1x": [
+          24,
+          32,
+          24,
+          96
+        ],
+        "2x": [
+          48,
+          64,
+          48,
+          192
+        ]
+      },
+      "cssBorderImageWidthLogicalPx": [
+        24,
+        32,
+        24,
+        96
+      ],
+      "densityProjectionRule": "Multiply every unitless border-image-slice source-pixel value by the selected source density. Never multiply border-image-width; it remains CSS logical px.",
+      "fillCenter": true,
+      "repeat": "stretch",
+      "cornerScaling": "forbidden",
+      "densitySelection": "Render @1x at devicePixelRatio <= 1 and @2x above 1. @1x uses border-image-slice: 24 32 24 96 fill; @2x uses border-image-slice: 48 64 48 192 fill. Both use border-image-width: 24px 32px 24px 96px."
+    },
+    "layersBackToFront": [
+      {
+        "role": "shell",
+        "frameId": "ui.achievement-toast.frame.shell",
+        "topLeft": [
+          0,
+          0
+        ],
+        "size": [
+          440,
+          96
+        ]
+      },
+      {
+        "role": "badge-base",
+        "frameId": "ui.achievement-toast.badge.base",
+        "topLeft": [
+          8,
+          8
+        ],
+        "size": [
+          80,
+          80
+        ]
+      },
+      {
+        "role": "badge-accent",
+        "frameId": "ui.achievement-toast.mask.badge-accent",
+        "topLeft": [
+          8,
+          8
+        ],
+        "size": [
+          80,
+          80
+        ]
+      },
+      {
+        "role": "badge-icon",
+        "source": "authoritative badgeAssetId when available; otherwise an explicitly mapped category glyph; otherwise the neutral generic completion diamond",
+        "topLeft": [
+          28,
+          28
+        ],
+        "size": [
+          40,
+          40
+        ]
+      },
+      {
+        "role": "completion-halo",
+        "normalFrameId": "ui.achievement-toast.completion.halo",
+        "reducedMotionFrameId": "ui.achievement-toast.completion.static",
+        "topLeft": [
+          8,
+          8
+        ],
+        "size": [
+          80,
+          80
+        ]
+      },
+      {
+        "role": "completion-halo-accent",
+        "frameId": "ui.achievement-toast.mask.halo-accent",
+        "topLeft": [
+          8,
+          8
+        ],
+        "size": [
+          80,
+          80
+        ]
+      },
+      {
+        "role": "accent-rail",
+        "frameId": "ui.achievement-toast.mask.rail-accent",
+        "topLeft": [
+          104,
+          74
+        ],
+        "size": [
+          176,
+          8
+        ],
+        "nineSliceInsetsPx": [
+          12,
+          2,
+          12,
+          2
+        ]
+      },
+      {
+        "role": "status-mark",
+        "frameId": "ui.achievement-toast.completion.mote",
+        "topLeft": [
+          104,
+          13
+        ],
+        "size": [
+          14,
+          14
+        ]
+      },
+      {
+        "role": "code-owned-copy",
+        "insets": [
+          104,
+          14,
+          20,
+          14
+        ]
+      }
+    ],
+    "tint": {
+      "bodyFramesTinted": false,
+      "maskMode": "alpha",
+      "maskRepeat": "no-repeat",
+      "blendMode": "normal",
+      "defaultAccentToken": "neutralDefault",
+      "defaultAccentHex": "#B38A50",
+      "maskOpacity": {
+        "ui.achievement-toast.mask.badge-accent": 0.78,
+        "ui.achievement-toast.mask.halo-accent": 0.42,
+        "ui.achievement-toast.mask.rail-accent": 0.72,
+        "ui.achievement-toast.mask.motes-accent": 0
+      },
+      "motesV1RuntimePolicy": "disabled; no particle field",
+      "allowedAccentResolution": "explicit approved category, era or future presentation-tier token only",
+      "fallback": "tokens.neutralDefault",
+      "forbidden": [
+        "tinting-body-atlas",
+        "hue-rotate",
+        "mix-blend-mode",
+        "category-as-rarity",
+        "metric-derived-color",
+        "order-derived-tier"
+      ]
+    },
+    "customPropertySources": {
+      "--achievement-toast-accent": "tokens.neutralDefault or an explicit approved accent map",
+      "--achievement-toast-ivory": "tokens.ivory",
+      "--achievement-toast-ivory-highlight": "tokens.ivoryHighlight",
+      "--achievement-toast-sand": "tokens.sand",
+      "--achievement-toast-ink": "tokens.graphiteDark",
+      "--achievement-toast-muted": "tokens.graphite",
+      "--achievement-toast-safe-top": "Runtime safe-area projection; fallback 76px"
+    }
+  },
+  "tokenTable": {
+    "neutral/default": "#B38A50",
+    "category": "allowed only from snapshot row categoryId through an explicit Runtime token map",
+    "era": "allowed only from snapshot row eraId through an explicit Runtime token map",
+    "presentation-tier": "future-only; neutral/default until a public field exists",
+    "rarity": "unsupported; public contract has no rarity field and inference is forbidden",
+    "milestone": "unsupported; public contract has no milestone field and inference is forbidden",
+    "fallback": "neutral/default",
+    "notColorOnly": "status tag and authoritative localized text remain required"
+  },
+  "eventToSnapshotMapping": {
+    "authority": "@fluxloom/sim public AchievementEventEnvelope plus one complete AchievementSnapshot publication",
+    "eventFieldsAllowed": [
+      "eventId",
+      "tick",
+      "sequenceInTick",
+      "event.achievementId",
+      "event.scope",
+      "event.metricId",
+      "event.provenance"
+    ],
+    "lookup": "Find exactly one snapshot.rows entry whose achievementId equals event.event.achievementId.",
+    "requiredMatch": [
+      "row.completed is not null",
+      "row.completed.achievementId equals event.event.achievementId",
+      "row.completed.completedTick equals event.tick",
+      "row.completed.sequenceInTick equals event.sequenceInTick",
+      "row.completed.metricId equals event.event.metricId",
+      "row.completed.provenance equals event.event.provenance"
+    ],
+    "rowFieldsAllowedForPresentation": [
+      "label",
+      "chronicleText",
+      "categoryId",
+      "eraId",
+      "completed.completedTick"
+    ],
+    "scopeSource": "event.event.scope",
+    "revisionRule": "Map the drained envelopes against the same complete snapshot instance/publication; if the application projection changes revision while mapping, fail the whole group closed.",
+    "failClosed": "Unknown achievementId, missing/duplicate row, absent completion record or any mismatch uses a neutral placeholder and must not fabricate title, category, era, rarity or completion.",
+    "forbiddenAuthorities": [
+      "UI state",
+      "Pixi state",
+      "animation",
+      "audio",
+      "DOM",
+      "local counters",
+      "local completion rate"
+    ]
+  },
+  "queueContract": {
+    "groupBy": "tick",
+    "orderWithinGroup": "sequenceInTick ascending; the public contract already provides stable order",
+    "one": "badge plus first authoritative title",
+    "twoToFour": "first authoritative item plus localized additional-count text",
+    "moreThanFour": "localized summary only; do not enumerate",
+    "maximumTickGroups": 3,
+    "overflow": "collapse to localized pending-count notice without dropping Chronicle authority records"
+  },
+  "toastStateMachine": {
+    "states": [
+      "idle",
+      "suppressed",
+      "entering",
+      "visible",
+      "exiting"
+    ],
+    "normal": {
+      "enteringMs": 240,
+      "visibleMs": 4520,
+      "exitingMs": 240,
+      "totalMs": 5000,
+      "meaningIndependentOfMotion": true,
+      "enterFrom": {
+        "opacity": 0,
+        "translateYPx": -8
+      },
+      "enterTo": {
+        "opacity": 1,
+        "translateYPx": 0
+      },
+      "enterEasing": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "exitFrom": {
+        "opacity": 1,
+        "translateYPx": 0
+      },
+      "exitTo": {
+        "opacity": 0,
+        "translateYPx": 0
+      },
+      "exitEasing": "cubic-bezier(0.4, 0, 1, 1)",
+      "particles": false
+    },
+    "reducedMotion": {
+      "enterOpacityMs": 150,
+      "holdMs": 4700,
+      "exitOpacityMs": 150,
+      "totalMs": 5000,
+      "frameId": "ui.achievement-toast.completion.static",
+      "forbidden": [
+        "translation",
+        "scale",
+        "rotation",
+        "particles",
+        "flash",
+        "lift"
+      ]
+    },
+    "interaction": {
+      "pausesSimulation": false,
+      "takesFocus": false,
+      "capturesPointer": false,
+      "tabStop": false,
+      "closeButton": false,
+      "cta": false
+    }
+  },
+  "suppressionConditions": [
+    "blocking modal",
+    "era presentation",
+    "restore/import validation",
+    "first backfill"
+  ],
+  "suppressionResult": "Do not celebrate; preserve authoritative completion and unread Chronicle result.",
+  "accessibility": {
+    "announcementPerTickGroup": 1,
+    "role": "status",
+    "ariaLive": "polite",
+    "ariaAtomic": true,
+    "toastTabStop": false,
+    "silentModePreservesAllInformation": true,
+    "openChronicleUsesAppShellActionAndBindingTable": true,
+    "hardcodedJForbidden": true,
+    "detailActionFocusRule": "If a dedicated action exists, focus the detail title and restore the triggering focus on close."
+  },
+  "rollback": {
+    "operation": "Disable or remove only the achievement celebration surface and this manifest consumption.",
+    "preserve": [
+      "Sim completion",
+      "save data",
+      "AchievementSnapshot queries",
+      "Chronicle records",
+      "unread results"
+    ],
+    "mustNotChange": [
+      "packages/sim",
+      "packages/content",
+      "save schema",
+      "achievement completion semantics"
+    ],
+    "fallback": "No toast; Chronicle authority remains available."
+  },
+  "freezeChecklist": [
+    {
+      "item": 1,
+      "status": "PASS",
+      "note": "Handoff limits authority to public envelopes plus one complete snapshot and defines strict row matching/fail-closed behavior."
+    },
+    {
+      "item": 2,
+      "status": "PASS",
+      "note": "440x96 max shell, 320px minimum, repaired open-left badge joint, exact 1920x1080 safe box, and density-specific source slices are encoded as metadata."
+    },
+    {
+      "item": 3,
+      "status": "PASS",
+      "note": "Blank badge and text regions are independent; no text, number, progress or real achievement icon is baked."
+    },
+    {
+      "item": 4,
+      "status": "PASS",
+      "note": "Tick grouping, sequence order, merge tiers, three-group limit and overflow contract are frozen for AG-05."
+    },
+    {
+      "item": 5,
+      "status": "PASS",
+      "note": "5,000ms normal timing and noninteractive behavior are frozen; assets contain no close/CTA pixels."
+    },
+    {
+      "item": 6,
+      "status": "PASS",
+      "note": "A particle-free static halo is supplied for opacity-only reduced motion."
+    },
+    {
+      "item": 7,
+      "status": "PASS_WITH_AG05_GAP",
+      "note": "A11y behavior is frozen; dedicated detail-opening AppShell action/focus restoration remains AG-05 work."
+    },
+    {
+      "item": 8,
+      "status": "PASS_WITH_UPSTREAM_GAP",
+      "note": "Neutral/default and generic masks exist. Rarity, milestone and presentation-tier fields are absent and must not be inferred."
+    },
+    {
+      "item": 9,
+      "status": "PASS_WITH_AG05_GAP",
+      "note": "Rollback is isolated. Current generic count notice still requires AG-05 replacement or bypass."
+    },
+    {
+      "item": 10,
+      "status": "PASS",
+      "note": "The manifest owns one exact contract for layers, logical border widths, density-scaled source slices, badge/copy separation, tint, typography, variants, localization and reduced motion."
+    }
+  ],
+  "contractGaps": [
+    {
+      "owner": "upstream-public-contract",
+      "field": "rarity",
+      "impact": "No rarity display, filter, token or inference is permitted.",
+      "fallback": "neutral/default"
+    },
+    {
+      "owner": "upstream-public-contract",
+      "field": "milestone-or-presentation-tier",
+      "impact": "Do-not-disturb mode cannot authoritatively select only milestones and no presentation-tier token may be chosen.",
+      "fallback": "Keep milestone-only behavior unavailable or use all/silent modes; neutral/default accent."
+    },
+    {
+      "owner": "upstream-public-contract",
+      "field": "hidden-achievement-disclosure",
+      "impact": "The current executable schema exposes only visibility=revealed. The hidden-completed visual variant may be used only when a future paired completed snapshot row authoritatively discloses title, category and era.",
+      "fallback": "Use the neutral New achievement recorded / Details unavailable copy and do not query a local catalog for hidden fields."
+    },
+    {
+      "owner": "AG-05",
+      "field": "atomic achievement celebration projection",
+      "impact": "Current Runtime drains events into a generic count notice rather than publishing grouped event plus snapshot toast data.",
+      "fallback": "Retain generic count notice or disable celebration until atomic mapping exists."
+    },
+    {
+      "owner": "AG-05",
+      "field": "dedicated Chronicle detail-opening action",
+      "impact": "Toast cannot promise detail focus/trigger restoration without an application-owned action.",
+      "fallback": "Toast remains noninteractive and does not enter the Tab sequence."
+    }
+  ],
+  "referenceVsProduction": {
+    "referenceOnly": [
+      "achievement-toast-candidates-reference.png",
+      "achievement-toast-components-checkerboard-reference.png"
+    ],
+    "sourceIsolationOnly": [
+      "achievement-toast-components-chroma.png",
+      "achievement-toast-components-transparent.png"
+    ],
+    "runtimeConsumable": "Only manifest-listed generated body/mask atlas frames and frame-data.",
+    "flattenedReferenceAsRuntime": "forbidden"
+  },
+  "notes": [
+    "Load the published manifest; never deep-import imagegen source or extracted masters.",
+    "Render localized status, title, category/summary and real achievement icon above the supplied pixels.",
+    "Tint only mask.* assets through explicit category/era/future-tier token maps, with neutral/default fallback.",
+    "Do not infer completion, rarity, milestone, era or category from visual effects.",
+    "Frozen AG-06-2 verdict: the original family is retained and its shell joint is repaired; no second authority exists.",
+    "For @1x use border-image-slice: 24 32 24 96 fill; for @2x use 48 64 48 192 fill. Keep border-image-width: 24px 32px 24px 96px at both densities."
+  ]
+}

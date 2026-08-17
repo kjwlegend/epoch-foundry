@@ -1,0 +1,81 @@
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #f8f4e8;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.public-route-not-found {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: clamp(1.5rem, 7vw, 6rem);
+  color: #18231f;
+  background:
+    radial-gradient(circle at 82% 12%, rgba(239, 195, 104, 0.3), transparent 30rem),
+    #f8f4e8;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+}
+
+.public-route-not-found__eyebrow {
+  margin: 0 0 1rem;
+  color: #58665f;
+  font-family: "Azeret Mono", ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.public-route-not-found h1,
+.public-route-not-found p {
+  margin-block: 0;
+}
+
+.public-route-not-found h1 {
+  max-width: 12ch;
+  font-size: clamp(2.5rem, 8vw, 5.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.06em;
+}
+
+.public-route-not-found > p:not(.public-route-not-found__eyebrow) {
+  max-width: 34rem;
+  margin-top: 1.25rem;
+  color: #58665f;
+  line-height: 1.6;
+}
+
+.public-route-not-found__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1.75rem;
+}
+
+.public-route-not-found__actions a {
+  display: inline-flex;
+  min-height: 2.8rem;
+  align-items: center;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid #18231f;
+  border-radius: 0.65rem;
+  color: #18231f;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.public-route-not-found__actions a:last-child {
+  color: #fffdf3;
+  background: #18231f;
+}
+
+.public-route-not-found__actions a:focus-visible {
+  outline: 3px solid #d17a2b;
+  outline-offset: 3px;
+}

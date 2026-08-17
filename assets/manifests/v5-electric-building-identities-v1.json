@@ -1,0 +1,835 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-electric-building-identities-v1",
+  "atlasSetId": "atlas.sprite.v5-electric-building-identities-v1",
+  "status": "production-ready-electric-buildings-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimePublicationScope": "15-current-executable-records-only",
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "authority": {
+    "path": "docs/game-design/v5/data/electric-current-executable-v1.json",
+    "sha256": "332fb71bbc27f4c03ea585e73fe134248ad433e1c50f7e83d39e44e0bf916b95",
+    "status": "ACCEPTED-PRODUCT-FREEZE"
+  },
+  "recordCount": 15,
+  "currentExecutableCount": 15,
+  "holdExcludedCount": 5,
+  "holdExcludedBuildingIds": [
+    "building.electric.crystal-quarry",
+    "building.electric.power-line",
+    "building.electric.priority-switch",
+    "building.electric.steam-generator",
+    "building.electric.substation"
+  ],
+  "runtimeBindingEligibleCount": 15,
+  "records": [
+    {
+      "buildingId": "building.electric.conductive-mine",
+      "nameZh": "导电矿机",
+      "footprint": [
+        1,
+        1
+      ],
+      "assetSetId": "asset.building.electric.conductive-mine",
+      "bodyAssetId": "asset.building.electric.conductive-mine.body",
+      "shadowAssetId": "asset.building.electric.conductive-mine.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.conductive-mine.emissive",
+      "catalogAssetId": "asset.building.electric.conductive-mine.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.conductive-mine.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.conductive-mine.body.body.master-1024.png",
+          "sha256": "57a1f8b89e7f54827ef786be5846ed26a855dc3afa0305783edf02aefc5a2b7d"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.conductive-mine.body.contact-shadow.master-1024.png",
+          "sha256": "28fa5fcd48bcff34cc20924ee8592def345606ac76cff743e9ecc2e105469503"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.conductive-mine.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.conductive-mine.body.catalog-thumbnail.master-1024.png",
+          "sha256": "7dd10664f9dc47a75f8509eb7a71af3abf4f377479e9e3e28604c2e4cfd1115f"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.conductive-mine.body.compact-icon.master-1024.png",
+          "sha256": "7dd10664f9dc47a75f8509eb7a71af3abf4f377479e9e3e28604c2e4cfd1115f"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        28
+      ]
+    },
+    {
+      "buildingId": "building.electric.wire-mill",
+      "nameZh": "拉线机",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.electric.wire-mill",
+      "bodyAssetId": "asset.building.electric.wire-mill.body",
+      "shadowAssetId": "asset.building.electric.wire-mill.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.wire-mill.emissive",
+      "catalogAssetId": "asset.building.electric.wire-mill.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.wire-mill.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.wire-mill.body.body.master-1024.png",
+          "sha256": "5dd7f5d191a2f2b0e17b2e6d8e66988807100587fd8dd92a5ebb8c36a9e498f1"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.wire-mill.body.contact-shadow.master-1024.png",
+          "sha256": "0bb8253ab35079f1a5b39cffb2b96dc7299e5dc2d41643108ce5219d206b65e6"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.wire-mill.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.wire-mill.body.catalog-thumbnail.master-1024.png",
+          "sha256": "9670e79cba417b5978b023587c3e01f3a940f5987467a507f086e39d96baf40a"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.wire-mill.body.compact-icon.master-1024.png",
+          "sha256": "9670e79cba417b5978b023587c3e01f3a940f5987467a507f086e39d96baf40a"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.electric.electroplating-bath",
+      "nameZh": "电镀槽",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.electric.electroplating-bath",
+      "bodyAssetId": "asset.building.electric.electroplating-bath.body",
+      "shadowAssetId": "asset.building.electric.electroplating-bath.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.electroplating-bath.emissive",
+      "catalogAssetId": "asset.building.electric.electroplating-bath.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.electroplating-bath.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electroplating-bath.body.body.master-1024.png",
+          "sha256": "755bf43c45dfa803a63af84d51fd4f612637664f511c37ed2707afd233624ded"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electroplating-bath.body.contact-shadow.master-1024.png",
+          "sha256": "8dc87d41059504d961c886fff5257d695658842b2c9d40db035e4bfa97be6832"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electroplating-bath.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electroplating-bath.body.catalog-thumbnail.master-1024.png",
+          "sha256": "5bb8d504a4dad164733825c5c2e5cb43fee87fcd3830641d1a1718d8499c4a77"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electroplating-bath.body.compact-icon.master-1024.png",
+          "sha256": "5bb8d504a4dad164733825c5c2e5cb43fee87fcd3830641d1a1718d8499c4a77"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.electric.wafer-furnace",
+      "nameZh": "硅片炉",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.electric.wafer-furnace",
+      "bodyAssetId": "asset.building.electric.wafer-furnace.body",
+      "shadowAssetId": "asset.building.electric.wafer-furnace.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.wafer-furnace.emissive",
+      "catalogAssetId": "asset.building.electric.wafer-furnace.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.wafer-furnace.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.wafer-furnace.body.body.master-1024.png",
+          "sha256": "32576467fad49bd8cd5c8ab26bdb1cf1a98819ef9cfee7868a84af54a5049636"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.wafer-furnace.body.contact-shadow.master-1024.png",
+          "sha256": "cf6f4ae88161d3ed908c928c8c22a054ec72df818cb0fa14472386c61b9ce3c3"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.wafer-furnace.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.wafer-furnace.body.catalog-thumbnail.master-1024.png",
+          "sha256": "1519175291b7c226990395932dfaa66e0a0cddbb2bcd5c78c2c335ef3086042f"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.wafer-furnace.body.compact-icon.master-1024.png",
+          "sha256": "1519175291b7c226990395932dfaa66e0a0cddbb2bcd5c78c2c335ef3086042f"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.electric.insulation-press",
+      "nameZh": "绝缘压机",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.electric.insulation-press",
+      "bodyAssetId": "asset.building.electric.insulation-press.body",
+      "shadowAssetId": "asset.building.electric.insulation-press.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.insulation-press.emissive",
+      "catalogAssetId": "asset.building.electric.insulation-press.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.insulation-press.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.insulation-press.body.body.master-1024.png",
+          "sha256": "ec10bd9fe473e6eb2f2a7f8e7eb0000c99a305d762f1f35623d9f8e4f60efddd"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.insulation-press.body.contact-shadow.master-1024.png",
+          "sha256": "7ae81ebc831d99d5e0f4e19b90ab244bff594511993cb14cafb8fe9e6a5e42f9"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.insulation-press.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.insulation-press.body.catalog-thumbnail.master-1024.png",
+          "sha256": "8f736625b8d2425ebe99d7f406211dbac85af930f19980267c10e83553c1278f"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.insulation-press.body.compact-icon.master-1024.png",
+          "sha256": "8f736625b8d2425ebe99d7f406211dbac85af930f19980267c10e83553c1278f"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.electric.coil-winder",
+      "nameZh": "线圈绕制机",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.electric.coil-winder",
+      "bodyAssetId": "asset.building.electric.coil-winder.body",
+      "shadowAssetId": "asset.building.electric.coil-winder.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.coil-winder.emissive",
+      "catalogAssetId": "asset.building.electric.coil-winder.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.coil-winder.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.coil-winder.body.body.master-1024.png",
+          "sha256": "dfe54d37ce52084ded8cbcce9dc0dc72f390d468573ae8f67576f1d2a73ee9e1"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.coil-winder.body.contact-shadow.master-1024.png",
+          "sha256": "a17778e1b18275cc84699f5ae05d761a3b49deee791e04ec86de4e6fa0f29086"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.coil-winder.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.coil-winder.body.catalog-thumbnail.master-1024.png",
+          "sha256": "bca3be8bcbe5eb169e22123e9533e6f2701a54f261f31ad698d2a07ce9f8eca9"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.coil-winder.body.compact-icon.master-1024.png",
+          "sha256": "bca3be8bcbe5eb169e22123e9533e6f2701a54f261f31ad698d2a07ce9f8eca9"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.electric.power-assembler",
+      "nameZh": "动力组装机",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.electric.power-assembler",
+      "bodyAssetId": "asset.building.electric.power-assembler.body",
+      "shadowAssetId": "asset.building.electric.power-assembler.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.power-assembler.emissive",
+      "catalogAssetId": "asset.building.electric.power-assembler.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.power-assembler.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.power-assembler.body.body.master-1024.png",
+          "sha256": "6130e7a8ffe5965f77110c906341afb95babef5b6bf1cd73ec049e0b59bf3d7c"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.power-assembler.body.contact-shadow.master-1024.png",
+          "sha256": "fbe9102f4e3371cfde8f1eeac08bedba24b7ba64e4ffcd43cec119479197addb"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.power-assembler.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.power-assembler.body.catalog-thumbnail.master-1024.png",
+          "sha256": "26f4bdc6b8f4fbe5a9ad2c7e2c2e6a6f631868e529415d7aa9a896e40b321cad"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.power-assembler.body.compact-icon.master-1024.png",
+          "sha256": "26f4bdc6b8f4fbe5a9ad2c7e2c2e6a6f631868e529415d7aa9a896e40b321cad"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.electric.switchgear-shop",
+      "nameZh": "开关设备工坊",
+      "footprint": [
+        3,
+        3
+      ],
+      "assetSetId": "asset.building.electric.switchgear-shop",
+      "bodyAssetId": "asset.building.electric.switchgear-shop.body",
+      "shadowAssetId": "asset.building.electric.switchgear-shop.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.switchgear-shop.emissive",
+      "catalogAssetId": "asset.building.electric.switchgear-shop.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.switchgear-shop.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.switchgear-shop.body.body.master-1024.png",
+          "sha256": "abd9c2ed62056573fdb365b9bfed7d4cec22cfdb94fab0ee0cea60650d9f1603"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.switchgear-shop.body.contact-shadow.master-1024.png",
+          "sha256": "72188700ff5ab721c0088a60eabf44023f2990a158d8eecd35761971bddb5256"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.switchgear-shop.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.switchgear-shop.body.catalog-thumbnail.master-1024.png",
+          "sha256": "e37551d9693f7a16abf3405556a808d9d5815684b5759d89f7e4d8fa1da5384f"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.switchgear-shop.body.compact-icon.master-1024.png",
+          "sha256": "e37551d9693f7a16abf3405556a808d9d5815684b5759d89f7e4d8fa1da5384f"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ]
+    },
+    {
+      "buildingId": "building.electric.electrical-lab",
+      "nameZh": "电气实验室",
+      "footprint": [
+        3,
+        3
+      ],
+      "assetSetId": "asset.building.electric.electrical-lab",
+      "bodyAssetId": "asset.building.electric.electrical-lab.body",
+      "shadowAssetId": "asset.building.electric.electrical-lab.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.electrical-lab.emissive",
+      "catalogAssetId": "asset.building.electric.electrical-lab.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.electrical-lab.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electrical-lab.body.body.master-1024.png",
+          "sha256": "f0cc3bf9f835b15b819b13b73c09ecd79c4209fecfb88c8a2d7b15e1e5a595a2"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electrical-lab.body.contact-shadow.master-1024.png",
+          "sha256": "b8edfc4d6b92f3d1cf95272f56d3d7b3325bda79ba670280adf89573d1a97271"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electrical-lab.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electrical-lab.body.catalog-thumbnail.master-1024.png",
+          "sha256": "83a9b303b6b2aa2edb7f8e20be2b8c8a7df6bbbc657aba94a1f54e20969040ab"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electrical-lab.body.compact-icon.master-1024.png",
+          "sha256": "83a9b303b6b2aa2edb7f8e20be2b8c8a7df6bbbc657aba94a1f54e20969040ab"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ]
+    },
+    {
+      "buildingId": "building.electric.battery-station",
+      "nameZh": "蓄电站",
+      "footprint": [
+        3,
+        3
+      ],
+      "assetSetId": "asset.building.electric.battery-station",
+      "bodyAssetId": "asset.building.electric.battery-station.body",
+      "shadowAssetId": "asset.building.electric.battery-station.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.battery-station.emissive",
+      "catalogAssetId": "asset.building.electric.battery-station.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.battery-station.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.battery-station.body.body.master-1024.png",
+          "sha256": "6043abee815f12b4641c184e132a3c50d0e0bad534238bb7ddcdd529c883f587"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.battery-station.body.contact-shadow.master-1024.png",
+          "sha256": "46ac593405279c290d474b4b429c588cde799fb3b8c4a8e6c83d360a690dc6b8"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.battery-station.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.battery-station.body.catalog-thumbnail.master-1024.png",
+          "sha256": "eb0de2a2cbeedb3ee27d32c10cb89d0fcdb3bdf6fdfc5cdb22fef91ae8cef97a"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.battery-station.body.compact-icon.master-1024.png",
+          "sha256": "eb0de2a2cbeedb3ee27d32c10cb89d0fcdb3bdf6fdfc5cdb22fef91ae8cef97a"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ]
+    },
+    {
+      "buildingId": "building.electric.electrification-hall",
+      "nameZh": "电气化大厅",
+      "footprint": [
+        3,
+        3
+      ],
+      "assetSetId": "asset.building.electric.electrification-hall",
+      "bodyAssetId": "asset.building.electric.electrification-hall.body",
+      "shadowAssetId": "asset.building.electric.electrification-hall.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.electrification-hall.emissive",
+      "catalogAssetId": "asset.building.electric.electrification-hall.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.electrification-hall.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electrification-hall.body.body.master-1024.png",
+          "sha256": "ff97737bf3bb222e2d34ea67c491e4bc87aeb66a4657c9cf798801ae28c4a05f"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electrification-hall.body.contact-shadow.master-1024.png",
+          "sha256": "ea9bd73ea89f07c31dadbaff363d4985f5d9f17340bc6f1e050249cf7f015b71"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electrification-hall.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electrification-hall.body.catalog-thumbnail.master-1024.png",
+          "sha256": "8a47132a80303ed1cba87ec871a4d7190828d36f5deb77daebd3783aa84c3aea"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.electrification-hall.body.compact-icon.master-1024.png",
+          "sha256": "8a47132a80303ed1cba87ec871a4d7190828d36f5deb77daebd3783aa84c3aea"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        84,
+        84
+      ]
+    },
+    {
+      "buildingId": "building.electric.extractor-nickel-ore",
+      "nameZh": "镍矿专用采集站",
+      "footprint": [
+        1,
+        1
+      ],
+      "assetSetId": "asset.building.electric.extractor-nickel-ore",
+      "bodyAssetId": "asset.building.electric.extractor-nickel-ore.body",
+      "shadowAssetId": "asset.building.electric.extractor-nickel-ore.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.extractor-nickel-ore.emissive",
+      "catalogAssetId": "asset.building.electric.extractor-nickel-ore.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.extractor-nickel-ore.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-nickel-ore.body.body.master-1024.png",
+          "sha256": "d529068e985782ea0bd07c459ba5c7604c9a1b716b30dda65c36cbbb1c576371"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-nickel-ore.body.contact-shadow.master-1024.png",
+          "sha256": "7aeeb33b130cb0a19283953c31f4f3825fbeeecd206cf4f248fd83a410ca9517"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-nickel-ore.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-nickel-ore.body.catalog-thumbnail.master-1024.png",
+          "sha256": "1e2a15ad0510d8904508606bcf4be40f6051d9b9cdf7f14b90ba946dd01a55da"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-nickel-ore.body.compact-icon.master-1024.png",
+          "sha256": "1e2a15ad0510d8904508606bcf4be40f6051d9b9cdf7f14b90ba946dd01a55da"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        28
+      ]
+    },
+    {
+      "buildingId": "building.electric.extractor-mica",
+      "nameZh": "云母专用采集站",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.electric.extractor-mica",
+      "bodyAssetId": "asset.building.electric.extractor-mica.body",
+      "shadowAssetId": "asset.building.electric.extractor-mica.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.extractor-mica.emissive",
+      "catalogAssetId": "asset.building.electric.extractor-mica.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.extractor-mica.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-mica.body.body.master-1024.png",
+          "sha256": "3661268837789d0183334a9a0f6a89dc303aa4e9236e27425cf2fc245861c1e3"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-mica.body.contact-shadow.master-1024.png",
+          "sha256": "0845367802f81ff9bead4ce7db7142455ab2c6034120dc0b9a39b7716b7d5bfb"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-mica.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-mica.body.catalog-thumbnail.master-1024.png",
+          "sha256": "d7d8c3dd55eba9754db9d365ac555d779053c71342d45ff62b0f98a8b927a159"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-mica.body.compact-icon.master-1024.png",
+          "sha256": "d7d8c3dd55eba9754db9d365ac555d779053c71342d45ff62b0f98a8b927a159"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.electric.extractor-silver-sand",
+      "nameZh": "银砂专用采集站",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.electric.extractor-silver-sand",
+      "bodyAssetId": "asset.building.electric.extractor-silver-sand.body",
+      "shadowAssetId": "asset.building.electric.extractor-silver-sand.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.extractor-silver-sand.emissive",
+      "catalogAssetId": "asset.building.electric.extractor-silver-sand.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.extractor-silver-sand.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-silver-sand.body.body.master-1024.png",
+          "sha256": "e40851852a7cae69787e06617c4e30071f04a502761160da9fef731403a3c589"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-silver-sand.body.contact-shadow.master-1024.png",
+          "sha256": "3dfd2af52a19d37eb69ef4586e6afaab30c4bf72faefaa6f6ce2bfdf7ca098b6"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-silver-sand.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-silver-sand.body.catalog-thumbnail.master-1024.png",
+          "sha256": "61ddbbdaf827274a348a35a1141525e24ff13acb02e9574a3b4a2bbb618d762f"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-silver-sand.body.compact-icon.master-1024.png",
+          "sha256": "61ddbbdaf827274a348a35a1141525e24ff13acb02e9574a3b4a2bbb618d762f"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        28,
+        56
+      ]
+    },
+    {
+      "buildingId": "building.electric.extractor-quartz-crystal",
+      "nameZh": "石英晶体专用采集站",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.electric.extractor-quartz-crystal",
+      "bodyAssetId": "asset.building.electric.extractor-quartz-crystal.body",
+      "shadowAssetId": "asset.building.electric.extractor-quartz-crystal.contact-shadow",
+      "emissiveAssetId": "asset.building.electric.extractor-quartz-crystal.emissive",
+      "catalogAssetId": "asset.building.electric.extractor-quartz-crystal.catalog-thumbnail",
+      "iconAssetId": "asset.building.electric.extractor-quartz-crystal.compact-icon",
+      "status": "current-executable",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "masters": {
+        "body": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-quartz-crystal.body.body.master-1024.png",
+          "sha256": "8bc42518f0754fa2f0921d8114e1ef524a079abb3e8116c5df4d30c8a72128ab"
+        },
+        "contact-shadow": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-quartz-crystal.body.contact-shadow.master-1024.png",
+          "sha256": "7e3e3313e5a2711a26857c1814062a030ccae16f706f97253eb9c8c4299f80f1"
+        },
+        "emissive": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-quartz-crystal.body.emissive.master-1024.png",
+          "sha256": "265149d454822c2c808720c61f5a4317c0bfda56fc96598ea7b19b6ea52c5dd1"
+        },
+        "catalog-thumbnail": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-quartz-crystal.body.catalog-thumbnail.master-1024.png",
+          "sha256": "67e48781a6dd3d0cb16d99bc6a52adbce70fe5596ee074b45ddb9a1570e533db"
+        },
+        "compact-icon": {
+          "path": "assets/source/sprites/v5-electric-building-identities-v1/masters/asset.building.electric.extractor-quartz-crystal.body.compact-icon.master-1024.png",
+          "sha256": "67e48781a6dd3d0cb16d99bc6a52adbce70fe5596ee074b45ddb9a1570e533db"
+        }
+      },
+      "runtimeBindingEligible": true,
+      "runtimePublication": true,
+      "ag05Consumable": true,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotLogical": [
+        56,
+        56
+      ]
+    }
+  ],
+  "frameData": {
+    "world-body": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-body/frame-data.json",
+      "sha256": "62d212102ae9b77a4985294fd5f7afe9ddf6c408bc795316cffd1d9c29a84554"
+    },
+    "world-contact-shadow": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-contact-shadow/frame-data.json",
+      "sha256": "7647ab6464988c2f44d5d9e844d0d630c72c241784c915d2130498a16b3b352c"
+    },
+    "world-emissive": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/world-emissive/frame-data.json",
+      "sha256": "62de94ce3cc725618e467b423ea07424b4c9096dcd5a2e60e9fc9c8d8957120c"
+    },
+    "catalog-thumbnails": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/catalog-thumbnails/frame-data.json",
+      "sha256": "501a892472cbeb4369560bfdaa20ae2787394055e2acef65b5c877e8d4dec4ac"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/compact-icons/frame-data.json",
+      "sha256": "da024cd235f4f3cc56e66a8523017e3a7629fbf11417d95291d2de6e5742e32e"
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/qa-report.json",
+    "sha256": "e7e4ed6405f0367b9b6fe469208182b079a1875f90aec08e2feb9315751e1440"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/hash-ledger.json",
+    "sha256": "e0831242cccfe5367d2332244493a0a8738f001d5348ed78a595f1eba2bc6c2b"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-electric-building-identities-v1/provenance.json",
+    "sha256": "8fb6ee00639c856d316cfdcf3d107e51a8a98e3340f6aa050de8f881c0794b53"
+  },
+  "contactSheets": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/qa/electric-building-contact-sheet-01-1920x1080.png",
+      "sha256": "4f1173d56b21db637f76de37df8eeaf4202a2f6cb98057fa0c3e73f6d62ea216",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/qa/electric-building-contact-sheet-02-1920x1080.png",
+      "sha256": "3f2784c73c4e571a081a51a45efa88ced2d32908b0dede47522d628a4ec3cab1",
+      "resolution": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/qa/electric-building-contact-sheet-03-1920x1080.png",
+      "sha256": "03220a34048e56539a60079de43bb70ab2bc3f76c9551408d2a56ada3c5d007c",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "worldScaleEvidence": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/qa/electric-building-world-scale-1920x1080.png",
+    "sha256": "03a94a81e49d39f6973bf5cb7e0880dc3217a88fee9aec4904c77db6c380e630",
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "noGenericFallback": true,
+  "noInventedRuntimePublication": true
+}

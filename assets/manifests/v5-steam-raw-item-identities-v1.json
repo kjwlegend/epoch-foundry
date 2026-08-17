@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-steam-raw-item-identities-v1",
+  "atlasSetId": "atlas.sprite.v5-steam-raw-item-identities-v1",
+  "status": "production-ready-steam-raw-items-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "publicationAssetIdsAvailable": true,
+  "authority": {
+    "canonicalWorkbook": {
+      "path": "outputs/v5-tech-tree-master-20260812/V5-全量材料科技建筑与配方总表.xlsx",
+      "sha256": "90aa5471d4246db21a938e89c939e8087495ebc58700fd8cabc9ee14cd8a7957"
+    },
+    "worldResourceCatalog": {
+      "path": "docs/game-design/v5/31-world-resource-node-catalog.md",
+      "sha256": "afe5eea492095d02b4be63c7b27b058980166b1b412abf936b96ddf749d1a14d"
+    },
+    "currentExecutablePacket": {
+      "path": "docs/game-design/v5/data/steam-current-executable-v1.json",
+      "sha256": "1353569f3b4ef532c38429381d163026ca09842b1b027171c5ecc8ef97d0bea5",
+      "status": "accepted-current-executable-target"
+    }
+  },
+  "styleEvolution": "Frontier craft continuity with controlled soot, darker carbon/mineral surfaces, ceramic sampling vessels and restrained early-steam standardization; no modern industrial or electrical language",
+  "recordCount": 5,
+  "records": [
+    {
+      "itemId": "item.steam.tar-sand",
+      "nameZh": "焦油砂",
+      "worldAssetId": "asset.item.steam.tar-sand.world",
+      "iconAssetId": "asset.item.steam.tar-sand.icon",
+      "publicationAssetIdAvailable": true,
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.tar-sand.world.master-1024.png",
+        "sha256": "acc75a6748c9d37c2c1a1d8423e927a71b0de48e12a14eea10f069c6cb13ebeb"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.tar-sand.icon.master-1024.png",
+        "sha256": "300e1177395eeeb2fe42758b1a2432a9017c107877452a03a676adbf57b23f84"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublication": true
+    },
+    {
+      "itemId": "item.steam.graphite",
+      "nameZh": "石墨",
+      "worldAssetId": "asset.item.steam.graphite.world",
+      "iconAssetId": "asset.item.steam.graphite.icon",
+      "publicationAssetIdAvailable": true,
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.graphite.world.master-1024.png",
+        "sha256": "db4f82c799b10a6808e0d13f6340832e3cdd55c32b44ae60353823f96b469b86"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.graphite.icon.master-1024.png",
+        "sha256": "de847c2a439321ccd883d0cd2bfe068e93097843f44aa41c3606e62ba2aa7572"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublication": true
+    },
+    {
+      "itemId": "item.steam.sulfur-crystal",
+      "nameZh": "硫晶",
+      "worldAssetId": "asset.item.steam.sulfur-crystal.world",
+      "iconAssetId": "asset.item.steam.sulfur-crystal.icon",
+      "publicationAssetIdAvailable": true,
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.sulfur-crystal.world.master-1024.png",
+        "sha256": "5bf260d2ad19e1280299773e0f409d3c52193871eceda9cdca61731bc7ad404e"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.sulfur-crystal.icon.master-1024.png",
+        "sha256": "ce2b8a838caa879f46a76a17e6fe2a5518072fe0b3e7cb32722e88b037d927ce"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublication": true
+    },
+    {
+      "itemId": "item.steam.hot-spring-brine",
+      "nameZh": "温泉卤水",
+      "worldAssetId": "asset.item.steam.hot-spring-brine.world",
+      "iconAssetId": "asset.item.steam.hot-spring-brine.icon",
+      "publicationAssetIdAvailable": true,
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.hot-spring-brine.world.master-1024.png",
+        "sha256": "a1932ef255b6c6a42a8844add5d86f08caa1a66e2a0e314213615b9232b20340"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.hot-spring-brine.icon.master-1024.png",
+        "sha256": "f5a7746022be3df572ac40ab64d79036fe6125fa914bafd0182cdf006d575642"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublication": true
+    },
+    {
+      "itemId": "item.steam.iron-rich-clay",
+      "nameZh": "富铁黏土",
+      "worldAssetId": "asset.item.steam.iron-rich-clay.world",
+      "iconAssetId": "asset.item.steam.iron-rich-clay.icon",
+      "publicationAssetIdAvailable": true,
+      "worldMaster": {
+        "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.iron-rich-clay.world.master-1024.png",
+        "sha256": "fc6293d568bcd584f195e77443ffe41b398e94da47781485f02af3417872b845"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/masters/item.steam.iron-rich-clay.icon.master-1024.png",
+        "sha256": "e733cd1f39a053df8402f769006267ff2a0eb905e70ebf584f1c0108bac7b109"
+      },
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublication": true
+    }
+  ],
+  "externalCoalAuthority": {
+    "itemId": "item.coal",
+    "resourceNodeId": "resource-node.coal-layer",
+    "worldAssetId": "asset.item.coal.world",
+    "iconAssetId": "asset.item.coal.icon",
+    "manifest": "assets/manifests/v5-fireseed-world-resource-nodes-v1.json",
+    "worldMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.coal.world.body.png",
+    "iconMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/items/asset.item.coal.icon.body.png"
+  },
+  "consumerFrameData": {
+    "world-items": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/world-items/frame-data.json",
+      "sha256": "c3fc08a7d9937b94dc1d8b381db4543b99dd1582812eaaef7e0a6f69265481c7"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/compact-icons/frame-data.json",
+      "sha256": "e42643a61aff4d2640d6f526a84aff9a402274b52b4f88eef2fad174a8990547"
+    }
+  },
+  "contactSheet": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-steam-raw-item-identities-v1/qa/steam-raw-items-contact-sheet-1920x1080.png",
+    "sha256": "80723bddf1f407d7b2eac9f35df1dea8096e83588ef4926702a3d6cc593cc1f2"
+  },
+  "authorityInventory": {
+    "path": "assets/source/sprites/v5-steam-raw-item-identities-v1/reports/steam-era-authority-inventory.json",
+    "sha256": "430cb13fca2172401333f2e03203fb1f937f3852f4a4324656e28808db9a16e9"
+  }
+}

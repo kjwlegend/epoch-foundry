@@ -1,0 +1,728 @@
+{
+  "schemaVersion": 1,
+  "registryId": "v5-current-player-visuals-v1",
+  "status": "ag06-current-executable-art-publication-registry-runtime-wiring-pending",
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "singleAuthority": true,
+  "replacementContract": "replace one family reference and hash in this registry; never retain the superseded mapping",
+  "families": {
+    "smallIcons": {
+      "manifestPath": "assets/manifests/v5-current-resource-presentation-v1.json",
+      "manifestSha256": "7b09655594015bd632ad8dca9d43e982d24e64f625ee4391c7ef69a785919ee2",
+      "runtimeApproved": true,
+      "coverage": "all-six-current-carried-content-items",
+      "compactNaturalNodeIconAuthority": false,
+      "runtimeIncludedItemIds": [
+        "item.wood-plank"
+      ],
+      "runtimeExcludedItemIds": [
+        "item.wood",
+        "item.iron-ore",
+        "item.copper-ore",
+        "item.coal",
+        "item.gold-ore"
+      ],
+      "integrationRule": "legacy current-small-icon family supplies only item.wood-plank; all raw ResourceNode outputs use exact Fireseed/Frontier native manifests"
+    },
+    "buildingIdentities": {
+      "manifestPath": "assets/manifests/v5-fireseed-building-identities-v1.json",
+      "manifestSha256": "78afcbc5e6b44b3170542707c19b599d90b470c3a41f802560d0fe48f8c1f136",
+      "worldArtStatus": "ag06-final-production-cutout",
+      "catalogArtStatus": "ag06-final-production-cutout",
+      "externalWorldAuthorities": {
+        "building.belt": "assets/manifests/v5-fireseed-conveyor-svg-v1.json"
+      },
+      "runtimeExcludedBuildingIds": [
+        "building.extractor.surface-mine"
+      ],
+      "integrationRule": "keep Fireseed identities except surface-mine; surface-mine authority is the Frontier CURRENT building family"
+    },
+    "fireseedSixNativeResources": {
+      "manifestPath": "assets/manifests/v5-fireseed-native-resource-design-v1.json",
+      "manifestSha256": "a0a1628705b6defafe4caa882b5c9aad58ca932d573fd956b232e454bef81942",
+      "artStatus": "ag06-final-production-cutout",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "integrationRule": "add five new ResourceNode routes and atomically replace resource-node.forest world authority with this family; do not retain duplicate forest authority",
+      "itemAssetIdPolicy": "AG-06 manifest freezes exact ItemDefinition world/icon asset IDs; Runtime must bind them without filename inference"
+    },
+    "fireseedStandaloneLightingBuildings": {
+      "manifestPath": "assets/manifests/v5-fireseed-standalone-lighting-buildings-v1.json",
+      "manifestSha256": "de00017467212dd033ca3ed0a8c14d50e39a8277e9c69531b12a315b4e3ee79e",
+      "artStatus": "ag06-final-production-cutout",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "buildingIds": [
+        "building.fireseed.torch",
+        "building.fireseed.campfire"
+      ]
+    },
+    "fireseedSpecializedExtractors": {
+      "manifestPath": "assets/manifests/v5-fireseed-specialized-extractors-v1.json",
+      "manifestSha256": "68730c5f834854b05c0d5683e20f24e350f69032a838e0d10636c8110ea433ba",
+      "artStatus": "ag06-final-production-cutout",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "buildingIds": [
+        "building.fireseed.extractor-river-clay",
+        "building.fireseed.extractor-flint",
+        "building.fireseed.extractor-moss-gel",
+        "building.fireseed.extractor-salt-crystal"
+      ],
+      "integrationRule": "replace generic extractor visual mapping for these four building IDs with exact assetSet IDs; no fallback or alias"
+    },
+    "fireseedThreeFourPhaseSplitters": {
+      "manifestPath": "assets/manifests/v5-fireseed-three-four-phase-splitters-v1.json",
+      "manifestSha256": "7d821949a559c0c94b2721c381b68a80625b4eafd478a78b51815006abf80910",
+      "artStatus": "ag06-final-production-cutout",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "buildingIds": [
+        "building.logistics.three-phase-splitter",
+        "building.logistics.four-phase-splitter"
+      ],
+      "removedIds": [
+        "building.logistics.precision-splitter",
+        "building.precision-splitter"
+      ],
+      "integrationRule": "bind exact assetSet IDs, keep identity fixed-zero, draw public topology overlays in Runtime; remove QA-only precision splitter with no alias/fallback"
+    },
+    "frontierSixNativeResources": {
+      "manifestPath": "assets/manifests/v5-frontier-native-resource-design-v1.json",
+      "manifestSha256": "ac72a5f4cc9463c85921aa4f9ca667ced901be5530efcfd38a0bf192eadaa8bb",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "resourceNodeIds": [
+        "resource-node.frontier.hardwood",
+        "resource-node.frontier.limestone",
+        "resource-node.frontier.mineral-fiber",
+        "resource-node.frontier.quartz-sand",
+        "resource-node.frontier.sulfur-clay",
+        "resource-node.iron-surface"
+      ],
+      "integrationRule": "bind exact ResourceNode and item asset IDs from the accepted packet; no inference, alias, fallback, or duplicate iron-surface authority"
+    },
+    "frontierProcessedMaterials": {
+      "manifestPath": "assets/manifests/v5-frontier-material-items-v1.json",
+      "manifestSha256": "e1f865fe0911ae7ee26e9d98d2f1f7ecc9f996f4bb38801ebff465ff9485b5b7",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "itemIds": [
+        "item.frontier.bearing-set",
+        "item.frontier.buffer-cassette",
+        "item.frontier.fastener-set",
+        "item.frontier.field-medicine-kit",
+        "item.frontier.frontier-charter",
+        "item.frontier.gear-train",
+        "item.frontier.glass-blank",
+        "item.frontier.glass-tube",
+        "item.frontier.hardwood-plank",
+        "item.frontier.iron-plate",
+        "item.frontier.land-survey-map",
+        "item.frontier.mechanical-part",
+        "item.frontier.outpost-service-kit",
+        "item.frontier.pressure-seal",
+        "item.frontier.pump-core",
+        "item.frontier.quicklime",
+        "item.frontier.reinforced-panel",
+        "item.frontier.repair-crate",
+        "item.frontier.roadbed-slab",
+        "item.frontier.service-conduit",
+        "item.frontier.settlement-archive",
+        "item.frontier.settlement-beam",
+        "item.frontier.structural-frame",
+        "item.frontier.sulfur-compound",
+        "item.frontier.survey-lens",
+        "item.frontier.water-tank",
+        "item.frontier.workshop-permit",
+        "item.frontier.woven-mineral-cloth"
+      ],
+      "integrationRule": "bind exact world/icon asset IDs; no filename inference or generic item art"
+    },
+    "frontierBuildingIdentities": {
+      "manifestPath": "assets/manifests/v5-frontier-building-identities-v1.json",
+      "manifestSha256": "cd856c4a63c05cd33f7758e6774edb9233db41d634e4fa838b86c00235c5f7b9",
+      "artStatus": "ag06-final-production-cutout-current-executable-with-one-hold-library-frame",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "currentBuildingIds": [
+        "building.extractor.surface-mine",
+        "building.frontier.enclosed-lantern",
+        "building.frontier.extractor-hardwood",
+        "building.frontier.extractor-mineral-fiber",
+        "building.frontier.extractor-quartz-sand",
+        "building.frontier.extractor-sulfur-clay",
+        "building.frontier.fiber-loom",
+        "building.frontier.frame-assembler",
+        "building.frontier.frontier-civic-hall",
+        "building.frontier.frontier-laboratory",
+        "building.frontier.frontier-quarry",
+        "building.frontier.glassworks",
+        "building.frontier.lime-kiln",
+        "building.frontier.mechanical-workshop",
+        "building.frontier.ore-smelter",
+        "building.frontier.precision-bench",
+        "building.frontier.roadworks-yard"
+      ],
+      "holdExcludedBuildingIds": [
+        "building.frontier.settlement-depot"
+      ],
+      "integrationRule": "publish the 17 exact CURRENT asset sets only; settlement-depot remains unavailable and must not enter the build catalog"
+    },
+    "steamRawItems": {
+      "manifestPath": "assets/manifests/v5-steam-raw-item-identities-v1.json",
+      "manifestSha256": "307ae32e6fe0c2a7429f104775293774dcc05936c490b153e6aec98b9f6f931b",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "itemIds": [
+        "item.steam.tar-sand",
+        "item.steam.graphite",
+        "item.steam.sulfur-crystal",
+        "item.steam.hot-spring-brine",
+        "item.steam.iron-rich-clay"
+      ],
+      "externalCoalAuthority": "assets/manifests/v5-fireseed-world-resource-nodes-v1.json",
+      "integrationRule": "bind the five exact Steam raw item world/icon IDs; item.coal remains solely owned by the existing Fireseed resource family"
+    },
+    "steamProcessedMaterials": {
+      "manifestPath": "assets/manifests/v5-steam-material-items-v1.json",
+      "manifestSha256": "53a89a510c535f8b707ccb65b416af579d01af20f59210d504f2375929a89474",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "itemIds": [
+        "item.steam.coke",
+        "item.steam.carbon-fuel",
+        "item.steam.enzyme-catalyst",
+        "item.steam.bio-carbon",
+        "item.steam.steam-oil",
+        "item.steam.refractory-brick",
+        "item.steam.pressure-vessel",
+        "item.steam.boiler-tube",
+        "item.steam.piston-ring",
+        "item.steam.steam-valve",
+        "item.steam.thermal-bearing",
+        "item.steam.insulation-felt",
+        "item.steam.steam-engine-core",
+        "item.steam.heat-exchanger",
+        "item.steam.turbine-blade",
+        "item.steam.pump-governor",
+        "item.steam.pressure-gauge",
+        "item.steam.catalytic-bed",
+        "item.steam.boiler-module",
+        "item.steam.rail-coupler",
+        "item.steam.batch-drum",
+        "item.steam.steam-process-manual"
+      ],
+      "holdExcludedItemIds": [
+        "item.steam.emergency-steam-pack",
+        "item.steam.guild-foundry-seal",
+        "item.steam.safety-manifold",
+        "item.steam.smoke-filter",
+        "item.steam.steam-era-codex",
+        "item.steam.town-heat-certificate"
+      ],
+      "integrationRule": "bind the exact 22 CURRENT world/icon asset IDs from the Steam packet; do not route the six HOLD material identities"
+    },
+    "steamBuildingIdentities": {
+      "manifestPath": "assets/manifests/v5-steam-building-identities-v1.json",
+      "manifestSha256": "f0451ba491b081c4e548b40de4f5d4b943c06685b505558fd3a5219719577585",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "currentBuildingIds": [
+        "building.steam.boiler-works",
+        "building.steam.catalytic-carbonizer",
+        "building.steam.coking-oven",
+        "building.steam.enzyme-vat",
+        "building.steam.extractor-graphite",
+        "building.steam.extractor-hot-spring-brine",
+        "building.steam.extractor-iron-rich-clay",
+        "building.steam.extractor-sulfur-crystal",
+        "building.steam.heavy-extractor",
+        "building.steam.heavy-press",
+        "building.steam.refractory-kiln",
+        "building.steam.steam-power-house",
+        "building.steam.thermal-institute",
+        "building.steam.turbine-shop"
+      ],
+      "holdExcludedBuildingIds": [
+        "building.steam.batch-warehouse",
+        "building.steam.brine-pump",
+        "building.steam.pressure-lamp",
+        "building.steam.safety-station"
+      ],
+      "integrationRule": "publish the 14 exact CURRENT body, contact-shadow, emissive, catalog and compact-icon asset sets; exclude all four HOLD buildings without alias or fallback"
+    },
+    "steamNativeResources": {
+      "manifestPath": "assets/manifests/v5-steam-native-resource-design-v1.json",
+      "manifestSha256": "77d37f723f1aeb06ae9aa7b17f17aeae08bbdf6c153cac70fcefb106503f370b",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "resourceNodeIds": [
+        "resource-node.steam.tar-sand",
+        "resource-node.steam.graphite",
+        "resource-node.steam.sulfur-crystal",
+        "resource-node.steam.hot-spring-brine",
+        "resource-node.steam.iron-rich-clay"
+      ],
+      "externalCoalAuthority": "assets/manifests/v5-fireseed-world-resource-nodes-v1.json",
+      "integrationRule": "bind the five exact Steam ResourceNode body, contact-shadow and compact-icon IDs; resource-node.coal-layer remains solely owned by the existing Fireseed resource family"
+    },
+    "steamCoalResourceNode": {
+      "manifestPath": "assets/manifests/v5-fireseed-world-resource-nodes-v1.json",
+      "manifestSha256": "30f5695965367b39476f4922e725528d8f2225e25cc7aa7e37f6bdcc8ef0cb74",
+      "artStatus": "ag06-final-production-cutout-existing-sole-authority",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "runtimeIncludedResourceNodeIds": [
+        "resource-node.coal-layer"
+      ],
+      "runtimeExcludedResourceNodeIds": [
+        "resource-node.iron-surface",
+        "resource-node.copper-vein",
+        "resource-node.gold-surface"
+      ],
+      "integrationRule": "select only the exact coal body, contact-shadow and compact-icon frames; do not duplicate Frontier iron or publish copper/gold in the Steam CURRENT subset"
+    },
+    "electricNativeResources": {
+      "manifestPath": "assets/manifests/v5-electric-native-resource-design-v1.json",
+      "manifestSha256": "67f6a434ff8c12af6f6ec9c0fae865c4ba1ba7bcff3f340ebbeeeb2ea8ac3fc4",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "resourceNodeIds": [
+        "resource-node.electric.zinc-ore",
+        "resource-node.electric.nickel-ore",
+        "resource-node.electric.mica",
+        "resource-node.electric.silver-sand",
+        "resource-node.electric.quartz-crystal"
+      ],
+      "externalCopperAuthority": "assets/manifests/v5-fireseed-world-resource-nodes-v1.json",
+      "integrationRule": "bind the five exact Electric ResourceNode body, contact-shadow and compact-icon IDs; resource-node.copper-vein remains solely owned by the existing published resource family"
+    },
+    "electricMaterialItems": {
+      "manifestPath": "assets/manifests/v5-electric-material-items-v1.json",
+      "manifestSha256": "0d822b4d5e5b40bfe4f147c78bfa0292f5043acfc6d69a98dc9339c372fcd646",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "itemIds": [
+        "item.electric.zinc-ore",
+        "item.electric.nickel-ore",
+        "item.electric.mica",
+        "item.electric.silver-sand",
+        "item.electric.quartz-crystal",
+        "item.electric.copper-wire",
+        "item.electric.zinc-plate",
+        "item.electric.nickel-ingot",
+        "item.electric.mica-sheet",
+        "item.electric.silver-contact",
+        "item.electric.silicon-wafer",
+        "item.electric.copper-coil",
+        "item.electric.capacitor-cell",
+        "item.electric.resistor-pack",
+        "item.electric.insulated-cable",
+        "item.electric.relay-core",
+        "item.electric.rectifier-plate",
+        "item.electric.power-unit",
+        "item.electric.motor-stator",
+        "item.electric.transformer-core",
+        "item.electric.switchgear-module",
+        "item.electric.sensor-probe",
+        "item.electric.grid-meter",
+        "item.electric.power-conduit",
+        "item.electric.battery-rack",
+        "item.electric.substation-busbar",
+        "item.electric.circuit-textbook",
+        "item.electric.city-signal-beacon",
+        "item.electric.electrification-charter"
+      ],
+      "externalCopperItemAuthority": "assets/manifests/v5-imagegen-asset-library-v1.json",
+      "holdExcludedItemIds": [
+        "item.electric.emergency-power-pack",
+        "item.electric.grid-permit",
+        "item.electric.lighting-module",
+        "item.electric.surge-arrestor"
+      ],
+      "integrationRule": "bind the exact 29 new CURRENT world/icon asset IDs; item.copper-ore remains external; exclude all four HOLD item identities"
+    },
+    "electricBuildingIdentities": {
+      "manifestPath": "assets/manifests/v5-electric-building-identities-v1.json",
+      "manifestSha256": "f9e3f7ecaa7d9641d2067b5ef4a600bf8ec4f2e725a3e463f8f0e567bcaba1e7",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "currentBuildingIds": [
+        "building.electric.conductive-mine",
+        "building.electric.wire-mill",
+        "building.electric.electroplating-bath",
+        "building.electric.wafer-furnace",
+        "building.electric.insulation-press",
+        "building.electric.coil-winder",
+        "building.electric.power-assembler",
+        "building.electric.switchgear-shop",
+        "building.electric.electrical-lab",
+        "building.electric.battery-station",
+        "building.electric.electrification-hall",
+        "building.electric.extractor-nickel-ore",
+        "building.electric.extractor-mica",
+        "building.electric.extractor-silver-sand",
+        "building.electric.extractor-quartz-crystal"
+      ],
+      "holdExcludedBuildingIds": [
+        "building.electric.crystal-quarry",
+        "building.electric.power-line",
+        "building.electric.priority-switch",
+        "building.electric.steam-generator",
+        "building.electric.substation"
+      ],
+      "integrationRule": "publish the 15 exact CURRENT body, contact-shadow, empty non-authoritative emissive, catalog and compact-icon asset sets; exclude all five HOLD buildings and all power-grid semantics"
+    },
+    "automationNativeResources": {
+      "manifestPath": "assets/manifests/v5-automation-native-resource-design-v1.json",
+      "manifestSha256": "713461c3f922ea2af7c78fef64f7ff0b40f951f81f565011c3eec639e65fa647",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "resourceNodeIds": [
+        "resource-node.gold-surface",
+        "resource-node.automation.rare-earth-ore",
+        "resource-node.automation.cobalt-ore",
+        "resource-node.automation.lithium-brine",
+        "resource-node.automation.optical-crystal",
+        "resource-node.automation.polymer-feedstock"
+      ],
+      "externalGoldAuthority": "assets/manifests/v5-fireseed-world-resource-nodes-v1.json",
+      "integrationRule": "publish five new Automation node routes and reuse resource-node.gold-surface from its sole existing authority; no alias or fallback"
+    },
+    "automationMaterialItems": {
+      "manifestPath": "assets/manifests/v5-automation-material-items-v1.json",
+      "manifestSha256": "fba2498f9ebe67848a83b647a6f20942e3dd6d6f012c1d7c6432f13e8eed8c89",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "itemIds": [
+        "item.gold-ore",
+        "item.automation.rare-earth-ore",
+        "item.automation.cobalt-ore",
+        "item.automation.lithium-brine",
+        "item.automation.optical-crystal",
+        "item.automation.polymer-feedstock",
+        "item.automation.gold-contact",
+        "item.automation.rare-earth-magnet",
+        "item.automation.cobalt-alloy",
+        "item.automation.lithium-cell",
+        "item.automation.optical-glass",
+        "item.automation.polymer-resin",
+        "item.automation.control-circuit",
+        "item.automation.sensor-module",
+        "item.automation.servo-motor",
+        "item.automation.logic-array",
+        "item.automation.memory-wafer",
+        "item.automation.actuator-joint",
+        "item.automation.robot-chassis",
+        "item.automation.machine-vision-core",
+        "item.automation.knowledge-carrier",
+        "item.automation.control-cabinet",
+        "item.automation.data-trunk",
+        "item.automation.autonomy-protocol",
+        "item.automation.production-genome",
+        "item.automation.unattended-zone-license"
+      ],
+      "holdExcludedItemIds": [
+        "item.automation.programmable-sorter-core",
+        "item.automation.maintenance-drone-kit",
+        "item.automation.blueprint-matrix",
+        "item.automation.automated-warehouse-pod",
+        "item.automation.diagnostic-relay",
+        "item.automation.remote-repair-package",
+        "item.automation.safety-model-capsule",
+        "item.automation.regional-control-key"
+      ],
+      "externalGoldAuthority": "assets/manifests/v5-imagegen-asset-library-v1.json",
+      "integrationRule": "bind the exact 25 new Automation world/icon asset IDs and reuse item.gold-ore from its sole existing authority; no filename inference"
+    },
+    "automationBuildingIdentities": {
+      "manifestPath": "assets/manifests/v5-automation-building-identities-v1.json",
+      "manifestSha256": "178d77a1e3f44d170bf32967c70d73782c78f6ca63ca606cbbeb106416f010a0",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "currentBuildingIds": [
+        "building.extractor.deep-mine",
+        "building.automation.precision-refiner",
+        "building.automation.magnet-sinterer",
+        "building.automation.cell-plant",
+        "building.automation.polymer-reactor",
+        "building.automation.circuit-assembler",
+        "building.automation.mechatronics-bay",
+        "building.automation.knowledge-compiler",
+        "building.automation.control-center",
+        "building.automation.automated-depot",
+        "building.automation.autonomy-command",
+        "building.automation.extractor-cobalt-ore",
+        "building.automation.extractor-lithium-brine",
+        "building.automation.extractor-optical-crystal",
+        "building.automation.extractor-polymer-feedstock"
+      ],
+      "holdExcludedBuildingIds": [
+        "building.automation.chemical-well",
+        "building.automation.remote-maintenance-hub",
+        "building.automation.item-filter-splitter",
+        "building.automation.priority-router",
+        "building.automation.quota-buffer",
+        "building.automation.signal-relay",
+        "building.automation.condition-gate",
+        "building.automation.blueprint-yard"
+      ],
+      "externalDeepMineAuthority": "assets/manifests/v5-imagegen-asset-library-v1.json",
+      "integrationRule": "publish 14 new Automation body/shadow/catalog identities and reuse building.extractor.deep-mine from its sole existing authority; exclude all eight HOLD buildings"
+    },
+    "planetaryNativeResources": {
+      "manifestPath": "assets/manifests/v5-planetary-native-resource-nodes-v1.json",
+      "manifestSha256": "c931adad702c71ab3e804aa670095efcab5381e7f8964bd6c1b8ebf9519fccc9",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "runtimeIntegration": false,
+      "resourceNodeIds": [
+        "resource-node.planetary.algae-biomass",
+        "resource-node.planetary.basalt-fiber",
+        "resource-node.planetary.titanium-sand",
+        "resource-node.planetary.atmospheric-nitrogen",
+        "resource-node.planetary.saline-water",
+        "resource-node.planetary.microbial-culture"
+      ],
+      "integrationRule": "bind the six exact Planetary ResourceNode body/contact-shadow/compact-icon IDs from the accepted packet; no alias, filename inference, fallback, or HOLD publication"
+    },
+    "planetaryMaterialItems": {
+      "manifestPath": "assets/manifests/v5-planetary-material-items-v1.json",
+      "manifestSha256": "1572cbeaf9b20a455ac8b48e95cbf9e9d40b5078a849a2cc2690b90d39938136",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "runtimeIntegration": false,
+      "itemIds": [
+        "item.planetary.algae-biomass",
+        "item.planetary.basalt-fiber",
+        "item.planetary.titanium-sand",
+        "item.planetary.atmospheric-nitrogen",
+        "item.planetary.saline-water",
+        "item.planetary.microbial-culture",
+        "item.planetary.bio-resin",
+        "item.planetary.composite-fiber",
+        "item.planetary.titanium-plate",
+        "item.planetary.ammonia",
+        "item.planetary.purified-water",
+        "item.planetary.nutrient-gel",
+        "item.planetary.composite-panel",
+        "item.planetary.habitat-seal",
+        "item.planetary.life-support-membrane",
+        "item.planetary.orbital-ceramic",
+        "item.planetary.radiation-laminate",
+        "item.planetary.cryogenic-pipe",
+        "item.planetary.ecological-substrate",
+        "item.planetary.life-support-medium",
+        "item.planetary.carbon-scrubber",
+        "item.planetary.water-recycler-core",
+        "item.planetary.climate-regulator",
+        "item.planetary.orbital-component",
+        "item.planetary.biosphere-seed-bank",
+        "item.planetary.planetary-census-core",
+        "item.planetary.continuity-charter"
+      ],
+      "holdExcludedItemIds": [
+        "item.planetary.regional-cargo-capsule",
+        "item.planetary.habitat-module",
+        "item.planetary.orbital-truss",
+        "item.planetary.launch-fuel-tank",
+        "item.planetary.planetary-relay",
+        "item.planetary.ecological-genome",
+        "item.planetary.orbital-manifest"
+      ],
+      "integrationRule": "bind exact Planetary world/icon asset IDs from the accepted packet; exclude all seven HOLD items without filename inference, alias, or fallback"
+    },
+    "planetaryBuildingIdentities": {
+      "manifestPath": "assets/manifests/v5-planetary-building-identities-v1.json",
+      "manifestSha256": "0dd13e131f4b85002bccde876a0f4297db937bae8ed878e545d2427c318edb52",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "runtimeIntegration": false,
+      "buildingIds": [
+        "building.planetary.biosampler",
+        "building.planetary.bioreactor",
+        "building.planetary.titanium-smelter",
+        "building.planetary.water-purifier",
+        "building.planetary.nutrient-cultivator",
+        "building.planetary.composite-press",
+        "building.planetary.life-support-assembler",
+        "building.planetary.orbital-fabricator",
+        "building.planetary.ecological-institute",
+        "building.planetary.orbital-yard",
+        "building.planetary.extractor-titanium-sand",
+        "building.planetary.extractor-atmospheric-nitrogen",
+        "building.planetary.extractor-saline-water",
+        "building.planetary.extractor-microbial-culture"
+      ],
+      "holdExcludedBuildingIds": [
+        "building.planetary.atmospheric-harvester",
+        "building.planetary.interregional-terminal",
+        "building.planetary.planetary-relay-station",
+        "building.planetary.regional-dispatch-tower",
+        "building.planetary.atmosphere-regulator",
+        "building.planetary.ecology-balancer"
+      ],
+      "integrationRule": "bind exact Planetary body/contact-shadow/catalog IDs; catalog identity also serves compact building icon; exclude HOLD without alias or fallback"
+    },
+    "starseedNativeResources": {
+      "manifestPath": "assets/manifests/v5-starseed-native-resource-nodes-v1.json",
+      "manifestSha256": "5fabfd6e24dc0ca6cb7e0e9cb2fe1f5c78eabe17f40dde31873e8b8e427085aa",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "runtimeIntegration": false,
+      "resourceNodeIds": [
+        "resource-node.starseed.regolith-simulant",
+        "resource-node.starseed.helium-3",
+        "resource-node.starseed.superconductive-ore",
+        "resource-node.starseed.stellar-ice",
+        "resource-node.starseed.vacuum-ceramic-dust",
+        "resource-node.starseed.archive-culture"
+      ],
+      "integrationRule": "bind the six exact Starseed ResourceNode body/contact-shadow/compact-icon IDs from the accepted packet; no alias, filename inference, fallback, or HOLD publication"
+    },
+    "starseedMaterialItems": {
+      "manifestPath": "assets/manifests/v5-starseed-material-items-v1.json",
+      "manifestSha256": "554d9645563941a507cab651113e33909347563434ea44d652ee355b54b0342a",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "runtimeIntegration": false,
+      "itemIds": [
+        "item.starseed.regolith-simulant",
+        "item.starseed.helium-3",
+        "item.starseed.superconductive-ore",
+        "item.starseed.stellar-ice",
+        "item.starseed.vacuum-ceramic-dust",
+        "item.starseed.archive-culture",
+        "item.starseed.superconductor-strand",
+        "item.starseed.stellar-alloy",
+        "item.starseed.fusion-fuel-pellet",
+        "item.starseed.cryogenic-gel",
+        "item.starseed.vacuum-ceramic",
+        "item.starseed.genomic-substrate",
+        "item.starseed.hull-lattice",
+        "item.starseed.field-coil",
+        "item.starseed.navigation-crystal",
+        "item.starseed.life-support-matrix",
+        "item.starseed.archive-wafer",
+        "item.starseed.radiation-shield",
+        "item.starseed.ark-hull-section",
+        "item.starseed.ark-propulsion-core",
+        "item.starseed.ark-navigation-core",
+        "item.starseed.ark-biosphere-capsule",
+        "item.starseed.civilization-archive",
+        "item.starseed.launch-guidance-unit",
+        "item.starseed.ark-keel-module",
+        "item.starseed.habitat-ring-segment",
+        "item.starseed.engine-cluster",
+        "item.starseed.starseed-charter",
+        "item.starseed.destination-atlas"
+      ],
+      "holdExcludedItemIds": [
+        "item.starseed.command-spire",
+        "item.starseed.seed-vault",
+        "item.starseed.founder-memory-lattice",
+        "item.starseed.launch-covenant",
+        "item.starseed.civilization-seed"
+      ],
+      "integrationRule": "bind exact Starseed world/icon asset IDs from the accepted packet; exclude all five HOLD items without filename inference, alias, or fallback"
+    },
+    "starseedBuildingIdentities": {
+      "manifestPath": "assets/manifests/v5-starseed-building-identities-v1.json",
+      "manifestSha256": "28d546c56b2f3fa17d06b3a0c3df0fbdf92ebcd6c2dce453eac341b27e779c5b",
+      "artStatus": "ag06-final-production-cutout-current-executable",
+      "ag05Consumable": true,
+      "runtimePublication": true,
+      "runtimeIntegration": false,
+      "buildingIds": [
+        "building.starseed.regolith-harvester",
+        "building.starseed.superconductor-foundry",
+        "building.starseed.fusion-pellet-plant",
+        "building.starseed.vacuum-ceramic-furnace",
+        "building.starseed.genomic-weaver",
+        "building.starseed.ark-module-dock",
+        "building.starseed.propulsion-assembly",
+        "building.starseed.archive-synthesizer",
+        "building.starseed.navigation-observatory",
+        "building.starseed.launch-manifold",
+        "building.starseed.extractor-superconductive-ore",
+        "building.starseed.extractor-stellar-ice",
+        "building.starseed.extractor-vacuum-ceramic-dust",
+        "building.starseed.extractor-archive-culture"
+      ],
+      "holdExcludedBuildingIds": [
+        "building.starseed.stellar-ice-drill",
+        "building.starseed.seed-vault-complex",
+        "building.starseed.starseed-gantry"
+      ],
+      "integrationRule": "bind exact Starseed body/contact-shadow/catalog IDs; catalog identity also serves compact building icon; exclude HOLD without alias or fallback"
+    }
+  },
+  "nonGoals": [
+    "solar-time-lighting",
+    "simulation-or-save-authority",
+    "review-image-runtime-consumption",
+    "legacy-or-procedural-fallback"
+  ],
+  "frontierAuthority": {
+    "path": "docs/game-design/v5/data/fireseed-frontier-current-executable-v1.json",
+    "sha256": "cf030b880d87a0f5326a4d8ce4c1ef92b15c7b7f61993ad5f70ade7ff24600f8",
+    "status": "accepted-current-executable-target"
+  },
+  "steamAuthority": {
+    "path": "docs/game-design/v5/data/steam-current-executable-v1.json",
+    "sha256": "1353569f3b4ef532c38429381d163026ca09842b1b027171c5ecc8ef97d0bea5",
+    "status": "accepted-current-executable-target"
+  },
+  "electricAuthority": {
+    "path": "docs/game-design/v5/data/electric-current-executable-v1.json",
+    "sha256": "332fb71bbc27f4c03ea585e73fe134248ad433e1c50f7e83d39e44e0bf916b95",
+    "status": "ACCEPTED-PRODUCT-FREEZE"
+  },
+  "automationAuthority": {
+    "path": "docs/game-design/v5/data/automation-current-executable-v1.json",
+    "sha256": "ef9846b559e81372b84db548e960e80e7f1e3c0754c4b245684b9c2821c2f971",
+    "contentVersion": "materials.6.0.0-fireseed-frontier-steam-electric-automation",
+    "scenarioId": "scenario.mvp.fireseed-frontier-steam-electric-automation-100x100",
+    "scenarioVersion": 6,
+    "worldGenerationVersion": 9,
+    "technologyCatalogVersion": "technology-path.current-executable.fireseed-frontier-steam-electric-automation-v1",
+    "saveSchemaTarget": "SaveGameV12"
+  },
+  "planetaryAuthority": {
+    "path": "docs/game-design/v5/data/planetary-current-executable-v1.json",
+    "sha256": "196feee3d360663f57ce085823d2797f159e6ffbe39647e95aed8a3e13524148",
+    "contentVersion": "materials.7.0.0-fireseed-frontier-steam-electric-automation-planetary",
+    "scenarioId": "scenario.mvp.fireseed-frontier-steam-electric-automation-planetary-100x100",
+    "scenarioVersion": 7,
+    "worldGenerationVersion": 10,
+    "technologyCatalogVersion": "technology-path.current-executable.fireseed-frontier-steam-electric-automation-planetary-v1",
+    "saveSchemaTarget": "SaveGameV12"
+  },
+  "starseedAuthority": {
+    "path": "docs/game-design/v5/data/starseed-current-executable-v1.json",
+    "sha256": "ee2055f1cbc5203b977ea947bdf20e7d1dd9159da6f541bc318f7db27091a38b",
+    "contentVersion": "materials.8.0.0-fireseed-frontier-steam-electric-automation-planetary-starseed",
+    "scenarioId": "scenario.mvp.fireseed-frontier-steam-electric-automation-planetary-starseed-100x100",
+    "scenarioVersion": 8,
+    "worldGenerationVersion": 11,
+    "technologyCatalogVersion": "technology-path.current-executable.fireseed-frontier-steam-electric-automation-planetary-starseed-v1",
+    "saveSchemaTarget": "SaveGameV12"
+  }
+}

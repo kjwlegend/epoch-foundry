@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "registryId": "v5-fireseed-specialized-extractors-v1.public-assets",
+  "singleAuthority": true,
+  "fallback": null,
+  "records": [
+    {
+      "buildingId": "building.fireseed.extractor-river-clay",
+      "footprint": [
+        1,
+        1
+      ],
+      "assetSetId": "asset.building.fireseed.extractor-river-clay",
+      "roles": {
+        "identity": "asset.building.fireseed.extractor-river-clay",
+        "contactShadow": "asset.building.fireseed.extractor-river-clay.contact-shadow",
+        "catalogThumbnail": "asset.building.fireseed.extractor-river-clay.catalog-thumbnail",
+        "compactIcon": "asset.building.fireseed.extractor-river-clay.compact-icon"
+      }
+    },
+    {
+      "buildingId": "building.fireseed.extractor-flint",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.fireseed.extractor-flint",
+      "roles": {
+        "identity": "asset.building.fireseed.extractor-flint",
+        "contactShadow": "asset.building.fireseed.extractor-flint.contact-shadow",
+        "catalogThumbnail": "asset.building.fireseed.extractor-flint.catalog-thumbnail",
+        "compactIcon": "asset.building.fireseed.extractor-flint.compact-icon"
+      }
+    },
+    {
+      "buildingId": "building.fireseed.extractor-moss-gel",
+      "footprint": [
+        1,
+        2
+      ],
+      "assetSetId": "asset.building.fireseed.extractor-moss-gel",
+      "roles": {
+        "identity": "asset.building.fireseed.extractor-moss-gel",
+        "contactShadow": "asset.building.fireseed.extractor-moss-gel.contact-shadow",
+        "catalogThumbnail": "asset.building.fireseed.extractor-moss-gel.catalog-thumbnail",
+        "compactIcon": "asset.building.fireseed.extractor-moss-gel.compact-icon"
+      }
+    },
+    {
+      "buildingId": "building.fireseed.extractor-salt-crystal",
+      "footprint": [
+        2,
+        2
+      ],
+      "assetSetId": "asset.building.fireseed.extractor-salt-crystal",
+      "roles": {
+        "identity": "asset.building.fireseed.extractor-salt-crystal",
+        "contactShadow": "asset.building.fireseed.extractor-salt-crystal.contact-shadow",
+        "catalogThumbnail": "asset.building.fireseed.extractor-salt-crystal.catalog-thumbnail",
+        "compactIcon": "asset.building.fireseed.extractor-salt-crystal.compact-icon"
+      }
+    }
+  ]
+}

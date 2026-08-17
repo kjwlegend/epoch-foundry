@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-fireseed-building-identities-v1",
+  "familyId": "v5-fireseed-building-identities-v1",
+  "atlasSetId": "atlas.sprite.v5-fireseed-building-identities-v1",
+  "status": "ag05-consumable",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "worldStableIds": [
+    "asset.building.extractor.basic",
+    "asset.building.extractor.forestry",
+    "asset.building.extractor.surface-mine",
+    "asset.building.extractor.deep-mine",
+    "asset.building.processor.material-converter",
+    "asset.building.facility.research-core",
+    "asset.settlement.mvp.outpost-01",
+    "asset.building.fireseed.scouting-outpost",
+    "asset.building.fireseed.palisade-fence"
+  ],
+  "catalogStableIds": [
+    "asset.building.extractor.basic",
+    "asset.building.extractor.forestry",
+    "asset.building.extractor.surface-mine",
+    "asset.building.extractor.deep-mine",
+    "asset.building.processor.material-converter",
+    "asset.building.facility.research-core",
+    "asset.settlement.mvp.outpost-01",
+    "asset.building.fireseed.scouting-outpost",
+    "asset.building.fireseed.palisade-fence",
+    "asset.ui.build-catalog.building.belt.card-art"
+  ],
+  "externalWorldAuthorities": {
+    "building.belt": "assets/manifests/v5-fireseed-conveyor-svg-v1.json"
+  },
+  "frameData": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/frame-data.json",
+    "sha256": "fc4834aad6d318d7a7e5c817084e2f55b668cc4a91d120244de7b3263a7679b9"
+  },
+  "atlases": {
+    "world-body@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/body@1x.png",
+      "sha256": "cea6ebe86c0043bd605e94fe9fe0d39bcbcdf424ac6eaa8c722bac6fd0696d68",
+      "size": [
+        880,
+        352
+      ]
+    },
+    "world-contact-shadow@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/contact-shadow@1x.png",
+      "sha256": "e6c09ece1a1d752bf4d49496712284d4563d66aee187d03198ebf77363a88359",
+      "size": [
+        880,
+        352
+      ]
+    },
+    "world-emissive@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/emissive@1x.png",
+      "sha256": "b1c2db5544f577aac98bf538b48155dc83b0a2b29ee4c318ae57dbeb5c6a625d",
+      "size": [
+        880,
+        352
+      ]
+    },
+    "world-body@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/body@2x.png",
+      "sha256": "905c3e42b9596c7c0cf671845de5ecd75d1736eb270238558f49c71652755eb9",
+      "size": [
+        1760,
+        704
+      ]
+    },
+    "world-contact-shadow@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/contact-shadow@2x.png",
+      "sha256": "9301e47e16b97eaeaa2a77d2bf6dded34d08d3a1185cb4d633ec68957ba5c25f",
+      "size": [
+        1760,
+        704
+      ]
+    },
+    "world-emissive@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/emissive@2x.png",
+      "sha256": "c7acdae7979d942b7a09cf0e42a7b8d44528d4572aa14dac38ed1082c94b16a7",
+      "size": [
+        1760,
+        704
+      ]
+    },
+    "catalog-body@1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/body@1x.png",
+      "sha256": "ef60d667a9a5f591d9b89e63e0df046a8517622ad750226e97ca21e16b9972ec",
+      "size": [
+        1440,
+        576
+      ]
+    },
+    "catalog-body@2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/catalog/body@2x.png",
+      "sha256": "67a596148fcbade676d4c403bbd545544ef91a2ba9f98a5e5cd0ba8731736215",
+      "size": [
+        2880,
+        1152
+      ]
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/qa-report.json",
+    "sha256": "a9d28643c63335af2dded48b4ec14a9bdb5f4f78819bb0188b188fb6dc8f90fc"
+  },
+  "review": {
+    "contactSheet": {
+      "path": "assets/source/sprites/v5-fireseed-building-identities-v1/qa/fireseed-building-lineup-contact-sheet-1920x1080.png",
+      "sha256": "e1e40b71a3b915f5e6feaa10876a25b4d225454a3cd57b68601284467d086678"
+    },
+    "worldScale": {
+      "path": "assets/source/sprites/v5-fireseed-building-identities-v1/qa/world-scale-and-catalog-comparison-1920x1080.png",
+      "sha256": "52f8bc55b5c93ded7045d975470c0f67cb5b68b76722d30ed8343f16e39e3d66"
+    },
+    "catalogCards": {
+      "path": "assets/source/sprites/v5-fireseed-building-identities-v1/qa/catalog-card-replacement-comparison-1920x1080.png",
+      "sha256": "dda80c12b3a254e7aa609ce0ef837c4e98b327e4886243af1666258ef8522b03"
+    },
+    "runtimeComposite": {
+      "path": "assets/source/sprites/v5-fireseed-building-identities-v1/reports/reference-review/fireseed-final-assets-current-runtime-composite-1920x1080.png",
+      "sha256": "de38747b64d10c3781afe0a6094fe8c555ab553e7bf901c15c7068145eaf17b4"
+    }
+  },
+  "excludedTier2AndHold": "assets/source/sprites/v5-fireseed-building-identities-v1/coverage.json"
+}

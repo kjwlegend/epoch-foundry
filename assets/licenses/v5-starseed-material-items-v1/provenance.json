@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-starseed-material-items-v1",
+  "classification": "imagegen-final-authority-production-cutouts",
+  "imagegenSourceCount": 12,
+  "itemCount": 29,
+  "authority": {
+    "path": "docs/game-design/v5/data/starseed-current-executable-v1.json",
+    "sha256": "ee2055f1cbc5203b977ea947bdf20e7d1dd9159da6f541bc318f7db27091a38b"
+  },
+  "workbook": {
+    "path": "outputs/v5-tech-tree-master-20260812/V5-全量材料科技建筑与配方总表.xlsx",
+    "declaredSha256": "efdbb1b1989dc7aeb719b5884db44ce98d8de846bc6f2ad2619b36d544b3a3d9",
+    "observedSharedMainSha256": "efdbb1b1989dc7aeb719b5884db44ce98d8de846bc6f2ad2619b36d544b3a3d9",
+    "verificationStatus": "verified"
+  },
+  "modificationChain": [
+    "six independent raw-item ImageGen sources and six processed-item ImageGen sheets copied into workspace source",
+    "deterministic quadrant/row isolation and edge-primary cleanup",
+    "remove edge-connected neutral checkerboard from the text-free helium-3 edit without touching the enclosed subject",
+    "independent 1024 world-item and compact-icon masters",
+    "direct master-to-1x and master-to-2x projection with no 1x upscale"
+  ],
+  "license": "OpenAI built-in ImageGen output produced for this project; project-owned derived production assets",
+  "restrictions": [
+    "no labels",
+    "no numbers",
+    "no cargo belt",
+    "no building identity",
+    "no gameplay state"
+  ]
+}

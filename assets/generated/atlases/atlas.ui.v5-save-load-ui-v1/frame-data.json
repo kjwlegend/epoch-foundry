@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-save-load-ui-v1",
+  "status": "ag05-consumable",
+  "densityScale": [
+    1,
+    2
+  ],
+  "sourceMasterToDensity": true,
+  "upscaleFrom1x": false,
+  "paddingLogicalPx": 4,
+  "extrusionLogicalPx": 4,
+  "frameRotation": false,
+  "localFrames": [
+    {
+      "id": "ui.save-load.frame.dialog",
+      "logicalSize": [
+        128,
+        128
+      ],
+      "composition": "nine-slice",
+      "sliceInsets": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "minimumSize": [
+        128,
+        128
+      ],
+      "targetSize": [
+        1572,
+        980
+      ],
+      "contentInsets": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "anchor": null,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-save-load-ui-v1/masters/ui-save-load-frame-dialog-master.png",
+        "sha256": "6ecf3885ba395b2c6e5edf09da3f5683dcf1b7dab7a9db5eeecb10a859ba3b20",
+        "pixelSize": [
+          512,
+          512
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/frames/ui-save-load-frame-dialog@1x.png",
+          "sha256": "ca9eb1da42cd3ed3c38a5f0de1758b642015782d6db8aa9821ca88797a6021df",
+          "pixelSize": [
+            128,
+            128
+          ],
+          "atlasRect": [
+            4,
+            4,
+            128,
+            128
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/frames/ui-save-load-frame-dialog@2x.png",
+          "sha256": "ca36b7c748777096dc9fd59ef6a935a7235d601d4c91ab7b4ba9d0b476c26fba",
+          "pixelSize": [
+            256,
+            256
+          ],
+          "atlasRect": [
+            8,
+            8,
+            256,
+            256
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.save-load.frame.primary-button",
+      "logicalSize": [
+        160,
+        64
+      ],
+      "composition": "nine-slice",
+      "sliceInsets": [
+        22,
+        20,
+        22,
+        20
+      ],
+      "minimumSize": [
+        88,
+        48
+      ],
+      "targetSize": [
+        910,
+        64
+      ],
+      "contentInsets": [
+        24,
+        12,
+        24,
+        12
+      ],
+      "anchor": null,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-save-load-ui-v1/masters/ui-save-load-frame-primary-button-master.png",
+        "sha256": "56d441e0a5820af3fd709f34212c057ff16b011af861c9070b32dd9a19f4e562",
+        "pixelSize": [
+          640,
+          256
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/frames/ui-save-load-frame-primary-button@1x.png",
+          "sha256": "876315c5323a046325861fae362fd7a4c608872c7158e3c5b1a9a179476c99d6",
+          "pixelSize": [
+            160,
+            64
+          ],
+          "atlasRect": [
+            140,
+            4,
+            160,
+            64
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/frames/ui-save-load-frame-primary-button@2x.png",
+          "sha256": "790dc3cea532a501c430a9bde41cbdca9c4c88278d6ef7d994433f1875da630e",
+          "pixelSize": [
+            320,
+            128
+          ],
+          "atlasRect": [
+            280,
+            8,
+            320,
+            128
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.save-load.ornament.header-divider",
+      "logicalSize": [
+        48,
+        12
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "minimumSize": null,
+      "targetSize": null,
+      "contentInsets": null,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-save-load-ui-v1/masters/ui-save-load-ornament-header-divider-master.png",
+        "sha256": "2561655e58c472223e9e0442a29e27032d9671b93268ba833124ba89f01b6116",
+        "pixelSize": [
+          192,
+          48
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/frames/ui-save-load-ornament-header-divider@1x.png",
+          "sha256": "9ee7952873a8caa9c071bd54f946247207d3b334217748883c695ef800f18ef7",
+          "pixelSize": [
+            48,
+            12
+          ],
+          "atlasRect": [
+            308,
+            4,
+            48,
+            12
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/frames/ui-save-load-ornament-header-divider@2x.png",
+          "sha256": "fee9b75d3f6aaba372b941e6c36ea57fd692c1c0648ffd391a797fc21813792e",
+          "pixelSize": [
+            96,
+            24
+          ],
+          "atlasRect": [
+            616,
+            8,
+            96,
+            24
+          ]
+        }
+      }
+    }
+  ],
+  "reusedFrames": [
+    {
+      "id": "ui.save-load.divider.header-rule",
+      "from": "ui.chronicle.timeline.track-x",
+      "familyId": "v5-civilization-chronicle-hud-v1",
+      "composition": "tile-x",
+      "logicalSize": [
+        16,
+        4
+      ]
+    }
+  ],
+  "compositions": [
+    {
+      "id": "ui.save-load.header.decorated-divider",
+      "layers": [
+        "ui.save-load.divider.header-rule",
+        "ui.save-load.ornament.header-divider"
+      ],
+      "layout": "tile rule on both sides of a fixed centered ornament; positions owned by Runtime"
+    }
+  ],
+  "layoutContract": {
+    "primaryViewportCssPx": [
+      1920,
+      1080
+    ],
+    "dialogTargetCssPx": [
+      1572,
+      980
+    ],
+    "dialogMinimumCssPx": [
+      360,
+      360
+    ],
+    "saveListPanelCssPx": [
+      568,
+      755
+    ],
+    "saveRowCssPx": [
+      518,
+      116
+    ],
+    "detailsPanelCssPx": [
+      958,
+      755
+    ],
+    "primaryButtonTargetCssPx": [
+      910,
+      64
+    ],
+    "zoom200EffectiveViewportCssPx": [
+      960,
+      540
+    ],
+    "zoom200Layout": "single-pane-vertical-list-then-details",
+    "zoom200HorizontalScrollAllowed": false,
+    "zoom200VerticalScrollAllowed": true,
+    "textAndValuesOwnedByRuntime": true
+  },
+  "motionContract": {
+    "normal": "opacity 120-150ms; row color or border 100-120ms; no translation, scale, parallax, or flashing",
+    "reducedMotion": "zero translation/scale/decorative animation; opacity <=100ms or immediate; static focus ring",
+    "assetFramesAreStatic": true
+  }
+}

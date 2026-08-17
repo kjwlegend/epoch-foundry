@@ -1,0 +1,116 @@
+.placement-preview-label {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--flow-blue);
+  font: 0.5rem var(--mono);
+  letter-spacing: 0.11em;
+}
+
+.placement-preview-status {
+  position: absolute;
+  z-index: 7;
+  bottom: 112px;
+  left: 50%;
+  display: flex;
+  width: max-content;
+  max-width: min(520px, calc(100vw - 40px));
+  min-height: 48px;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 14px 9px 9px;
+  border: 1px solid rgba(113, 180, 212, 0.3);
+  border-bottom-width: 3px;
+  color: #f8eee0;
+  background: rgba(16, 24, 20, 0.95);
+  box-shadow: 0 12px 26px rgba(5, 12, 9, 0.32);
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.placement-preview-status::after {
+  display: none;
+}
+
+.placement-preview-status p {
+  margin: 0;
+  color: inherit;
+  font-size: 0.68rem;
+  font-weight: 580;
+  line-height: 1.35;
+}
+
+.placement-preview-cost {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 6px;
+}
+
+.placement-preview-cost > strong {
+  color: var(--v5-gold, #d39a38);
+  font: 10px/1.2 "Azeret Mono", monospace;
+}
+
+.placement-preview-cost-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font: 10px/1.2 "Azeret Mono", monospace;
+}
+
+.placement-preview-cost-line .v5-material-icon {
+  width: 18px;
+  height: 18px;
+  flex-basis: 18px;
+  border: 0;
+}
+
+.placement-preview-cost-line small {
+  color: #dfd0bf;
+}
+
+.placement-preview-icon {
+  display: grid;
+  width: 27px;
+  height: 27px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 2px solid var(--mint);
+  border-radius: 8px;
+  color: var(--mint);
+  font-family: var(--mono);
+  font-size: 1rem;
+  font-weight: 760;
+  line-height: 1;
+}
+
+.placement-preview-status.is-rejected
+  .placement-preview-icon,
+.placement-preview-status.is-demolish
+  .placement-preview-icon {
+  border-color: #ff9178;
+  color: #ff9178;
+}
+
+.placement-preview-status.is-rejected {
+  border-color: color-mix(
+    in srgb,
+    var(--danger) 62%,
+    transparent
+  );
+  border-left: 3px solid var(--danger);
+  background: rgba(35, 27, 23, 0.96);
+}
+
+.placement-preview-status.is-allowed:not(.is-demolish) {
+  border-color: color-mix(
+    in srgb,
+    var(--success) 48%,
+    transparent
+  );
+}
+
+.placement-preview-status.is-rejected .placement-preview-label,
+.placement-preview-status.is-demolish .placement-preview-label {
+  color: #ff9178;
+}

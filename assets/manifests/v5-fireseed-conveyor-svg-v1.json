@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-fireseed-conveyor-svg-v1",
+  "familyId": "v5-fireseed-conveyor-svg-v1",
+  "status": "runtime-approved",
+  "runtimeApproved": true,
+  "runtimeConsumer": "apps/web",
+  "failClosed": true,
+  "visualSource": "original-clean-room-svg",
+  "rasterAtlasFallback": false,
+  "logicalCellSize": [
+    56,
+    56
+  ],
+  "svgRasterHintSize": [
+    224,
+    224
+  ],
+  "geometryContract": {
+    "center": [
+      28,
+      28
+    ],
+    "edgeEndpoints": {
+      "n": [
+        28,
+        0
+      ],
+      "e": [
+        56,
+        28
+      ],
+      "s": [
+        28,
+        56
+      ],
+      "w": [
+        0,
+        28
+      ]
+    },
+    "overscan": 4,
+    "maximumTrackWidth": 38,
+    "woodBorderOpacity": 0.5,
+    "runtimeFlowArrowOpacityRange": [
+      0.2,
+      0.5
+    ],
+    "bakedTerrain": false,
+    "bakedEndpoints": false,
+    "bakedArrows": false,
+    "bakedCargo": false,
+    "circularNodes": false
+  },
+  "stableAssets": [
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.n",
+      "topology": "straight",
+      "edgeMask": "n",
+      "outputDirections": [
+        "n"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-n.svg",
+      "sha256": "b6dc656e597e40a1f0b2c3d190dd628ccd7750666ffe502262ec56a9448b4797",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.e",
+      "topology": "straight",
+      "edgeMask": "e",
+      "outputDirections": [
+        "e"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-e.svg",
+      "sha256": "01f46d9f790074c56dccc9e298392e55eb2e1d687915bd37cd6654adac013b09",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.s",
+      "topology": "straight",
+      "edgeMask": "s",
+      "outputDirections": [
+        "s"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-s.svg",
+      "sha256": "3912ddc0613d85627ad2b8d48459c3f24d75067dd0c9695d940e088d0954c9d4",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.w",
+      "topology": "straight",
+      "edgeMask": "w",
+      "outputDirections": [
+        "w"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-w.svg",
+      "sha256": "76a41093c1121debd3f2d6de6367dbce9acaa3ff8f34f18a38a9a47b0fe9126e",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.ns",
+      "topology": "straight",
+      "edgeMask": "ns",
+      "outputDirections": [
+        "n",
+        "s"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-ns.svg",
+      "sha256": "c871b45c57c184b846ded8b95c443563b41a03d71733451e07f1030aab7985bb",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.ew",
+      "topology": "straight",
+      "edgeMask": "ew",
+      "outputDirections": [
+        "e",
+        "w"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-ew.svg",
+      "sha256": "eea66c303fec7830c669d02b051e575c0185938b932a479d29c594308187ac32",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.ne",
+      "topology": "corner",
+      "edgeMask": "ne",
+      "outputDirections": [
+        "n",
+        "e"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-ne.svg",
+      "sha256": "f9b7afcb8d7e0ba7970f5526115ee650f1db55333b55012ee449847e02544128",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.es",
+      "topology": "corner",
+      "edgeMask": "es",
+      "outputDirections": [
+        "e",
+        "s"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-es.svg",
+      "sha256": "a415f31cdfa3973cb795f2af0e5c762829560c2cff420758c8d0fb27747ee3b6",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.sw",
+      "topology": "corner",
+      "edgeMask": "sw",
+      "outputDirections": [
+        "s",
+        "w"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-sw.svg",
+      "sha256": "e8f281faa0989aa515ba6c552b0199e573eae367f2a2ab2a24b040c276b1364b",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.wn",
+      "topology": "corner",
+      "edgeMask": "wn",
+      "outputDirections": [
+        "w",
+        "n"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-wn.svg",
+      "sha256": "8264a60dd32f70453e3f6f635bc418410b7cb23734da6541e6d8deea61d4cb52",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.new",
+      "topology": "merge",
+      "edgeMask": "new",
+      "outputDirections": [
+        "n",
+        "e",
+        "w"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-new.svg",
+      "sha256": "49cb53f263e23ed4823b6100fc204ccfee64b1cbe3f4635f128257a6464e970c",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.nes",
+      "topology": "merge",
+      "edgeMask": "nes",
+      "outputDirections": [
+        "n",
+        "e",
+        "s"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-nes.svg",
+      "sha256": "a27f9b7001bcaee972c0c3d4c69380fc9204f1a7d97be67c82846bd0da76fb14",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.esw",
+      "topology": "merge",
+      "edgeMask": "esw",
+      "outputDirections": [
+        "e",
+        "s",
+        "w"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-esw.svg",
+      "sha256": "bbe682690554c79bc048b38475fd72dcb2cd4b8baaebd236cc4fde53dac98e8a",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.nsw",
+      "topology": "merge",
+      "edgeMask": "nsw",
+      "outputDirections": [
+        "n",
+        "s",
+        "w"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-nsw.svg",
+      "sha256": "cb9ba5e326fc0eda6efd13e2749b8dc0efae66ec4b05a9c6eac1468a3c49bc2d",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableAssetId": "asset.building.transport-belt.v5.fireseed.svg.nesw",
+      "topology": "merge",
+      "edgeMask": "nesw",
+      "outputDirections": [
+        "n",
+        "e",
+        "s",
+        "w"
+      ],
+      "file": "assets/generated/sprites/v5-fireseed-conveyor-svg-v1/conveyor-nesw.svg",
+      "sha256": "051cecb489da4bee39a2a6e45d31f39027f2423aca65a2c538ec0df1c9993d10",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    }
+  ]
+}

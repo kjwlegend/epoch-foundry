@@ -1,0 +1,446 @@
+.mvp-civilization-panel {
+  position: absolute;
+  z-index: var(--z-hud);
+  top: 104px;
+  left: 296px;
+  width: min(344px, calc(100vw - 320px));
+  max-height: calc(100vh - 132px);
+  overflow: auto;
+  padding: 14px;
+  pointer-events: auto;
+}
+
+.mvp-civilization-header,
+.mvp-section-heading,
+.mvp-next-action,
+.mvp-current-era,
+.mvp-boundary-feedback,
+.mvp-ready-state {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mvp-civilization-header,
+.mvp-section-heading {
+  justify-content: space-between;
+}
+
+.mvp-civilization-header h2,
+.mvp-section-heading h3 {
+  margin: 0;
+}
+
+.mvp-civilization-header h2 {
+  font-size: 1rem;
+}
+
+.mvp-civilization-badge,
+.mvp-current-era span,
+.mvp-section-heading span,
+.mvp-civilization-details summary,
+.mvp-civilization-diagnostics,
+.mvp-boundary-details,
+.mvp-requirement-row small,
+.mvp-civilization-facts small {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.mvp-civilization-badge {
+  white-space: nowrap;
+}
+
+.mvp-current-era {
+  align-items: flex-start;
+  flex-direction: column;
+  margin: 14px 0 10px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface-inset);
+}
+
+.mvp-current-era strong {
+  color: var(--text);
+  font-size: 1.15rem;
+}
+
+.mvp-current-era strong:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 4px;
+}
+
+.mvp-boundary-feedback {
+  justify-content: flex-start;
+  margin: 8px 0;
+  border-left: 3px solid var(--line);
+  padding: 6px 8px;
+  font-size: 0.76rem;
+}
+
+.mvp-boundary-feedback div {
+  display: grid;
+  gap: 2px;
+}
+
+.mvp-boundary-feedback.is-outside {
+  border-left-color: var(--danger);
+}
+
+.mvp-boundary-feedback.is-outside strong {
+  color: var(--danger);
+}
+
+.mvp-boundary-feedback.is-unavailable {
+  color: var(--muted);
+  border-left-style: dashed;
+}
+
+.mvp-state-symbol {
+  display: inline-grid;
+  width: 1.35em;
+  height: 1.35em;
+  flex: 0 0 auto;
+  place-items: center;
+  font-weight: 700;
+}
+
+.mvp-first-condition {
+  margin-top: 14px;
+}
+
+.mvp-section-heading {
+  margin-bottom: 8px;
+}
+
+.mvp-section-heading h3 {
+  font-size: 0.84rem;
+}
+
+.mvp-requirement-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  list-style: none;
+  margin: 0;
+  padding: 8px 0;
+}
+
+.mvp-first-condition-list {
+  margin: 0;
+  padding: 0;
+}
+
+.mvp-requirement-row .mvp-state-symbol {
+  color: var(--muted);
+}
+
+.mvp-requirement-row.is-complete .mvp-state-symbol {
+  color: var(--success);
+}
+
+.mvp-requirement-row.is-blocked .mvp-state-symbol {
+  color: var(--danger);
+}
+
+.mvp-requirement-content {
+  min-width: 0;
+  flex: 1;
+}
+
+.mvp-requirement-content strong,
+.mvp-requirement-content small {
+  display: block;
+}
+
+.mvp-requirement-progress {
+  height: 5px;
+  margin-top: 6px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--surface-inset);
+}
+
+.mvp-requirement-progress span {
+  display: block;
+  height: 100%;
+  background: var(--flow);
+}
+
+.mvp-requirement-row.is-complete .mvp-requirement-progress span {
+  background: var(--success);
+}
+
+.mvp-requirement-row.is-blocked .mvp-requirement-progress span {
+  background: var(--danger);
+}
+
+.mvp-next-action {
+  align-items: flex-start;
+  justify-content: flex-start;
+  margin: 10px 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.mvp-next-action strong {
+  color: var(--text);
+  flex: 0 0 auto;
+}
+
+.mvp-transition-authorize,
+.mvp-era-transition-skip {
+  min-height: 44px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: var(--text);
+  background: var(--panel-raised);
+  cursor: pointer;
+}
+
+.mvp-transition-authorize {
+  width: 100%;
+}
+
+.mvp-transition-authorize:not(:disabled):hover,
+.mvp-era-transition-skip:hover {
+  border-color: var(--action);
+}
+
+.mvp-transition-authorize:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.mvp-ready-state,
+.mvp-civilization-unavailable,
+.mvp-transition-rejected,
+.mvp-failure-diagnostic {
+  align-items: flex-start;
+  margin-top: 14px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface-inset);
+}
+
+.mvp-ready-state .mvp-state-symbol {
+  color: var(--success);
+}
+
+.mvp-transition-rejected,
+.mvp-failure-diagnostic {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.mvp-transition-rejected {
+  border-color: var(--danger);
+}
+
+.mvp-transition-rejected .mvp-state-symbol,
+.mvp-failure-diagnostic .mvp-state-symbol {
+  color: var(--danger);
+}
+
+.mvp-transition-rejected strong,
+.mvp-transition-rejected p,
+.mvp-failure-diagnostic strong,
+.mvp-failure-diagnostic span,
+.mvp-failure-diagnostic small {
+  display: block;
+  margin: 0;
+}
+
+.mvp-transition-rejected p,
+.mvp-failure-diagnostic span,
+.mvp-failure-diagnostic small {
+  color: var(--muted);
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
+.mvp-transition-rejected p,
+.mvp-failure-diagnostic span,
+.mvp-failure-diagnostic small + small {
+  margin-top: 4px;
+}
+
+.mvp-failure-diagnostic {
+  margin-top: 12px;
+  border-left: 3px solid var(--danger);
+  padding: 8px 10px;
+  background: var(--surface-inset);
+}
+
+.mvp-failure-copy {
+  min-width: 0;
+}
+
+.mvp-construction-controls {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+
+.mvp-construction-controls h3 {
+  margin: 0;
+  font-size: 0.84rem;
+}
+
+.mvp-construction-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border: 1px solid var(--line);
+  padding: 8px;
+}
+
+.mvp-construction-control > div {
+  min-width: 0;
+}
+
+.mvp-construction-control strong,
+.mvp-construction-control small {
+  display: block;
+}
+
+.mvp-construction-control small {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.mvp-construction-authorize {
+  min-height: 40px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  padding: 6px 9px;
+  color: var(--text);
+  background: var(--panel-raised);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.mvp-construction-authorize:not(:disabled):hover {
+  border-color: var(--action);
+}
+
+.mvp-construction-authorize:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.mvp-ready-state strong,
+.mvp-ready-state p,
+.mvp-civilization-unavailable strong,
+.mvp-civilization-unavailable p {
+  display: block;
+  margin: 0;
+}
+
+.mvp-ready-state p,
+.mvp-civilization-unavailable p {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
+.mvp-condition-empty {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: var(--muted);
+}
+
+.mvp-civilization-details {
+  margin-top: 14px;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+
+.mvp-civilization-details summary {
+  cursor: pointer;
+}
+
+.mvp-civilization-diagnostics,
+.mvp-boundary-details {
+  display: grid;
+  gap: 4px;
+  margin: 10px 0;
+}
+
+.mvp-civilization-facts {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.mvp-civilization-facts > div {
+  display: grid;
+  gap: 2px;
+  grid-template-columns: 86px 1fr;
+}
+
+.mvp-civilization-facts dt {
+  color: var(--muted);
+}
+
+.mvp-civilization-facts dd {
+  margin: 0;
+}
+
+.mvp-civilization-facts dd small {
+  display: block;
+}
+
+.mvp-all-requirements {
+  margin: 0;
+  padding: 0;
+}
+
+.mvp-civilization-unavailable {
+  display: flex;
+  color: var(--muted);
+}
+
+.mvp-civilization-unavailable strong {
+  color: var(--text);
+}
+
+@media (max-width: 1080px) {
+  .mvp-civilization-panel {
+    left: 270px;
+    width: min(320px, calc(100vw - 286px));
+  }
+}
+
+@media (max-width: 780px) {
+  .mvp-civilization-panel {
+    top: 174px;
+    right: 10px;
+    left: 10px;
+    width: auto;
+    max-height: min(46vh, 380px);
+  }
+
+  .mvp-construction-control {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .mvp-construction-authorize {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mvp-civilization-panel * {
+    scroll-behavior: auto;
+  }
+}

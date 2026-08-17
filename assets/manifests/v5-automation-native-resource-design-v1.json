@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-automation-native-resource-design-v1",
+  "atlasSetId": "atlas.sprite.v5-automation-native-resource-design-v1",
+  "status": "production-ready-automation-current-runtime-publication",
+  "productionCutout": true,
+  "ag05Consumable": true,
+  "runtimePublication": true,
+  "runtimeIntegration": false,
+  "failClosed": true,
+  "authority": {
+    "path": "docs/game-design/v5/data/automation-current-executable-v1.json",
+    "sha256": "ef9846b559e81372b84db548e960e80e7f1e3c0754c4b245684b9c2821c2f971",
+    "status": "ACCEPTED-PRODUCT-FREEZE"
+  },
+  "currentCoverageCount": 6,
+  "newAtlasRecordCount": 5,
+  "externalGoldAuthority": {
+    "manifest": "assets/manifests/v5-fireseed-world-resource-nodes-v1.json",
+    "body": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.gold-surface.body.png",
+    "shadow": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/asset.world.resource-node.gold-surface.contact-shadow.png",
+    "icon": "assets/source/sprites/v5-fireseed-world-resource-nodes-v1/masters/icons/asset.world.resource-node.gold-surface.compact-icon.body.png"
+  },
+  "externalGoldRoute": {
+    "resourceNodeId": "resource-node.gold-surface",
+    "labels": {
+      "zh-CN": "金矿",
+      "en": "Gold deposit"
+    },
+    "outputItemId": "item.gold-ore",
+    "behavior": "source.continuous",
+    "extractionGroupId": "extraction-group.gold-surface",
+    "extractorBuildingId": "building.extractor",
+    "extractionProfile": {
+      "intervalTicks": 120,
+      "outputAmount": 1,
+      "coverageMode": "all-authoritative-occupied-anchor-cells-must-match-resource"
+    },
+    "nodeFootprint": {
+      "width": 1,
+      "height": 1
+    },
+    "cluster": {
+      "kind": "seeded-gold-deposit",
+      "minimumContiguousCells": 2,
+      "maximumContiguousCells": 6
+    },
+    "fixedGuarantee": {
+      "positions": [
+        {
+          "x": -35,
+          "y": 16
+        },
+        {
+          "x": -34,
+          "y": 16
+        }
+      ]
+    },
+    "revealTechnologyId": null,
+    "unlockTechnologyId": null,
+    "bootstrapPolicy": "revealed-after-electric-to-automation-transition-commit",
+    "existingPublicId": true,
+    "productStatus": "CURRENT-EXECUTABLE",
+    "runtimePublicationAllowed": true,
+    "assets": {
+      "assetSetId": "asset.world.resource-node.gold-surface",
+      "bodyAssetId": "asset.world.resource-node.gold-surface.body",
+      "contactShadowAssetId": "asset.world.resource-node.gold-surface.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.gold-surface.compact-icon",
+      "itemWorldAssetId": "asset.item.gold-ore.world",
+      "itemIconAssetId": "asset.item.gold-ore.icon"
+    }
+  },
+  "records": [
+    {
+      "resourceNodeId": "resource-node.automation.rare-earth-ore",
+      "outputItemId": "item.automation.rare-earth-ore",
+      "nameZh": "稀土矿床",
+      "assetSetId": "asset.world.resource-node.automation.rare-earth-ore",
+      "bodyAssetId": "asset.world.resource-node.automation.rare-earth-ore.body",
+      "contactShadowAssetId": "asset.world.resource-node.automation.rare-earth-ore.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.automation.rare-earth-ore.compact-icon",
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.rare-earth-ore.body.master-1024.png",
+        "sha256": "35f79dafcac35f28ce8023f482489bb7de588b5573e2ee3116bc78d1a4b88df0"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.rare-earth-ore.contact-shadow.master-1024.png",
+        "sha256": "ac2e7ad81ac5d0154841ce990b48b97f0673b53777fe51ccb72d78f8fcb4dcc4"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.rare-earth-ore.compact-icon.master-1024.png",
+        "sha256": "4621f3e825a00f3d316f37e1cfc049333b0beb9f8f3330d50ccc132052e8858a"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/sources/imagegen/automation-resource-node-rare-earth-chroma.png",
+        "sourceLayout": "single",
+        "sourceIndex": 0
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.automation.cobalt-ore",
+      "outputItemId": "item.automation.cobalt-ore",
+      "nameZh": "钴矿床",
+      "assetSetId": "asset.world.resource-node.automation.cobalt-ore",
+      "bodyAssetId": "asset.world.resource-node.automation.cobalt-ore.body",
+      "contactShadowAssetId": "asset.world.resource-node.automation.cobalt-ore.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.automation.cobalt-ore.compact-icon",
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.cobalt-ore.body.master-1024.png",
+        "sha256": "b64fd3f85c71cefe79fcf5b44e6e67f5b19f31aae2308058eb327b8f54286e41"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.cobalt-ore.contact-shadow.master-1024.png",
+        "sha256": "55c443f3863ff4bcf9e658a7540337efe219e567e0d2b527a436515f8b82c15c"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.cobalt-ore.compact-icon.master-1024.png",
+        "sha256": "d638827eba05b23cfa4a5148450c0c819723c327c4322abb6be48affe00fa0d2"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/sources/imagegen/automation-resource-nodes-cobalt-lithium-optical-polymer-chroma.png",
+        "sourceLayout": "quad",
+        "sourceIndex": 0
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.automation.lithium-brine",
+      "outputItemId": "item.automation.lithium-brine",
+      "nameZh": "锂盐水池",
+      "assetSetId": "asset.world.resource-node.automation.lithium-brine",
+      "bodyAssetId": "asset.world.resource-node.automation.lithium-brine.body",
+      "contactShadowAssetId": "asset.world.resource-node.automation.lithium-brine.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.automation.lithium-brine.compact-icon",
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.lithium-brine.body.master-1024.png",
+        "sha256": "010e74dbffcc7790f0af9266f1352ddd21d690aef7e406b716fe3764ef868b5f"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.lithium-brine.contact-shadow.master-1024.png",
+        "sha256": "d9dcced13558355901ffd9e40784708fab2b36eed773612c704c5b5b8956b402"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.lithium-brine.compact-icon.master-1024.png",
+        "sha256": "36004bfb601df053499f990de956b26c1ca8e69926e9c5bfe3f174cf3b958b1b"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/sources/imagegen/automation-resource-nodes-cobalt-lithium-optical-polymer-chroma.png",
+        "sourceLayout": "quad",
+        "sourceIndex": 1
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.automation.optical-crystal",
+      "outputItemId": "item.automation.optical-crystal",
+      "nameZh": "光学晶簇",
+      "assetSetId": "asset.world.resource-node.automation.optical-crystal",
+      "bodyAssetId": "asset.world.resource-node.automation.optical-crystal.body",
+      "contactShadowAssetId": "asset.world.resource-node.automation.optical-crystal.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.automation.optical-crystal.compact-icon",
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.optical-crystal.body.master-1024.png",
+        "sha256": "6c7baeb39801c547c9b9108736c59f87860e5e55be08e6407f4ea13a4c83095f"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.optical-crystal.contact-shadow.master-1024.png",
+        "sha256": "60d3ffb2bf4af19250cf45889c99933cd88a9a65999d250060f5401437e76b29"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.optical-crystal.compact-icon.master-1024.png",
+        "sha256": "682281f36753fb9278505e27de3c03ec18c7a4b4b2deff31c6481740cc824b8c"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/sources/imagegen/automation-resource-nodes-cobalt-lithium-optical-polymer-chroma.png",
+        "sourceLayout": "quad",
+        "sourceIndex": 2
+      }
+    },
+    {
+      "resourceNodeId": "resource-node.automation.polymer-feedstock",
+      "outputItemId": "item.automation.polymer-feedstock",
+      "nameZh": "聚合原料池",
+      "assetSetId": "asset.world.resource-node.automation.polymer-feedstock",
+      "bodyAssetId": "asset.world.resource-node.automation.polymer-feedstock.body",
+      "contactShadowAssetId": "asset.world.resource-node.automation.polymer-feedstock.contact-shadow",
+      "compactIconAssetId": "asset.world.resource-node.automation.polymer-feedstock.compact-icon",
+      "nodeFootprint": {
+        "width": 1,
+        "height": 1
+      },
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivotIntent": "cell-center",
+      "productStatus": "CURRENT-EXECUTABLE",
+      "runtimePublicationAllowed": true,
+      "bodyMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.polymer-feedstock.body.master-1024.png",
+        "sha256": "8bd043fbe013b0c75d1a8f58f0108760500ebd45e0f7dcf9809f13ee10233d0f"
+      },
+      "shadowMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.polymer-feedstock.contact-shadow.master-1024.png",
+        "sha256": "d22ed818cb09b3548c5ad9243c2a6f5b6a15a838795570dc715c3092a0d19808"
+      },
+      "iconMaster": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/masters/asset.world.resource-node.automation.polymer-feedstock.compact-icon.master-1024.png",
+        "sha256": "80e5e9d3235592ace733313b48a94570af3063907e245a6c375afcd3cefcc828"
+      },
+      "source": {
+        "path": "assets/source/sprites/v5-automation-native-resource-design-v1/sources/imagegen/automation-resource-nodes-cobalt-lithium-optical-polymer-chroma.png",
+        "sourceLayout": "quad",
+        "sourceIndex": 3
+      }
+    }
+  ],
+  "frameData": {
+    "body": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/body/frame-data.json",
+      "sha256": "30fe659f18c74d25d4f812c7d7f3867d2f5e99bdd077de3fa03a66af69a08922"
+    },
+    "contact-shadow": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/contact-shadow/frame-data.json",
+      "sha256": "bfb4bcc2644e705547127d1ffea38540db8a2ef33ef9611bfe1d08634e80f1f0"
+    },
+    "compact-icons": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/compact-icons/frame-data.json",
+      "sha256": "5b65a27327d6df9810afb4adfe3eaaf9e031751f93711680017c4fede5fe4497"
+    }
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/qa-report.json",
+    "sha256": "336aef12c16c0520af70fbad4d03a1ffe2401cc1c56789df7cf082140912bf34"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/hash-ledger.json",
+    "sha256": "2a4fc81313f01b5d34de98b9cc1d9be033fe01bb856ee5fac0c8fd89b4b0fe45"
+  },
+  "provenance": {
+    "path": "assets/licenses/v5-automation-native-resource-design-v1/provenance.json",
+    "sha256": "688e0c1edec0b0d740b6d392180b5283a60e8fa06f5488639f3781f89b83a67f"
+  },
+  "contactSheets": [
+    {
+      "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/qa/automation-native-resource-nodes-contact-sheet-01-1920x1080.png",
+      "sha256": "33bc9a11ebe45639ef4f42d9a45e3c6832dd39a3384f06d1654b8314b1254f44",
+      "resolution": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "holdPublished": false,
+  "noAlias": true,
+  "noGenericFallback": true
+}

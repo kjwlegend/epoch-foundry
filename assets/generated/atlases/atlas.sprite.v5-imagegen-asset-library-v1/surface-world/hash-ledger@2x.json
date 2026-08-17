@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.surface-world",
+  "category": "surface-world",
+  "density": "2x",
+  "algorithm": "sha256",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "frameSizeByVariant": {
+    "body": [
+      224,
+      224
+    ]
+  },
+  "canvas": [
+    1024,
+    1024
+  ],
+  "cell": 256,
+  "padding": 16,
+  "downsample": {
+    "algorithm": "Lanczos",
+    "sourceToFrame": "1024x1024 -> frame@2x",
+    "upscaleFrom1x": false,
+    "transparentFringeCleanup": "alpha <= 2/255 set to transparent RGBA zero"
+  },
+  "bodyAtlas": "640b8976ce8c52f32f9fa3a1dac56a6255a2b66f0d4044c455aa41e8008500d9",
+  "contactShadowAtlas": "37052ece4447d2b8f026a669078a0fbb330470a9073b6e535f28b3e5d0771459",
+  "frames": [
+    {
+      "frameId": "asset.surface.dirt-path-corner.body",
+      "stableAssetId": "asset.surface.dirt-path-corner",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-corner.body.png",
+      "shadowMaster": null,
+      "sourceHash": "39626f0172b9e01b6951b96fd5a14ff27bce257cccfe2476a11073a9832cd354",
+      "shadowHash": null,
+      "bodyFrameHash": "312cce397bdcf7fb470ea84ccdee6032bf43a3fc445754708d36c761218865b6",
+      "contactShadowFrameHash": "d3d589cda239bf04cec415f158659414cd181aab2fcae3c3ccffeee1b6236d33",
+      "framePairHash": "91f5ee2ba5ef4fecf23b41a8509a8e34daf066a35600321ad8744c3ba72eef3e",
+      "bodyAlphaBounds": [
+        47,
+        31,
+        197,
+        184
+      ],
+      "contactShadowAlphaBounds": null,
+      "upscaleFrom1x": false
+    },
+    {
+      "frameId": "asset.surface.dirt-path-cross.body",
+      "stableAssetId": "asset.surface.dirt-path-cross",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-cross.body.png",
+      "shadowMaster": null,
+      "sourceHash": "6c334f2a82effa0afdc95b33ffe528cede49952176e01f4551849ea6c8176761",
+      "shadowHash": null,
+      "bodyFrameHash": "bf099fa5392a00a217a256447191c4da93a49f3733febab50f9a2a6fb99c027d",
+      "contactShadowFrameHash": "d3d589cda239bf04cec415f158659414cd181aab2fcae3c3ccffeee1b6236d33",
+      "framePairHash": "f36e7c18ad14dc482d52379b41f4e751708e5b1e8adc59d5c92d50e0af5fb78f",
+      "bodyAlphaBounds": [
+        8,
+        8,
+        216,
+        216
+      ],
+      "contactShadowAlphaBounds": null,
+      "upscaleFrom1x": false
+    },
+    {
+      "frameId": "asset.surface.dirt-path-end.body",
+      "stableAssetId": "asset.surface.dirt-path-end",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-end.body.png",
+      "shadowMaster": null,
+      "sourceHash": "a2f6866e1814209e7f20b2aae66d7ff406dfd9da119e50167c3f94a4f68c6311",
+      "shadowHash": null,
+      "bodyFrameHash": "e6471b350e8117fec686cbf3d6efe99b477bbf8e7070bda8919d9dd8ac804ebc",
+      "contactShadowFrameHash": "d3d589cda239bf04cec415f158659414cd181aab2fcae3c3ccffeee1b6236d33",
+      "framePairHash": "79073c251937d4eb026207d87f7d431f77a006bdbedbf6902f967229a93d9d3a",
+      "bodyAlphaBounds": [
+        34,
+        26,
+        194,
+        198
+      ],
+      "contactShadowAlphaBounds": null,
+      "upscaleFrom1x": false
+    },
+    {
+      "frameId": "asset.surface.dirt-path-straight.body",
+      "stableAssetId": "asset.surface.dirt-path-straight",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-straight.body.png",
+      "shadowMaster": null,
+      "sourceHash": "159b67e5bc9e649481b46d2d0e3f4343a12e509c917932b0502a8c8d0a029d64",
+      "shadowHash": null,
+      "bodyFrameHash": "21711fdb6284b38616b6fc6da116dd93beb4b42700f4363476ff863195652c75",
+      "contactShadowFrameHash": "d3d589cda239bf04cec415f158659414cd181aab2fcae3c3ccffeee1b6236d33",
+      "framePairHash": "f97c3f06ba8924e4ab7542266921ecb3b705756e5c67b0f641a4a797881c0c37",
+      "bodyAlphaBounds": [
+        78,
+        9,
+        147,
+        214
+      ],
+      "contactShadowAlphaBounds": null,
+      "upscaleFrom1x": false
+    },
+    {
+      "frameId": "asset.surface.dirt-path-tee.body",
+      "stableAssetId": "asset.surface.dirt-path-tee",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dirt-path-tee.body.png",
+      "shadowMaster": null,
+      "sourceHash": "382644c87a6e7e3af1620845ce21d5d1bc19eb7675a71fcbb20ebf24f42fc7a6",
+      "shadowHash": null,
+      "bodyFrameHash": "93ca798498e1e693bf82ff1d193e775cb99d79f6d2208c3f08e78cec25666a7b",
+      "contactShadowFrameHash": "d3d589cda239bf04cec415f158659414cd181aab2fcae3c3ccffeee1b6236d33",
+      "framePairHash": "c95401561fce2e28021b0cf0bc878849a92c60f99e13e606be172fa2285ec871",
+      "bodyAlphaBounds": [
+        19,
+        33,
+        206,
+        194
+      ],
+      "contactShadowAlphaBounds": null,
+      "upscaleFrom1x": false
+    },
+    {
+      "frameId": "asset.surface.dry-grass-small.body",
+      "stableAssetId": "asset.surface.dry-grass-small",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dry-grass-small.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.dry-grass-small.contact-shadow.png",
+      "sourceHash": "9dc356e7ff063c858c0398a1202762d7353726c3f79f026e52acb2a2fa8fb5cb",
+      "shadowHash": "df9ab028f4205e486fb905435c493d10bbe92dbe422dfb544ba6eef7c5a7e956",
+      "bodyFrameHash": "a5bc759991a3f84f2d42621084e39ed66d5ad2efd129fefbbb6774d688e278e4",
+      "contactShadowFrameHash": "74955141eba052702dc0d81b1412a6b31998fb108aba5230752f89e2303d2b50",
+      "framePairHash": "2ece790d298d0f0d9fc91d454123aa85e129fc484c5cc8a6fa03950d9f57b911",
+      "bodyAlphaBounds": [
+        43,
+        42,
+        180,
+        176
+      ],
+      "contactShadowAlphaBounds": [
+        43,
+        42,
+        180,
+        177
+      ],
+      "upscaleFrom1x": false
+    },
+    {
+      "frameId": "asset.surface.shoreline.body",
+      "stableAssetId": "asset.surface.shoreline",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.shoreline.body.png",
+      "shadowMaster": null,
+      "sourceHash": "624649ffeaf68a6baa079c95d955da09f07fccae112a290950545f94d62a1335",
+      "shadowHash": null,
+      "bodyFrameHash": "114bca8665a217ec49a43d8f51a841a16e8adc5d304e050ec8a35c13a4cabab6",
+      "contactShadowFrameHash": "d3d589cda239bf04cec415f158659414cd181aab2fcae3c3ccffeee1b6236d33",
+      "framePairHash": "780d4cb7805385256b705e4cc0d341eb8bbade43f5631dd9cde11475e537b51f",
+      "bodyAlphaBounds": [
+        8,
+        83,
+        216,
+        140
+      ],
+      "contactShadowAlphaBounds": null,
+      "upscaleFrom1x": false
+    },
+    {
+      "frameId": "asset.surface.soil-fracture.body",
+      "stableAssetId": "asset.surface.soil-fracture",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.soil-fracture.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.soil-fracture.contact-shadow.png",
+      "sourceHash": "e8123a74c394a02def828c92550c207398ee91a10e88755c9ebc81b16a01414e",
+      "shadowHash": "a9ce11e9b53b098565282d29ede2a456214d3ef7340fa125de62219992c872bd",
+      "bodyFrameHash": "2344d464031eda0e9a0649a9219c6f4961a484d52776f87cbb6997be7aa0fa1a",
+      "contactShadowFrameHash": "a740372ac4b4aef55dd67904bb2f58ea07bab3a4958c8adb67c1e2c2d1243440",
+      "framePairHash": "e94c64f8015d76b8aba6b5f4b6ea5beb18b2b330ac11d582b1ac774addb58f7a",
+      "bodyAlphaBounds": [
+        34,
+        45,
+        190,
+        179
+      ],
+      "contactShadowAlphaBounds": [
+        33,
+        43,
+        191,
+        181
+      ],
+      "upscaleFrom1x": false
+    },
+    {
+      "frameId": "asset.surface.stone-chip.body",
+      "stableAssetId": "asset.surface.stone-chip",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.stone-chip.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.stone-chip.contact-shadow.png",
+      "sourceHash": "b1cdeec487f96e8f9cceaca33d56a54af8705cee33127392050331407a8aa8b9",
+      "shadowHash": "989e653c0a1b9501a96004810d689e911ff28701edee7f070e41f4baddd84632",
+      "bodyFrameHash": "42d9dde5948a66ab57c3f007d73a82c924a07c103e6379779eed80a752908cdc",
+      "contactShadowFrameHash": "3a40a4dda182022817d2a9454414aeda4cb7dbf31d3c24f579e57a9ef63e9475",
+      "framePairHash": "035623896dec189d925c867202a51ec5f6c3f4a0ef7c0e90e1c38eeec739e4f3",
+      "bodyAlphaBounds": [
+        68,
+        71,
+        159,
+        155
+      ],
+      "contactShadowAlphaBounds": [
+        66,
+        69,
+        161,
+        157
+      ],
+      "upscaleFrom1x": false
+    },
+    {
+      "frameId": "asset.surface.warm-ground-base.body",
+      "stableAssetId": "asset.surface.warm-ground-base",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.warm-ground-base.body.png",
+      "shadowMaster": null,
+      "sourceHash": "1bf7ad5de381330b355ef727e4ba58f619ef679fd225615a91bf1f13b50a7005",
+      "shadowHash": null,
+      "bodyFrameHash": "23e9c96801f40cb2f700ec0324dd856b948b2995391398502125b2f8b55472d4",
+      "contactShadowFrameHash": "d3d589cda239bf04cec415f158659414cd181aab2fcae3c3ccffeee1b6236d33",
+      "framePairHash": "e7e83ddfc46b9e1e95ecb8d4b1c20cb2e496239e3b922ab3084d0b6ae32cf7b2",
+      "bodyAlphaBounds": [
+        7,
+        6,
+        217,
+        217
+      ],
+      "contactShadowAlphaBounds": null,
+      "upscaleFrom1x": false
+    },
+    {
+      "frameId": "asset.surface.warm-ground-wear.body",
+      "stableAssetId": "asset.surface.warm-ground-wear",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/surface/asset.surface.warm-ground-wear.body.png",
+      "shadowMaster": null,
+      "sourceHash": "73b5f4288883d83b06370f3cb30b455663abe13beab02ea4eb488bcb80404a73",
+      "shadowHash": null,
+      "bodyFrameHash": "11783551dbf39bb8a1e9a7c9177422e84d126e5a3ed68ebacf3c43cb1182208d",
+      "contactShadowFrameHash": "d3d589cda239bf04cec415f158659414cd181aab2fcae3c3ccffeee1b6236d33",
+      "framePairHash": "bbe9b823160f080a20e0b824d32d0b7015dd78355f8dc421d4b1147a00b652e4",
+      "bodyAlphaBounds": [
+        10,
+        10,
+        214,
+        214
+      ],
+      "contactShadowAlphaBounds": null,
+      "upscaleFrom1x": false
+    }
+  ],
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "alphaBoundsConvention": "xyxy",
+  "qaCorrectionNote": "Pillow getbbox is xyxy; no PNG bytes changed"
+}

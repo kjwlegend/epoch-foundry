@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "registryId": "v5-fireseed-three-four-phase-splitters-v1.public-assets",
+  "singleAuthority": true,
+  "fallback": null,
+  "removedIds": [
+    "building.logistics.precision-splitter",
+    "building.precision-splitter"
+  ],
+  "records": [
+    {
+      "buildingId": "building.logistics.three-phase-splitter",
+      "footprint": [
+        1,
+        1
+      ],
+      "assetSetId": "asset.building.logistics.three-phase-splitter",
+      "roles": {
+        "identity": "asset.building.logistics.three-phase-splitter",
+        "contactShadow": "asset.building.logistics.three-phase-splitter.contact-shadow",
+        "catalogThumbnail": "asset.building.logistics.three-phase-splitter.catalog-thumbnail",
+        "compactIcon": "asset.building.logistics.three-phase-splitter.compact-icon"
+      }
+    },
+    {
+      "buildingId": "building.logistics.four-phase-splitter",
+      "footprint": [
+        2,
+        1
+      ],
+      "assetSetId": "asset.building.logistics.four-phase-splitter",
+      "roles": {
+        "identity": "asset.building.logistics.four-phase-splitter",
+        "contactShadow": "asset.building.logistics.four-phase-splitter.contact-shadow",
+        "catalogThumbnail": "asset.building.logistics.four-phase-splitter.catalog-thumbnail",
+        "compactIcon": "asset.building.logistics.four-phase-splitter.compact-icon"
+      }
+    }
+  ]
+}

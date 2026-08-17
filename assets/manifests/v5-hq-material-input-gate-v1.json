@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-hq-material-input-gate-v1",
+  "familyId": "v5-hq-material-input-gate-v1",
+  "status": "ag05-consumable",
+  "productionConsumable": true,
+  "runtimePublication": false,
+  "integration": false,
+  "failClosed": true,
+  "visualSource": "original-clean-room-svg",
+  "stableAssetId": "asset.building.hub.material-input-gate.v5.base",
+  "canonicalId": "building.hub",
+  "role": "identity.material-input-gate",
+  "logicalCellSize": [
+    56,
+    56
+  ],
+  "sourceSvg": {
+    "path": "assets/source/sprites/v5-hq-material-input-gate-v1/masters/asset.building.hub.material-input-gate.v5.base.svg",
+    "sha256": "4a2add4a8ab1ec19a90b95b5818b8308545d1cd1424113173fcef3846642422f",
+    "vectorOnly": true
+  },
+  "atlas": {
+    "1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-hq-material-input-gate-v1/body@1x.png",
+      "sha256": "4b4dd273ba565ca87fcbf1dfe23d57cf09188d047ffc0b0f84e6c7b73f5d6602",
+      "size": [
+        64,
+        64
+      ],
+      "frameRect": [
+        4,
+        4,
+        56,
+        56
+      ],
+      "padding": 4,
+      "extrusion": 4
+    },
+    "2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-hq-material-input-gate-v1/body@2x.png",
+      "sha256": "add4a65e2a490ee3a88b61562b5f7b8fa17f84693f2936d0807fa444986c13c6",
+      "size": [
+        128,
+        128
+      ],
+      "frameRect": [
+        8,
+        8,
+        112,
+        112
+      ],
+      "padding": 8,
+      "extrusion": 8
+    }
+  },
+  "frameData": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-hq-material-input-gate-v1/frame-data.json",
+    "sha256": "ec622930ec6902729ffe3b1e8e1f7957b0e23fa8e7f09f15245b3075d79c3d93"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-hq-material-input-gate-v1/hash-ledger.json",
+    "sha256": "89fcdf65db80a5cf11471f54427a367459c7b92ac38aeff31c0e26f039d742fd"
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-hq-material-input-gate-v1/qa-report.json",
+    "sha256": "554a6232ca62abb42aedc71ad5752a6a422acbd62d3b0e694a45eea7d6249416",
+    "status": "PASS"
+  },
+  "handoff": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-hq-material-input-gate-v1/reports/ag05-runtime-handoff.json",
+    "sha256": "15cba9e8799649db24645fbcfcfe1183d09bf268b0f6c61bc85e0f81896fb8f3",
+    "ag05Consumable": true
+  },
+  "rotationContract": {
+    "baseFacing": "n",
+    "clockwiseDegrees": {
+      "n": 0,
+      "e": 90,
+      "s": 180,
+      "w": 270
+    },
+    "centerLogical": [
+      28,
+      28
+    ],
+    "anchor": [
+      0.5,
+      0.5
+    ],
+    "losslessVectorRotation": true
+  },
+  "functionalSeparation": {
+    "bakedTerrain": false,
+    "bakedCargo": false,
+    "bakedArrows": false,
+    "bakedPorts": false,
+    "bakedStatus": false,
+    "bakedSuccessFailure": false,
+    "runtimeOwnsConnectivity": true,
+    "runtimeOwnsMaterialMotion": true,
+    "runtimeOwnsReceivingProgress": true
+  },
+  "visualDependency": {
+    "manifest": "assets/manifests/v5-fireseed-conveyor-svg-v1.json",
+    "sha256": "c6c696f1f0f0a3b0d513e90d24af57ccb1d8ef8ecebab60bdfa2c5d5be634e8e",
+    "relationship": "official conveyor cross-section is byte-identical across the open edge at 1x and 2x"
+  },
+  "replacementPolicy": {
+    "currentConsumerPath": "apps/web/src/presentation/renderer/headquarters-receiving-shell-drawing.ts",
+    "currentFunction": "drawReceivingDoor",
+    "recommendedReplacementId": "asset.building.hub.material-input-gate.v5.base",
+    "compatibilityLayer": false,
+    "dualRuntimeAuthority": false
+  },
+  "referenceReview": {
+    "path": "assets/generated/atlases/atlas.sprite.v5-hq-material-input-gate-v1/reports/reference-review/hq-material-input-gate-current-runtime-overlay-1920x1080.png",
+    "sha256": "22cd86d12d660aea80b5c617586349283558ddd8249ac3afbc345567371c1c2f",
+    "metadata": "assets/generated/atlases/atlas.sprite.v5-hq-material-input-gate-v1/reports/reference-review/review-metadata.json",
+    "runtimeAuthority": false
+  }
+}

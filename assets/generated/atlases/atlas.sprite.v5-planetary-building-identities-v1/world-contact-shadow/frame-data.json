@@ -1,0 +1,1047 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-planetary-building-identities-v1",
+  "role": "world-contact-shadow",
+  "status": "production-current-runtime-publication",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.building.planetary.biosampler.contact-shadow",
+    "asset.building.planetary.bioreactor.contact-shadow",
+    "asset.building.planetary.titanium-smelter.contact-shadow",
+    "asset.building.planetary.water-purifier.contact-shadow",
+    "asset.building.planetary.nutrient-cultivator.contact-shadow",
+    "asset.building.planetary.composite-press.contact-shadow",
+    "asset.building.planetary.life-support-assembler.contact-shadow",
+    "asset.building.planetary.orbital-fabricator.contact-shadow",
+    "asset.building.planetary.ecological-institute.contact-shadow",
+    "asset.building.planetary.orbital-yard.contact-shadow",
+    "asset.building.planetary.extractor-titanium-sand.contact-shadow",
+    "asset.building.planetary.extractor-atmospheric-nitrogen.contact-shadow",
+    "asset.building.planetary.extractor-saline-water.contact-shadow",
+    "asset.building.planetary.extractor-microbial-culture.contact-shadow"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/body@1x.png",
+        "sha256": "85e5002ffebd090c2d75d2c55658e777039ae830e3413687a6a6f81c4c812ef3",
+        "size": [
+          704,
+          704
+        ]
+      },
+      "densityScale": 1,
+      "padding": 4,
+      "cellSize": [
+        176,
+        176
+      ],
+      "frames": [
+        {
+          "buildingId": "building.planetary.biosampler",
+          "stableFrameId": "asset.building.planetary.biosampler.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.biosampler.contact-shadow@1x.png",
+          "sha256": "412009abb3145ec654fbc8aff4912389780e1d78f03ec07bd26ce52f9e28babd",
+          "rect": [
+            60,
+            60,
+            56,
+            56
+          ],
+          "cell": [
+            0,
+            0,
+            176,
+            176
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.bioreactor",
+          "stableFrameId": "asset.building.planetary.bioreactor.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.bioreactor.contact-shadow@1x.png",
+          "sha256": "7b10c699177ba94baed45f4bbbff3fe464007f3380eed37098e6e48f752171eb",
+          "rect": [
+            236,
+            32,
+            56,
+            112
+          ],
+          "cell": [
+            176,
+            0,
+            176,
+            176
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.titanium-smelter",
+          "stableFrameId": "asset.building.planetary.titanium-smelter.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.titanium-smelter.contact-shadow@1x.png",
+          "sha256": "20e015c3352515f0ed1281ca26f715e0f43b3a7c677d2197e35e253249c23998",
+          "rect": [
+            384,
+            32,
+            112,
+            112
+          ],
+          "cell": [
+            352,
+            0,
+            176,
+            176
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.water-purifier",
+          "stableFrameId": "asset.building.planetary.water-purifier.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.water-purifier.contact-shadow@1x.png",
+          "sha256": "1a430dfd3a906de1e6a1799f2fd57ad53acc360c42a05cd6faa14e8796689741",
+          "rect": [
+            560,
+            32,
+            112,
+            112
+          ],
+          "cell": [
+            528,
+            0,
+            176,
+            176
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.nutrient-cultivator",
+          "stableFrameId": "asset.building.planetary.nutrient-cultivator.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.nutrient-cultivator.contact-shadow@1x.png",
+          "sha256": "ff96cb7a7451983fd6b9ede1aa0c9c01a70b3f1bff25430348d1290d3422f7f9",
+          "rect": [
+            32,
+            208,
+            112,
+            112
+          ],
+          "cell": [
+            0,
+            176,
+            176,
+            176
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.composite-press",
+          "stableFrameId": "asset.building.planetary.composite-press.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.composite-press.contact-shadow@1x.png",
+          "sha256": "43a8922d28aedde6b580e20c682b13bcb642616e649374fb63419bcb73b0cfda",
+          "rect": [
+            208,
+            208,
+            112,
+            112
+          ],
+          "cell": [
+            176,
+            176,
+            176,
+            176
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.life-support-assembler",
+          "stableFrameId": "asset.building.planetary.life-support-assembler.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.life-support-assembler.contact-shadow@1x.png",
+          "sha256": "6b871928c43d55b7457b7f2d8c913f67a4cf8bb463cf9177ccc01e1bcfe995fe",
+          "rect": [
+            384,
+            208,
+            112,
+            112
+          ],
+          "cell": [
+            352,
+            176,
+            176,
+            176
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.orbital-fabricator",
+          "stableFrameId": "asset.building.planetary.orbital-fabricator.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.orbital-fabricator.contact-shadow@1x.png",
+          "sha256": "9cc411b26b8b539cb65cc7c52b4e232b8236ecf7bda85671f008f297d72f8e8a",
+          "rect": [
+            532,
+            180,
+            168,
+            168
+          ],
+          "cell": [
+            528,
+            176,
+            176,
+            176
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.ecological-institute",
+          "stableFrameId": "asset.building.planetary.ecological-institute.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.ecological-institute.contact-shadow@1x.png",
+          "sha256": "93f438802535df201861e7de2f6ad920ecc70c8ab73c8ddd8fe9c8f1abec2220",
+          "rect": [
+            4,
+            356,
+            168,
+            168
+          ],
+          "cell": [
+            0,
+            352,
+            176,
+            176
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.orbital-yard",
+          "stableFrameId": "asset.building.planetary.orbital-yard.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.orbital-yard.contact-shadow@1x.png",
+          "sha256": "88320baaca3a9e989dae6315a76781480e24872c10bc88edbe327c89665d5aef",
+          "rect": [
+            180,
+            356,
+            168,
+            168
+          ],
+          "cell": [
+            176,
+            352,
+            176,
+            176
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.extractor-titanium-sand",
+          "stableFrameId": "asset.building.planetary.extractor-titanium-sand.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.extractor-titanium-sand.contact-shadow@1x.png",
+          "sha256": "d5bd7a5316f599e83bacbae351e5d06cde01ffe1c2e307023beb5526e5e5a219",
+          "rect": [
+            412,
+            412,
+            56,
+            56
+          ],
+          "cell": [
+            352,
+            352,
+            176,
+            176
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.extractor-atmospheric-nitrogen",
+          "stableFrameId": "asset.building.planetary.extractor-atmospheric-nitrogen.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.extractor-atmospheric-nitrogen.contact-shadow@1x.png",
+          "sha256": "18376a521ed4c8560d3e3f7adbe74b635873be9b9d35bac3c178c5e34ef915e0",
+          "rect": [
+            588,
+            384,
+            56,
+            112
+          ],
+          "cell": [
+            528,
+            352,
+            176,
+            176
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.extractor-saline-water",
+          "stableFrameId": "asset.building.planetary.extractor-saline-water.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.extractor-saline-water.contact-shadow@1x.png",
+          "sha256": "d05c33c4544ce6549bfbfaed39cf1c755fc0a8ed9f4429841b3e79786d43407c",
+          "rect": [
+            60,
+            560,
+            56,
+            112
+          ],
+          "cell": [
+            0,
+            528,
+            176,
+            176
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            28.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.extractor-microbial-culture",
+          "stableFrameId": "asset.building.planetary.extractor-microbial-culture.contact-shadow",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.extractor-microbial-culture.contact-shadow@1x.png",
+          "sha256": "1f322f2cc1a606c4a7ba5aff7b6aab4c5928b13d11274f1c0650b334faba20ac",
+          "rect": [
+            208,
+            560,
+            112,
+            112
+          ],
+          "cell": [
+            176,
+            528,
+            176,
+            176
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/body@2x.png",
+        "sha256": "871e5c0f359c40497c42c8687a7c7a4a78ec5fa385802c43f0d0d3785b6cc579",
+        "size": [
+          1408,
+          1408
+        ]
+      },
+      "densityScale": 2,
+      "padding": 8,
+      "cellSize": [
+        352,
+        352
+      ],
+      "frames": [
+        {
+          "buildingId": "building.planetary.biosampler",
+          "stableFrameId": "asset.building.planetary.biosampler.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.biosampler.contact-shadow@2x.png",
+          "sha256": "076b2382d5188913f8777b5254dde105a889252a3493ceaf7cc2634f1f8eed1a",
+          "rect": [
+            120,
+            120,
+            112,
+            112
+          ],
+          "cell": [
+            0,
+            0,
+            352,
+            352
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.bioreactor",
+          "stableFrameId": "asset.building.planetary.bioreactor.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.bioreactor.contact-shadow@2x.png",
+          "sha256": "ada591f4796d2dccfc379cd3b121db1b113f425ae506dac3a85b2e2244badd65",
+          "rect": [
+            472,
+            64,
+            112,
+            224
+          ],
+          "cell": [
+            352,
+            0,
+            352,
+            352
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.titanium-smelter",
+          "stableFrameId": "asset.building.planetary.titanium-smelter.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.titanium-smelter.contact-shadow@2x.png",
+          "sha256": "2a9141ed46fe1278e2eccdb8ace6277a123ae0fe2f08ca5e76cd2886b3358afe",
+          "rect": [
+            768,
+            64,
+            224,
+            224
+          ],
+          "cell": [
+            704,
+            0,
+            352,
+            352
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.water-purifier",
+          "stableFrameId": "asset.building.planetary.water-purifier.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.water-purifier.contact-shadow@2x.png",
+          "sha256": "c7b9c0519262100f81c31ad69f42b3d80d1d53a7062839faf053f26d2490c7a6",
+          "rect": [
+            1120,
+            64,
+            224,
+            224
+          ],
+          "cell": [
+            1056,
+            0,
+            352,
+            352
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.nutrient-cultivator",
+          "stableFrameId": "asset.building.planetary.nutrient-cultivator.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.nutrient-cultivator.contact-shadow@2x.png",
+          "sha256": "375939ff483db9dd736a106b5a3433662e40ca73ef39e52e05bb4ed94acad5b7",
+          "rect": [
+            64,
+            416,
+            224,
+            224
+          ],
+          "cell": [
+            0,
+            352,
+            352,
+            352
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.composite-press",
+          "stableFrameId": "asset.building.planetary.composite-press.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.composite-press.contact-shadow@2x.png",
+          "sha256": "a0b728e8e9a89c211d302e628a540ecac3fb61bdd0047b17d31df1753b367659",
+          "rect": [
+            416,
+            416,
+            224,
+            224
+          ],
+          "cell": [
+            352,
+            352,
+            352,
+            352
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.life-support-assembler",
+          "stableFrameId": "asset.building.planetary.life-support-assembler.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.life-support-assembler.contact-shadow@2x.png",
+          "sha256": "c1d5c7a5674b55b1764acfa6835e4c8e22f5a52bdaa8ff6a920b0546b364c809",
+          "rect": [
+            768,
+            416,
+            224,
+            224
+          ],
+          "cell": [
+            704,
+            352,
+            352,
+            352
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.orbital-fabricator",
+          "stableFrameId": "asset.building.planetary.orbital-fabricator.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.orbital-fabricator.contact-shadow@2x.png",
+          "sha256": "a1089126847d591a10f69d8abafaf43c43c797357ab943c12fe15d571ff17888",
+          "rect": [
+            1064,
+            360,
+            336,
+            336
+          ],
+          "cell": [
+            1056,
+            352,
+            352,
+            352
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.ecological-institute",
+          "stableFrameId": "asset.building.planetary.ecological-institute.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.ecological-institute.contact-shadow@2x.png",
+          "sha256": "90916ec083b68a5b05e13c656310b2b91c0139dbff677007196a8a2eb19160bb",
+          "rect": [
+            8,
+            712,
+            336,
+            336
+          ],
+          "cell": [
+            0,
+            704,
+            352,
+            352
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.orbital-yard",
+          "stableFrameId": "asset.building.planetary.orbital-yard.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.orbital-yard.contact-shadow@2x.png",
+          "sha256": "265f3050351f5b0b149cc37608c3251cac239ac0367153b8fb0af90e5a472f10",
+          "rect": [
+            360,
+            712,
+            336,
+            336
+          ],
+          "cell": [
+            352,
+            704,
+            352,
+            352
+          ],
+          "logicalSize": [
+            168,
+            168
+          ],
+          "footprint": [
+            3,
+            3
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            168.0,
+            168.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.extractor-titanium-sand",
+          "stableFrameId": "asset.building.planetary.extractor-titanium-sand.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.extractor-titanium-sand.contact-shadow@2x.png",
+          "sha256": "02105ce4dcf5e073e69af8f7e90cf08e69a9deb25a9cb03f5cb1aeda089bdc82",
+          "rect": [
+            824,
+            824,
+            112,
+            112
+          ],
+          "cell": [
+            704,
+            704,
+            352,
+            352
+          ],
+          "logicalSize": [
+            56,
+            56
+          ],
+          "footprint": [
+            1,
+            1
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.extractor-atmospheric-nitrogen",
+          "stableFrameId": "asset.building.planetary.extractor-atmospheric-nitrogen.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.extractor-atmospheric-nitrogen.contact-shadow@2x.png",
+          "sha256": "483088c04c395adcc503a6942e908cc5b2a2e01a7f89143097356ecdbbb9aeef",
+          "rect": [
+            1176,
+            768,
+            112,
+            224
+          ],
+          "cell": [
+            1056,
+            704,
+            352,
+            352
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.extractor-saline-water",
+          "stableFrameId": "asset.building.planetary.extractor-saline-water.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.extractor-saline-water.contact-shadow@2x.png",
+          "sha256": "5420ce4f27dcf030b06bf9d5e3fc0cd39d765535500fd935f0fc177dcea25a88",
+          "rect": [
+            120,
+            1120,
+            112,
+            224
+          ],
+          "cell": [
+            0,
+            1056,
+            352,
+            352
+          ],
+          "logicalSize": [
+            56,
+            112
+          ],
+          "footprint": [
+            1,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            56.0,
+            112.0
+          ]
+        },
+        {
+          "buildingId": "building.planetary.extractor-microbial-culture",
+          "stableFrameId": "asset.building.planetary.extractor-microbial-culture.contact-shadow",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/world-contact-shadow/frames/asset.building.planetary.extractor-microbial-culture.contact-shadow@2x.png",
+          "sha256": "80a0b91e531f757699e24849f39dca1dd4297afcdc00674efe65ca932697d8a8",
+          "rect": [
+            416,
+            1120,
+            224,
+            224
+          ],
+          "cell": [
+            352,
+            1056,
+            352,
+            352
+          ],
+          "logicalSize": [
+            112,
+            112
+          ],
+          "footprint": [
+            2,
+            2
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ]
+        }
+      ]
+    }
+  }
+}

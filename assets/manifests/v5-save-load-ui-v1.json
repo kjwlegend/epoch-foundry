@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-save-load-ui-v1",
+  "status": "ag05-consumable",
+  "runtimePublication": false,
+  "ag05Consumable": true,
+  "runtimeConsumerMustUseManifest": true,
+  "atlas": {
+    "1x": {
+      "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/body@1x.png",
+      "sha256": "0465e91ac0d55df2cd2d38cbbd68e087d12a0fc74831a7fd8b53de977515c35c",
+      "pixelSize": [
+        512,
+        136
+      ],
+      "padding": 4,
+      "extrusion": 4
+    },
+    "2x": {
+      "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/body@2x.png",
+      "sha256": "93854ea2a353093cac5e947cce23edd59b780c0e9c4bc9aee42336b708b18c76",
+      "pixelSize": [
+        1024,
+        272
+      ],
+      "padding": 8,
+      "extrusion": 8
+    }
+  },
+  "frameData": {
+    "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/frame-data.json",
+    "sha256": "bd51de3a54908a44c0422259a37765e165ac1bc0fb82774b87585436e51de1ea"
+  },
+  "localFrames": [
+    "ui.save-load.frame.dialog",
+    "ui.save-load.frame.primary-button",
+    "ui.save-load.ornament.header-divider"
+  ],
+  "reusedFrames": [
+    {
+      "id": "ui.save-load.divider.header-rule",
+      "from": "ui.chronicle.timeline.track-x",
+      "familyId": "v5-civilization-chronicle-hud-v1",
+      "composition": "tile-x",
+      "logicalSize": [
+        16,
+        4
+      ]
+    }
+  ],
+  "compositions": [
+    {
+      "id": "ui.save-load.header.decorated-divider",
+      "layers": [
+        "ui.save-load.divider.header-rule",
+        "ui.save-load.ornament.header-divider"
+      ],
+      "layout": "tile rule on both sides of a fixed centered ornament; positions owned by Runtime"
+    }
+  ],
+  "dependencies": [
+    {
+      "familyId": "v5-civilization-chronicle-hud-v1",
+      "manifest": "assets/manifests/v5-civilization-chronicle-hud-v1.json",
+      "sha256": "bef1444c4122e644070b923cf84ce322576377ddc70bd39d12b2ea6ea7dc1d29"
+    }
+  ],
+  "layoutContract": {
+    "primaryViewportCssPx": [
+      1920,
+      1080
+    ],
+    "dialogTargetCssPx": [
+      1572,
+      980
+    ],
+    "dialogMinimumCssPx": [
+      360,
+      360
+    ],
+    "saveListPanelCssPx": [
+      568,
+      755
+    ],
+    "saveRowCssPx": [
+      518,
+      116
+    ],
+    "detailsPanelCssPx": [
+      958,
+      755
+    ],
+    "primaryButtonTargetCssPx": [
+      910,
+      64
+    ],
+    "zoom200EffectiveViewportCssPx": [
+      960,
+      540
+    ],
+    "zoom200Layout": "single-pane-vertical-list-then-details",
+    "zoom200HorizontalScrollAllowed": false,
+    "zoom200VerticalScrollAllowed": true,
+    "textAndValuesOwnedByRuntime": true
+  },
+  "motionContract": {
+    "normal": "opacity 120-150ms; row color or border 100-120ms; no translation, scale, parallax, or flashing",
+    "reducedMotion": "zero translation/scale/decorative animation; opacity <=100ms or immediate; static focus ring",
+    "assetFramesAreStatic": true
+  },
+  "tokens": {
+    "surfaceDialog": "#FBF7F0",
+    "surfaceSelected": "#FFFAF3",
+    "inkPrimary": "#2D241E",
+    "inkMuted": "#796E63",
+    "lineSubtle": "#D8C7B4",
+    "accentBrass": "#B77912",
+    "accentBrassStrong": "#C47D10",
+    "danger": "#C43D32",
+    "focusGap": "#FFF6E8",
+    "neutralDefault": "#796E63"
+  },
+  "freeze": {
+    "informationOnly": true,
+    "worldPreviewForbidden": true,
+    "mapPreviewForbidden": true,
+    "screenshotPreviewForbidden": true,
+    "backupConceptForbidden": true,
+    "recoveryPointConceptForbidden": true,
+    "restorePreviousBackupOperationForbidden": true,
+    "perSlotIllustrationForbidden": true,
+    "perRowGlyphCount": 0,
+    "primaryActionCount": 1,
+    "primaryActionSemantic": "existing-app-shell-enter-workshop-action",
+    "rasterAssetAllowlist": [
+      "dialog-frame-nine-slice",
+      "primary-button-brass-frame-nine-slice",
+      "small-header-divider-ornament"
+    ],
+    "codeDrawnResponsibilities": [
+      "all-text-numbers-dates-and-times",
+      "slot-row-backgrounds-hover-selected-current-disabled",
+      "focus-ring-and-selected-left-rail",
+      "status-chips-and-fact-card-surfaces",
+      "local-storage-notice-surface",
+      "secondary-and-danger-buttons",
+      "scrollbar",
+      "fact-action-and-keyboard-glyphs-from-shared-vector-set-or-no-icon",
+      "header-and-footer-layout"
+    ]
+  },
+  "runtimeRules": {
+    "bakedText": false,
+    "bakedSlotNames": false,
+    "bakedNumbers": false,
+    "bakedDatesOrTimes": false,
+    "bakedStatus": false,
+    "bakedWorldImage": false,
+    "bakedMap": false,
+    "bakedScreenshot": false,
+    "bakedBackupOrRecoveryConcept": false,
+    "bakedSaveAuthority": false,
+    "layoutOwnedByWebRuntime": true,
+    "runtimeConsumesPublishedFramesOnly": true,
+    "referenceImageRuntimeProhibited": true
+  },
+  "qaEvidence": {
+    "report": {
+      "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/qa-report.json",
+      "sha256": "4f14d5d6f1eeec5be5c5d7e5a1f551afac15c77aed847228c488535ab0e08d84"
+    },
+    "contactSheet": {
+      "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/qa/save-load-v3-production-elements-contact-sheet-1920x1080.png",
+      "sha256": "c84d66f298d86feb71a9b98f4ebf8c837d3c3b9715cc132d2122a00b17bd8956"
+    },
+    "layout1920x1080": {
+      "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/qa/save-load-v3-production-layout-1920x1080.png",
+      "sha256": "a0cc26e66a06f5ae8be34f02d12f5f6dd437f03bdfd55a5f4ce7a863a9149657"
+    },
+    "zoom200SinglePane": {
+      "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/qa/save-load-v3-200-percent-single-pane-960x540.png",
+      "sha256": "9db0c01860b84c7d52095a5f3aa0a30ec5f9a1c362d5784159a60e54e7178b40"
+    }
+  },
+  "provenance": {
+    "schemaVersion": 1,
+    "familyId": "v5-save-load-ui-v1",
+    "date": "2026-08-16",
+    "authoring": "internal deterministic Pillow vector-like raster production",
+    "licenseRef": "internal-original-procedural-art",
+    "externalPixelsUsed": false,
+    "reference": {
+      "familyId": "v5-save-load-ui-review-v3",
+      "componentFreezePath": "assets/source/concepts/v5-save-load-ui-review-v3/component-freeze.json",
+      "componentFreezeSha256": "7c336f1673862ffdfc4ab93578eec9b32f8a3066cc19f0b93dafb6fa31568d31",
+      "hashLedgerPath": "assets/source/concepts/v5-save-load-ui-review-v3/hash-ledger.json",
+      "hashLedgerSha256": "8653c5a0c57ee775597463e8b655696a28d118591183d61ff0dce55572dc2529",
+      "layoutPath": "assets/source/concepts/v5-save-load-ui-review-v3/save-load-information-layout-v3-1920x1080.png",
+      "layoutSha256": "85424db978b9a35a6435f04f5aa8164f7dc06a0829032c550c750927cd6b5696",
+      "zoom200LayoutPath": "assets/source/concepts/v5-save-load-ui-review-v3/save-load-200-percent-single-pane-960x540.png",
+      "zoom200LayoutSha256": "731eb90e9300618f41257f44a35c8ca6e99232296aab4be4723dc22f401a368f",
+      "role": "layout, component boundary, 200-percent, and information hierarchy review only",
+      "runtimeUse": "prohibited"
+    },
+    "visualDependencies": [
+      {
+        "path": "assets/manifests/v5-civilization-chronicle-hud-v1.json",
+        "sha256": "bef1444c4122e644070b923cf84ce322576377ddc70bd39d12b2ea6ea7dc1d29"
+      }
+    ],
+    "modificationChain": [
+      "read the V3 component freeze and AG-06-1 extraction handoff",
+      "author a new dialog parchment nine-slice without cropping reference pixels",
+      "author a new brass primary-button nine-slice without text or interaction semantics",
+      "author a new fixed header-divider ornament and reuse the published Chronicle rule by alias",
+      "render 1x and 2x directly from supersampled procedural masters",
+      "pack one body atlas with stable IDs, padding, extrusion, and no rotation",
+      "validate transparent alpha, atlas roundtrip, V3 raster allowlist, 1920x1080, and 200-percent evidence"
+    ],
+    "explicitlyNotProduced": [
+      "save-row backgrounds or state masks",
+      "focus ring or selected left rail",
+      "status chips, fact cards, notice strips, secondary buttons, danger buttons, or scrollbar",
+      "fact, action, keyboard, per-row, per-slot, landmark, era, world, map, screenshot, backup, or recovery glyphs"
+    ],
+    "forbiddenSourceUse": [
+      "Do not crop or republish any flattened V2 or V3 review image or SVG.",
+      "Do not derive world imagery, save authority, state, values, backup, or recovery semantics from this asset family."
+    ]
+  },
+  "license": {
+    "schemaVersion": 1,
+    "familyId": "v5-save-load-ui-v1",
+    "licenseRef": "internal-original-procedural-art",
+    "inputs": [
+      {
+        "kind": "internal-reference",
+        "path": "assets/source/concepts/v5-save-load-ui-review-v3/component-freeze.json",
+        "pixelsInRuntime": false
+      },
+      {
+        "kind": "internal-reference",
+        "path": "assets/source/concepts/v5-save-load-ui-review-v3/save-load-information-layout-v3-1920x1080.png",
+        "pixelsInRuntime": false
+      },
+      {
+        "kind": "internal-published-dependency",
+        "path": "assets/manifests/v5-civilization-chronicle-hud-v1.json",
+        "pixelsReusedByManifest": true
+      }
+    ],
+    "thirdPartyAssets": [],
+    "commercialUseReview": "No third-party artwork, icons, fonts, screenshots, or generated reference pixels are embedded in Runtime frames."
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/hash-ledger.json",
+    "sha256": "2a0bb5ca0e5b75c70db7f59b5d8dfe07423c57fb041362dd20f294c4d752270b"
+  },
+  "handoff": {
+    "path": "assets/generated/atlases/atlas.ui.v5-save-load-ui-v1/ag05-runtime-handoff.json"
+  }
+}

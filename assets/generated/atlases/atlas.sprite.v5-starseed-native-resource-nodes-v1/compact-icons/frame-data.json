@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-starseed-native-resource-nodes-v1",
+  "role": "compact-icons",
+  "status": "production-current-runtime-publication",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.world.resource-node.starseed.regolith-simulant.compact-icon",
+    "asset.world.resource-node.starseed.helium-3.compact-icon",
+    "asset.world.resource-node.starseed.superconductive-ore.compact-icon",
+    "asset.world.resource-node.starseed.stellar-ice.compact-icon",
+    "asset.world.resource-node.starseed.vacuum-ceramic-dust.compact-icon",
+    "asset.world.resource-node.starseed.archive-culture.compact-icon"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/body@1x.png",
+        "sha256": "69cc68aa3a21f9092cb46366285095bd1ea5cea7285782f30f48ccacba82242d",
+        "size": [
+          336,
+          56
+        ]
+      },
+      "densityScale": 1,
+      "padding": 4,
+      "cellSize": [
+        56,
+        56
+      ],
+      "frames": [
+        {
+          "resourceNodeId": "resource-node.starseed.regolith-simulant",
+          "stableFrameId": "asset.world.resource-node.starseed.regolith-simulant.compact-icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.starseed.regolith-simulant.compact-icon@1x.png",
+          "sha256": "3a3cf33a3b610e1e85acdff355460ec0ddfa153bcf3b5817a8146e8b6d3ee197",
+          "rect": [
+            4,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.starseed.helium-3",
+          "stableFrameId": "asset.world.resource-node.starseed.helium-3.compact-icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.starseed.helium-3.compact-icon@1x.png",
+          "sha256": "2c1a04bdc975bf70420d128146f1980615fbea52e893ba6464966e44a83f0cfe",
+          "rect": [
+            60,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.starseed.superconductive-ore",
+          "stableFrameId": "asset.world.resource-node.starseed.superconductive-ore.compact-icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.starseed.superconductive-ore.compact-icon@1x.png",
+          "sha256": "9c8f2cb12d59a5e423e13bbd7151480a7d95b3c9f6cd94460b313869454fbd9d",
+          "rect": [
+            116,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.starseed.stellar-ice",
+          "stableFrameId": "asset.world.resource-node.starseed.stellar-ice.compact-icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.starseed.stellar-ice.compact-icon@1x.png",
+          "sha256": "53c6fa3ad582c816b82167d2d771ec046bb1dbd1171f0ff242fbfdea92fa8844",
+          "rect": [
+            172,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.starseed.vacuum-ceramic-dust",
+          "stableFrameId": "asset.world.resource-node.starseed.vacuum-ceramic-dust.compact-icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.starseed.vacuum-ceramic-dust.compact-icon@1x.png",
+          "sha256": "90591537b636f8bb1b9570be8e9ab20d62bff4e3926a4de746e25867b4398d07",
+          "rect": [
+            228,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.starseed.archive-culture",
+          "stableFrameId": "asset.world.resource-node.starseed.archive-culture.compact-icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.starseed.archive-culture.compact-icon@1x.png",
+          "sha256": "55cd02f1527c355c3f02a55a15534b8d1e2399657e925ecf78c6caab0820558a",
+          "rect": [
+            284,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/body@2x.png",
+        "sha256": "6f732aa81b364a03435bbc4994f7a7aa48037d8a152232469d8bbafb72d19cb2",
+        "size": [
+          672,
+          112
+        ]
+      },
+      "densityScale": 2,
+      "padding": 8,
+      "cellSize": [
+        112,
+        112
+      ],
+      "frames": [
+        {
+          "resourceNodeId": "resource-node.starseed.regolith-simulant",
+          "stableFrameId": "asset.world.resource-node.starseed.regolith-simulant.compact-icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.starseed.regolith-simulant.compact-icon@2x.png",
+          "sha256": "333ae927184c3d7024af69304bccb4f70043d55c54239a635952b60cb90309ef",
+          "rect": [
+            8,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.starseed.helium-3",
+          "stableFrameId": "asset.world.resource-node.starseed.helium-3.compact-icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.starseed.helium-3.compact-icon@2x.png",
+          "sha256": "13699970864b5c0120e67273b3168dd26b14c76c0f59201f3d45c091324688d2",
+          "rect": [
+            120,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.starseed.superconductive-ore",
+          "stableFrameId": "asset.world.resource-node.starseed.superconductive-ore.compact-icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.starseed.superconductive-ore.compact-icon@2x.png",
+          "sha256": "2a73df3b466686e03fca2304cb413493ec40f03dc7d33f3b2180b6fa7cfe8ec1",
+          "rect": [
+            232,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.starseed.stellar-ice",
+          "stableFrameId": "asset.world.resource-node.starseed.stellar-ice.compact-icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.starseed.stellar-ice.compact-icon@2x.png",
+          "sha256": "0a87176c8d78238d440baf1fdb8a6bc3e6a6207580105d71409bac3c14d815ed",
+          "rect": [
+            344,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.starseed.vacuum-ceramic-dust",
+          "stableFrameId": "asset.world.resource-node.starseed.vacuum-ceramic-dust.compact-icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.starseed.vacuum-ceramic-dust.compact-icon@2x.png",
+          "sha256": "31bb2bb9ca3a79799b8e92d8630662b22ea7f348bee51f83bd172b34b518d103",
+          "rect": [
+            456,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.starseed.archive-culture",
+          "stableFrameId": "asset.world.resource-node.starseed.archive-culture.compact-icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/compact-icons/frames/asset.world.resource-node.starseed.archive-culture.compact-icon@2x.png",
+          "sha256": "689cc63b147dce259f0cd2743ffb7e636560e4c0e9ed18c2f57bc52fd0175e04",
+          "rect": [
+            568,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        }
+      ]
+    }
+  }
+}

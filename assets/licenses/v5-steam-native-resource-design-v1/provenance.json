@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-steam-native-resource-design-v1",
+  "status": "production-current-runtime-publication",
+  "generator": "built-in OpenAI ImageGen",
+  "generatedOn": "2026-08-15",
+  "promptSet": "assets/source/sprites/v5-steam-native-resource-design-v1/prompts/steam-native-resource-node-prompts.md",
+  "sourceRecords": [
+    {
+      "resourceNodeId": "resource-node.steam.tar-sand",
+      "role": "body",
+      "path": "assets/source/sprites/v5-steam-native-resource-design-v1/sources/imagegen/tar-sand-node.png",
+      "sha256": "8b00718827b987452a5692b91b27b790a4fef77bffb2b0c2e2ed6d27db5e7e81"
+    },
+    {
+      "resourceNodeId": "resource-node.steam.tar-sand",
+      "role": "compact-icon",
+      "path": "assets/source/sprites/v5-steam-native-resource-design-v1/sources/imagegen/tar-sand-icon.png",
+      "sha256": "89050bc0a63c0bc9c47ebcf793cfce4d0d853e8f81118cee0eb022c50bf42ff1"
+    },
+    {
+      "resourceNodeId": "resource-node.steam.graphite",
+      "role": "body",
+      "path": "assets/source/sprites/v5-steam-native-resource-design-v1/sources/imagegen/graphite-node.png",
+      "sha256": "31b72159e644316f377b35646452caf4a27d1fc81efd05f36b179dab4347c939"
+    },
+    {
+      "resourceNodeId": "resource-node.steam.graphite",
+      "role": "compact-icon",
+      "path": "assets/source/sprites/v5-steam-native-resource-design-v1/sources/imagegen/graphite-icon.png",
+      "sha256": "dd014689af21cc22161698ba20c633722bc0923334c5c46e0cb1dab270610bdd"
+    },
+    {
+      "resourceNodeId": "resource-node.steam.sulfur-crystal",
+      "role": "body",
+      "path": "assets/source/sprites/v5-steam-native-resource-design-v1/sources/imagegen/sulfur-crystal-node.png",
+      "sha256": "8a630a72678ff48f52b64cce2de65dbc0a27cce0be8006178497af1277311c6e"
+    },
+    {
+      "resourceNodeId": "resource-node.steam.sulfur-crystal",
+      "role": "compact-icon",
+      "path": "assets/source/sprites/v5-steam-native-resource-design-v1/sources/imagegen/sulfur-crystal-icon.png",
+      "sha256": "046b20e57dcd0d3871e8d3601d025867b15b1c3d6d9c6358eaca4d5ac9644cd3"
+    },
+    {
+      "resourceNodeId": "resource-node.steam.hot-spring-brine",
+      "role": "body",
+      "path": "assets/source/sprites/v5-steam-native-resource-design-v1/sources/imagegen/hot-spring-brine-node.png",
+      "sha256": "b8f72dcdfc1c53a3fc29276efccf7da1199b440cc25bc595568c26142d1f6fc7"
+    },
+    {
+      "resourceNodeId": "resource-node.steam.hot-spring-brine",
+      "role": "compact-icon",
+      "path": "assets/source/sprites/v5-steam-native-resource-design-v1/sources/imagegen/hot-spring-brine-icon.png",
+      "sha256": "6cff768178f0c5c03f3b258a67a1536fafdbc0a98f190d11147e50eb35397260"
+    },
+    {
+      "resourceNodeId": "resource-node.steam.iron-rich-clay",
+      "role": "body",
+      "path": "assets/source/sprites/v5-steam-native-resource-design-v1/sources/imagegen/iron-rich-clay-node.png",
+      "sha256": "fd93267f524ddcce19f71ad30fc9b72486bc10f910aca3c248012711065ef29b"
+    },
+    {
+      "resourceNodeId": "resource-node.steam.iron-rich-clay",
+      "role": "compact-icon",
+      "path": "assets/source/sprites/v5-steam-native-resource-design-v1/sources/imagegen/iron-rich-clay-icon.png",
+      "sha256": "9bb0f3d63e2d6947b266540f9f02927acd82b483f14c1cada893ccbee04c70dc"
+    }
+  ],
+  "modificationChain": [
+    "independent transparent ImageGen body and compact-icon per ResourceNode",
+    "alpha<=3 cleanup and transparent RGB zero",
+    "subject-only downscale into 1024 master; no enlargement",
+    "separate deterministic contact-shadow master derived from body footprint at max alpha 64",
+    "direct master to true 1x/2x Lanczos frames and deterministic atlas"
+  ]
+}

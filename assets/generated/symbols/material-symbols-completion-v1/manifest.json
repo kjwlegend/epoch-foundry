@@ -1,0 +1,1355 @@
+{
+  "schemaVersion": 1,
+  "buildId": "material-symbols-completion-v1",
+  "status": "static-completion-candidate",
+  "runtimeApproved": false,
+  "sourceOnly": false,
+  "generatedBy": "tools/asset-pipeline/completion-sprint/material-symbols-completion-v1/build-material-symbols-completion-v1.mjs",
+  "format": {
+    "mediaType": "image/svg+xml",
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ],
+    "paint": [
+      "currentColor",
+      "none"
+    ],
+    "externalReferences": false,
+    "embeddedScripts": false,
+    "embeddedFonts": false
+  },
+  "counts": {
+    "uniqueRuntimeFiles": 45,
+    "manifestEntries": 55,
+    "itemSourceFiles": 10,
+    "itemWorldEntries": 10,
+    "itemIconEntries": 10,
+    "portStatusEntries": 10,
+    "catalogActionTechEntries": 25
+  },
+  "assets": [
+    {
+      "stableId": "asset.item.carbon-fuel.icon",
+      "assetId": "asset.item.carbon-fuel.icon",
+      "contentId": "item.carbon-fuel",
+      "catalogId": null,
+      "role": "icon",
+      "family": "item",
+      "functionalName": "碳燃料",
+      "type": "svg-icon",
+      "file": "svg/items/item.carbon-fuel.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.carbon-fuel.master.svg",
+      "sourceSha256": "4350ac0ff4f7dfa3e6abdc6f6115743496e1131c0575bf95a937e7d9471a8b44",
+      "outputSha256": "654dd3fe0725407e851556e8c521364dd7aa6b68a17eeeda5ecbfe8d949f38b0",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.carbon-fuel.world",
+      "assetId": "asset.item.carbon-fuel.world",
+      "contentId": "item.carbon-fuel",
+      "catalogId": null,
+      "role": "world",
+      "family": "item",
+      "functionalName": "碳燃料",
+      "type": "svg-icon",
+      "file": "svg/items/item.carbon-fuel.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.carbon-fuel.master.svg",
+      "sourceSha256": "4350ac0ff4f7dfa3e6abdc6f6115743496e1131c0575bf95a937e7d9471a8b44",
+      "outputSha256": "654dd3fe0725407e851556e8c521364dd7aa6b68a17eeeda5ecbfe8d949f38b0",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        22,
+        22
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.coal.icon",
+      "assetId": "asset.item.coal.icon",
+      "contentId": "item.coal",
+      "catalogId": null,
+      "role": "icon",
+      "family": "item",
+      "functionalName": "煤",
+      "type": "svg-icon",
+      "file": "svg/items/item.coal.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.coal.master.svg",
+      "sourceSha256": "4cd3ab7693cf020c94ebb3939f59ca1c167a6ab17394b3dff4db08d01ae1a5f8",
+      "outputSha256": "7c6f4c68e2d7b78808bfcd704036602fa1e7a4cd840c1cec8ebfba4613a37c08",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.coal.world",
+      "assetId": "asset.item.coal.world",
+      "contentId": "item.coal",
+      "catalogId": null,
+      "role": "world",
+      "family": "item",
+      "functionalName": "煤",
+      "type": "svg-icon",
+      "file": "svg/items/item.coal.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.coal.master.svg",
+      "sourceSha256": "4cd3ab7693cf020c94ebb3939f59ca1c167a6ab17394b3dff4db08d01ae1a5f8",
+      "outputSha256": "7c6f4c68e2d7b78808bfcd704036602fa1e7a4cd840c1cec8ebfba4613a37c08",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        22,
+        22
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.copper-coil.icon",
+      "assetId": "asset.item.copper-coil.icon",
+      "contentId": "item.copper-coil",
+      "catalogId": null,
+      "role": "icon",
+      "family": "item",
+      "functionalName": "铜线圈",
+      "type": "svg-icon",
+      "file": "svg/items/item.copper-coil.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.copper-coil.master.svg",
+      "sourceSha256": "e21dac256b899769deb1938cc8d2be070b44d659a31d05fffc5e646dc8def844",
+      "outputSha256": "e46435af961ccb1357e80ae9dffd9287d49b87ff22a20552f8e05e5a52d60ed8",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.copper-coil.world",
+      "assetId": "asset.item.copper-coil.world",
+      "contentId": "item.copper-coil",
+      "catalogId": null,
+      "role": "world",
+      "family": "item",
+      "functionalName": "铜线圈",
+      "type": "svg-icon",
+      "file": "svg/items/item.copper-coil.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.copper-coil.master.svg",
+      "sourceSha256": "e21dac256b899769deb1938cc8d2be070b44d659a31d05fffc5e646dc8def844",
+      "outputSha256": "e46435af961ccb1357e80ae9dffd9287d49b87ff22a20552f8e05e5a52d60ed8",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        22,
+        22
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.copper-ore.icon",
+      "assetId": "asset.item.copper-ore.icon",
+      "contentId": "item.copper-ore",
+      "catalogId": null,
+      "role": "icon",
+      "family": "item",
+      "functionalName": "铜矿",
+      "type": "svg-icon",
+      "file": "svg/items/item.copper-ore.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.copper-ore.master.svg",
+      "sourceSha256": "38acf7fde7bc35f7c46c141edd9d7d6c5509ec0f5b1923c02aeedf8fa40860ab",
+      "outputSha256": "17d6bd7be178e5a4bfdcd0fffd66e4c78a0500a319de0fa6082be21b18beaaca",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.copper-ore.world",
+      "assetId": "asset.item.copper-ore.world",
+      "contentId": "item.copper-ore",
+      "catalogId": null,
+      "role": "world",
+      "family": "item",
+      "functionalName": "铜矿",
+      "type": "svg-icon",
+      "file": "svg/items/item.copper-ore.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.copper-ore.master.svg",
+      "sourceSha256": "38acf7fde7bc35f7c46c141edd9d7d6c5509ec0f5b1923c02aeedf8fa40860ab",
+      "outputSha256": "17d6bd7be178e5a4bfdcd0fffd66e4c78a0500a319de0fa6082be21b18beaaca",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        22,
+        22
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.gold-contact.icon",
+      "assetId": "asset.item.gold-contact.icon",
+      "contentId": "item.gold-contact",
+      "catalogId": null,
+      "role": "icon",
+      "family": "item",
+      "functionalName": "黄金触点",
+      "type": "svg-icon",
+      "file": "svg/items/item.gold-contact.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.gold-contact.master.svg",
+      "sourceSha256": "04f7babdf0d40ecec089b9d12a237537d87d8222586f73e6f01e5d0f3b1e4b88",
+      "outputSha256": "017ff5df60a9fe14e93de7c4ab2478a9d7c9fcb68823c8e8b2f67d529c061da8",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.gold-contact.world",
+      "assetId": "asset.item.gold-contact.world",
+      "contentId": "item.gold-contact",
+      "catalogId": null,
+      "role": "world",
+      "family": "item",
+      "functionalName": "黄金触点",
+      "type": "svg-icon",
+      "file": "svg/items/item.gold-contact.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.gold-contact.master.svg",
+      "sourceSha256": "04f7babdf0d40ecec089b9d12a237537d87d8222586f73e6f01e5d0f3b1e4b88",
+      "outputSha256": "017ff5df60a9fe14e93de7c4ab2478a9d7c9fcb68823c8e8b2f67d529c061da8",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        22,
+        22
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.gold-ore.icon",
+      "assetId": "asset.item.gold-ore.icon",
+      "contentId": "item.gold-ore",
+      "catalogId": null,
+      "role": "icon",
+      "family": "item",
+      "functionalName": "金矿",
+      "type": "svg-icon",
+      "file": "svg/items/item.gold-ore.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.gold-ore.master.svg",
+      "sourceSha256": "742ff2a2b47ae562c3155f3fac6e7adb45c0254e3cc3318ff0c17c8e54346879",
+      "outputSha256": "efcb5c3582058023f902102082550f5dee75890d3637369f163c70ace5eb5a41",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.gold-ore.world",
+      "assetId": "asset.item.gold-ore.world",
+      "contentId": "item.gold-ore",
+      "catalogId": null,
+      "role": "world",
+      "family": "item",
+      "functionalName": "金矿",
+      "type": "svg-icon",
+      "file": "svg/items/item.gold-ore.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.gold-ore.master.svg",
+      "sourceSha256": "742ff2a2b47ae562c3155f3fac6e7adb45c0254e3cc3318ff0c17c8e54346879",
+      "outputSha256": "efcb5c3582058023f902102082550f5dee75890d3637369f163c70ace5eb5a41",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        22,
+        22
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.iron-ore.icon",
+      "assetId": "asset.item.iron-ore.icon",
+      "contentId": "item.iron-ore",
+      "catalogId": null,
+      "role": "icon",
+      "family": "item",
+      "functionalName": "铁矿",
+      "type": "svg-icon",
+      "file": "svg/items/item.iron-ore.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.iron-ore.master.svg",
+      "sourceSha256": "8148d269662f0055812e03002dd6684bee1efac3484592c2bb38138a6cdfd038",
+      "outputSha256": "9b7875c8a68ea24fc5b0d9d143301a08a10a1ade8a304cefc31cfeb8782ca86c",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.iron-ore.world",
+      "assetId": "asset.item.iron-ore.world",
+      "contentId": "item.iron-ore",
+      "catalogId": null,
+      "role": "world",
+      "family": "item",
+      "functionalName": "铁矿",
+      "type": "svg-icon",
+      "file": "svg/items/item.iron-ore.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.iron-ore.master.svg",
+      "sourceSha256": "8148d269662f0055812e03002dd6684bee1efac3484592c2bb38138a6cdfd038",
+      "outputSha256": "9b7875c8a68ea24fc5b0d9d143301a08a10a1ade8a304cefc31cfeb8782ca86c",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        22,
+        22
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.iron-plate.icon",
+      "assetId": "asset.item.iron-plate.icon",
+      "contentId": "item.iron-plate",
+      "catalogId": null,
+      "role": "icon",
+      "family": "item",
+      "functionalName": "铁板",
+      "type": "svg-icon",
+      "file": "svg/items/item.iron-plate.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.iron-plate.master.svg",
+      "sourceSha256": "ff98a6cee1cfc79151afa465255537b95b7693b54312c7a319b4a5ddf564590f",
+      "outputSha256": "09d48764a984b35190030ec549fe83dd7f960ede30fdfcc64102bce500effc77",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.iron-plate.world",
+      "assetId": "asset.item.iron-plate.world",
+      "contentId": "item.iron-plate",
+      "catalogId": null,
+      "role": "world",
+      "family": "item",
+      "functionalName": "铁板",
+      "type": "svg-icon",
+      "file": "svg/items/item.iron-plate.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.iron-plate.master.svg",
+      "sourceSha256": "ff98a6cee1cfc79151afa465255537b95b7693b54312c7a319b4a5ddf564590f",
+      "outputSha256": "09d48764a984b35190030ec549fe83dd7f960ede30fdfcc64102bce500effc77",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        22,
+        22
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.wood-plank.icon",
+      "assetId": "asset.item.wood-plank.icon",
+      "contentId": "item.wood-plank",
+      "catalogId": null,
+      "role": "icon",
+      "family": "item",
+      "functionalName": "木板",
+      "type": "svg-icon",
+      "file": "svg/items/item.wood-plank.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.wood-plank.master.svg",
+      "sourceSha256": "c9f4f51b03544775399a0a53c1d68ba7a3df96da0413fb0fdf63e393cd08bfff",
+      "outputSha256": "7b9654823b667bef5ce5dbabaf76c47e0e43f4ceb67d523101130ff316e2326f",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.wood-plank.world",
+      "assetId": "asset.item.wood-plank.world",
+      "contentId": "item.wood-plank",
+      "catalogId": null,
+      "role": "world",
+      "family": "item",
+      "functionalName": "木板",
+      "type": "svg-icon",
+      "file": "svg/items/item.wood-plank.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.wood-plank.master.svg",
+      "sourceSha256": "c9f4f51b03544775399a0a53c1d68ba7a3df96da0413fb0fdf63e393cd08bfff",
+      "outputSha256": "7b9654823b667bef5ce5dbabaf76c47e0e43f4ceb67d523101130ff316e2326f",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        22,
+        22
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.wood.icon",
+      "assetId": "asset.item.wood.icon",
+      "contentId": "item.wood",
+      "catalogId": null,
+      "role": "icon",
+      "family": "item",
+      "functionalName": "木材",
+      "type": "svg-icon",
+      "file": "svg/items/item.wood.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.wood.master.svg",
+      "sourceSha256": "4dfd4f1feb2ce29622f63c68e0230336821351750564761bf62f94ae7afd98ca",
+      "outputSha256": "549ac0fe1ff6e2a93ec7b4dd04e1565cf41514b0a1a6e6cb4cf56068f994a9a3",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.item.wood.world",
+      "assetId": "asset.item.wood.world",
+      "contentId": "item.wood",
+      "catalogId": null,
+      "role": "world",
+      "family": "item",
+      "functionalName": "木材",
+      "type": "svg-icon",
+      "file": "svg/items/item.wood.svg",
+      "sourceSetId": "source.items.material-items-v1",
+      "sourceFile": "assets/source/sprites/items/material-items-v1/item.wood.master.svg",
+      "sourceSha256": "4dfd4f1feb2ce29622f63c68e0230336821351750564761bf62f94ae7afd98ca",
+      "outputSha256": "549ac0fe1ff6e2a93ec7b4dd04e1565cf41514b0a1a6e6cb4cf56068f994a9a3",
+      "licenseRef": "license.internal-material-items-v1",
+      "logicalSize": [
+        22,
+        22
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.port.input",
+      "assetId": "asset.port.input",
+      "contentId": null,
+      "catalogId": null,
+      "role": "port-input",
+      "family": "port",
+      "functionalName": "输入端口",
+      "type": "svg-icon",
+      "file": "svg/ports-status/asset.port.input.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.ports-status",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.port.input.master.svg",
+      "sourceSha256": "0336fbb7e46e71639d83121c65eff55e71f8a85e1e07a10da780f84746e90b58",
+      "outputSha256": "43ee0af867deb33d2c65623c0a15692030d490f028d4aed8d8ce92c7da5add36",
+      "licenseRef": "license.internal-material-symbols-v1-ports-status",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.port.output",
+      "assetId": "asset.port.output",
+      "contentId": null,
+      "catalogId": null,
+      "role": "port-output",
+      "family": "port",
+      "functionalName": "输出端口",
+      "type": "svg-icon",
+      "file": "svg/ports-status/asset.port.output.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.ports-status",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.port.output.master.svg",
+      "sourceSha256": "87814526a5988f6a5c5c886dbb5cd917a0e7dca3d094e20aa441efaa90ecbeb4",
+      "outputSha256": "7a48f851513d1fb371902c58e5605f30016f93414f473925f1369740565266f1",
+      "licenseRef": "license.internal-material-symbols-v1-ports-status",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.port.reversed",
+      "assetId": "asset.port.reversed",
+      "contentId": null,
+      "catalogId": null,
+      "role": "port-reversed",
+      "family": "port",
+      "functionalName": "端口接反",
+      "type": "svg-icon",
+      "file": "svg/ports-status/asset.port.reversed.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.ports-status",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.port.reversed.master.svg",
+      "sourceSha256": "82d4ecc6a26438f02cb7e22b769e7f3274dd5fdd40eb2edb45513b2de1ee2793",
+      "outputSha256": "be110144c64ab95db97fcb3f24161ff3388054647f37f2ff8382750f604d119b",
+      "licenseRef": "license.internal-material-symbols-v1-ports-status",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.status.blocked",
+      "assetId": "asset.status.blocked",
+      "contentId": null,
+      "catalogId": null,
+      "role": "status-blocked",
+      "family": "status",
+      "functionalName": "输出堵塞",
+      "type": "svg-icon",
+      "file": "svg/ports-status/asset.status.blocked.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.ports-status",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.status.blocked.master.svg",
+      "sourceSha256": "7f9e1420b798f62dbd52b9282e0dcfbbd131d0e4314a4040541b5dd3224a18e0",
+      "outputSha256": "edf98238d340542a56f9e7e3a57bff03352f55a5fd22181d60e1d7ae0e397c77",
+      "licenseRef": "license.internal-material-symbols-v1-ports-status",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.status.completed",
+      "assetId": "asset.status.completed",
+      "contentId": null,
+      "catalogId": null,
+      "role": "status-completed",
+      "family": "status",
+      "functionalName": "已完成",
+      "type": "svg-icon",
+      "file": "svg/ports-status/asset.status.completed.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.ports-status",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.status.completed.master.svg",
+      "sourceSha256": "0f82bf5c10e7875854517bbdb22ee1cab86c59caca923ffe7d0d7224d14736d9",
+      "outputSha256": "a3aa15420f93f734cd8349b4526617c44a2046298757347c218d2f9b62778244",
+      "licenseRef": "license.internal-material-symbols-v1-ports-status",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.status.locked",
+      "assetId": "asset.status.locked",
+      "contentId": null,
+      "catalogId": null,
+      "role": "status-locked",
+      "family": "status",
+      "functionalName": "尚未解锁",
+      "type": "svg-icon",
+      "file": "svg/ports-status/asset.status.locked.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.ports-status",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.status.locked.master.svg",
+      "sourceSha256": "e6966ae487c8ad53ac341eeb02627487efc36223d8e8d57c6d2834f3b070559f",
+      "outputSha256": "b16154d5f680c170b7462cdadcdd7821baef87a256fb8ce66ae82aa2edd06afd",
+      "licenseRef": "license.internal-material-symbols-v1-ports-status",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.status.paused",
+      "assetId": "asset.status.paused",
+      "contentId": null,
+      "catalogId": null,
+      "role": "status-paused",
+      "family": "status",
+      "functionalName": "已暂停",
+      "type": "svg-icon",
+      "file": "svg/ports-status/asset.status.paused.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.ports-status",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.status.paused.master.svg",
+      "sourceSha256": "b6889e07a0ebef3f7339972d851c82f2b72f717a04aa8fc9b23950189371de08",
+      "outputSha256": "ee28f92124aebc7f4d4f82349a8ba0a0942bd6b8c3a4978cd40a1d434e9f0863",
+      "licenseRef": "license.internal-material-symbols-v1-ports-status",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.status.starved",
+      "assetId": "asset.status.starved",
+      "contentId": null,
+      "catalogId": null,
+      "role": "status-starved",
+      "family": "status",
+      "functionalName": "缺少输入",
+      "type": "svg-icon",
+      "file": "svg/ports-status/asset.status.starved.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.ports-status",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.status.starved.master.svg",
+      "sourceSha256": "fa21d60305cf554b4d9eb9b5338c66b0c47e25313b093d85fd33d15f5e03b851",
+      "outputSha256": "0d4dac9b1e3152dbbca10f86eab1a281675cc99c7db2bc8a9ace83919f394698",
+      "licenseRef": "license.internal-material-symbols-v1-ports-status",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.status.wrong-input",
+      "assetId": "asset.status.wrong-input",
+      "contentId": null,
+      "catalogId": null,
+      "role": "status-wrong-input",
+      "family": "status",
+      "functionalName": "输入不匹配",
+      "type": "svg-icon",
+      "file": "svg/ports-status/asset.status.wrong-input.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.ports-status",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.status.wrong-input.master.svg",
+      "sourceSha256": "366ed301ff46c73c473933f9bcd8c342fd0a673060d031c18d077527d18fe6f4",
+      "outputSha256": "3960acb4ee1069197ed8658ea716282b38527f9cb003a0eb73ad395be6018b32",
+      "licenseRef": "license.internal-material-symbols-v1-ports-status",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.status.wrong-resource",
+      "assetId": "asset.status.wrong-resource",
+      "contentId": null,
+      "catalogId": null,
+      "role": "status-wrong-resource",
+      "family": "status",
+      "functionalName": "资源区不匹配",
+      "type": "svg-icon",
+      "file": "svg/ports-status/asset.status.wrong-resource.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.ports-status",
+      "sourceFile": "assets/source/ui/material-symbols-v1/ports-status/asset.status.wrong-resource.master.svg",
+      "sourceSha256": "2239d47fb66729a6841d9933a9048ca5477b915ed517522fa71bf58bca50969e",
+      "outputSha256": "4cfb42e4cdae35eb4b0635831143de95a8edb47651032604324f549cb618b5af",
+      "licenseRef": "license.internal-material-symbols-v1-ports-status",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.action.place",
+      "assetId": "asset.ui.action.place",
+      "contentId": null,
+      "catalogId": null,
+      "role": "ui-action",
+      "family": "action",
+      "functionalName": "放置",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.action.place.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.action.place.master.svg",
+      "sourceSha256": "25596bba58d10028b9d5257a475235d02cfaf2c3bed4f94016b8fdd4693e5e60",
+      "outputSha256": "87f4552bc84bae12baec11d474993d54009eab4fb0f1aee3b7e642eb9b65cf32",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.action.reclaim",
+      "assetId": "asset.ui.action.reclaim",
+      "contentId": null,
+      "catalogId": null,
+      "role": "ui-action",
+      "family": "action",
+      "functionalName": "回收",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.action.reclaim.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.action.reclaim.master.svg",
+      "sourceSha256": "a1dfa7ca123b67dd32ba26243fc1c2f310185d34d4a59b172befcfb1f60afd68",
+      "outputSha256": "94ba2d06d363d03a4231dde9763a9908f8bcc8fc93946bc0f87009a337f9e192",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.action.return-to-core",
+      "assetId": "asset.ui.action.return-to-core",
+      "contentId": null,
+      "catalogId": null,
+      "role": "ui-action",
+      "family": "action",
+      "functionalName": "回到核心",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.action.return-to-core.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.action.return-to-core.master.svg",
+      "sourceSha256": "1e7016b18fc504de7737726f7d2dbbc2de50f87bc9cffb5bee98ac599078c0ab",
+      "outputSha256": "e1eb11cef600831e791ad561d2b5ca22769200124d8812e07b577f63ab1e362a",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.action.rotate",
+      "assetId": "asset.ui.action.rotate",
+      "contentId": null,
+      "catalogId": null,
+      "role": "ui-action",
+      "family": "action",
+      "functionalName": "旋转",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.action.rotate.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.action.rotate.master.svg",
+      "sourceSha256": "e88934b16845fb275f20803c8efad1a6b52663cad818aeddf8ecfdc29d847064",
+      "outputSha256": "4336ac568a090ae7f0fadd55f15241500318b503437ca02d2ec92840d05375f1",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.action.zoom",
+      "assetId": "asset.ui.action.zoom",
+      "contentId": null,
+      "catalogId": null,
+      "role": "ui-action",
+      "family": "action",
+      "functionalName": "缩放",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.action.zoom.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.action.zoom.master.svg",
+      "sourceSha256": "e4e1e49fa02978ca3df88fc1237c1ae85fbca7589990dda404fa45b09d9436e1",
+      "outputSha256": "210e03a60af48c4ad25c7a607b50842f306f5f1ab841db565a26257ffa9e61cd",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.category.facilities",
+      "assetId": "asset.ui.category.facilities",
+      "contentId": null,
+      "catalogId": "build-category.facilities",
+      "role": "catalog-category",
+      "family": "category",
+      "functionalName": "设施",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.category.facilities.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.category.facilities.master.svg",
+      "sourceSha256": "911fa8e697c543e885ba514ade95f54122edc9d86dbc4ad741726aa85bb89534",
+      "outputSha256": "3f68fe1f7b7d171a0d4b0b605b24bfbe659e2e937b5ad54a9654ee5419bc338d",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.category.gathering",
+      "assetId": "asset.ui.category.gathering",
+      "contentId": null,
+      "catalogId": "build-category.gathering",
+      "role": "catalog-category",
+      "family": "category",
+      "functionalName": "采集",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.category.gathering.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.category.gathering.master.svg",
+      "sourceSha256": "3ae3bd8fe6aa5f2cb98bfdb793d47873feac85d09b1fe184ab497cd09cbc7ea2",
+      "outputSha256": "e6acb2f04a8167e002cc9760abf759bdb112c121af40ee584e9ccc92cfe8914a",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.category.logistics",
+      "assetId": "asset.ui.category.logistics",
+      "contentId": null,
+      "catalogId": "build-category.logistics",
+      "role": "catalog-category",
+      "family": "category",
+      "functionalName": "物流",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.category.logistics.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.category.logistics.master.svg",
+      "sourceSha256": "699ccef150cc6ba040dc41f7b88949b66f2278278927398ca56dbb8ac1f4f526",
+      "outputSha256": "8c2d59d16d0385f05d311de5ae6f930bdd582dc7bc069821ff0e44cf949666a3",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.category.production",
+      "assetId": "asset.ui.category.production",
+      "contentId": null,
+      "catalogId": "build-category.production",
+      "role": "catalog-category",
+      "family": "category",
+      "functionalName": "生产",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.category.production.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.category.production.master.svg",
+      "sourceSha256": "a0395de9aba6f5205e445d9677b3cbe3ea5d5e8fafc154156ad4786c747304e5",
+      "outputSha256": "76666b1f3cece83d1142b04625277ffeb3037e3aac82c35c0568b9cb32d53bbc",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.group.facilities.recycling",
+      "assetId": "asset.ui.group.facilities.recycling",
+      "contentId": null,
+      "catalogId": "build-group.facilities.recycling",
+      "role": "catalog-group",
+      "family": "group",
+      "functionalName": "回收",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.group.facilities.recycling.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.facilities.recycling.master.svg",
+      "sourceSha256": "1634d2189b3eeaa87d140896a65f1dba9ba912c779528bd76a4e6dc1579423b4",
+      "outputSha256": "747c6e15384281a07c41fa96e3e2fa1e4631db0096901e3a54059a2e46da5acc",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.group.facilities.region",
+      "assetId": "asset.ui.group.facilities.region",
+      "contentId": null,
+      "catalogId": "build-group.facilities.region",
+      "role": "catalog-group",
+      "family": "group",
+      "functionalName": "区域",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.group.facilities.region.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.facilities.region.master.svg",
+      "sourceSha256": "3c68c885d1c54b34cc5b8bb0edaaebc341ee81c52f92dcfe64c0064f5531ba0f",
+      "outputSha256": "579ba988f65ac5dd833322b2669978826f818e58535f292a71f5056b2fcb4bba",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.group.gathering.deep-mining",
+      "assetId": "asset.ui.group.gathering.deep-mining",
+      "contentId": null,
+      "catalogId": "build-group.gathering.deep-mining",
+      "role": "catalog-group",
+      "family": "group",
+      "functionalName": "深层矿业",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.group.gathering.deep-mining.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.gathering.deep-mining.master.svg",
+      "sourceSha256": "42b551379c706ffe011683d97bf20e5c5b3378cfcf343950df00f23f8b26d472",
+      "outputSha256": "c5d38de52d7903ba5f8047a94bdf627ccfd120d22d482cd199dcd154ec99e044",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.group.gathering.forestry",
+      "assetId": "asset.ui.group.gathering.forestry",
+      "contentId": null,
+      "catalogId": "build-group.gathering.forestry",
+      "role": "catalog-group",
+      "family": "group",
+      "functionalName": "林业",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.group.gathering.forestry.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.gathering.forestry.master.svg",
+      "sourceSha256": "3e2c92085d86e634338575476d0d6c1d9e30466d2141d63e04f4fc0b623ad5ac",
+      "outputSha256": "1f988dab1a4e3f9178a24d216bdd426c8b63da83742a019768d135f7d41429e6",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.group.gathering.general",
+      "assetId": "asset.ui.group.gathering.general",
+      "contentId": null,
+      "catalogId": "build-group.gathering.general",
+      "role": "catalog-group",
+      "family": "group",
+      "functionalName": "通用采集",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.group.gathering.general.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.gathering.general.master.svg",
+      "sourceSha256": "1bb5985cf75a138dafc8af2d27a8d521c484934d01c82fb80720e6c39d3d829a",
+      "outputSha256": "3e1f711d22082290abcc765da7e7a2f5076aee7e632e14a54ae3554779518488",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.group.gathering.surface-mining",
+      "assetId": "asset.ui.group.gathering.surface-mining",
+      "contentId": null,
+      "catalogId": "build-group.gathering.surface-mining",
+      "role": "catalog-group",
+      "family": "group",
+      "functionalName": "地表矿业",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.group.gathering.surface-mining.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.gathering.surface-mining.master.svg",
+      "sourceSha256": "ec3b55bee3f1729f13880f9b79430a4e99e25f4cc4b4fc3e633d0cdadf49863a",
+      "outputSha256": "3d603f85ea5075641ab0bfb12ac0012e3fb45310347f84f1c96fb53f7866c2c8",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.group.logistics.distribution",
+      "assetId": "asset.ui.group.logistics.distribution",
+      "contentId": null,
+      "catalogId": "build-group.logistics.distribution",
+      "role": "catalog-group",
+      "family": "group",
+      "functionalName": "分配",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.group.logistics.distribution.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.logistics.distribution.master.svg",
+      "sourceSha256": "389d04bbadbba387418d22752ced8ab066cf22ff42a8cbbb7f4765fec5397a49",
+      "outputSha256": "34b903172de79f6a3565785e714dd91ab93bbd112ec8e3f9596c371b845d48f3",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.group.logistics.storage",
+      "assetId": "asset.ui.group.logistics.storage",
+      "contentId": null,
+      "catalogId": "build-group.logistics.storage",
+      "role": "catalog-group",
+      "family": "group",
+      "functionalName": "储存",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.group.logistics.storage.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.logistics.storage.master.svg",
+      "sourceSha256": "349c47f176b4f9e161c47f6588030bf43eb0b2971caf024eb6bbe46bcc7a44cf",
+      "outputSha256": "6793d907cefc33c86e5d999bebede1212b040f386f401fd3f61296ff5be5f8e2",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.group.logistics.transport",
+      "assetId": "asset.ui.group.logistics.transport",
+      "contentId": null,
+      "catalogId": "build-group.logistics.transport",
+      "role": "catalog-group",
+      "family": "group",
+      "functionalName": "运输",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.group.logistics.transport.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.logistics.transport.master.svg",
+      "sourceSha256": "11d1fcf4c12428e08b8a7415406390cac36d5e2af790b56858bf07fc8e0bbda9",
+      "outputSha256": "873121fc7b2f4aeea4106c47eef33dcde314c3fb2e3fd6f77abc671be306cbed",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.group.production.assembly",
+      "assetId": "asset.ui.group.production.assembly",
+      "contentId": null,
+      "catalogId": "build-group.production.assembly",
+      "role": "catalog-group",
+      "family": "group",
+      "functionalName": "组装",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.group.production.assembly.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.production.assembly.master.svg",
+      "sourceSha256": "ee0c022b8efa59cdd1759efa165bf8debdb51bc6fce236c4f76974a64fdd9940",
+      "outputSha256": "4e1ad647adbe0068de210f16340af3ae23e81224f901f5ea1feaba8b110378f7",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.group.production.conversion",
+      "assetId": "asset.ui.group.production.conversion",
+      "contentId": null,
+      "catalogId": "build-group.production.conversion",
+      "role": "catalog-group",
+      "family": "group",
+      "functionalName": "转换",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.group.production.conversion.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.group.production.conversion.master.svg",
+      "sourceSha256": "53cb69dcd39009c0569dbe6411fa6852361f4d1a9bf299337c1aaaf609330d27",
+      "outputSha256": "291ecefdf44b4d6f70266d73d375e17e21f469fcaa40cfb580492996b77267e9",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.tech.completed",
+      "assetId": "asset.ui.tech.completed",
+      "contentId": null,
+      "catalogId": null,
+      "role": "technology-state",
+      "family": "tech",
+      "functionalName": "科技完成",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.tech.completed.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.tech.completed.master.svg",
+      "sourceSha256": "615c62cfea16cb020712be0293db779ab37453c4884cf70ad04e7666c9b8e8d1",
+      "outputSha256": "19d9ac3b160a0e7aebe1b3f84011392bcd5f3bf611997440baf9d27b629e6cc4",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.tech.cost",
+      "assetId": "asset.ui.tech.cost",
+      "contentId": null,
+      "catalogId": null,
+      "role": "technology-state",
+      "family": "tech",
+      "functionalName": "科技成本",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.tech.cost.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.tech.cost.master.svg",
+      "sourceSha256": "8827ee921d493be32dc6f5d0603f387fae273cdc6fb1d8ec2f713e1391caf7e3",
+      "outputSha256": "10a3d0cd14e359d7adb4f1ee5504eb118be59420f3d9721e204b6ae9f6b29ec8",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.tech.locked",
+      "assetId": "asset.ui.tech.locked",
+      "contentId": null,
+      "catalogId": null,
+      "role": "technology-state",
+      "family": "tech",
+      "functionalName": "科技锁定",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.tech.locked.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.tech.locked.master.svg",
+      "sourceSha256": "734d4d20a2f1daf6921bbec6cf3751a1b3b2b6d28fb1f731b50ceebeeb877049",
+      "outputSha256": "3d67cd17053381b985385f013fb7705342d0e5637d3e805722bac4012580e79b",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.tech.node",
+      "assetId": "asset.ui.tech.node",
+      "contentId": null,
+      "catalogId": null,
+      "role": "technology-state",
+      "family": "tech",
+      "functionalName": "科技节点",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.tech.node.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.tech.node.master.svg",
+      "sourceSha256": "9b01dca3f030add798e4c3d3dd4a6277b1b87f453e340fd597bb3ce4b25a91de",
+      "outputSha256": "c4f3b803dccb7f5b794194b55ee26df8974c61fea8a0c26a839cce4309ab8a9b",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "stableId": "asset.ui.tech.prerequisite",
+      "assetId": "asset.ui.tech.prerequisite",
+      "contentId": null,
+      "catalogId": null,
+      "role": "technology-state",
+      "family": "tech",
+      "functionalName": "科技前置",
+      "type": "svg-icon",
+      "file": "svg/catalog-actions-tech/asset.ui.tech.prerequisite.svg",
+      "sourceSetId": "source.ui.material-symbols-v1.catalog-actions-tech",
+      "sourceFile": "assets/source/ui/material-symbols-v1/catalog-actions-tech/asset.ui.tech.prerequisite.master.svg",
+      "sourceSha256": "78a0bac1c865118588e89b9bb4d3b5d97c45dfebefc5431194fdebc99bddf1b8",
+      "outputSha256": "fab20159307fb39181f0cfd5510ad62e323712b8d32ea527b06a99a50f7013d7",
+      "licenseRef": "license.internal-material-symbols-v1-catalog-actions-tech",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    }
+  ]
+}

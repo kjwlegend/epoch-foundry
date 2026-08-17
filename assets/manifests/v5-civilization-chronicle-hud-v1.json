@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-civilization-chronicle-hud-v1",
+  "familyId": "v5-civilization-chronicle-hud-v1",
+  "status": "ag05-consumable",
+  "runtimePublication": false,
+  "integration": false,
+  "failClosed": true,
+  "ag05Consumable": true,
+  "designAuthority": {
+    "reviewPath": "assets/generated/atlases/atlas.sprite.v5-fireseed-resource-topbar-v1/reports/reference-review/fireseed-current-runtime-hud-chronicle-signature-v8-1920x1080.png",
+    "sha256": "9470796db5eca04770f23c1dac596b0db0d17293baa416c54fe31b75895155b2",
+    "status": "approved-for-runtime-slice-production"
+  },
+  "dependencies": {
+    "resourceIcons": {
+      "manifest": "assets/manifests/v5-fireseed-resource-topbar-v1.json",
+      "sha256": "6dfffabe5f2e5493696b110f81f47f40665c685e8c1b3b667566dd9c46129351",
+      "family": "v5-fireseed-resource-topbar-v1/runtime-icons"
+    }
+  },
+  "atlas": {
+    "1x": {
+      "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-hud-v1/body@1x.png",
+      "sha256": "3a9b10b72a9009c09ac7692ef4133e1bddfac6442e00ee5707d3765ae5ceae78",
+      "size": [
+        512,
+        192
+      ],
+      "padding": 4,
+      "extrusion": 4
+    },
+    "2x": {
+      "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-hud-v1/body@2x.png",
+      "sha256": "e4e411b1160ebed7fd1e75960328e7ad764e7bb2f8f734547d93480613574b6a",
+      "size": [
+        1024,
+        384
+      ],
+      "padding": 8,
+      "extrusion": 8
+    }
+  },
+  "frameData": {
+    "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-hud-v1/frame-data.json",
+    "sha256": "955b797d6b9191a41abb9dd1185b2de363e319f1ba210a81ff756d989feb0fcc"
+  },
+  "hashLedger": {
+    "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-hud-v1/hash-ledger.json",
+    "sha256": "a301e146d2d030131979c021846fd27e9fc61c7ced9dd05cd7ea06b5cd509a4d"
+  },
+  "qa": {
+    "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-hud-v1/qa-report.json",
+    "sha256": "13bfdc5668c20063edcb772d92799b29b516e7908a148d5e40cbef7f33e90229",
+    "status": "PASS"
+  },
+  "contactSheet": {
+    "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-hud-v1/qa/chronicle-hud-runtime-slices-contact-sheet-1920x1080.png",
+    "sha256": "340235b0efb234ef4b7542e59aba7c87a8853edab308146cbd23f0c8120eb89b"
+  },
+  "runtimeContract": {
+    "tintToken": "--hud-era-accent",
+    "defaultTint": "#E28F12",
+    "textValuesAndIcons": "code-owned",
+    "densitySelection": "Use 1x for DPR < 1.5 and 2x for DPR >= 1.5; never display both.",
+    "fallback": "Keep the existing CSS/programmatic shell if the manifest or any required frame fails to load."
+  },
+  "recipes": {
+    "topStatus": [
+      "ui.chronicle.rail.cap-left",
+      "ui.chronicle.rail.middle",
+      "ui.chronicle.rail.cap-right",
+      "ui.chronicle.rail.divider",
+      "ui.chronicle.medallion.era-base",
+      "ui.chronicle.mask.era-accent"
+    ],
+    "objective": [
+      "ui.chronicle.rail.cap-left",
+      "ui.chronicle.rail.middle",
+      "ui.chronicle.rail.cap-right",
+      "ui.chronicle.anchor.center-down",
+      "ui.chronicle.progress.track",
+      "ui.chronicle.progress.node",
+      "ui.chronicle.mask.progress-node-active"
+    ],
+    "topControls": [
+      "ui.chronicle.rail.cap-left",
+      "ui.chronicle.rail.middle",
+      "ui.chronicle.rail.cap-right",
+      "ui.chronicle.frame.control-cell"
+    ],
+    "civilizationPanel": [
+      "ui.chronicle.frame.panel",
+      "ui.chronicle.timeline.track-y",
+      "ui.chronicle.timeline.section-node"
+    ],
+    "actionDock": [
+      "ui.chronicle.frame.dock",
+      "ui.chronicle.frame.action-slot",
+      "ui.chronicle.mask.action-slot-active",
+      "ui.chronicle.medallion.command",
+      "ui.chronicle.mask.active-diamond",
+      "ui.chronicle.timeline.track-x",
+      "ui.chronicle.timeline.node",
+      "ui.chronicle.mask.timeline-node-active"
+    ]
+  }
+}

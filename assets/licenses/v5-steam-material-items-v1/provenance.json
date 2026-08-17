@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-steam-material-items-v1",
+  "classification": "imagegen-final-authority-production-library",
+  "styleEvolution": "Fireseed craft continuity evolved toward early Steam through blackened iron, warm copper/brass, refractory ceramic, controlled soot and repeatable hand-built mechanisms",
+  "authorities": {
+    "currentExecutablePacket": {
+      "path": "docs/game-design/v5/data/steam-current-executable-v1.json",
+      "sha256": "1353569f3b4ef532c38429381d163026ca09842b1b027171c5ecc8ef97d0bea5"
+    }
+  },
+  "promptSet": {
+    "path": "assets/source/sprites/v5-steam-material-items-v1/prompts/steam-material-items-prompts.md",
+    "sha256": "a6a0bd4ee845c209dea2839e526c368bd2315a6a2d45762fff411f939a7a48bb"
+  },
+  "sourceRecords": [
+    {
+      "itemId": "item.steam.coke",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/coke-chroma.png",
+        "sha256": "b019a60f0168642ffed4afe31c6b2bc961cfd63ee8aaadb929c4dd6619437527"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/coke.png",
+        "sha256": "1272d1e5a54cf9e8bb5705811149eebe15dc503e7bd314eabad19de8914c5f2b"
+      },
+      "dividerColumn": 666
+    },
+    {
+      "itemId": "item.steam.carbon-fuel",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/carbon-fuel-chroma.png",
+        "sha256": "5fa488d0328639e4d4a8e7a1d8c63311ae155b1a8ba5fe8efe9c1951fd746568"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/carbon-fuel.png",
+        "sha256": "4e6120f62faa9e51ba9b329e46048bc5713c044d0f468b432398f2eaea516f09"
+      },
+      "dividerColumn": 689
+    },
+    {
+      "itemId": "item.steam.enzyme-catalyst",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/enzyme-catalyst-chroma.png",
+        "sha256": "9217e40d8d42c6e727953fc6119ac505c71a8e352f3fb065dc9364a204a615b1"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/enzyme-catalyst.png",
+        "sha256": "0652edc51a32b6da89decc18bd1b5e836e66d264d1d8d174334b6665f2c1a6db"
+      },
+      "dividerColumn": 735
+    },
+    {
+      "itemId": "item.steam.bio-carbon",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/bio-carbon-chroma.png",
+        "sha256": "12c24cb0dcc2d3600a8c4cf13792a2075cb8999102ddb41f9e995a54d770cf1f"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/bio-carbon.png",
+        "sha256": "c290f300d1aff8d80d1750cff0849abadb4cff5838612bc7f0ad58d9be42ea59"
+      },
+      "dividerColumn": 633
+    },
+    {
+      "itemId": "item.steam.steam-oil",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/steam-oil-chroma.png",
+        "sha256": "5d06552c2bd41b8eb859f56075c4715683471a0c5b549967b03cd9618ee238d9"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/steam-oil.png",
+        "sha256": "d0ad417c44a913e7eef3d6b5d56b5416c65f42a32bd41f4bc17e8743cbcd26ed"
+      },
+      "dividerColumn": 690
+    },
+    {
+      "itemId": "item.steam.refractory-brick",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/refractory-brick-chroma.png",
+        "sha256": "512df4fcb0ad0dc26cf535cf7561bea33d00093e4d24121c2469675c5a859aa7"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/refractory-brick.png",
+        "sha256": "f457ccb2c68ca16da075fa588e9a639643082a2450e8af6d4d364561de05c99e"
+      },
+      "dividerColumn": 666
+    },
+    {
+      "itemId": "item.steam.pressure-vessel",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/pressure-vessel-chroma.png",
+        "sha256": "340238902eac12eebaf44105e677bb416c531158a1c08bbebd0785f55f356099"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/pressure-vessel.png",
+        "sha256": "7dd282072c90709cd131fb0ad724720a852f751fa18fe7cb2b7ea3003cbeea0d"
+      },
+      "dividerColumn": 768
+    },
+    {
+      "itemId": "item.steam.boiler-tube",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/boiler-tube-chroma.png",
+        "sha256": "9d0ecde4e61cbc1096ba964b416445940eb9aaa21e50b695fca3bebc0d3be9bb"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/boiler-tube.png",
+        "sha256": "9e0aa2de2267b0b3cf8b89ff0c6ec4b204a27f3a1900306177394595b3b1a6e7"
+      },
+      "dividerColumn": 725
+    },
+    {
+      "itemId": "item.steam.piston-ring",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/piston-ring-chroma.png",
+        "sha256": "77d5f98e70140708213bf6f45deffd51c7f42ad1e21dc5bc2f11943fbae71d04"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/piston-ring.png",
+        "sha256": "27386788c98fa20e3cb2de92894a31cef78d14e07f960d267c41037b79089676"
+      },
+      "dividerColumn": 710
+    },
+    {
+      "itemId": "item.steam.steam-valve",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/steam-valve-chroma.png",
+        "sha256": "3a3306f40ee0c2ab7a6bc60c1df2f177c221ac8965c92a478f24b781abe0470e"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/steam-valve.png",
+        "sha256": "aa4523c742d7c269a9890658c829c7485a8d6b76c0486dda289e25b065fd903c"
+      },
+      "dividerColumn": 735
+    },
+    {
+      "itemId": "item.steam.thermal-bearing",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/thermal-bearing-chroma.png",
+        "sha256": "3ef28eace1706f754717a1187f566a8ec1314d133b7d310a4a75940850d84ac3"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/thermal-bearing.png",
+        "sha256": "12b1bf832166c8c8f494a7ca4a22ee2cb9bbc87b98b764f11e8c07f80e605353"
+      },
+      "dividerColumn": 633
+    },
+    {
+      "itemId": "item.steam.insulation-felt",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/insulation-felt-chroma.png",
+        "sha256": "2eebd7957ba18a9a953e0581c7b70448b8d936a840e9164de75534df5ff7502d"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/insulation-felt.png",
+        "sha256": "612707fd557be5d95376993c74ca296e6cdf2235919c04a37ad06a3f2eaa7c31"
+      },
+      "dividerColumn": 729
+    },
+    {
+      "itemId": "item.steam.steam-engine-core",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/steam-engine-core-chroma.png",
+        "sha256": "96dfeaf5080955d90a355bc914ea304bbc9ef04ef67a2bda4575e0fbf993eeb0"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/steam-engine-core.png",
+        "sha256": "3f7815ec4ef4598551b756b8469f210ae5388c4db25ee1a85f4d2f88d7cb98c9"
+      },
+      "dividerColumn": 698
+    },
+    {
+      "itemId": "item.steam.heat-exchanger",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/heat-exchanger-chroma.png",
+        "sha256": "09bb9c859b1f6b4d22a839a8017d9cae262ea4d43940f3932cafb7070b959048"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/heat-exchanger.png",
+        "sha256": "0dd0b6121f19c73d8bc8af9dadfe86f3966cb62a88ac2732dc6a03e57220d73c"
+      },
+      "dividerColumn": 677
+    },
+    {
+      "itemId": "item.steam.turbine-blade",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/turbine-blade-chroma.png",
+        "sha256": "830f62bb78f8d73861549267647ff44351e4dcd965a993a5d5cc5f34e3dfa571"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/turbine-blade.png",
+        "sha256": "52e92ce928b91db471ffa3ec6ed47440cf1a4dc6b81011d8db58e9fe92e39276"
+      },
+      "dividerColumn": 681
+    },
+    {
+      "itemId": "item.steam.pump-governor",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/pump-governor-chroma.png",
+        "sha256": "a285acb52ab7fe1673150b0e4fe268d68a0f2426f743c20e1b508a0540974f88"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/pump-governor.png",
+        "sha256": "b3af49922fc76601675fd4e825a3a882be5b51b418162af176a3f958e2e34a2d"
+      },
+      "dividerColumn": 660
+    },
+    {
+      "itemId": "item.steam.pressure-gauge",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/pressure-gauge-chroma.png",
+        "sha256": "45410e25cda4eb106c506f2721b8bd2921f2de4e5d7e40c8289c5771fd8e5f21"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/pressure-gauge.png",
+        "sha256": "bb290bca82a94c6d800e5e256d130ef184421174bf7ee2308f148b7ea3f5fd76"
+      },
+      "dividerColumn": 688
+    },
+    {
+      "itemId": "item.steam.catalytic-bed",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/catalytic-bed-chroma.png",
+        "sha256": "ee5d69bce5936ee0b033013e3b5bb562533412c238c8a2671a5184ac49647333"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/catalytic-bed.png",
+        "sha256": "7d71ad0b42b7bf14297db1b590f8adc1fe8d9619234fd77336b283ae4daf810b"
+      },
+      "dividerColumn": 769
+    },
+    {
+      "itemId": "item.steam.boiler-module",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/boiler-module-chroma.png",
+        "sha256": "cfdbc6d48647f0d6d138dd55e105519e5f5f8e22ba47fb79209086517597cce2"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/boiler-module.png",
+        "sha256": "e9352577ac1d2c1f757350cefc751f4c52ddc2f74e72ac942bea4466ac8c5178"
+      },
+      "dividerColumn": 677
+    },
+    {
+      "itemId": "item.steam.rail-coupler",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/rail-coupler-chroma.png",
+        "sha256": "53ce8bd3716377fe5da1d78b9a5123f6c494c05e7ebcbd326b6e0e7a94995f7c"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/rail-coupler.png",
+        "sha256": "cc11f463f9a39c082df6a7dc233eea42280b1538a7351433096524a7d9192fb8"
+      },
+      "dividerColumn": 643
+    },
+    {
+      "itemId": "item.steam.batch-drum",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/batch-drum-chroma.png",
+        "sha256": "9e42897ff26f6edff81506a16ecc8355b143de355a5ee2c947d43aefbc397527"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/batch-drum.png",
+        "sha256": "229cbf80adab226edf50ba645aa6fe846965cbed634a16c5096cb285073d98da"
+      },
+      "dividerColumn": 726
+    },
+    {
+      "itemId": "item.steam.steam-process-manual",
+      "original": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/imagegen/steam-process-manual-chroma.png",
+        "sha256": "e753671d8005c2ea0d0565f597a76c204ccc12e4d6564eb59536db64e8860525"
+      },
+      "officialChromaExtraction": {
+        "path": "assets/source/sprites/v5-steam-material-items-v1/sources/extracted/steam-process-manual.png",
+        "sha256": "98e928fcafecca509e3e7dd193201a11d6c6da09894d0adca27c5354989c8406"
+      },
+      "dividerColumn": 740
+    }
+  ],
+  "productionMethod": "one independent ImageGen chroma source sheet per item; official remove_chroma_key extraction; deterministic subject split; separate 1024 world/icon masters; direct master-to-density outputs",
+  "runtimePublicationPolicy": "publish the exact 22 CURRENT processed material identities only; six HOLD identities are absent; no inference, alias or generic fallback"
+}

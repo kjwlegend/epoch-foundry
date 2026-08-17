@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.facilities",
+  "category": "facilities",
+  "density": "2x",
+  "algorithm": "sha256",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "frameSize": [
+    224,
+    224
+  ],
+  "canvas": [
+    1024,
+    1024
+  ],
+  "cell": 256,
+  "padding": 16,
+  "downsample": {
+    "algorithm": "Lanczos",
+    "sourceToFrame": "1024x1024 -> 224x224",
+    "upscaleFrom1x": false,
+    "transparentFringeCleanup": "alpha < 2.55/255 set to transparent RGBA zero"
+  },
+  "bodyAtlas": "9859eb0fe3d8c7308c2a93338160df31ae85c533e3f7430bdcb0d8ba93b7bf86",
+  "contactShadowAtlas": "95d33174d58a8040845e1f6dc7381819c1daa40256a870c4105e9d64919df662",
+  "frames": [
+    {
+      "frameId": "asset.building.hub.body",
+      "bodyFrameHash": "aabec89ad851ef9d23c7c151484a89c3bb92223631509b328e351fe4964025e4",
+      "contactShadowFrameHash": "f578637c88eadd2124d5b036cdac32c0aa8e8979bdaffaa9b5f49c0103fde670",
+      "framePairHash": "b95715610945fa190bca4cd856ca0df85d8868153f416c6fb9b4d5ec31109f79"
+    },
+    {
+      "frameId": "asset.building.processor.material-converter.body",
+      "bodyFrameHash": "35004de2f81b99fda2e551f8c9381f7f283000693f5687989becab96019bdcb7",
+      "contactShadowFrameHash": "7fb42b13d339749c2b3e90fc341686aab3a3ce9df294341918ff97af342abb5f",
+      "framePairHash": "ebbc305cbda49cdff93f278cfca3f1ae218d98b76f13d6cad9e5fede2603a157"
+    },
+    {
+      "frameId": "asset.settlement.mvp.outpost-01.body",
+      "bodyFrameHash": "2ea58ef7befedf1b6bab05ae4195db381da795a188acc217ee610f0079ab8d52",
+      "contactShadowFrameHash": "2b79513176a6df2179e11659c9c591329b66d01ef24b6de109cb3b04372f4815",
+      "framePairHash": "e0f7195f9a5a93b2b7b209778c876ef609b007a79ee1e7f5495f52589c18f118"
+    }
+  ]
+}

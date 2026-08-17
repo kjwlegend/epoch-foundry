@@ -1,0 +1,1430 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-planetary-material-items-v1",
+  "role": "compact-icons",
+  "status": "production-current-runtime-publication",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.item.planetary.algae-biomass.icon",
+    "asset.item.planetary.basalt-fiber.icon",
+    "asset.item.planetary.titanium-sand.icon",
+    "asset.item.planetary.atmospheric-nitrogen.icon",
+    "asset.item.planetary.saline-water.icon",
+    "asset.item.planetary.microbial-culture.icon",
+    "asset.item.planetary.bio-resin.icon",
+    "asset.item.planetary.composite-fiber.icon",
+    "asset.item.planetary.titanium-plate.icon",
+    "asset.item.planetary.ammonia.icon",
+    "asset.item.planetary.purified-water.icon",
+    "asset.item.planetary.nutrient-gel.icon",
+    "asset.item.planetary.composite-panel.icon",
+    "asset.item.planetary.habitat-seal.icon",
+    "asset.item.planetary.life-support-membrane.icon",
+    "asset.item.planetary.orbital-ceramic.icon",
+    "asset.item.planetary.radiation-laminate.icon",
+    "asset.item.planetary.cryogenic-pipe.icon",
+    "asset.item.planetary.ecological-substrate.icon",
+    "asset.item.planetary.life-support-medium.icon",
+    "asset.item.planetary.carbon-scrubber.icon",
+    "asset.item.planetary.water-recycler-core.icon",
+    "asset.item.planetary.climate-regulator.icon",
+    "asset.item.planetary.orbital-component.icon",
+    "asset.item.planetary.biosphere-seed-bank.icon",
+    "asset.item.planetary.planetary-census-core.icon",
+    "asset.item.planetary.continuity-charter.icon"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/body@1x.png",
+        "sha256": "d7c9023dbb2300b08af82546127bba52d945f3139807e8fc40e1340ae462fc14",
+        "size": [
+          504,
+          168
+        ]
+      },
+      "densityScale": 1,
+      "padding": 4,
+      "cellSize": [
+        56,
+        56
+      ],
+      "frames": [
+        {
+          "itemId": "item.planetary.algae-biomass",
+          "stableFrameId": "asset.item.planetary.algae-biomass.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.algae-biomass.icon@1x.png",
+          "sha256": "74b3ac2fc4d6f8196bf33fae9929fad106a7f8c6fef5b18a6e354c39b57f3fb1",
+          "rect": [
+            4,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.basalt-fiber",
+          "stableFrameId": "asset.item.planetary.basalt-fiber.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.basalt-fiber.icon@1x.png",
+          "sha256": "ebc0a195e69b1cad95286f384cae7434ddb09fbc4ed1cbf388b68a9fdc8cce79",
+          "rect": [
+            60,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.titanium-sand",
+          "stableFrameId": "asset.item.planetary.titanium-sand.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.titanium-sand.icon@1x.png",
+          "sha256": "5c6689277fa473fbfa00c9d6d0a8d2ca10e38d9ecd49b529689aa9d53fb5889a",
+          "rect": [
+            116,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.atmospheric-nitrogen",
+          "stableFrameId": "asset.item.planetary.atmospheric-nitrogen.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.atmospheric-nitrogen.icon@1x.png",
+          "sha256": "b2d231b98548887207932bd892d4b553f42b70c50608a021e5d1942a76caa048",
+          "rect": [
+            172,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.saline-water",
+          "stableFrameId": "asset.item.planetary.saline-water.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.saline-water.icon@1x.png",
+          "sha256": "e720df3e6fed7cfd90651ab024e1b184a9a19c62c2854514ce405433dd8799fb",
+          "rect": [
+            228,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.microbial-culture",
+          "stableFrameId": "asset.item.planetary.microbial-culture.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.microbial-culture.icon@1x.png",
+          "sha256": "1580ce50e4c24bbb582f3399339b58c9a6d858fafecf218795341140bf48438f",
+          "rect": [
+            284,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.bio-resin",
+          "stableFrameId": "asset.item.planetary.bio-resin.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.bio-resin.icon@1x.png",
+          "sha256": "e4a685ee37fe4255424616d7dd861f7c3f7dba8ea53097cd3cec5921c2d59b25",
+          "rect": [
+            340,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.composite-fiber",
+          "stableFrameId": "asset.item.planetary.composite-fiber.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.composite-fiber.icon@1x.png",
+          "sha256": "ed7acf71c653d237574e3496ee17c5bdf2cda34b3b616b1e4dae923bba4e6652",
+          "rect": [
+            396,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.titanium-plate",
+          "stableFrameId": "asset.item.planetary.titanium-plate.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.titanium-plate.icon@1x.png",
+          "sha256": "d0e3602bb33644f70859225df0e18880fcee2941760b23668d2f043674733b90",
+          "rect": [
+            452,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.ammonia",
+          "stableFrameId": "asset.item.planetary.ammonia.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.ammonia.icon@1x.png",
+          "sha256": "6cd283575f0f0122736fba9c58698131851f0370c2ab57db6a63fbf6c2d496a5",
+          "rect": [
+            4,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.purified-water",
+          "stableFrameId": "asset.item.planetary.purified-water.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.purified-water.icon@1x.png",
+          "sha256": "09eeabd1eb46402c51a1f3a040df5fad85b851ea5e3c6a9a9417276ae6441e1d",
+          "rect": [
+            60,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.nutrient-gel",
+          "stableFrameId": "asset.item.planetary.nutrient-gel.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.nutrient-gel.icon@1x.png",
+          "sha256": "26b0316ed984527c739d7d547d0b2bbc0e96a311be5178ab2e0dd21351099561",
+          "rect": [
+            116,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.composite-panel",
+          "stableFrameId": "asset.item.planetary.composite-panel.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.composite-panel.icon@1x.png",
+          "sha256": "bb26d1e6ba580444ff011a030cf92a0ecdacd734d1017ff770e144eb39f20dd1",
+          "rect": [
+            172,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.habitat-seal",
+          "stableFrameId": "asset.item.planetary.habitat-seal.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.habitat-seal.icon@1x.png",
+          "sha256": "c6a74c633ba2e10dcd48b1de79ab4d3559ab5c2acf73f9c6ac0da3467acb880d",
+          "rect": [
+            228,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.life-support-membrane",
+          "stableFrameId": "asset.item.planetary.life-support-membrane.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.life-support-membrane.icon@1x.png",
+          "sha256": "b0bba8bf6f8b90d635c576340f5c8d3f9bd5bbcb1fbeac029950f33c938f47ca",
+          "rect": [
+            284,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.orbital-ceramic",
+          "stableFrameId": "asset.item.planetary.orbital-ceramic.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.orbital-ceramic.icon@1x.png",
+          "sha256": "e000c81fdb164c748ba18fb6dd95430b289878c3edca8b11c0eedd1316f83136",
+          "rect": [
+            340,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.radiation-laminate",
+          "stableFrameId": "asset.item.planetary.radiation-laminate.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.radiation-laminate.icon@1x.png",
+          "sha256": "99b3a468c211274daa6305ec9eb650900e17fd6fa275d68368cada06dac53a1d",
+          "rect": [
+            396,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.cryogenic-pipe",
+          "stableFrameId": "asset.item.planetary.cryogenic-pipe.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.cryogenic-pipe.icon@1x.png",
+          "sha256": "c22f861a2138537372d24fc6494e882b9cc3fd55682283f1e9a05b05d081204f",
+          "rect": [
+            452,
+            60,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.ecological-substrate",
+          "stableFrameId": "asset.item.planetary.ecological-substrate.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.ecological-substrate.icon@1x.png",
+          "sha256": "0756a0ece7af86d5ee62ee375b51da40b20c698c24c074d8c1eb68ed2902dc60",
+          "rect": [
+            4,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.life-support-medium",
+          "stableFrameId": "asset.item.planetary.life-support-medium.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.life-support-medium.icon@1x.png",
+          "sha256": "2ca761966e503cdde47f0f0b0cd5bc09b82d6f18814a485bb2d76c2d6314349d",
+          "rect": [
+            60,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.carbon-scrubber",
+          "stableFrameId": "asset.item.planetary.carbon-scrubber.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.carbon-scrubber.icon@1x.png",
+          "sha256": "d872a566e13174464439c295746939cdf06438df80a66de65fed9d37c81a1975",
+          "rect": [
+            116,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.water-recycler-core",
+          "stableFrameId": "asset.item.planetary.water-recycler-core.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.water-recycler-core.icon@1x.png",
+          "sha256": "75075529744aad396a5c5609719910397c737bbe232c473579895250f9e49905",
+          "rect": [
+            172,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.climate-regulator",
+          "stableFrameId": "asset.item.planetary.climate-regulator.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.climate-regulator.icon@1x.png",
+          "sha256": "69f1186161fe9ac98ebc1b7022eb85fa628beee18b46e0e0be84fdfec732a000",
+          "rect": [
+            228,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.orbital-component",
+          "stableFrameId": "asset.item.planetary.orbital-component.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.orbital-component.icon@1x.png",
+          "sha256": "28f0a3c32e04c6675a1de6ff6daadfb2589c8f3565d9374672574666fa9ed5ad",
+          "rect": [
+            284,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.biosphere-seed-bank",
+          "stableFrameId": "asset.item.planetary.biosphere-seed-bank.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.biosphere-seed-bank.icon@1x.png",
+          "sha256": "8ae560a649f147ca39d78e0729b1840305e3d99f2d4a107408d086e1df1c261f",
+          "rect": [
+            340,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.planetary-census-core",
+          "stableFrameId": "asset.item.planetary.planetary-census-core.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.planetary-census-core.icon@1x.png",
+          "sha256": "f7a5293a71e0ae4b32fa111a3f776fe67e748376bf05ada8c5dbf9afc777f65d",
+          "rect": [
+            396,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.continuity-charter",
+          "stableFrameId": "asset.item.planetary.continuity-charter.icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.continuity-charter.icon@1x.png",
+          "sha256": "08535df21564b108853fe258721faeb2436afbf49411c438a067228ea9c58ce3",
+          "rect": [
+            452,
+            116,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/body@2x.png",
+        "sha256": "b0eaf9ae881aa20b1081cd89413a3cbfe6980d20586071e970d5ba2171782948",
+        "size": [
+          1008,
+          336
+        ]
+      },
+      "densityScale": 2,
+      "padding": 8,
+      "cellSize": [
+        112,
+        112
+      ],
+      "frames": [
+        {
+          "itemId": "item.planetary.algae-biomass",
+          "stableFrameId": "asset.item.planetary.algae-biomass.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.algae-biomass.icon@2x.png",
+          "sha256": "18e2c5351516f2a775c78df9ead57965c4b3a3f321b6e0de286ceb405c1002af",
+          "rect": [
+            8,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.basalt-fiber",
+          "stableFrameId": "asset.item.planetary.basalt-fiber.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.basalt-fiber.icon@2x.png",
+          "sha256": "d797486ba8262d21770c65f554f087e94e30aaba35c49c0bc84b1b9050de2c36",
+          "rect": [
+            120,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.titanium-sand",
+          "stableFrameId": "asset.item.planetary.titanium-sand.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.titanium-sand.icon@2x.png",
+          "sha256": "2aefdb301770fb05450cf83bbb45c496a37e5e127964bf977a8ce4dafa6ce40a",
+          "rect": [
+            232,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.atmospheric-nitrogen",
+          "stableFrameId": "asset.item.planetary.atmospheric-nitrogen.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.atmospheric-nitrogen.icon@2x.png",
+          "sha256": "98ba9b7b9fa1a03705db9c97a8db7f495375a7a3bcb26630263118b7713a3a67",
+          "rect": [
+            344,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.saline-water",
+          "stableFrameId": "asset.item.planetary.saline-water.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.saline-water.icon@2x.png",
+          "sha256": "8de02c6bbcffca5abf459d9304cdbb4c480d4fc5ffb5901da759a985bf5decad",
+          "rect": [
+            456,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.microbial-culture",
+          "stableFrameId": "asset.item.planetary.microbial-culture.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.microbial-culture.icon@2x.png",
+          "sha256": "03a396a10cda9dd67467c6d775e9c3b3b9b8686c424da743693f75ba75e81e1c",
+          "rect": [
+            568,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.bio-resin",
+          "stableFrameId": "asset.item.planetary.bio-resin.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.bio-resin.icon@2x.png",
+          "sha256": "70afe94b6e9d79cd7741e2a915f706077eec7ac03f8460cf8ce055ce38458b5c",
+          "rect": [
+            680,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.composite-fiber",
+          "stableFrameId": "asset.item.planetary.composite-fiber.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.composite-fiber.icon@2x.png",
+          "sha256": "fad1a19d7f1b7613287a85dcb52ae973350053b4c2b4dfaefbf9305b029a1d80",
+          "rect": [
+            792,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.titanium-plate",
+          "stableFrameId": "asset.item.planetary.titanium-plate.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.titanium-plate.icon@2x.png",
+          "sha256": "f8af3420dc8576c6ca16aacda69688ea7b636a959c6ef50a6f3289b782961dec",
+          "rect": [
+            904,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.ammonia",
+          "stableFrameId": "asset.item.planetary.ammonia.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.ammonia.icon@2x.png",
+          "sha256": "7407871757dde9f26d8129a5324060ac50fb82c14d0cc4cf57342e4bf8809aa9",
+          "rect": [
+            8,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.purified-water",
+          "stableFrameId": "asset.item.planetary.purified-water.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.purified-water.icon@2x.png",
+          "sha256": "ef55ef8b6a4ee1bffd109f58e7957478bc211424c988834190ac11c986b9afc4",
+          "rect": [
+            120,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.nutrient-gel",
+          "stableFrameId": "asset.item.planetary.nutrient-gel.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.nutrient-gel.icon@2x.png",
+          "sha256": "8f14b71254cafa0a762dfca926b02e11b7f00f398a6c0d58c9a5e796beee8591",
+          "rect": [
+            232,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.composite-panel",
+          "stableFrameId": "asset.item.planetary.composite-panel.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.composite-panel.icon@2x.png",
+          "sha256": "04f5731b7eec0db26fcf0495658ea4d0ea21edd2e02dcf77fd4311ffac664295",
+          "rect": [
+            344,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.habitat-seal",
+          "stableFrameId": "asset.item.planetary.habitat-seal.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.habitat-seal.icon@2x.png",
+          "sha256": "e782ead58a21e84bd7614dacb0f1693c55192f46e92af2fec0dacc52fe094331",
+          "rect": [
+            456,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.life-support-membrane",
+          "stableFrameId": "asset.item.planetary.life-support-membrane.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.life-support-membrane.icon@2x.png",
+          "sha256": "280da909a091851ec952a7f82409b693a50e5d437fe1149640c8438300c80e97",
+          "rect": [
+            568,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.orbital-ceramic",
+          "stableFrameId": "asset.item.planetary.orbital-ceramic.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.orbital-ceramic.icon@2x.png",
+          "sha256": "841b7bb766129caa32912a8dec4a858b1e7c24c0141d6858fb40a002ba5eb5b9",
+          "rect": [
+            680,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.radiation-laminate",
+          "stableFrameId": "asset.item.planetary.radiation-laminate.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.radiation-laminate.icon@2x.png",
+          "sha256": "8908301a75f8ecb143fbe274b4d8def564aacff81b82416826c6e11f04d6cba9",
+          "rect": [
+            792,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.cryogenic-pipe",
+          "stableFrameId": "asset.item.planetary.cryogenic-pipe.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.cryogenic-pipe.icon@2x.png",
+          "sha256": "c40112097b4f09ebd09be2cf6809cd77f79f0d1497a154bf68d967fdbb990c90",
+          "rect": [
+            904,
+            120,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.ecological-substrate",
+          "stableFrameId": "asset.item.planetary.ecological-substrate.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.ecological-substrate.icon@2x.png",
+          "sha256": "fed9df912f9cb62d3c22fed9b2c174a554c0c0c57d7c3596336aaab977fbecba",
+          "rect": [
+            8,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.life-support-medium",
+          "stableFrameId": "asset.item.planetary.life-support-medium.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.life-support-medium.icon@2x.png",
+          "sha256": "6cdd858da008ec5fa87dea648a3ae3223fdff7a3e6d1c67ab976a2bd43959b36",
+          "rect": [
+            120,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.carbon-scrubber",
+          "stableFrameId": "asset.item.planetary.carbon-scrubber.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.carbon-scrubber.icon@2x.png",
+          "sha256": "79dfddc83adff3184538d14a18f0ec54c0bc4f9668e5c364e73abf25ce7f0c9b",
+          "rect": [
+            232,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.water-recycler-core",
+          "stableFrameId": "asset.item.planetary.water-recycler-core.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.water-recycler-core.icon@2x.png",
+          "sha256": "442fe70ff28abe25750bfcd122a8f709f28c2f282a620e29b5f5c9fd79c6a9c8",
+          "rect": [
+            344,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.climate-regulator",
+          "stableFrameId": "asset.item.planetary.climate-regulator.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.climate-regulator.icon@2x.png",
+          "sha256": "875737eaa1f3e17adbf9563c1b5d4dfddf982dce54e1f1144a224c24b427ece3",
+          "rect": [
+            456,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.orbital-component",
+          "stableFrameId": "asset.item.planetary.orbital-component.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.orbital-component.icon@2x.png",
+          "sha256": "8d74a3bba72909b51c2ace8c910f60944e5729d9ef98a7ec1bb092e54c72c6c1",
+          "rect": [
+            568,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.biosphere-seed-bank",
+          "stableFrameId": "asset.item.planetary.biosphere-seed-bank.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.biosphere-seed-bank.icon@2x.png",
+          "sha256": "8daada0eb305677872b5b981fe68f5644895852477346903e575fc69aafc6086",
+          "rect": [
+            680,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.planetary-census-core",
+          "stableFrameId": "asset.item.planetary.planetary-census-core.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.planetary-census-core.icon@2x.png",
+          "sha256": "a8f9734a34b64634fb64d51782bae253d94b57244b3544eb81c5bcbf9570dd4b",
+          "rect": [
+            792,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "itemId": "item.planetary.continuity-charter",
+          "stableFrameId": "asset.item.planetary.continuity-charter.icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/frames/asset.item.planetary.continuity-charter.icon@2x.png",
+          "sha256": "47242bfddba9dcefd65a0580056ddfcb2f7ad4356e4f469c693d88d8f6731a22",
+          "rect": [
+            904,
+            232,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        }
+      ]
+    }
+  }
+}

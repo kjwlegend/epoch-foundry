@@ -1,0 +1,81 @@
+:root {
+  color: #f2eee3;
+  background: #17221d;
+  font-family:
+    "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC",
+    system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  /* Accepted Epoch Foundry material system. */
+  --understory: #101814;
+  --cast-iron: #17221d;
+  --moss-steel: #26342e;
+  --linen: #f2eee3;
+  --brass: #e1b95a;
+  --flow-blue: #71b4d4;
+  --success: #7fca8f;
+  --danger: #ef705c;
+  --focus: #ffda78;
+
+  --field: var(--cast-iron);
+  --panel: rgba(23, 34, 29, 0.97);
+  --panel-raised: rgba(38, 52, 46, 0.985);
+  --panel-strong: rgba(16, 24, 20, 0.992);
+  --grid: #53675c;
+  --text: var(--linen);
+  --muted: #a8b5ad;
+  --action: var(--brass);
+  --flow: var(--flow-blue);
+  --line: rgba(190, 205, 196, 0.22);
+  --line-strong: rgba(190, 205, 196, 0.38);
+  --surface-inset: rgba(7, 13, 10, 0.46);
+
+  /* Transitional semantic aliases used by existing surfaces. */
+  --apricot: var(--action);
+  --coral: var(--danger);
+  --mint: var(--success);
+  --lavender: var(--flow);
+
+  --display: "Space Grotesk Variable", sans-serif;
+  --mono: "Azeret Mono Variable", "SFMono-Regular", Consolas, monospace;
+  --shadow-panel:
+    0 18px 42px rgba(4, 10, 7, 0.48),
+    5px 7px 0 rgba(5, 12, 9, 0.2),
+    inset 0 1px rgba(255, 245, 220, 0.055);
+  --shadow-overlay: 0 30px 90px rgba(4, 9, 6, 0.76);
+  --motion-fast: 140ms;
+  --motion-medium: 220ms;
+  --z-world-cursor: 3;
+  --z-hud: 5;
+  --z-catalog: 8;
+  --z-inspector: 9;
+  --z-system-banner: 16;
+  --z-system-overlay: 20;
+  --z-dialog: 60;
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --understory: #050a07;
+    --cast-iron: #09110d;
+    --moss-steel: #13231b;
+    --field: var(--cast-iron);
+    --panel: rgba(6, 12, 9, 0.99);
+    --panel-raised: rgba(11, 21, 16, 0.995);
+    --panel-strong: rgba(3, 8, 6, 1);
+    --grid: #789084;
+    --linen: #fffdf5;
+    --text: var(--linen);
+    --muted: #d3ded8;
+    --brass: #ffd263;
+    --action: var(--brass);
+    --flow-blue: #8ee7f4;
+    --flow: var(--flow-blue);
+    --success: #a0efa9;
+    --danger: #ff7d68;
+    --focus: #ffe27d;
+    --line: rgba(226, 238, 230, 0.56);
+    --line-strong: rgba(255, 253, 245, 0.78);
+  }
+}

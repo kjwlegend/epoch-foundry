@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-electric-native-resource-design-v1",
+  "role": "contact-shadow",
+  "status": "production-current-runtime-publication",
+  "runtimePublication": true,
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.world.resource-node.electric.zinc-ore.contact-shadow",
+    "asset.world.resource-node.electric.nickel-ore.contact-shadow",
+    "asset.world.resource-node.electric.mica.contact-shadow",
+    "asset.world.resource-node.electric.silver-sand.contact-shadow",
+    "asset.world.resource-node.electric.quartz-crystal.contact-shadow"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/contact-shadow/body@1x.png",
+        "sha256": "8937ab7bd7270dfbd0763136b7a7fb7c0fcf102ec7ffd52978793bdeedb5c7a1",
+        "size": [
+          320,
+          64
+        ]
+      },
+      "densityScale": 1,
+      "logicalFrameSize": [
+        56,
+        56
+      ],
+      "padding": 4,
+      "cellSize": [
+        64,
+        64
+      ],
+      "frames": [
+        {
+          "stableAssetId": "asset.world.resource-node.electric.zinc-ore.contact-shadow",
+          "resourceNodeId": "resource-node.electric.zinc-ore",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.electric.zinc-ore.contact-shadow@1x.png",
+          "sha256": "0f56d63bdc7f827df058668ae44445006328567521c050c934f48d0b423affaa",
+          "rect": [
+            4,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.nickel-ore.contact-shadow",
+          "resourceNodeId": "resource-node.electric.nickel-ore",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.electric.nickel-ore.contact-shadow@1x.png",
+          "sha256": "a62b70404c0323820dedbc0b1d21b324e337a7459b824f0b2fbdd0559effa333",
+          "rect": [
+            68,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.mica.contact-shadow",
+          "resourceNodeId": "resource-node.electric.mica",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.electric.mica.contact-shadow@1x.png",
+          "sha256": "aec93ff61a97a05c297c904f6fc435d47bd86351679b3515e58aadd54a8b6b27",
+          "rect": [
+            132,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.silver-sand.contact-shadow",
+          "resourceNodeId": "resource-node.electric.silver-sand",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.electric.silver-sand.contact-shadow@1x.png",
+          "sha256": "d0276773240397e4060d3b635f33aee223e3bca4e917fdff7c3cb631abfe07a7",
+          "rect": [
+            196,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.quartz-crystal.contact-shadow",
+          "resourceNodeId": "resource-node.electric.quartz-crystal",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.electric.quartz-crystal.contact-shadow@1x.png",
+          "sha256": "64514885b6c0fad711d0589f753219ff2e511bfb65a6a22307ca60e8c74ba975",
+          "rect": [
+            260,
+            4,
+            56,
+            56
+          ],
+          "pivot": [
+            28.0,
+            28.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/contact-shadow/body@2x.png",
+        "sha256": "9512d701b01ca3fd75bac63fa912a214e9ce1cd174c4b6abdf6c9ea2b6054d47",
+        "size": [
+          640,
+          128
+        ]
+      },
+      "densityScale": 2,
+      "logicalFrameSize": [
+        56,
+        56
+      ],
+      "padding": 8,
+      "cellSize": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "stableAssetId": "asset.world.resource-node.electric.zinc-ore.contact-shadow",
+          "resourceNodeId": "resource-node.electric.zinc-ore",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.electric.zinc-ore.contact-shadow@2x.png",
+          "sha256": "ec002c5cbc6e2040c9e0beaaf3442d66380be1ea7e489d4f229bd9d6c78d6624",
+          "rect": [
+            8,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.nickel-ore.contact-shadow",
+          "resourceNodeId": "resource-node.electric.nickel-ore",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.electric.nickel-ore.contact-shadow@2x.png",
+          "sha256": "c3f20bf627151bcb947c4fe62360bfe1671942cc29af07d03bd2be7b333b4bb6",
+          "rect": [
+            136,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.mica.contact-shadow",
+          "resourceNodeId": "resource-node.electric.mica",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.electric.mica.contact-shadow@2x.png",
+          "sha256": "3de1bb5db280593ee3c4f3db5286d6eed8515872019c9c0e38b08503983e05f2",
+          "rect": [
+            264,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.silver-sand.contact-shadow",
+          "resourceNodeId": "resource-node.electric.silver-sand",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.electric.silver-sand.contact-shadow@2x.png",
+          "sha256": "1239ca8694a4c8a0f81dd28039d2a05f6d9437707507b669c8cb3c1cc66b9075",
+          "rect": [
+            392,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableAssetId": "asset.world.resource-node.electric.quartz-crystal.contact-shadow",
+          "resourceNodeId": "resource-node.electric.quartz-crystal",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/contact-shadow/frames/asset.world.resource-node.electric.quartz-crystal.contact-shadow@2x.png",
+          "sha256": "ff58fd4e4130970ca2a298104170bcf80d59bee0836c6a1af52878ea76807acf",
+          "rect": [
+            520,
+            8,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  }
+}

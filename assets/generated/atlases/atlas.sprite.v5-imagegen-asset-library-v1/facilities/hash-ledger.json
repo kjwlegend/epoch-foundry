@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.facilities",
+  "algorithm": "sha256",
+  "bodyAtlas": "42fe91ba0617aec28aca352f90bd8bf75ec416eebbdf0c2f07def09033a9b1d9",
+  "contactShadowAtlas": "782d4b72ba1163fd3304fef9391c0f8fa2004d00f67563d8f2c21d8de0983534",
+  "frames": [
+    {
+      "frameId": "asset.building.hub.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.building.hub.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.building.hub.contact-shadow.png",
+      "contentHash": "af10bd357c056d9014005658ec7c582acbe2fe9b4cbb99b208ee9ce83724f85e",
+      "shadowHash": "74c23041a7cc3b490ed9c7ec2cce391ceabd6f84917c20aa473310fa90cac76a",
+      "packedFrameHash": "fea6a329c9dd062b3c240da528c3f3f53dfbfe1045c7d52458c0969f7236881b",
+      "contactShadowFrameHash": "31ea4a782f3831bdd32ee997df8f6fc67fc76a6055ab953835245a428b0d98a2",
+      "framePairHash": "fea6a329c9dd062b3c240da528c3f3f53dfbfe1045c7d52458c0969f7236881b"
+    },
+    {
+      "frameId": "asset.building.processor.material-converter.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.building.processor.material-converter.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.building.processor.material-converter.contact-shadow.png",
+      "contentHash": "68c48e8a64452c1951c688e38504a61c4596754e79d893aad30efc77432c77ee",
+      "shadowHash": "c6fc04a88c69b870fc212ff64cae204ed5df39efc35b4125e48eeb7a7218726c",
+      "packedFrameHash": "c5a71c04ff4ed3fda6529e23437f958b7da551190d8720ad63ad402dfce6b89f",
+      "contactShadowFrameHash": "7831f4e461b1c01486fdd4b66f55a2a5889b0c042da61e127479dd0c289ac304",
+      "framePairHash": "c5a71c04ff4ed3fda6529e23437f958b7da551190d8720ad63ad402dfce6b89f"
+    },
+    {
+      "frameId": "asset.settlement.mvp.outpost-01.body",
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.settlement.mvp.outpost-01.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/facilities/asset.settlement.mvp.outpost-01.contact-shadow.png",
+      "contentHash": "8150c02a2a0ae46c2131e0014bdab70d509bb4522f9c7132785c1f270cedad20",
+      "shadowHash": "295f2cfd4883730de1b00e54b8df12505a1fe169e237efc19e0901a66112ced1",
+      "packedFrameHash": "7a9d239b1d14343b9ec21e3207f4cb64c0dbbf5751220c810fbbdc950411537d",
+      "contactShadowFrameHash": "bd34125590793bf8482b83560300f20726f419e313da2c058faf115d2dd89c11",
+      "framePairHash": "7a9d239b1d14343b9ec21e3207f4cb64c0dbbf5751220c810fbbdc950411537d"
+    }
+  ]
+}

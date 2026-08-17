@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-imagegen-asset-library-v1.logistics",
+  "category": "logistics",
+  "density": "2x",
+  "densityScale": 2,
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "runtimeFrameSize": [
+    224,
+    224
+  ],
+  "logicalFrameSize": [
+    112,
+    112
+  ],
+  "canvas": [
+    1024,
+    1024
+  ],
+  "cell": 256,
+  "padding": 16,
+  "extrusion": 0,
+  "body": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/logistics/body@2x.png",
+  "contactShadow": "assets/generated/atlases/atlas.sprite.v5-imagegen-asset-library-v1/logistics/contact-shadow@2x.png",
+  "downsample": {
+    "algorithm": "Lanczos",
+    "sourceToFrame": "1024x1024 -> 224x224",
+    "upscaleFrom1x": false,
+    "transparentFringeCleanup": "alpha < 2.55/255 set to transparent RGBA zero"
+  },
+  "frames": [
+    {
+      "frameId": "asset.building.transport-belt.corner.body",
+      "stableAssetId": "asset.building.transport-belt.corner",
+      "canonicalId": "building.transport-belt.corner",
+      "contentAssetSetId": "asset.building.transport-belt.corner",
+      "category": "logistics",
+      "variant": "corner",
+      "role": "body",
+      "kind": "building",
+      "density": "2x",
+      "cellRect": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 16,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 16,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.corner.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.corner.contact-shadow.png",
+      "sourceHash": "a4d7c4b5204b4bed76a7e16be0cad8fdbb21134e368effe03faba6016618e540",
+      "bodyFrameHash": "ca4b4265ffb7ff7fef4a1bf00da0738ba07bddea735a8824c76c170227bea358",
+      "contactShadowFrameHash": "6985f64ad6efe6f7aafb9c75415755bd6325bfcc348ee611de1356a1dea2079f",
+      "framePairHash": "62859b4f8f66d163ffa63d25e75a79e1db477284f0a440810f224d6e7858d177",
+      "shadowHash": "e5a876c17a9a7c3028194eac486db6aaf51cc858674ae49ce4a8775cf74f6ae4",
+      "contactShadowFrameId": "asset.building.transport-belt.corner.contact-shadow"
+    },
+    {
+      "frameId": "asset.building.transport-belt.merge.body",
+      "stableAssetId": "asset.building.transport-belt.merge",
+      "canonicalId": "building.transport-belt.merge",
+      "contentAssetSetId": "asset.building.transport-belt.merge",
+      "category": "logistics",
+      "variant": "merge",
+      "role": "body",
+      "kind": "building",
+      "density": "2x",
+      "cellRect": {
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 272,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 272,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.merge.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.merge.contact-shadow.png",
+      "sourceHash": "33489d6c7f6bc661a3df166df8361060d553c5c0f92cf11bab173c92dd51b1b8",
+      "bodyFrameHash": "2279a144fb6594c09bab914564e051630018882671e80348158482769599eb6c",
+      "contactShadowFrameHash": "7b875d75a3dc2d417020c438c22cda54e47f43fb8d467da37adee781f657d50d",
+      "framePairHash": "807fa629e4e96b5b5d5dae3ee7e7365b96fa13b8072df02b360fbd69ef3f4c92",
+      "shadowHash": "91a843f5d4743b5ca0a5ded790aa87bde48e8535b66c30b4654141e3c63f382e",
+      "contactShadowFrameId": "asset.building.transport-belt.merge.contact-shadow"
+    },
+    {
+      "frameId": "asset.building.transport-belt.opposed.body",
+      "stableAssetId": "asset.building.transport-belt.opposed",
+      "canonicalId": "building.transport-belt.opposed",
+      "contentAssetSetId": "asset.building.transport-belt.opposed",
+      "category": "logistics",
+      "variant": "opposed",
+      "role": "body",
+      "kind": "building",
+      "density": "2x",
+      "cellRect": {
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 528,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 528,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.opposed.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.opposed.contact-shadow.png",
+      "sourceHash": "d4d9e740948cd3741349149c4d9916ea0804c3545eb539d1ea9678df596f9b13",
+      "bodyFrameHash": "e0c60104f03c85ff2112611ab56e23468cde3a9523d1c84b62bb206818163a60",
+      "contactShadowFrameHash": "5527a614545d001db61b1d2adbf5da0ae069b68c001a8d45db910f8f60b67c4a",
+      "framePairHash": "737f3c9d9a24b8096e97ebdc89ac981c33cc1fe5dea51e2844800644b5d95cdf",
+      "shadowHash": "77c9a6d756012310ca5fc0b1ef1e19d115b98cc2a36fac74eb1a0473492826e3",
+      "contactShadowFrameId": "asset.building.transport-belt.opposed.contact-shadow"
+    },
+    {
+      "frameId": "asset.building.transport-belt.straight.body",
+      "stableAssetId": "asset.building.transport-belt.straight",
+      "canonicalId": "building.transport-belt.straight",
+      "contentAssetSetId": "asset.building.transport-belt.straight",
+      "category": "logistics",
+      "variant": "straight",
+      "role": "body",
+      "kind": "building",
+      "density": "2x",
+      "cellRect": {
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "frameRect": {
+        "x": 784,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "contactShadowFrameRect": {
+        "x": 784,
+        "y": 16,
+        "w": 224,
+        "h": 224
+      },
+      "padding": 16,
+      "extrusion": 0,
+      "pivot": [
+        112,
+        112
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "sourceMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.straight.body.png",
+      "shadowMaster": "assets/source/sprites/v5-imagegen-asset-library-v1/masters/buildings/logistics/asset.building.transport-belt.straight.contact-shadow.png",
+      "sourceHash": "69f307467b8e13383ed4cf17dea78ea390b756734999c0a88e20b4167d31ef4d",
+      "bodyFrameHash": "8fe8734e1d981090179f33034fd6b261c4eba7a3af5c00c28f41bfdd9ea4d2db",
+      "contactShadowFrameHash": "5f4e6069c070e9686348e1c3dfcc857eb51373c540287adaf86ca0fedfe8aed0",
+      "framePairHash": "c9c99f3cf8d6d7e63a06efdd350700512623f10ad6242a576eb7c41881517c90",
+      "shadowHash": "b15fd106d9c2661a6befbb8ebc748128c98e358d97a8ac04b6290f87521742ce",
+      "contactShadowFrameId": "asset.building.transport-belt.straight.contact-shadow"
+    }
+  ],
+  "contactShadowFrameContract": {
+    "idSuffix": ".contact-shadow",
+    "coordinateKey": "contactShadowFrameRect",
+    "separablePass": true
+  }
+}

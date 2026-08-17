@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-automation-native-resource-design-v1",
+  "role": "compact-icons",
+  "status": "production-current-runtime-publication",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.world.resource-node.automation.rare-earth-ore.compact-icon",
+    "asset.world.resource-node.automation.cobalt-ore.compact-icon",
+    "asset.world.resource-node.automation.lithium-brine.compact-icon",
+    "asset.world.resource-node.automation.optical-crystal.compact-icon",
+    "asset.world.resource-node.automation.polymer-feedstock.compact-icon"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/compact-icons/body@1x.png",
+        "sha256": "c6363dab641f1f0e1b7a94764659987c5e473a1133f4cf4e5e98cc5c686ead03",
+        "size": [
+          280,
+          56
+        ]
+      },
+      "densityScale": 1,
+      "padding": 4,
+      "cellSize": [
+        56,
+        56
+      ],
+      "frames": [
+        {
+          "resourceNodeId": "resource-node.automation.rare-earth-ore",
+          "stableFrameId": "asset.world.resource-node.automation.rare-earth-ore.compact-icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/compact-icons/frames/asset.world.resource-node.automation.rare-earth-ore.compact-icon@1x.png",
+          "sha256": "8bb437f06b6baf51a352c6a93014da46c78bbb4cb19d27d7f6bfc8269eae1d0b",
+          "rect": [
+            4,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.automation.cobalt-ore",
+          "stableFrameId": "asset.world.resource-node.automation.cobalt-ore.compact-icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/compact-icons/frames/asset.world.resource-node.automation.cobalt-ore.compact-icon@1x.png",
+          "sha256": "c1ffeb0b8ac48f262fe24b1b53a1cd6bb77d7244446fe9121af7d184cf2dc27e",
+          "rect": [
+            60,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.automation.lithium-brine",
+          "stableFrameId": "asset.world.resource-node.automation.lithium-brine.compact-icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/compact-icons/frames/asset.world.resource-node.automation.lithium-brine.compact-icon@1x.png",
+          "sha256": "6b76d44deada6cd2713ad5cb9ab7b79005b63fa786e262a7664768f2e2bd5575",
+          "rect": [
+            116,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.automation.optical-crystal",
+          "stableFrameId": "asset.world.resource-node.automation.optical-crystal.compact-icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/compact-icons/frames/asset.world.resource-node.automation.optical-crystal.compact-icon@1x.png",
+          "sha256": "fd6ad54cd66fb110d5194b6780a9afc7ab2fbf3ee586bcba7d30a3d8b41621c6",
+          "rect": [
+            172,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.automation.polymer-feedstock",
+          "stableFrameId": "asset.world.resource-node.automation.polymer-feedstock.compact-icon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/compact-icons/frames/asset.world.resource-node.automation.polymer-feedstock.compact-icon@1x.png",
+          "sha256": "f61695cad1ef555b677838a8b821ed1abfabae1514f96ee62008c66d37ea1a68",
+          "rect": [
+            228,
+            4,
+            48,
+            48
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/compact-icons/body@2x.png",
+        "sha256": "7a96eae8b89751f725158e5b1a6760d6a6ecd2c26b0d0c744ba2ae044e6b9d88",
+        "size": [
+          560,
+          112
+        ]
+      },
+      "densityScale": 2,
+      "padding": 8,
+      "cellSize": [
+        112,
+        112
+      ],
+      "frames": [
+        {
+          "resourceNodeId": "resource-node.automation.rare-earth-ore",
+          "stableFrameId": "asset.world.resource-node.automation.rare-earth-ore.compact-icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/compact-icons/frames/asset.world.resource-node.automation.rare-earth-ore.compact-icon@2x.png",
+          "sha256": "4f002b2ce1d3434a9f0c047fd03e6cf7df72cb68a3108170f76bab848d2c857f",
+          "rect": [
+            8,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.automation.cobalt-ore",
+          "stableFrameId": "asset.world.resource-node.automation.cobalt-ore.compact-icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/compact-icons/frames/asset.world.resource-node.automation.cobalt-ore.compact-icon@2x.png",
+          "sha256": "aa7a37a8e4158dcba3a6c011f18ec69f338338994dc6e3513e8eb29dcc0c2f85",
+          "rect": [
+            120,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.automation.lithium-brine",
+          "stableFrameId": "asset.world.resource-node.automation.lithium-brine.compact-icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/compact-icons/frames/asset.world.resource-node.automation.lithium-brine.compact-icon@2x.png",
+          "sha256": "8f2b6bdb25215497843924e4d950da20d1cb37f6bc3afdb20bdc9323db5120fe",
+          "rect": [
+            232,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.automation.optical-crystal",
+          "stableFrameId": "asset.world.resource-node.automation.optical-crystal.compact-icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/compact-icons/frames/asset.world.resource-node.automation.optical-crystal.compact-icon@2x.png",
+          "sha256": "150549eaa5a5d9b8a2f6a9570eb434842fbc0f21c72ac87a038b5f8f7591e14f",
+          "rect": [
+            344,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        },
+        {
+          "resourceNodeId": "resource-node.automation.polymer-feedstock",
+          "stableFrameId": "asset.world.resource-node.automation.polymer-feedstock.compact-icon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/compact-icons/frames/asset.world.resource-node.automation.polymer-feedstock.compact-icon@2x.png",
+          "sha256": "2452603b673f95954901c513b73b254ebd485cb7f2adecaad98bd1dc32871333",
+          "rect": [
+            456,
+            8,
+            96,
+            96
+          ],
+          "logicalSize": [
+            48,
+            48
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ]
+        }
+      ]
+    }
+  }
+}

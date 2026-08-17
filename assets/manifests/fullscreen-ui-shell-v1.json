@@ -1,0 +1,1038 @@
+{
+  "schemaVersion": 1,
+  "assetSetId": "atlas.ui.fullscreen-shell-v1",
+  "version": "1.0.0-candidate.1",
+  "status": "static-candidate-u2",
+  "runtimeApproved": false,
+  "licenseRef": "license.internal-fullscreen-ui-shell-v1",
+  "source": {
+    "sourceSetId": "source.ui.fullscreen-shell-v1",
+    "sourceScale": 4,
+    "exportSpec": "assets/source/ui/fullscreen-shell-v1/export-spec.json",
+    "exportSpecSha256": "2e01f74843672ff31c7cc0a393eeb778a27cdb2a395bf24a2036134da2f9f94e",
+    "renderer": {
+      "kind": "chromium-svg",
+      "pinnedVersion": "149.0.7827.55",
+      "actualVersion": "149.0.7827.55",
+      "authority": "Chromium @4x SVG raster then high-quality downsample"
+    },
+    "qaGate": {
+      "roundId": "r-ui-shell-source-v4-20260802",
+      "decision": "source-ready-u1",
+      "report": "artifacts/visual-qa/r-ui-shell-source-v4-20260802/qa-report.md",
+      "reportSha256": "8b5d44db5e5623b2bff410365ee60255cf5e2cf2a2fd849e3254a9436a695ce0",
+      "decisions": "artifacts/visual-qa/r-ui-shell-source-v4-20260802/gate-decisions.json",
+      "decisionsSha256": "d61798ddea3c9cac80e9d967ed885c624ad667460f17b87ea525115c672d0058"
+    }
+  },
+  "encoding": {
+    "format": "png",
+    "fallbackReason": "PNG preserves exact nine-slice RGBA, explicit sRGB metadata, alpha cleanup, and byte-identical builds",
+    "colorSpace": "sRGB",
+    "colorSpaceChunk": "sRGB perceptual",
+    "alphaMode": "straight",
+    "transparentRgb": "zeroed-after-each-downsample",
+    "rotation": false,
+    "mipmaps": false,
+    "packer": {
+      "name": "fluxloom-fixed-id-shelf",
+      "version": 1,
+      "sort": "asset-id-ascending"
+    }
+  },
+  "atlases": [
+    {
+      "density": 1,
+      "label": "1x",
+      "file": "assets/generated/atlases/fullscreen-ui-shell-v1/fullscreen-ui-shell-v1@1x.png",
+      "outputPixels": [
+        512,
+        512
+      ],
+      "padding": 4,
+      "extrusion": 4,
+      "rotation": false,
+      "frameCount": 15,
+      "decodedGpuBytes": 1048576,
+      "downloadBytes": 16879,
+      "sha256": "596cb7503a05cb46a72c5e6ccf7bbfa3800d301c17372ab679b4111999bffb81"
+    },
+    {
+      "density": 2,
+      "label": "2x",
+      "file": "assets/generated/atlases/fullscreen-ui-shell-v1/fullscreen-ui-shell-v1@2x.png",
+      "outputPixels": [
+        1024,
+        1024
+      ],
+      "padding": 8,
+      "extrusion": 8,
+      "rotation": false,
+      "frameCount": 15,
+      "decodedGpuBytes": 4194304,
+      "downloadBytes": 40636,
+      "sha256": "8043148983d0c5fe282424426e20dc4ff7cc5d96f6375a4341dd9dd05f4f2c12"
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "ui.divider.recessed",
+      "kind": "fill",
+      "role": "recessed-divider",
+      "logicalSize": [
+        64,
+        8
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/fills/ui.divider.recessed.master.svg",
+        "sha256": "2f944a1247edd5366ad6e2be757b69d9f40f4ff53a6bc701c98bde7344b77bf2",
+        "sourcePixels": [
+          256,
+          32
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "scalingPolicy": "stretch-x-fixed-y"
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            8,
+            8,
+            64,
+            8
+          ]
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            16,
+            16,
+            128,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "assetId": "ui.fill.cast-iron",
+      "kind": "fill",
+      "role": "cast-iron",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/fills/ui.fill.cast-iron.master.svg",
+        "sha256": "9e1e6c933e819e767e951ab1a9201d59130a7cd9460ff7968e88e5fdafe0063b",
+        "sourcePixels": [
+          256,
+          256
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "scalingPolicy": "tile"
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            84,
+            8,
+            64,
+            64
+          ]
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            168,
+            16,
+            128,
+            128
+          ]
+        }
+      }
+    },
+    {
+      "assetId": "ui.fill.instrument-grid",
+      "kind": "fill",
+      "role": "instrument-grid",
+      "logicalSize": [
+        128,
+        128
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/fills/ui.fill.instrument-grid.master.svg",
+        "sha256": "6fff52037f19b5fb1c6fcfb0492210c72fa8b8ce1df9a1634c1b4d78732a30d3",
+        "sourcePixels": [
+          512,
+          512
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "scalingPolicy": "tile"
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            160,
+            8,
+            128,
+            128
+          ]
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            320,
+            16,
+            256,
+            256
+          ]
+        }
+      }
+    },
+    {
+      "assetId": "ui.fill.moss-steel",
+      "kind": "fill",
+      "role": "moss-steel",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/fills/ui.fill.moss-steel.master.svg",
+        "sha256": "6fa604cc458724ed07722105305d2e67adb18642ed4cf54fed6663e9c56f518e",
+        "sourcePixels": [
+          256,
+          256
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "scalingPolicy": "tile"
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            300,
+            8,
+            64,
+            64
+          ]
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            600,
+            16,
+            128,
+            128
+          ]
+        }
+      }
+    },
+    {
+      "assetId": "ui.frame.control",
+      "kind": "frame",
+      "role": "control",
+      "logicalSize": [
+        64,
+        48
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/frames/ui.frame.control.master.svg",
+        "sha256": "39ea14bc0d81cc565f923cd34e4401f3901474b12cedfd7a50193bd5c73a1b31",
+        "sourcePixels": [
+          256,
+          192
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "centerMode": "stretch",
+        "slice": {
+          "top": 10,
+          "right": 10,
+          "bottom": 10,
+          "left": 10
+        },
+        "safePadding": {
+          "top": 12,
+          "right": 14,
+          "bottom": 12,
+          "left": 14
+        },
+        "minimumSize": [
+          44,
+          44
+        ]
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            376,
+            8,
+            64,
+            48
+          ],
+          "slicePixels": {
+            "top": 10,
+            "right": 10,
+            "bottom": 10,
+            "left": 10
+          },
+          "safePaddingPixels": {
+            "top": 12,
+            "right": 14,
+            "bottom": 12,
+            "left": 14
+          }
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            752,
+            16,
+            128,
+            96
+          ],
+          "slicePixels": {
+            "top": 20,
+            "right": 20,
+            "bottom": 20,
+            "left": 20
+          },
+          "safePaddingPixels": {
+            "top": 24,
+            "right": 28,
+            "bottom": 24,
+            "left": 28
+          }
+        }
+      }
+    },
+    {
+      "assetId": "ui.frame.loom-beam",
+      "kind": "frame",
+      "role": "loom-beam",
+      "logicalSize": [
+        128,
+        64
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/frames/ui.frame.loom-beam.master.svg",
+        "sha256": "67905a74d87d867d910ede18f033b817239b6d12837b3d93e63cd811564b013e",
+        "sourcePixels": [
+          512,
+          256
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "centerMode": "tile-x-stretch-y",
+        "slice": {
+          "top": 8,
+          "right": 24,
+          "bottom": 8,
+          "left": 24
+        },
+        "safePadding": {
+          "top": 10,
+          "right": 76,
+          "bottom": 10,
+          "left": 64
+        },
+        "minimumSize": [
+          320,
+          64
+        ],
+        "maximumHeight": 64
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            8,
+            148,
+            128,
+            64
+          ],
+          "slicePixels": {
+            "top": 8,
+            "right": 24,
+            "bottom": 8,
+            "left": 24
+          },
+          "safePaddingPixels": {
+            "top": 10,
+            "right": 76,
+            "bottom": 10,
+            "left": 64
+          }
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            16,
+            296,
+            256,
+            128
+          ],
+          "slicePixels": {
+            "top": 16,
+            "right": 48,
+            "bottom": 16,
+            "left": 48
+          },
+          "safePaddingPixels": {
+            "top": 20,
+            "right": 152,
+            "bottom": 20,
+            "left": 128
+          }
+        }
+      }
+    },
+    {
+      "assetId": "ui.frame.modal",
+      "kind": "frame",
+      "role": "modal",
+      "logicalSize": [
+        128,
+        128
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/frames/ui.frame.modal.master.svg",
+        "sha256": "9fb5768b0676a7decb4c3a0b609821078908db0c97d721e3d8741af9d37f8ec8",
+        "sourcePixels": [
+          512,
+          512
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "centerMode": "tile",
+        "slice": {
+          "top": 24,
+          "right": 20,
+          "bottom": 20,
+          "left": 20
+        },
+        "safePadding": {
+          "top": 32,
+          "right": 28,
+          "bottom": 28,
+          "left": 28
+        },
+        "minimumSize": [
+          480,
+          240
+        ]
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            148,
+            148,
+            128,
+            128
+          ],
+          "slicePixels": {
+            "top": 24,
+            "right": 20,
+            "bottom": 20,
+            "left": 20
+          },
+          "safePaddingPixels": {
+            "top": 32,
+            "right": 28,
+            "bottom": 28,
+            "left": 28
+          }
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            296,
+            296,
+            256,
+            256
+          ],
+          "slicePixels": {
+            "top": 48,
+            "right": 40,
+            "bottom": 40,
+            "left": 40
+          },
+          "safePaddingPixels": {
+            "top": 64,
+            "right": 56,
+            "bottom": 56,
+            "left": 56
+          }
+        }
+      }
+    },
+    {
+      "assetId": "ui.frame.panel-docked",
+      "kind": "frame",
+      "role": "docked",
+      "logicalSize": [
+        96,
+        96
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/frames/ui.frame.panel-docked.master.svg",
+        "sha256": "1eb473795735339f288c3f5a8e5e8de9e33e16d47fa6f1a50ee0c7c5210959f8",
+        "sourcePixels": [
+          384,
+          384
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "centerMode": "tile",
+        "slice": {
+          "top": 16,
+          "right": 16,
+          "bottom": 16,
+          "left": 16
+        },
+        "safePadding": {
+          "top": 20,
+          "right": 20,
+          "bottom": 20,
+          "left": 20
+        },
+        "minimumSize": [
+          160,
+          120
+        ],
+        "edgeAffinity": "left",
+        "mirrorForOppositeEdge": true
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            288,
+            148,
+            96,
+            96
+          ],
+          "slicePixels": {
+            "top": 16,
+            "right": 16,
+            "bottom": 16,
+            "left": 16
+          },
+          "safePaddingPixels": {
+            "top": 20,
+            "right": 20,
+            "bottom": 20,
+            "left": 20
+          }
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            576,
+            296,
+            192,
+            192
+          ],
+          "slicePixels": {
+            "top": 32,
+            "right": 32,
+            "bottom": 32,
+            "left": 32
+          },
+          "safePaddingPixels": {
+            "top": 40,
+            "right": 40,
+            "bottom": 40,
+            "left": 40
+          }
+        }
+      }
+    },
+    {
+      "assetId": "ui.frame.panel-floating",
+      "kind": "frame",
+      "role": "floating",
+      "logicalSize": [
+        96,
+        96
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/frames/ui.frame.panel-floating.master.svg",
+        "sha256": "1917eafb7ee5d22b812f77c81eda67551e5e0f6aeb6f1fe5eb5ce73484813f29",
+        "sourcePixels": [
+          384,
+          384
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "centerMode": "tile",
+        "slice": {
+          "top": 18,
+          "right": 18,
+          "bottom": 18,
+          "left": 18
+        },
+        "safePadding": {
+          "top": 22,
+          "right": 22,
+          "bottom": 22,
+          "left": 22
+        },
+        "minimumSize": [
+          200,
+          96
+        ]
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            396,
+            148,
+            96,
+            96
+          ],
+          "slicePixels": {
+            "top": 18,
+            "right": 18,
+            "bottom": 18,
+            "left": 18
+          },
+          "safePaddingPixels": {
+            "top": 22,
+            "right": 22,
+            "bottom": 22,
+            "left": 22
+          }
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            792,
+            296,
+            192,
+            192
+          ],
+          "slicePixels": {
+            "top": 36,
+            "right": 36,
+            "bottom": 36,
+            "left": 36
+          },
+          "safePaddingPixels": {
+            "top": 44,
+            "right": 44,
+            "bottom": 44,
+            "left": 44
+          }
+        }
+      }
+    },
+    {
+      "assetId": "ui.frame.toast",
+      "kind": "frame",
+      "role": "toast",
+      "logicalSize": [
+        96,
+        64
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/frames/ui.frame.toast.master.svg",
+        "sha256": "a9d140f6824ac2c6a7493363b883da38507590aa9078a2e9db95e738bbdf83cc",
+        "sourcePixels": [
+          384,
+          256
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "centerMode": "tile",
+        "slice": {
+          "top": 12,
+          "right": 12,
+          "bottom": 12,
+          "left": 16
+        },
+        "safePadding": {
+          "top": 16,
+          "right": 16,
+          "bottom": 16,
+          "left": 22
+        },
+        "minimumSize": [
+          260,
+          56
+        ]
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            8,
+            288,
+            96,
+            64
+          ],
+          "slicePixels": {
+            "top": 12,
+            "right": 12,
+            "bottom": 12,
+            "left": 16
+          },
+          "safePaddingPixels": {
+            "top": 16,
+            "right": 16,
+            "bottom": 16,
+            "left": 22
+          }
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            16,
+            576,
+            192,
+            128
+          ],
+          "slicePixels": {
+            "top": 24,
+            "right": 24,
+            "bottom": 24,
+            "left": 32
+          },
+          "safePaddingPixels": {
+            "top": 32,
+            "right": 32,
+            "bottom": 32,
+            "left": 44
+          }
+        }
+      }
+    },
+    {
+      "assetId": "ui.frame.tooltip",
+      "kind": "frame",
+      "role": "tooltip",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/frames/ui.frame.tooltip.master.svg",
+        "sha256": "426139a90f15d9debf6081cbb0406a5c7ccc3a0e850286d50ffa5de33f99f1f3",
+        "sourcePixels": [
+          256,
+          256
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "centerMode": "tile",
+        "slice": {
+          "top": 10,
+          "right": 10,
+          "bottom": 10,
+          "left": 10
+        },
+        "safePadding": {
+          "top": 14,
+          "right": 14,
+          "bottom": 14,
+          "left": 14
+        },
+        "minimumSize": [
+          120,
+          40
+        ]
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            116,
+            288,
+            64,
+            64
+          ],
+          "slicePixels": {
+            "top": 10,
+            "right": 10,
+            "bottom": 10,
+            "left": 10
+          },
+          "safePaddingPixels": {
+            "top": 14,
+            "right": 14,
+            "bottom": 14,
+            "left": 14
+          }
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            232,
+            576,
+            128,
+            128
+          ],
+          "slicePixels": {
+            "top": 20,
+            "right": 20,
+            "bottom": 20,
+            "left": 20
+          },
+          "safePaddingPixels": {
+            "top": 28,
+            "right": 28,
+            "bottom": 28,
+            "left": 28
+          }
+        }
+      }
+    },
+    {
+      "assetId": "ui.ornament.loom-shuttle",
+      "kind": "ornament",
+      "role": "loom-shuttle",
+      "logicalSize": [
+        64,
+        32
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/ornaments/ui.ornament.loom-shuttle.master.svg",
+        "sha256": "e160bac829b4364fd74a2b5daea50ccd5cf3856d7a3b21e9b7c8fb509000c4b1",
+        "sourcePixels": [
+          256,
+          128
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "scalingPolicy": "fixed"
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            192,
+            288,
+            64,
+            32
+          ]
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            384,
+            576,
+            128,
+            64
+          ]
+        }
+      }
+    },
+    {
+      "assetId": "ui.ornament.loom-tensioner",
+      "kind": "ornament",
+      "role": "loom-tensioner",
+      "logicalSize": [
+        56,
+        48
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/ornaments/ui.ornament.loom-tensioner.master.svg",
+        "sha256": "e54a199a649b10b98c533405691c836202c6153236094eeee620c6ecc5d5bb7e",
+        "sourcePixels": [
+          224,
+          192
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "scalingPolicy": "fixed"
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            268,
+            288,
+            56,
+            48
+          ]
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            536,
+            576,
+            112,
+            96
+          ]
+        }
+      }
+    },
+    {
+      "assetId": "ui.trim.brass-clamp",
+      "kind": "fill",
+      "role": "brass-clamp",
+      "logicalSize": [
+        64,
+        16
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/fills/ui.trim.brass-clamp.master.svg",
+        "sha256": "bc23df3d55b786e20aa706fdc56f2fd18abf9db0d87a10bc46142deae82d52b6",
+        "sourcePixels": [
+          256,
+          64
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "scalingPolicy": "fixed-capped",
+        "coverageLimitPercent": 8
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            336,
+            288,
+            64,
+            16
+          ]
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            672,
+            576,
+            128,
+            32
+          ]
+        }
+      }
+    },
+    {
+      "assetId": "ui.trim.linen-inset",
+      "kind": "fill",
+      "role": "linen-inset",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "anchor": [
+        0,
+        0
+      ],
+      "source": {
+        "file": "assets/source/ui/fullscreen-shell-v1/fills/ui.trim.linen-inset.master.svg",
+        "sha256": "15378a8cc29daf6b8cbde3ebee785e2438b3ec5eb6e346f8c266fd1e0e7d0a72",
+        "sourcePixels": [
+          256,
+          256
+        ],
+        "sourceScale": 4
+      },
+      "policy": {
+        "scalingPolicy": "tile"
+      },
+      "densityFrames": {
+        "1x": {
+          "atlasDensity": 1,
+          "sourceRect": [
+            412,
+            288,
+            64,
+            64
+          ]
+        },
+        "2x": {
+          "atlasDensity": 2,
+          "sourceRect": [
+            824,
+            576,
+            128,
+            128
+          ]
+        }
+      }
+    }
+  ]
+}

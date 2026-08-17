@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-frontier-native-resource-design-v1",
+  "role": "world-contact-shadows",
+  "status": "production-ready",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.world.resource-node.iron-surface.contact-shadow",
+    "asset.world.resource-node.frontier.limestone.contact-shadow",
+    "asset.world.resource-node.frontier.quartz-sand.contact-shadow",
+    "asset.world.resource-node.frontier.sulfur-clay.contact-shadow",
+    "asset.world.resource-node.frontier.hardwood.contact-shadow",
+    "asset.world.resource-node.frontier.mineral-fiber.contact-shadow"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-contact-shadows/body@1x.png",
+        "sha256": "8d67ab088a774cc4d2768af1d8fdf6623775faca6c32d3f62044790d96e834be",
+        "size": [
+          720,
+          120
+        ]
+      },
+      "densityScale": 1,
+      "logicalFrameSize": [
+        112,
+        112
+      ],
+      "padding": 4,
+      "cellSize": [
+        120,
+        120
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.world.resource-node.iron-surface.contact-shadow",
+          "itemId": "item.iron-ore",
+          "resourceNodeId": "resource-node.iron-surface",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.iron-surface.contact-shadow@1x.png",
+          "sha256": "1a077017382bedc8557d44a8f34a81a1ca3863ac6128e13c2d896b4c2894da9a",
+          "rect": [
+            4,
+            4,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.limestone.contact-shadow",
+          "itemId": "item.frontier.limestone",
+          "resourceNodeId": "resource-node.frontier.limestone",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.frontier.limestone.contact-shadow@1x.png",
+          "sha256": "83c5ab55abcb599881b1fcc2b068b9f133aee6f5bd34441e36a5460491a334d7",
+          "rect": [
+            124,
+            4,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.quartz-sand.contact-shadow",
+          "itemId": "item.frontier.quartz-sand",
+          "resourceNodeId": "resource-node.frontier.quartz-sand",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.frontier.quartz-sand.contact-shadow@1x.png",
+          "sha256": "df69ab040e83e59afae4cc9ab89790f740f721fd2b04f763995ea58bbc361f49",
+          "rect": [
+            244,
+            4,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.sulfur-clay.contact-shadow",
+          "itemId": "item.frontier.sulfur-clay",
+          "resourceNodeId": "resource-node.frontier.sulfur-clay",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.frontier.sulfur-clay.contact-shadow@1x.png",
+          "sha256": "546660245c9c1a9929d21ac72b3f39ebecc523b8dc16142da5e267790f7b2b1d",
+          "rect": [
+            364,
+            4,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.hardwood.contact-shadow",
+          "itemId": "item.frontier.hardwood",
+          "resourceNodeId": "resource-node.frontier.hardwood",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.frontier.hardwood.contact-shadow@1x.png",
+          "sha256": "067dd304a30c4176620ce71b7522114df1d27b08822d9f614a59b2b515ec80bc",
+          "rect": [
+            484,
+            4,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.mineral-fiber.contact-shadow",
+          "itemId": "item.frontier.mineral-fiber",
+          "resourceNodeId": "resource-node.frontier.mineral-fiber",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.frontier.mineral-fiber.contact-shadow@1x.png",
+          "sha256": "067dd304a30c4176620ce71b7522114df1d27b08822d9f614a59b2b515ec80bc",
+          "rect": [
+            604,
+            4,
+            112,
+            112
+          ],
+          "pivot": [
+            56.0,
+            56.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-contact-shadows/body@2x.png",
+        "sha256": "8c5d2eba10cc652570a67855725c1a605bcd8282dd9a4aaa7b786f537ee571f9",
+        "size": [
+          1440,
+          240
+        ]
+      },
+      "densityScale": 2,
+      "logicalFrameSize": [
+        112,
+        112
+      ],
+      "padding": 8,
+      "cellSize": [
+        240,
+        240
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.world.resource-node.iron-surface.contact-shadow",
+          "itemId": "item.iron-ore",
+          "resourceNodeId": "resource-node.iron-surface",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.iron-surface.contact-shadow@2x.png",
+          "sha256": "134727b69251172e299ce749876ed4519175ea1fadb79e56a618e2d29be2fc13",
+          "rect": [
+            8,
+            8,
+            224,
+            224
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.limestone.contact-shadow",
+          "itemId": "item.frontier.limestone",
+          "resourceNodeId": "resource-node.frontier.limestone",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.frontier.limestone.contact-shadow@2x.png",
+          "sha256": "ef469735363d65b78f0d873188285e5377409cc859e17b3c7d4d04ceb46588a4",
+          "rect": [
+            248,
+            8,
+            224,
+            224
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.quartz-sand.contact-shadow",
+          "itemId": "item.frontier.quartz-sand",
+          "resourceNodeId": "resource-node.frontier.quartz-sand",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.frontier.quartz-sand.contact-shadow@2x.png",
+          "sha256": "8149317b702f425a370961bec086afa678a92c66852e660d792e35f0930fe6e8",
+          "rect": [
+            488,
+            8,
+            224,
+            224
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.sulfur-clay.contact-shadow",
+          "itemId": "item.frontier.sulfur-clay",
+          "resourceNodeId": "resource-node.frontier.sulfur-clay",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.frontier.sulfur-clay.contact-shadow@2x.png",
+          "sha256": "730939855dcbc7c170964eedea682531f41f48179896e436bd65b7e9eb86a5d0",
+          "rect": [
+            728,
+            8,
+            224,
+            224
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.hardwood.contact-shadow",
+          "itemId": "item.frontier.hardwood",
+          "resourceNodeId": "resource-node.frontier.hardwood",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.frontier.hardwood.contact-shadow@2x.png",
+          "sha256": "eaf8a022a84f938aaff8796ca7cff13691402288347f93f02b7a7f605b35cbd5",
+          "rect": [
+            968,
+            8,
+            224,
+            224
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.mineral-fiber.contact-shadow",
+          "itemId": "item.frontier.mineral-fiber",
+          "resourceNodeId": "resource-node.frontier.mineral-fiber",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-contact-shadows/frames/asset.world.resource-node.frontier.mineral-fiber.contact-shadow@2x.png",
+          "sha256": "eaf8a022a84f938aaff8796ca7cff13691402288347f93f02b7a7f605b35cbd5",
+          "rect": [
+            1208,
+            8,
+            224,
+            224
+          ],
+          "pivot": [
+            112.0,
+            112.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  }
+}

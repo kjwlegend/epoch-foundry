@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-frontier-native-resource-design-v1",
+  "role": "node-compact-icons",
+  "status": "production-ready",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.world.resource-node.iron-surface.compact-icon",
+    "asset.world.resource-node.frontier.limestone.compact-icon",
+    "asset.world.resource-node.frontier.quartz-sand.compact-icon",
+    "asset.world.resource-node.frontier.sulfur-clay.compact-icon",
+    "asset.world.resource-node.frontier.hardwood.compact-icon",
+    "asset.world.resource-node.frontier.mineral-fiber.compact-icon"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/node-compact-icons/body@1x.png",
+        "sha256": "973bb1bf7a5a20c1a5603270f2de48b037870088689e593e9431ce6c070a10ad",
+        "size": [
+          336,
+          56
+        ]
+      },
+      "densityScale": 1,
+      "logicalFrameSize": [
+        48,
+        48
+      ],
+      "padding": 4,
+      "cellSize": [
+        56,
+        56
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.world.resource-node.iron-surface.compact-icon",
+          "itemId": "item.iron-ore",
+          "resourceNodeId": "resource-node.iron-surface",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/node-compact-icons/frames/asset.world.resource-node.iron-surface.compact-icon@1x.png",
+          "sha256": "378584c094ffd06f5efb55a64a631f8bb725e81b9556c79cac2d8ec24d124cbf",
+          "rect": [
+            4,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.limestone.compact-icon",
+          "itemId": "item.frontier.limestone",
+          "resourceNodeId": "resource-node.frontier.limestone",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/node-compact-icons/frames/asset.world.resource-node.frontier.limestone.compact-icon@1x.png",
+          "sha256": "1d227d362bf87ce36c457e81b4cbd964c5b2eff8ce2472fa995bd83d1ace0244",
+          "rect": [
+            60,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.quartz-sand.compact-icon",
+          "itemId": "item.frontier.quartz-sand",
+          "resourceNodeId": "resource-node.frontier.quartz-sand",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/node-compact-icons/frames/asset.world.resource-node.frontier.quartz-sand.compact-icon@1x.png",
+          "sha256": "5034875def7d276334a110c78c22644aa078a9d53843cd140061b214d30860ba",
+          "rect": [
+            116,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.sulfur-clay.compact-icon",
+          "itemId": "item.frontier.sulfur-clay",
+          "resourceNodeId": "resource-node.frontier.sulfur-clay",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/node-compact-icons/frames/asset.world.resource-node.frontier.sulfur-clay.compact-icon@1x.png",
+          "sha256": "88c8c1937bd760350d9deecda214ccb2c2764cdf0a474372880b5f221bf88b91",
+          "rect": [
+            172,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.hardwood.compact-icon",
+          "itemId": "item.frontier.hardwood",
+          "resourceNodeId": "resource-node.frontier.hardwood",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/node-compact-icons/frames/asset.world.resource-node.frontier.hardwood.compact-icon@1x.png",
+          "sha256": "15226492b9b2879a206ebbbe4bdb54f1d13d6e856708981b10e25ece3bc5119c",
+          "rect": [
+            228,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.mineral-fiber.compact-icon",
+          "itemId": "item.frontier.mineral-fiber",
+          "resourceNodeId": "resource-node.frontier.mineral-fiber",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/node-compact-icons/frames/asset.world.resource-node.frontier.mineral-fiber.compact-icon@1x.png",
+          "sha256": "c9ce3e28283e26ae0c327f41fb1d916a96e3593440139a4b104f08abf357493f",
+          "rect": [
+            284,
+            4,
+            48,
+            48
+          ],
+          "pivot": [
+            24.0,
+            24.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/node-compact-icons/body@2x.png",
+        "sha256": "834885ae33db02df61fb3909f06d2e964d4982f0c65c522519e1c4598e015462",
+        "size": [
+          672,
+          112
+        ]
+      },
+      "densityScale": 2,
+      "logicalFrameSize": [
+        48,
+        48
+      ],
+      "padding": 8,
+      "cellSize": [
+        112,
+        112
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.world.resource-node.iron-surface.compact-icon",
+          "itemId": "item.iron-ore",
+          "resourceNodeId": "resource-node.iron-surface",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/node-compact-icons/frames/asset.world.resource-node.iron-surface.compact-icon@2x.png",
+          "sha256": "62189c08d55d7092d657144cbf393ff1b4e6c098dc4ce6859242c2bdd1d537be",
+          "rect": [
+            8,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.limestone.compact-icon",
+          "itemId": "item.frontier.limestone",
+          "resourceNodeId": "resource-node.frontier.limestone",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/node-compact-icons/frames/asset.world.resource-node.frontier.limestone.compact-icon@2x.png",
+          "sha256": "86b1fc8333ad0caed7ed66e29481cfc8fddf99c2b57cf60bf506e727bae14465",
+          "rect": [
+            120,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.quartz-sand.compact-icon",
+          "itemId": "item.frontier.quartz-sand",
+          "resourceNodeId": "resource-node.frontier.quartz-sand",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/node-compact-icons/frames/asset.world.resource-node.frontier.quartz-sand.compact-icon@2x.png",
+          "sha256": "29cfc502ea133f6026bc4306411048a75bced20338abe2fecb7ec277104dd1cb",
+          "rect": [
+            232,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.sulfur-clay.compact-icon",
+          "itemId": "item.frontier.sulfur-clay",
+          "resourceNodeId": "resource-node.frontier.sulfur-clay",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/node-compact-icons/frames/asset.world.resource-node.frontier.sulfur-clay.compact-icon@2x.png",
+          "sha256": "63f0dd9f72611733a3dfd57bb7e9274c205142cd14c65767a2f325241eacc904",
+          "rect": [
+            344,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.hardwood.compact-icon",
+          "itemId": "item.frontier.hardwood",
+          "resourceNodeId": "resource-node.frontier.hardwood",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/node-compact-icons/frames/asset.world.resource-node.frontier.hardwood.compact-icon@2x.png",
+          "sha256": "12d6613b567bfb2af9e450c0a3f0dcdcb57dcf71839c857da52d0b6fea1ba794",
+          "rect": [
+            456,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.world.resource-node.frontier.mineral-fiber.compact-icon",
+          "itemId": "item.frontier.mineral-fiber",
+          "resourceNodeId": "resource-node.frontier.mineral-fiber",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/node-compact-icons/frames/asset.world.resource-node.frontier.mineral-fiber.compact-icon@2x.png",
+          "sha256": "7d0c3017c802fd2d6d679ae8f13aeaf413975ccd39792dce828bad38d32318c1",
+          "rect": [
+            568,
+            8,
+            96,
+            96
+          ],
+          "pivot": [
+            48.0,
+            48.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  }
+}

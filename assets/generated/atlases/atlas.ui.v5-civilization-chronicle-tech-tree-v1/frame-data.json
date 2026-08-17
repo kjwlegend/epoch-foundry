@@ -1,0 +1,1048 @@
+{
+  "schemaVersion": 1,
+  "familyId": "v5-civilization-chronicle-tech-tree-v1",
+  "status": "ag05-consumable",
+  "densityScale": [
+    1,
+    2
+  ],
+  "sourceMasterToDensity": true,
+  "upscaleFrom1x": false,
+  "paddingLogicalPx": 4,
+  "extrusionLogicalPx": 4,
+  "frames": [
+    {
+      "id": "ui.tech-tree.branch.medallion",
+      "logicalSize": [
+        96,
+        96
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-branch-medallion-master.png",
+        "sha256": "77e60a3bfe4ec5c0bb0dbffddd3349933aceb49b856e892e8a0789d892b3394f",
+        "pixelSize": [
+          220,
+          219
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-branch-medallion@1x.png",
+          "sha256": "894e24e0a0bd053c01eda0e92ccb32dab154cea948e7e029b0c224587f52571c",
+          "pixelSize": [
+            96,
+            96
+          ],
+          "atlasRect": [
+            4,
+            4,
+            96,
+            96
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-branch-medallion@2x.png",
+          "sha256": "272de8439d69091272ce2463f7b9f4f73d3d7139ca61092e0691816a667bf659",
+          "pixelSize": [
+            192,
+            192
+          ],
+          "atlasRect": [
+            8,
+            8,
+            192,
+            192
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.connector.convergence-hub",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-connector-convergence-hub-master.png",
+        "sha256": "da3852b6f1e0d71397419d2a6fed01158addfd6614d691597381771bfb7a98b2",
+        "pixelSize": [
+          156,
+          157
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-connector-convergence-hub@1x.png",
+          "sha256": "6c459796be1074755afe531e558cf64353c1aaed130c0907afb5d104e35a8b92",
+          "pixelSize": [
+            64,
+            64
+          ],
+          "atlasRect": [
+            108,
+            4,
+            64,
+            64
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-connector-convergence-hub@2x.png",
+          "sha256": "112800eaccf6916ace01e4ed447e7f6bc477bac6a4b83668025d51a286b3d237",
+          "pixelSize": [
+            128,
+            128
+          ],
+          "atlasRect": [
+            216,
+            8,
+            128,
+            128
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.connector.necessary.corner",
+      "logicalSize": [
+        60,
+        80
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "rotatable": true,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-connector-necessary-corner-master.png",
+        "sha256": "e862a8bb56ce8a78b4bf2c16f5e102dab3ffa7ec21b5866d9d2d2e0e1841db2b",
+        "pixelSize": [
+          138,
+          186
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-connector-necessary-corner@1x.png",
+          "sha256": "fc90dc8158b2d9da7ead99ae844e0b41a499d5cbbf6f12c106e9286e8310db6c",
+          "pixelSize": [
+            60,
+            80
+          ],
+          "atlasRect": [
+            180,
+            4,
+            60,
+            80
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-connector-necessary-corner@2x.png",
+          "sha256": "687a5cbd0b6d15100330ec1ba23974c3639ed6f47d46600d3c2a6cf71545a21f",
+          "pixelSize": [
+            120,
+            160
+          ],
+          "atlasRect": [
+            360,
+            8,
+            120,
+            160
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.connector.necessary.marker",
+      "logicalSize": [
+        14,
+        14
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-connector-necessary-marker-master.png",
+        "sha256": "30f1677915df72f9e5c829c02934b12325737786580e897e1b78730fe87e904d",
+        "pixelSize": [
+          41,
+          38
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-connector-necessary-marker@1x.png",
+          "sha256": "d62ea1216a36439c1aff2e5ba537e006b408c3c24c10153229189953cd2a59cf",
+          "pixelSize": [
+            14,
+            14
+          ],
+          "atlasRect": [
+            248,
+            4,
+            14,
+            14
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-connector-necessary-marker@2x.png",
+          "sha256": "b0b95575f8e0e43d44e159695e178ff68bc7477cfb2397651bdb337adbd4e3bb",
+          "pixelSize": [
+            28,
+            28
+          ],
+          "atlasRect": [
+            496,
+            8,
+            28,
+            28
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.connector.necessary.track-x",
+      "logicalSize": [
+        32,
+        14
+      ],
+      "composition": "tile-x",
+      "sliceInsets": null,
+      "rotatable": true,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-connector-necessary-track-x-master.png",
+        "sha256": "a320ca8e192418071e6eb96035c4067a8d890b10fdaf36c8e435d938dd6c5f9f",
+        "pixelSize": [
+          76,
+          28
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-connector-necessary-track-x@1x.png",
+          "sha256": "57f7ad420532537b793515187654f89a652861bdeb00ed10a54c8eaaf406f42f",
+          "pixelSize": [
+            32,
+            14
+          ],
+          "atlasRect": [
+            270,
+            4,
+            32,
+            14
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-connector-necessary-track-x@2x.png",
+          "sha256": "d5bfda3537daad1d8621bff51d1fafbf6ce9edcde3e7e3bdd649ad2f21bd0b4c",
+          "pixelSize": [
+            64,
+            28
+          ],
+          "atlasRect": [
+            540,
+            8,
+            64,
+            28
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.connector.normal.corner",
+      "logicalSize": [
+        64,
+        64
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "rotatable": true,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-connector-normal-corner-master.png",
+        "sha256": "45260237ac3e39b8bce6280019f76affef17bfce149319f881ad363a10b4b9b2",
+        "pixelSize": [
+          151,
+          164
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-connector-normal-corner@1x.png",
+          "sha256": "285a2e0fa834002aafd7d2597f3f01e01da3e0d3299f49292bed076dcd6ccbc4",
+          "pixelSize": [
+            64,
+            64
+          ],
+          "atlasRect": [
+            310,
+            4,
+            64,
+            64
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-connector-normal-corner@2x.png",
+          "sha256": "9b22f72bebe4c59a2297390ed6b38a10ad5d6b9ddaeee293db7b7ab7cb1c8d3c",
+          "pixelSize": [
+            128,
+            128
+          ],
+          "atlasRect": [
+            620,
+            8,
+            128,
+            128
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.connector.normal.endpoint",
+      "logicalSize": [
+        14,
+        14
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-connector-normal-endpoint-master.png",
+        "sha256": "c00671a5a20f315055706e8bd83fc2c611132952ebb60b60e5e4c8f1d52c3a1e",
+        "pixelSize": [
+          43,
+          41
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-connector-normal-endpoint@1x.png",
+          "sha256": "4740f2c7d298ffccc973ce9297fcdbe313c7ea229b451594350fc420db4e8e5a",
+          "pixelSize": [
+            14,
+            14
+          ],
+          "atlasRect": [
+            382,
+            4,
+            14,
+            14
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-connector-normal-endpoint@2x.png",
+          "sha256": "4029d8b411a663648fe39477a7ebf2569289cfa469312bc10cda873cae55d7b3",
+          "pixelSize": [
+            28,
+            28
+          ],
+          "atlasRect": [
+            764,
+            8,
+            28,
+            28
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.connector.normal.track-x",
+      "logicalSize": [
+        32,
+        12
+      ],
+      "composition": "tile-x",
+      "sliceInsets": null,
+      "rotatable": true,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-connector-normal-track-x-master.png",
+        "sha256": "46f8ea843e683dc0a5c26a8293ee34935a1b3289e85c2db649a924682269cea9",
+        "pixelSize": [
+          108,
+          27
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-connector-normal-track-x@1x.png",
+          "sha256": "076ff3daabb06e31822765792c6fe0487b5f7a9ea87fda8d32ae78a7c9710491",
+          "pixelSize": [
+            32,
+            12
+          ],
+          "atlasRect": [
+            404,
+            4,
+            32,
+            12
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-connector-normal-track-x@2x.png",
+          "sha256": "7d8522101c6cf533119b91e8c9a20576a2143b4397b6675f014865323b7d079c",
+          "pixelSize": [
+            64,
+            24
+          ],
+          "atlasRect": [
+            808,
+            8,
+            64,
+            24
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.era-gate",
+      "logicalSize": [
+        120,
+        132
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-era-gate-master.png",
+        "sha256": "cf87b9e6fa3e3cfb2bf67a1d799ea4bdf50eada44ad5da3a07a516a34c4ed0a9",
+        "pixelSize": [
+          259,
+          279
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-era-gate@1x.png",
+          "sha256": "1e6a05d093baafdda6819661006cb561bd6a1b241d0236b1f5bb5692ac9646e6",
+          "pixelSize": [
+            120,
+            132
+          ],
+          "atlasRect": [
+            444,
+            4,
+            120,
+            132
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-era-gate@2x.png",
+          "sha256": "022a389fb83156593e42c92ea7e2a6b4403cee68c6058dd9e63e24c030c9a185",
+          "pixelSize": [
+            240,
+            264
+          ],
+          "atlasRect": [
+            888,
+            8,
+            240,
+            264
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.frame.inspector",
+      "logicalSize": [
+        128,
+        128
+      ],
+      "composition": "nine-slice",
+      "sliceInsets": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-frame-inspector-master.png",
+        "sha256": "b72fc1639d0ddf574d8e99fef27342f775db10a793d0ab649b5bd9886d95e4e3",
+        "pixelSize": [
+          313,
+          287
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-frame-inspector@1x.png",
+          "sha256": "1d4177e8ac036a68014db0cf36093e43ec4d08da017100045bf36a1989f029cf",
+          "pixelSize": [
+            128,
+            128
+          ],
+          "atlasRect": [
+            572,
+            4,
+            128,
+            128
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-frame-inspector@2x.png",
+          "sha256": "690e70bb9d83eae4109b788f150515bf33dd851071f958177b939bbca5339d91",
+          "pixelSize": [
+            256,
+            256
+          ],
+          "atlasRect": [
+            1144,
+            8,
+            256,
+            256
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.frame.legend-pill",
+      "logicalSize": [
+        128,
+        40
+      ],
+      "composition": "nine-slice",
+      "sliceInsets": [
+        18,
+        12,
+        18,
+        12
+      ],
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-frame-legend-pill-master.png",
+        "sha256": "357b629af5b8365a091c4aab2a5594d593c2b46557f393b9b927b5a862bc1327",
+        "pixelSize": [
+          282,
+          95
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-frame-legend-pill@1x.png",
+          "sha256": "f6909b21492a6c776636be64f1adb165822ba8bed5b2eebadf62878f5d8f2d31",
+          "pixelSize": [
+            128,
+            40
+          ],
+          "atlasRect": [
+            708,
+            4,
+            128,
+            40
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-frame-legend-pill@2x.png",
+          "sha256": "05b8009ab9646974b744ff541f4229fd75403e6b9a4bee7c6b7a0e46920722f6",
+          "pixelSize": [
+            256,
+            80
+          ],
+          "atlasRect": [
+            1416,
+            8,
+            256,
+            80
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.frame.requirement-chip",
+      "logicalSize": [
+        112,
+        48
+      ],
+      "composition": "nine-slice",
+      "sliceInsets": [
+        18,
+        12,
+        18,
+        12
+      ],
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-frame-requirement-chip-master.png",
+        "sha256": "4c6e055342ec259d3882e22c0d49b3e2d204b767585bf2f6908d54bc20dcff06",
+        "pixelSize": [
+          249,
+          125
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-frame-requirement-chip@1x.png",
+          "sha256": "6211fa5c9498033097adf64e5e736d9498eb4e55a1b1237717c92166cd98ea2d",
+          "pixelSize": [
+            112,
+            48
+          ],
+          "atlasRect": [
+            844,
+            4,
+            112,
+            48
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-frame-requirement-chip@2x.png",
+          "sha256": "771670e519f80d61594d83c489303d230f865a51547a898d0f4d4b5da22a4795",
+          "pixelSize": [
+            224,
+            96
+          ],
+          "atlasRect": [
+            1688,
+            8,
+            224,
+            96
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.frame.tab",
+      "logicalSize": [
+        120,
+        44
+      ],
+      "composition": "nine-slice",
+      "sliceInsets": [
+        18,
+        12,
+        18,
+        12
+      ],
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-frame-tab-master.png",
+        "sha256": "8b595311ca3a361f9778e59e82ac3e85decb10aec42040765bb28952453d7bb8",
+        "pixelSize": [
+          253,
+          104
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-frame-tab@1x.png",
+          "sha256": "8d0e54536581c3a1c540b823dd1e648ca01d3aec04b7bf2011dce778e4494116",
+          "pixelSize": [
+            120,
+            44
+          ],
+          "atlasRect": [
+            4,
+            144,
+            120,
+            44
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-frame-tab@2x.png",
+          "sha256": "f6d1bc17bb574c90c4a3335ab983ec836ae04c5d6f78a56aaed3f85896981a15",
+          "pixelSize": [
+            240,
+            88
+          ],
+          "atlasRect": [
+            8,
+            288,
+            240,
+            88
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.node.available",
+      "logicalSize": [
+        120,
+        64
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-node-available-master.png",
+        "sha256": "63b37cecf7d09926170cecd25dfc13c1f8888326a15340c10c29e6939616a2a4",
+        "pixelSize": [
+          261,
+          171
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-node-available@1x.png",
+          "sha256": "778bca12234bf932ab130d3e1b4120148754eb4457f16f0c99ca8181050ef396",
+          "pixelSize": [
+            120,
+            64
+          ],
+          "atlasRect": [
+            132,
+            144,
+            120,
+            64
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-node-available@2x.png",
+          "sha256": "8615bcef96612adc8a4adf3c93c94c7ae6813c807cc07140df1d22dd583cc33a",
+          "pixelSize": [
+            240,
+            128
+          ],
+          "atlasRect": [
+            264,
+            288,
+            240,
+            128
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.node.base",
+      "logicalSize": [
+        120,
+        56
+      ],
+      "composition": "nine-slice",
+      "sliceInsets": [
+        18,
+        14,
+        18,
+        14
+      ],
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-node-base-master.png",
+        "sha256": "d329419723839edb4bd3d34d8dcd01a8cc48e6e1657b4cb42fa0d7e36ed229df",
+        "pixelSize": [
+          263,
+          154
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-node-base@1x.png",
+          "sha256": "578354664c5db2b62eec81c3a51a4b2e59f73293b57fedadf6b8132b56d8acee",
+          "pixelSize": [
+            120,
+            56
+          ],
+          "atlasRect": [
+            260,
+            144,
+            120,
+            56
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-node-base@2x.png",
+          "sha256": "0f19e0364444a93ce4dde395e720ccf1ee8245aa1d90849717db28d44cfe04a6",
+          "pixelSize": [
+            240,
+            112
+          ],
+          "atlasRect": [
+            520,
+            288,
+            240,
+            112
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.node.locked",
+      "logicalSize": [
+        120,
+        68
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-node-locked-master.png",
+        "sha256": "6a09a65f7d8ef32ceca3208f49b5d68594322b98a581e9318908be514748f840",
+        "pixelSize": [
+          264,
+          177
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-node-locked@1x.png",
+          "sha256": "4ae2a98dcbf4b733cee5174fb94f95fab9245a566f2ca0a7b2aaec49492547ee",
+          "pixelSize": [
+            120,
+            68
+          ],
+          "atlasRect": [
+            388,
+            144,
+            120,
+            68
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-node-locked@2x.png",
+          "sha256": "0ac71214bc9909f4458a4091d67524d3c03f5cc4362ecc833185e68c46e6c2b7",
+          "pixelSize": [
+            240,
+            136
+          ],
+          "atlasRect": [
+            776,
+            288,
+            240,
+            136
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.node.necessary-build",
+      "logicalSize": [
+        144,
+        72
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-node-necessary-build-master.png",
+        "sha256": "9d58718136c839e42a6ff255be5c5fa5d803ed54cac2352db0acb1876fe7153a",
+        "pixelSize": [
+          313,
+          164
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-node-necessary-build@1x.png",
+          "sha256": "fa2799a9ccafd4c22ee48c4a7331f81c27839d698c271b1fb4d58a2d5dde8e3d",
+          "pixelSize": [
+            144,
+            72
+          ],
+          "atlasRect": [
+            516,
+            144,
+            144,
+            72
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-node-necessary-build@2x.png",
+          "sha256": "018afef5b5953134c34272b67b4e8e41597666d55e865d7efd1cc24ebb77786d",
+          "pixelSize": [
+            288,
+            144
+          ],
+          "atlasRect": [
+            1032,
+            288,
+            288,
+            144
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.node.researching",
+      "logicalSize": [
+        128,
+        64
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-node-researching-master.png",
+        "sha256": "7e6ef70e8d3f68712d8f4e80f04fde119c63f1457c447184bc373379f99ab877",
+        "pixelSize": [
+          272,
+          161
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-node-researching@1x.png",
+          "sha256": "54a6212b66dc3025c25563bb01342ca3c8be1358dae5bd335c51a79f73ec74ee",
+          "pixelSize": [
+            128,
+            64
+          ],
+          "atlasRect": [
+            668,
+            144,
+            128,
+            64
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-node-researching@2x.png",
+          "sha256": "8c2e16c220278195824089840b59f7684b5dcbb7ab76da599773101494ad3fd0",
+          "pixelSize": [
+            256,
+            128
+          ],
+          "atlasRect": [
+            1336,
+            288,
+            256,
+            128
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.status.blocked",
+      "logicalSize": [
+        18,
+        18
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-status-blocked-master.png",
+        "sha256": "b3b0eb6a8b468c8878f51585f1943d9df82c215dcb328d0d720671ecf52acad3",
+        "pixelSize": [
+          72,
+          72
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-status-blocked@1x.png",
+          "sha256": "c3a28268ffab91619692132c31a28082c7c7f8c9dcda44ab316771a44d3bc85e",
+          "pixelSize": [
+            18,
+            18
+          ],
+          "atlasRect": [
+            804,
+            144,
+            18,
+            18
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-status-blocked@2x.png",
+          "sha256": "5761a175b7229c4a8e0a4c07ad3334539279ccaa278f9fc48eace9388c5999a3",
+          "pixelSize": [
+            36,
+            36
+          ],
+          "atlasRect": [
+            1608,
+            288,
+            36,
+            36
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.status.completed",
+      "logicalSize": [
+        18,
+        18
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-status-completed-master.png",
+        "sha256": "a9a2f4553cd0a45de451da556c9a97d1631da469864ce1f8fca89d97407e27f9",
+        "pixelSize": [
+          72,
+          72
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-status-completed@1x.png",
+          "sha256": "88cc8e65b097d0e9af94c85c57d530c76973475003b587176db17fa9bbd2a417",
+          "pixelSize": [
+            18,
+            18
+          ],
+          "atlasRect": [
+            830,
+            144,
+            18,
+            18
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-status-completed@2x.png",
+          "sha256": "723473c1397e2945aa44f0e551e3dda90eab2e29c874a2ac5fbab1948e73b469",
+          "pixelSize": [
+            36,
+            36
+          ],
+          "atlasRect": [
+            1660,
+            288,
+            36,
+            36
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui.tech-tree.status.required",
+      "logicalSize": [
+        18,
+        18
+      ],
+      "composition": "fixed",
+      "sliceInsets": null,
+      "rotatable": false,
+      "sourceMaster": {
+        "path": "assets/source/ui/v5-civilization-chronicle-tech-tree-v1/extracted-masters/ui-tech-tree-status-required-master.png",
+        "sha256": "c4d4e00211ba5bf600bf991baa8c89da9b6b0b8be658ca7adad95a33292d7b8a",
+        "pixelSize": [
+          72,
+          72
+        ]
+      },
+      "densities": {
+        "1x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-status-required@1x.png",
+          "sha256": "5342f165e1042fcdb922d4ae40842a63da9dafa9dd948db1cc5b4b2dc5a8633a",
+          "pixelSize": [
+            18,
+            18
+          ],
+          "atlasRect": [
+            856,
+            144,
+            18,
+            18
+          ]
+        },
+        "2x": {
+          "path": "assets/generated/atlases/atlas.ui.v5-civilization-chronicle-tech-tree-v1/frames/ui-tech-tree-status-required@2x.png",
+          "sha256": "2fe2bae7c651ea65b964a48156fe01ede8b5a834c82224440e4bdf478579815d",
+          "pixelSize": [
+            36,
+            36
+          ],
+          "atlasRect": [
+            1712,
+            288,
+            36,
+            36
+          ]
+        }
+      }
+    }
+  ]
+}

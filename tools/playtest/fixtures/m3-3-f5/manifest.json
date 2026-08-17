@@ -1,0 +1,282 @@
+{
+  "format": "fluxloom-m33-f5-fixture-manifest",
+  "manifestVersion": 1,
+  "protocol": "docs/production/44-five-resource-extraction-f5-human-playtest-protocol.md",
+  "packId": "m3-3-f5-prep-02",
+  "seed": 1327115068,
+  "schemaVersion": 7,
+  "contentVersion": "materials.1.3.0",
+  "rulesetVersion": "materials.1.3.0",
+  "distributionVersion": 4,
+  "artifactCount": 5,
+  "executableFixtureCount": 4,
+  "capabilityGapEvidenceCount": 1,
+  "allFixturesQualified": false,
+  "fixtures": [
+    {
+      "id": "m33-f5-t1-new-workshop",
+      "task": "T1",
+      "title": "基础采集：木与表层金",
+      "filename": "m33-f5-t1-new-workshop.save.json",
+      "camera": {
+        "center": {
+          "x": 0,
+          "y": 0
+        },
+        "zoom": 0.65,
+        "focusPosition": {
+          "x": 0,
+          "y": 0
+        },
+        "openInspector": false
+      },
+      "initialFacts": [
+        "新工坊，无预建建筑、交付、完成目标或专用设备解锁",
+        "基础采集器与运输轨由当前内容真实初始解锁",
+        "林地 (-6,0) 与唯一金矿 (±13,0) 来自分布 V4"
+      ],
+      "publicAssertions": [
+        {
+          "id": "t1-empty",
+          "expectation": "建筑数、交付数和完成目标数均为 0"
+        },
+        {
+          "id": "t1-initial-unlocks",
+          "expectation": "仅验证基础采集器与运输轨可用，两台当前专用采集器均未解锁"
+        },
+        {
+          "id": "t1-resource-identity",
+          "expectation": "两个金矿固定教学点共享唯一 resource-node.gold-surface identity"
+        }
+      ],
+      "schemaVersion": 7,
+      "contentVersion": "materials.1.3.0",
+      "rulesetVersion": "materials.1.3.0",
+      "distributionVersion": 4,
+      "seed": 1327115068,
+      "tick": 0,
+      "saveBytes": 686,
+      "saveSha256": "48f6f9042662cf1bb3ba45feb8b4b2a2b4ed5def20276b4ee6f72e32d4e17488",
+      "artifactRole": "executable-task-start",
+      "qualification": {
+        "status": "ready",
+        "capabilityGaps": []
+      }
+    },
+    {
+      "id": "m33-f5-t2-forestry",
+      "task": "T2",
+      "title": "林地专用设备与 2×2 占格",
+      "filename": "m33-f5-t2-forestry.save.json",
+      "camera": {
+        "center": {
+          "x": -4,
+          "y": 0
+        },
+        "zoom": 1.2,
+        "focusPosition": {
+          "x": -6,
+          "y": 0
+        },
+        "openInspector": false
+      },
+      "initialFacts": [
+        "R-01 通过真实木材交付完成，林场由领域解锁授予",
+        "教学林地及完整 2×2 footprint 未占用",
+        "(-4,0) 至 (-2,0) 的运输目标已存在，(-5,0) 留给玩家连接"
+      ],
+      "publicAssertions": [
+        {
+          "id": "t2-progression",
+          "expectation": "木材目标已完成且林场真实解锁，铁矿目标仍未完成"
+        },
+        {
+          "id": "t2-clear-footprint",
+          "expectation": "林场 east 放置在 (-6,0) 合法且四个占格为空"
+        },
+        {
+          "id": "t2-output-target",
+          "expectation": "预建运输目标不占用林场输出格或替玩家完成最终连接"
+        }
+      ],
+      "schemaVersion": 7,
+      "contentVersion": "materials.1.3.0",
+      "rulesetVersion": "materials.1.3.0",
+      "distributionVersion": 4,
+      "seed": 1327115068,
+      "tick": 276,
+      "saveBytes": 1715,
+      "saveSha256": "78aac3eb1ff9659fb78999724920c3624739295f4951e70bdae4526226f9554c",
+      "artifactRole": "executable-task-start",
+      "qualification": {
+        "status": "ready",
+        "capabilityGaps": []
+      }
+    },
+    {
+      "id": "m33-f5-t3-surface-comparison",
+      "task": "T3",
+      "title": "基础采集与地表矿机比较",
+      "filename": "m33-f5-t3-surface-comparison.save.json",
+      "camera": {
+        "center": {
+          "x": 3,
+          "y": 0
+        },
+        "zoom": 1.2,
+        "focusPosition": {
+          "x": 5,
+          "y": 0
+        },
+        "openInspector": false
+      },
+      "initialFacts": [
+        "R-01 与 R-02 均通过真实顺序交付完成，地表矿机真实解锁",
+        "相邻铁矿 (5,0)/(6,0) 均未占用",
+        "(3,0) 至 (2,0) 的公共运输目标存在，(4,0) 留给玩家连接"
+      ],
+      "publicAssertions": [
+        {
+          "id": "t3-progression",
+          "expectation": "木材与铁矿目标已完成且地表矿机真实解锁"
+        },
+        {
+          "id": "t3-basic-placement",
+          "expectation": "基础采集器可在 (5,0) 合法朝 west 放置"
+        },
+        {
+          "id": "t3-dual-placement",
+          "expectation": "地表矿机可在 (5,0) 合法朝 west 覆盖两处铁矿"
+        }
+      ],
+      "schemaVersion": 7,
+      "contentVersion": "materials.1.3.0",
+      "rulesetVersion": "materials.1.3.0",
+      "distributionVersion": 4,
+      "seed": 1327115068,
+      "tick": 496,
+      "saveBytes": 1881,
+      "saveSha256": "9de69645d892af81f1ae8346db0687f4162be4e999df387b501958eb3d1d438f",
+      "artifactRole": "executable-task-start",
+      "qualification": {
+        "status": "ready",
+        "capabilityGaps": []
+      }
+    },
+    {
+      "id": "m33-f5-t4-block-and-recover",
+      "task": "T4",
+      "title": "固定故障演练、定位具体格并恢复",
+      "filename": "m33-f5-t4-block-and-recover.save.json",
+      "camera": {
+        "center": {
+          "x": 3,
+          "y": 0
+        },
+        "zoom": 1.25,
+        "focusPosition": {
+          "x": 5,
+          "y": 0
+        },
+        "openInspector": false
+      },
+      "initialFacts": [
+        "单源基础铁采集器与三格直线运输轨已进入真实稳定运行",
+        "采集 FIFO 未满，完整路线无拒绝、无首因、无 lastRejection",
+        "固定继续窗口持续交付且不会产生伪 blocked 或 disconnected 状态"
+      ],
+      "publicAssertions": [
+        {
+          "id": "t4-stable-start",
+          "expectation": "起始线继续运行时有新增交付，整条因果链始终没有首因或拒绝"
+        },
+        {
+          "id": "t4-private-fault-ready",
+          "expectation": "PREP-03 可对干净起点执行一条私有、固定、正常旋转命令并记录结果"
+        },
+        {
+          "id": "t4-private-oracle-separated",
+          "expectation": "故障格、故障方向、唯一首因和恢复答案不出现在公开 manifest"
+        }
+      ],
+      "schemaVersion": 7,
+      "contentVersion": "materials.1.3.0",
+      "rulesetVersion": "materials.1.3.0",
+      "distributionVersion": 4,
+      "seed": 1327115068,
+      "tick": 896,
+      "saveBytes": 2581,
+      "saveSha256": "3b10320ad2c395a2c1e99195802a647179c79777d1c23099cd32f331bbb11a2c",
+      "artifactRole": "executable-task-start",
+      "qualification": {
+        "status": "ready",
+        "capabilityGaps": []
+      }
+    },
+    {
+      "id": "m33-f5-t6-throughput",
+      "task": "T6",
+      "title": "解释理论/实际差距并有效改造",
+      "filename": "m33-f5-t6-throughput.save.json",
+      "camera": {
+        "center": {
+          "x": 3,
+          "y": 0
+        },
+        "zoom": 1.2,
+        "focusPosition": {
+          "x": 5,
+          "y": 0
+        },
+        "openInspector": false
+      },
+      "initialFacts": [
+        "双铁地表矿机与单轨下游已通过真实模拟进入长稳态",
+        "固定 60 秒探针实际交付 133，理论上限 133.333/分钟",
+        "当前单轨容量高于双源采集上限，因此不存在可修复的正基线首瓶颈"
+      ],
+      "publicAssertions": [
+        {
+          "id": "t6-stable-baseline",
+          "expectation": "固定 1,200 tick 窗口真实交付 133 件铁矿且无 blocked-output"
+        },
+        {
+          "id": "t6-no-headroom",
+          "expectation": "当前实际值已达到理论上限的 99% 以上，保持同一机器不可能仅靠下游改造提高 20%"
+        },
+        {
+          "id": "t6-blocked-honestly",
+          "expectation": "该 fixture 可重放但不具备协议要求的真实首瓶颈，必须保持 qualification=blocked"
+        }
+      ],
+      "schemaVersion": 7,
+      "contentVersion": "materials.1.3.0",
+      "rulesetVersion": "materials.1.3.0",
+      "distributionVersion": 4,
+      "seed": 1327115068,
+      "tick": 1696,
+      "saveBytes": 4034,
+      "saveSha256": "1d12d250b570e2e848669df4acb3bab7cc04c357ed7d2c9586cb2feec1d88f58",
+      "artifactRole": "capability-gap-evidence",
+      "qualification": {
+        "status": "blocked",
+        "capabilityGaps": [
+          {
+            "id": "T6_NO_POSITIVE_REPAIRABLE_SURFACE_BOTTLENECK",
+            "measuredFacts": {
+              "surfaceTheoreticalPerMinute": 133.33333333333334,
+              "stableActualPerMinute": 133,
+              "beltCapacityPerMinute": 171.42857142857142
+            },
+            "missingCapabilities": [
+              "split-routing",
+              "parallel-processor-routing"
+            ],
+            "protocolConsequence": "稳定实际值已达到理论上限 99% 以上，无法形成正基线、可观察首瓶颈与下游改造后至少 20% 提升",
+            "resolutionGate": "待独立规划轨批准并实现可读、确定的分流或并行处理路由后，重新生成并验证 T6 可执行起始 fixture"
+          }
+        ]
+      }
+    }
+  ]
+}

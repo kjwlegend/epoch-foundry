@@ -1,0 +1,1051 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-steam-material-items-v1",
+  "role": "world-items",
+  "status": "production-current-runtime-publication",
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo1x": true,
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.item.steam.coke.world",
+    "asset.item.steam.carbon-fuel.world",
+    "asset.item.steam.enzyme-catalyst.world",
+    "asset.item.steam.bio-carbon.world",
+    "asset.item.steam.steam-oil.world",
+    "asset.item.steam.refractory-brick.world",
+    "asset.item.steam.pressure-vessel.world",
+    "asset.item.steam.boiler-tube.world",
+    "asset.item.steam.piston-ring.world",
+    "asset.item.steam.steam-valve.world",
+    "asset.item.steam.thermal-bearing.world",
+    "asset.item.steam.insulation-felt.world",
+    "asset.item.steam.steam-engine-core.world",
+    "asset.item.steam.heat-exchanger.world",
+    "asset.item.steam.turbine-blade.world",
+    "asset.item.steam.pump-governor.world",
+    "asset.item.steam.pressure-gauge.world",
+    "asset.item.steam.catalytic-bed.world",
+    "asset.item.steam.boiler-module.world",
+    "asset.item.steam.rail-coupler.world",
+    "asset.item.steam.batch-drum.world",
+    "asset.item.steam.steam-process-manual.world"
+  ],
+  "densities": {
+    "1x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/body@1x.png",
+        "sha256": "162380779c708580b5926c9f9fca0f9e6086aa907c5d311c2e65d0566789278c",
+        "size": [
+          440,
+          80
+        ]
+      },
+      "densityScale": 1,
+      "logicalFrameSize": [
+        32,
+        32
+      ],
+      "padding": 4,
+      "cellSize": [
+        40,
+        40
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.item.steam.coke.world",
+          "publicationAssetId": "asset.item.steam.coke.world",
+          "itemId": "item.steam.coke",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.coke.world@1x.png",
+          "sha256": "a0e6bec8e975b24f6ffbbe536cc94d976fbdb28d55ae07d61d4a8313bf26512d",
+          "rect": [
+            4,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.carbon-fuel.world",
+          "publicationAssetId": "asset.item.steam.carbon-fuel.world",
+          "itemId": "item.steam.carbon-fuel",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.carbon-fuel.world@1x.png",
+          "sha256": "ffa9c046288a814a18a29348ecf36698f72eaaa0aa958235dd9a262062700eaa",
+          "rect": [
+            44,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.enzyme-catalyst.world",
+          "publicationAssetId": "asset.item.steam.enzyme-catalyst.world",
+          "itemId": "item.steam.enzyme-catalyst",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.enzyme-catalyst.world@1x.png",
+          "sha256": "f5ad940814782b6a1494d0608b9ff5b2a5645eae269ac5de0764344a64fe0b15",
+          "rect": [
+            84,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.bio-carbon.world",
+          "publicationAssetId": "asset.item.steam.bio-carbon.world",
+          "itemId": "item.steam.bio-carbon",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.bio-carbon.world@1x.png",
+          "sha256": "9eb8ed59e411a90950c1f2fb87b64bc75e535375b5f676e32839d6bd20813e64",
+          "rect": [
+            124,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.steam-oil.world",
+          "publicationAssetId": "asset.item.steam.steam-oil.world",
+          "itemId": "item.steam.steam-oil",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.steam-oil.world@1x.png",
+          "sha256": "4025e2e943646a20ff3bc156a5d4823ffbf2eee2081e34ebdd56e79343bdd320",
+          "rect": [
+            164,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.refractory-brick.world",
+          "publicationAssetId": "asset.item.steam.refractory-brick.world",
+          "itemId": "item.steam.refractory-brick",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.refractory-brick.world@1x.png",
+          "sha256": "2d4c7f884d4a05ff3fdfc6b529dbda371b7d3cfccb0116ff33428fb31d152a71",
+          "rect": [
+            204,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.pressure-vessel.world",
+          "publicationAssetId": "asset.item.steam.pressure-vessel.world",
+          "itemId": "item.steam.pressure-vessel",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.pressure-vessel.world@1x.png",
+          "sha256": "ee9077f584c1845e90bc8354e131b652a6b1281e532243e679b201ce6a92b44d",
+          "rect": [
+            244,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.boiler-tube.world",
+          "publicationAssetId": "asset.item.steam.boiler-tube.world",
+          "itemId": "item.steam.boiler-tube",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.boiler-tube.world@1x.png",
+          "sha256": "bafa62de6cfb26d436b753ed3599e4f2f67d95f988baf1d717bc23e0ff61a5ce",
+          "rect": [
+            284,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.piston-ring.world",
+          "publicationAssetId": "asset.item.steam.piston-ring.world",
+          "itemId": "item.steam.piston-ring",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.piston-ring.world@1x.png",
+          "sha256": "8c693e6ae6de12be77cf37768e515a18cad5aa0e2f067d78182321b99ca816c6",
+          "rect": [
+            324,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.steam-valve.world",
+          "publicationAssetId": "asset.item.steam.steam-valve.world",
+          "itemId": "item.steam.steam-valve",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.steam-valve.world@1x.png",
+          "sha256": "0fab46153ceabe510ed25bbafe1d60b794d0fb340e5e6c59e8d704fb5deb7c5a",
+          "rect": [
+            364,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.thermal-bearing.world",
+          "publicationAssetId": "asset.item.steam.thermal-bearing.world",
+          "itemId": "item.steam.thermal-bearing",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.thermal-bearing.world@1x.png",
+          "sha256": "21b927447195da41cb77b3e17ddea14a8812c0deff19053b2bf5c921a723de98",
+          "rect": [
+            404,
+            4,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.insulation-felt.world",
+          "publicationAssetId": "asset.item.steam.insulation-felt.world",
+          "itemId": "item.steam.insulation-felt",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.insulation-felt.world@1x.png",
+          "sha256": "594155364b6f18ba0d0048326c4678d2d6f898772db2500cd5ea28eb091ba1b9",
+          "rect": [
+            4,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.steam-engine-core.world",
+          "publicationAssetId": "asset.item.steam.steam-engine-core.world",
+          "itemId": "item.steam.steam-engine-core",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.steam-engine-core.world@1x.png",
+          "sha256": "a74d865d498019c304b111c7e4b0b5d2ed6ad967a1dbfdd0fb94e38867dd3dd8",
+          "rect": [
+            44,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.heat-exchanger.world",
+          "publicationAssetId": "asset.item.steam.heat-exchanger.world",
+          "itemId": "item.steam.heat-exchanger",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.heat-exchanger.world@1x.png",
+          "sha256": "1f639325755750310f5f42bccb82f37eb2775e88cb65fc2acd1bc0d21a934b5a",
+          "rect": [
+            84,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.turbine-blade.world",
+          "publicationAssetId": "asset.item.steam.turbine-blade.world",
+          "itemId": "item.steam.turbine-blade",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.turbine-blade.world@1x.png",
+          "sha256": "01db4d4bb73a9b9df3d20086ec78373127f0eaa918a639f51b727f76dc2f4022",
+          "rect": [
+            124,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.pump-governor.world",
+          "publicationAssetId": "asset.item.steam.pump-governor.world",
+          "itemId": "item.steam.pump-governor",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.pump-governor.world@1x.png",
+          "sha256": "4fae5ad6304894e79cbf2fa679f735b5acdf05210da141acbe1772a9971e8b64",
+          "rect": [
+            164,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.pressure-gauge.world",
+          "publicationAssetId": "asset.item.steam.pressure-gauge.world",
+          "itemId": "item.steam.pressure-gauge",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.pressure-gauge.world@1x.png",
+          "sha256": "af835b3f521f715fbec73b0ff85c3252313096b98d696b877ceda22b035f5c81",
+          "rect": [
+            204,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.catalytic-bed.world",
+          "publicationAssetId": "asset.item.steam.catalytic-bed.world",
+          "itemId": "item.steam.catalytic-bed",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.catalytic-bed.world@1x.png",
+          "sha256": "c99cd1d8a48cdc6604777b17edb706705c10708407d16774a785c1d81a13eeca",
+          "rect": [
+            244,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.boiler-module.world",
+          "publicationAssetId": "asset.item.steam.boiler-module.world",
+          "itemId": "item.steam.boiler-module",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.boiler-module.world@1x.png",
+          "sha256": "b72493640b9cab77713288e7bf8e6713a75ca62abf4cd1c38e8ae47671f26277",
+          "rect": [
+            284,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.rail-coupler.world",
+          "publicationAssetId": "asset.item.steam.rail-coupler.world",
+          "itemId": "item.steam.rail-coupler",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.rail-coupler.world@1x.png",
+          "sha256": "6c1cc6e750dc2978b610ca0f767c9c7df480dcc9eaa37f1a79a144b0cf4d049c",
+          "rect": [
+            324,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.batch-drum.world",
+          "publicationAssetId": "asset.item.steam.batch-drum.world",
+          "itemId": "item.steam.batch-drum",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.batch-drum.world@1x.png",
+          "sha256": "9599000aedaab4707939d994e1469e1fd6995833043fcf52b87f42dec5f590f8",
+          "rect": [
+            364,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.steam-process-manual.world",
+          "publicationAssetId": "asset.item.steam.steam-process-manual.world",
+          "itemId": "item.steam.steam-process-manual",
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.steam-process-manual.world@1x.png",
+          "sha256": "b22a6873b3f6bad62c5d701b03add2d7430273c8f56801063b674dfd0abe7061",
+          "rect": [
+            404,
+            44,
+            32,
+            32
+          ],
+          "pivot": [
+            16.0,
+            16.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "2x": {
+      "atlas": {
+        "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/body@2x.png",
+        "sha256": "50b4b69a3a3b09d166a18ad728bfbfd92dcfad22da44ad000023e18f47e8990b",
+        "size": [
+          880,
+          160
+        ]
+      },
+      "densityScale": 2,
+      "logicalFrameSize": [
+        32,
+        32
+      ],
+      "padding": 8,
+      "cellSize": [
+        80,
+        80
+      ],
+      "frames": [
+        {
+          "stableFrameId": "asset.item.steam.coke.world",
+          "publicationAssetId": "asset.item.steam.coke.world",
+          "itemId": "item.steam.coke",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.coke.world@2x.png",
+          "sha256": "8ffeb23f31eea32f6bb50b37508e4d23134cf55237eb1a3045b35f036a3d17e3",
+          "rect": [
+            8,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.carbon-fuel.world",
+          "publicationAssetId": "asset.item.steam.carbon-fuel.world",
+          "itemId": "item.steam.carbon-fuel",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.carbon-fuel.world@2x.png",
+          "sha256": "b45b81591217e6d88b41562e5500d61f33d983dc8a9ea1b18519027cc52cecf0",
+          "rect": [
+            88,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.enzyme-catalyst.world",
+          "publicationAssetId": "asset.item.steam.enzyme-catalyst.world",
+          "itemId": "item.steam.enzyme-catalyst",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.enzyme-catalyst.world@2x.png",
+          "sha256": "5ba9c4b0201463c9d1657ffca97887605d4be6478bd8085394c7e0a32636d0e2",
+          "rect": [
+            168,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.bio-carbon.world",
+          "publicationAssetId": "asset.item.steam.bio-carbon.world",
+          "itemId": "item.steam.bio-carbon",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.bio-carbon.world@2x.png",
+          "sha256": "584d4540608ed24bbac96e570cbfc788ee5f631b70ce3d60d0776c9edd255723",
+          "rect": [
+            248,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.steam-oil.world",
+          "publicationAssetId": "asset.item.steam.steam-oil.world",
+          "itemId": "item.steam.steam-oil",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.steam-oil.world@2x.png",
+          "sha256": "19e26ed184cbb00688cb6092111694b9d45ca74c7e425027d1aa4ac8d4c4c3cf",
+          "rect": [
+            328,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.refractory-brick.world",
+          "publicationAssetId": "asset.item.steam.refractory-brick.world",
+          "itemId": "item.steam.refractory-brick",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.refractory-brick.world@2x.png",
+          "sha256": "fadd0c9f315736a4b4aed4a97525a0d92d7f1bc1053303fd2eeb13fd386baa06",
+          "rect": [
+            408,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.pressure-vessel.world",
+          "publicationAssetId": "asset.item.steam.pressure-vessel.world",
+          "itemId": "item.steam.pressure-vessel",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.pressure-vessel.world@2x.png",
+          "sha256": "7ba0e114be9f723ef32d54089651ddcebeb1063d266f9d1073d5f3fd4a07f1e5",
+          "rect": [
+            488,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.boiler-tube.world",
+          "publicationAssetId": "asset.item.steam.boiler-tube.world",
+          "itemId": "item.steam.boiler-tube",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.boiler-tube.world@2x.png",
+          "sha256": "34ea8cfc6d7e2383fcb0707de490dfee7a09e6db91d762d4fbd25a822e0f693b",
+          "rect": [
+            568,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.piston-ring.world",
+          "publicationAssetId": "asset.item.steam.piston-ring.world",
+          "itemId": "item.steam.piston-ring",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.piston-ring.world@2x.png",
+          "sha256": "a30d54db255da7aae59fd0dcce151570495659d84815327f4dfb7f3945553493",
+          "rect": [
+            648,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.steam-valve.world",
+          "publicationAssetId": "asset.item.steam.steam-valve.world",
+          "itemId": "item.steam.steam-valve",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.steam-valve.world@2x.png",
+          "sha256": "65816fbdb5120f309f81ee26ceeb35c6f75744e1c4c01643cb764ada3f17224d",
+          "rect": [
+            728,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.thermal-bearing.world",
+          "publicationAssetId": "asset.item.steam.thermal-bearing.world",
+          "itemId": "item.steam.thermal-bearing",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.thermal-bearing.world@2x.png",
+          "sha256": "b53139c645db687d8e22a89aefca4d4786b0b2b0f9968dff91b77c35b5983331",
+          "rect": [
+            808,
+            8,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.insulation-felt.world",
+          "publicationAssetId": "asset.item.steam.insulation-felt.world",
+          "itemId": "item.steam.insulation-felt",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.insulation-felt.world@2x.png",
+          "sha256": "86be100a70683a0184f1359e80e5aea54a40f12967ac37029c15929694e66b90",
+          "rect": [
+            8,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.steam-engine-core.world",
+          "publicationAssetId": "asset.item.steam.steam-engine-core.world",
+          "itemId": "item.steam.steam-engine-core",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.steam-engine-core.world@2x.png",
+          "sha256": "e8bfb143c562652960bd17467a1d924a2c6afab3586735823be68cf139a1aaa0",
+          "rect": [
+            88,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.heat-exchanger.world",
+          "publicationAssetId": "asset.item.steam.heat-exchanger.world",
+          "itemId": "item.steam.heat-exchanger",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.heat-exchanger.world@2x.png",
+          "sha256": "5db664af56e79149c4c5575a0dc3ae78a6470a9de43a7b20243ce21889524565",
+          "rect": [
+            168,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.turbine-blade.world",
+          "publicationAssetId": "asset.item.steam.turbine-blade.world",
+          "itemId": "item.steam.turbine-blade",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.turbine-blade.world@2x.png",
+          "sha256": "ced349e273636f018334f480bf55d08bd6557a2577883554e3f1c59c19180563",
+          "rect": [
+            248,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.pump-governor.world",
+          "publicationAssetId": "asset.item.steam.pump-governor.world",
+          "itemId": "item.steam.pump-governor",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.pump-governor.world@2x.png",
+          "sha256": "776a8585fd80c9973111a6b35714e73a16b426858cffb0b0bb0701cc1f2d584a",
+          "rect": [
+            328,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.pressure-gauge.world",
+          "publicationAssetId": "asset.item.steam.pressure-gauge.world",
+          "itemId": "item.steam.pressure-gauge",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.pressure-gauge.world@2x.png",
+          "sha256": "c53d34dc564aa04a4a8c507ac3012f2d4a38520b0675cea1b5521c702510651c",
+          "rect": [
+            408,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.catalytic-bed.world",
+          "publicationAssetId": "asset.item.steam.catalytic-bed.world",
+          "itemId": "item.steam.catalytic-bed",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.catalytic-bed.world@2x.png",
+          "sha256": "641e035c5a0f768ba25186bf705f2a47c1e3805381520b4bbcb66ac795744f34",
+          "rect": [
+            488,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.boiler-module.world",
+          "publicationAssetId": "asset.item.steam.boiler-module.world",
+          "itemId": "item.steam.boiler-module",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.boiler-module.world@2x.png",
+          "sha256": "d127447d1b878403ac94734f1e3fbd297ba288c9e88b5266c65d77c0e8775c16",
+          "rect": [
+            568,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.rail-coupler.world",
+          "publicationAssetId": "asset.item.steam.rail-coupler.world",
+          "itemId": "item.steam.rail-coupler",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.rail-coupler.world@2x.png",
+          "sha256": "77998c9deca5eb6cd518db50bb1419b46c2065780d196e8e6429774692bad16a",
+          "rect": [
+            648,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.batch-drum.world",
+          "publicationAssetId": "asset.item.steam.batch-drum.world",
+          "itemId": "item.steam.batch-drum",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.batch-drum.world@2x.png",
+          "sha256": "335290580818a966006035cb5f2a71204119d69dbba3a46ca0c8341b7f6aa016",
+          "rect": [
+            728,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "stableFrameId": "asset.item.steam.steam-process-manual.world",
+          "publicationAssetId": "asset.item.steam.steam-process-manual.world",
+          "itemId": "item.steam.steam-process-manual",
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/world-items/frames/asset.item.steam.steam-process-manual.world@2x.png",
+          "sha256": "8bdd3b4d04e53527178b0e539bfd55acfa71be761dfd64ad3034c0f2deb432df",
+          "rect": [
+            808,
+            88,
+            64,
+            64
+          ],
+          "pivot": [
+            32.0,
+            32.0
+          ],
+          "anchor": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    }
+  }
+}

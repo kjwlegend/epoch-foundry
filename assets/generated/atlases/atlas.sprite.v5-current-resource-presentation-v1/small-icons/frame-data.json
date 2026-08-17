@@ -1,0 +1,509 @@
+{
+  "schemaVersion": 1,
+  "atlasId": "atlas.sprite.v5-current-resource-presentation-v1.small-icons",
+  "status": "assets-ready-candidate",
+  "logicalIconSize": [
+    32,
+    32
+  ],
+  "recognitionSizes": [
+    16,
+    20,
+    24,
+    32
+  ],
+  "sourceMasterSize": [
+    1024,
+    1024
+  ],
+  "sourceMasterTo2x": true,
+  "upscaleFrom1x": false,
+  "stableFrameOrder": [
+    "asset.item.wood.icon",
+    "asset.item.iron-ore.icon",
+    "asset.item.copper-ore.icon",
+    "asset.item.coal.icon",
+    "asset.item.gold-ore.icon",
+    "asset.item.wood-plank.icon"
+  ],
+  "atlas": {
+    "1x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/body@1x.png",
+      "sha256": "33163a49210975d7f47169c38c1954bceff034989fe44cb6bfa414cf5c4759de",
+      "size": [
+        240,
+        40
+      ],
+      "cell": [
+        40,
+        40
+      ],
+      "padding": 4
+    },
+    "2x": {
+      "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/body@2x.png",
+      "sha256": "f9792323fe4c26d5a3f831ec870f1077fb7112c5738e85b2560496aee457771f",
+      "size": [
+        480,
+        80
+      ],
+      "cell": [
+        80,
+        80
+      ],
+      "padding": 8
+    }
+  },
+  "frames": [
+    {
+      "stableAssetId": "asset.item.wood.icon",
+      "canonicalId": "item.wood",
+      "resource": "wood",
+      "bodyMaster": "assets/source/sprites/v5-current-resource-presentation-v1/masters/asset.item.wood.icon.body.png",
+      "sourceChroma": "assets/source/sprites/v5-current-resource-presentation-v1/sources/chroma/asset.item.wood.icon.chroma.png",
+      "outputs": {
+        "1x": {
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/frames/asset.item.wood.icon.body@1x.png",
+          "sha256": "be3b555666fc715ad3f150af10b8fe0dd8524e160ccecc6b1817ff28f5eb7c85",
+          "physicalSize": [
+            32,
+            32
+          ],
+          "logicalSize": [
+            32,
+            32
+          ],
+          "atlasRect": {
+            "x": 4,
+            "y": 4,
+            "w": 32,
+            "h": 32
+          },
+          "cell": [
+            40,
+            40
+          ],
+          "padding": 4,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            16,
+            16
+          ]
+        },
+        "2x": {
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/frames/asset.item.wood.icon.body@2x.png",
+          "sha256": "8363641d503288a8cf7578e5c479104b8bdb609c992fec40f199831cd0f99847",
+          "physicalSize": [
+            64,
+            64
+          ],
+          "logicalSize": [
+            32,
+            32
+          ],
+          "atlasRect": {
+            "x": 8,
+            "y": 8,
+            "w": 64,
+            "h": 64
+          },
+          "cell": [
+            80,
+            80
+          ],
+          "padding": 8,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32,
+            32
+          ]
+        }
+      },
+      "contactShadow": null,
+      "independentComposition": true
+    },
+    {
+      "stableAssetId": "asset.item.iron-ore.icon",
+      "canonicalId": "item.iron-ore",
+      "resource": "iron-ore",
+      "bodyMaster": "assets/source/sprites/v5-current-resource-presentation-v1/masters/asset.item.iron-ore.icon.body.png",
+      "sourceChroma": "assets/source/sprites/v5-current-resource-presentation-v1/sources/chroma/asset.item.iron-ore.icon.chroma.png",
+      "outputs": {
+        "1x": {
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/frames/asset.item.iron-ore.icon.body@1x.png",
+          "sha256": "e02457a44e9e64e8f4f44df7ebfff9f7ca7697cb06f8f86459bcc2721d3987b7",
+          "physicalSize": [
+            32,
+            32
+          ],
+          "logicalSize": [
+            32,
+            32
+          ],
+          "atlasRect": {
+            "x": 44,
+            "y": 4,
+            "w": 32,
+            "h": 32
+          },
+          "cell": [
+            40,
+            40
+          ],
+          "padding": 4,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            16,
+            16
+          ]
+        },
+        "2x": {
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/frames/asset.item.iron-ore.icon.body@2x.png",
+          "sha256": "dd5b4dade733569a2738cbd8114050a90f3939c74d18fbc23c3b21292b86a061",
+          "physicalSize": [
+            64,
+            64
+          ],
+          "logicalSize": [
+            32,
+            32
+          ],
+          "atlasRect": {
+            "x": 88,
+            "y": 8,
+            "w": 64,
+            "h": 64
+          },
+          "cell": [
+            80,
+            80
+          ],
+          "padding": 8,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32,
+            32
+          ]
+        }
+      },
+      "contactShadow": null,
+      "independentComposition": true
+    },
+    {
+      "stableAssetId": "asset.item.copper-ore.icon",
+      "canonicalId": "item.copper-ore",
+      "resource": "copper-ore",
+      "bodyMaster": "assets/source/sprites/v5-current-resource-presentation-v1/masters/asset.item.copper-ore.icon.body.png",
+      "sourceChroma": "assets/source/sprites/v5-current-resource-presentation-v1/sources/chroma/asset.item.copper-ore.icon.chroma.png",
+      "outputs": {
+        "1x": {
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/frames/asset.item.copper-ore.icon.body@1x.png",
+          "sha256": "8abbed15557c5db33fc9c2618deb8a6f57a2f7cae47e0a0ed394751591160424",
+          "physicalSize": [
+            32,
+            32
+          ],
+          "logicalSize": [
+            32,
+            32
+          ],
+          "atlasRect": {
+            "x": 84,
+            "y": 4,
+            "w": 32,
+            "h": 32
+          },
+          "cell": [
+            40,
+            40
+          ],
+          "padding": 4,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            16,
+            16
+          ]
+        },
+        "2x": {
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/frames/asset.item.copper-ore.icon.body@2x.png",
+          "sha256": "41ef4e099a7ddc437f2a25ca465fe6ac8b8691660ef3c88cd0ace1f9999f5da9",
+          "physicalSize": [
+            64,
+            64
+          ],
+          "logicalSize": [
+            32,
+            32
+          ],
+          "atlasRect": {
+            "x": 168,
+            "y": 8,
+            "w": 64,
+            "h": 64
+          },
+          "cell": [
+            80,
+            80
+          ],
+          "padding": 8,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32,
+            32
+          ]
+        }
+      },
+      "contactShadow": null,
+      "independentComposition": true
+    },
+    {
+      "stableAssetId": "asset.item.coal.icon",
+      "canonicalId": "item.coal",
+      "resource": "coal",
+      "bodyMaster": "assets/source/sprites/v5-current-resource-presentation-v1/masters/asset.item.coal.icon.body.png",
+      "sourceChroma": "assets/source/sprites/v5-current-resource-presentation-v1/sources/chroma/asset.item.coal.icon.chroma.png",
+      "outputs": {
+        "1x": {
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/frames/asset.item.coal.icon.body@1x.png",
+          "sha256": "2401fe5c3bc562edb2d127c02739c4ce0bcae7329b3e624118bdb047cd930991",
+          "physicalSize": [
+            32,
+            32
+          ],
+          "logicalSize": [
+            32,
+            32
+          ],
+          "atlasRect": {
+            "x": 124,
+            "y": 4,
+            "w": 32,
+            "h": 32
+          },
+          "cell": [
+            40,
+            40
+          ],
+          "padding": 4,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            16,
+            16
+          ]
+        },
+        "2x": {
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/frames/asset.item.coal.icon.body@2x.png",
+          "sha256": "b13624442d4596b2d14a5bfc2b1bbf5ad42fd60f4f3fffa8b89c6b4ebcebe773",
+          "physicalSize": [
+            64,
+            64
+          ],
+          "logicalSize": [
+            32,
+            32
+          ],
+          "atlasRect": {
+            "x": 248,
+            "y": 8,
+            "w": 64,
+            "h": 64
+          },
+          "cell": [
+            80,
+            80
+          ],
+          "padding": 8,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32,
+            32
+          ]
+        }
+      },
+      "contactShadow": null,
+      "independentComposition": true
+    },
+    {
+      "stableAssetId": "asset.item.gold-ore.icon",
+      "canonicalId": "item.gold-ore",
+      "resource": "gold-ore",
+      "bodyMaster": "assets/source/sprites/v5-current-resource-presentation-v1/masters/asset.item.gold-ore.icon.body.png",
+      "sourceChroma": "assets/source/sprites/v5-current-resource-presentation-v1/sources/chroma/asset.item.gold-ore.icon.chroma.png",
+      "outputs": {
+        "1x": {
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/frames/asset.item.gold-ore.icon.body@1x.png",
+          "sha256": "30469512ffba17ee983a7852e5a9723ddb1b1d89e337189024fdc01316752264",
+          "physicalSize": [
+            32,
+            32
+          ],
+          "logicalSize": [
+            32,
+            32
+          ],
+          "atlasRect": {
+            "x": 164,
+            "y": 4,
+            "w": 32,
+            "h": 32
+          },
+          "cell": [
+            40,
+            40
+          ],
+          "padding": 4,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            16,
+            16
+          ]
+        },
+        "2x": {
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/frames/asset.item.gold-ore.icon.body@2x.png",
+          "sha256": "182666064511b65fda7d6a88c31ac36de8e594c153002a164ef8add1c01d5deb",
+          "physicalSize": [
+            64,
+            64
+          ],
+          "logicalSize": [
+            32,
+            32
+          ],
+          "atlasRect": {
+            "x": 328,
+            "y": 8,
+            "w": 64,
+            "h": 64
+          },
+          "cell": [
+            80,
+            80
+          ],
+          "padding": 8,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32,
+            32
+          ]
+        }
+      },
+      "contactShadow": null,
+      "independentComposition": true
+    },
+    {
+      "stableAssetId": "asset.item.wood-plank.icon",
+      "canonicalId": "item.wood-plank",
+      "resource": "wood-plank",
+      "bodyMaster": "assets/source/sprites/v5-current-resource-presentation-v1/masters/asset.item.wood-plank.icon.body.png",
+      "sourceChroma": "assets/source/sprites/v5-current-resource-presentation-v1/sources/chroma/asset.item.wood-plank.icon.chroma.png",
+      "outputs": {
+        "1x": {
+          "densityScale": 1,
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/frames/asset.item.wood-plank.icon.body@1x.png",
+          "sha256": "1f6d5ea5a6c6cb1352524586bf191535c0c088bf8a3ff35163415c20df0d80f7",
+          "physicalSize": [
+            32,
+            32
+          ],
+          "logicalSize": [
+            32,
+            32
+          ],
+          "atlasRect": {
+            "x": 204,
+            "y": 4,
+            "w": 32,
+            "h": 32
+          },
+          "cell": [
+            40,
+            40
+          ],
+          "padding": 4,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            16,
+            16
+          ]
+        },
+        "2x": {
+          "densityScale": 2,
+          "path": "assets/generated/atlases/atlas.sprite.v5-current-resource-presentation-v1/small-icons/frames/asset.item.wood-plank.icon.body@2x.png",
+          "sha256": "5d686f2f4f6c83859cc4675769e7940a9b7e82fc9cdc260cc84f4ed41e1e3023",
+          "physicalSize": [
+            64,
+            64
+          ],
+          "logicalSize": [
+            32,
+            32
+          ],
+          "atlasRect": {
+            "x": 408,
+            "y": 8,
+            "w": 64,
+            "h": 64
+          },
+          "cell": [
+            80,
+            80
+          ],
+          "padding": 8,
+          "anchor": [
+            0.5,
+            0.5
+          ],
+          "pivot": [
+            32,
+            32
+          ]
+        }
+      },
+      "contactShadow": null,
+      "independentComposition": true
+    }
+  ]
+}
