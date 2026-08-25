@@ -33,7 +33,10 @@ import type {
   CivilizationSnapshot,
   ConstructionProjectId
 } from "../domain/civilization-model";
-import type { CivilizationDefinitionPort } from "../domain/civilization-definition";
+import {
+  civilizationTransitionTechnologyIds,
+  type CivilizationDefinitionPort
+} from "../domain/civilization-definition";
 import type {
   CivilizationAdvancedEraTransitionSnapshot,
   CivilizationBlockedEraQualificationSnapshot
@@ -73,6 +76,9 @@ import {
   positionKey
 } from "../world/world-query";
 import {
+  isWorldPositionRevealed
+} from "../world/world-exploration";
+import {
   updateBuildingDiagnostics
 } from "./diagnostic-system";
 import {
@@ -82,6 +88,7 @@ import {
 import { restoreSimulationState } from "./simulation-persistence";
 import { cloneCivilizationState, type MutableCivilizationState } from "./civilization-state";
 import { projectSnapshot } from "./civilization-queries";
+import { isSupplyQualified } from "./civilization-supply";
 import {
   cloneBridgeDeliveryDiagnostic,
   type BridgeDeliveryDiagnostic
@@ -89,6 +96,14 @@ import {
 import {
   prepareCivilizationBridge
 } from "../domain/civilization-logistics-bridge-composition";
+import {
+  projectCompletedResearchToCivilization
+} from "../domain/civilization-research-projection";
+import { refreshEraQualification } from "./civilization-era";
+import {
+  expandAggregateHubPhysicalEndpoints,
+  orderedBridgePhysicalEndpoints
+} from "./bridge-physical-endpoints";
 import {
   runSimulationTickTransaction
 } from "./simulation-tick-transaction";
@@ -194,6 +209,7 @@ import {
   isTransportReceiver,
   transferRejectionReason
 } from "./transport-transfer-rules";
+import { DeliveryStatisticsRing } from "./delivery-statistics";
 
 const DEFAULT_SEED = 0x4f1a2b3c;
 export class Simulation {
@@ -205,7 +221,7 @@ export class Simulation {
   private nextItemId = 1;
   private readonly buildings = new Map<string, BuildingState>();
   private buildingRuntime = new Map<string, BuildingRuntimeState>();
-  private deliveryRecords: DeliveryRecord[] = [];
+  private deliveryStatistics = DeliveryStatisticsRing.empty();
   private fractionalTicks = 0;
   private progression;
   private readonly events = new DomainEventBuffer();
@@ -228,11 +244,24 @@ export class Simulation {
   private technologyControllerValue: TechnologyResearchController | null;
   private technologyEvents: TechnologyEventEnvelope[] = [];
   private readonly achievementCatalogValue: AchievementCatalog | null;
+  private readonly achievementBuildingRuntimeKindById:
+    AchievementRuntimeFacts["buildingRuntimeKindById"];
   private achievementAuthorityValue: AchievementAuthority | null;
   private achievementEvents: AchievementEventEnvelope[] = [];
   private protectedImportedSaveRawValue: string | null = null;
   private stockpileAuthorityValue: HeadquartersStockpileAuthority;
   private stockpileEvents: HeadquartersStockpileEventEnvelope[] = [];
+
+  private get deliveryRecords(): DeliveryRecord[] {
+    return this.deliveryStatistics.records();
+  }
+
+  private set deliveryRecords(records: readonly DeliveryRecord[]) {
+    this.deliveryStatistics = DeliveryStatisticsRing.fromRecords(
+      records,
+      this.tickValue
+    );
+  }
 
   constructor(
     seed: number | undefined,
@@ -286,6 +315,11 @@ export class Simulation {
         )
       : null;
     this.achievementCatalogValue = achievementOptions?.catalog ?? null;
+    this.achievementBuildingRuntimeKindById = Object.freeze(
+      Object.fromEntries(
+        this.content.buildings.map(({ id, runtimeKind }) => [id, runtimeKind])
+      )
+    );
     this.achievementAuthorityValue = this.achievementCatalogValue
       ? new AchievementAuthority(this.achievementCatalogValue, createAchievementState())
       : null;
@@ -329,6 +363,14 @@ export class Simulation {
         this.isContentUnlocked(contentId),
       isResourceNodeExtractionUnlocked: (resourceNodeId) =>
         this.isResourceNodeExtractionUnlocked(resourceNodeId),
+      firstUnexploredPosition: (footprint) => {
+        if (!prepared?.definition.worldBounds) return null;
+        const exploration = this.readModel.explorationSnapshot();
+        if (exploration.revealAreas.length === 0) return null;
+        return footprint.find(
+          (position) => !isWorldPositionRevealed(position, exploration)
+        ) ?? null;
+      },
       payForBuilding: (buildingId, position, buildCost) =>
         this.stockpileAuthorityValue.payForBuilding(
           buildingId,
@@ -605,7 +647,7 @@ export class Simulation {
       JSON.stringify({ ...v8Fields, schemaVersion: 8 }),
       prepared.definition,
       content,
-      prepared.objectiveTechnologyMapping
+      null
     );
     const simulation = Simulation.restoreBase(
       projection.base,
@@ -623,6 +665,37 @@ export class Simulation {
       technologyResearch,
       technologyResearchTiming
     );
+    const transitionTechnologyIds = civilizationTransitionTechnologyIds(
+      prepared.definition
+    );
+    const completedResearchTechnologyIds = transitionTechnologyIds.filter(
+      (technologyId) =>
+        technologyResearch.completedTechnologyIds.includes(technologyId)
+    );
+    if (simulation.civilizationStateValue.completedTechnologyIds.some(
+      (technologyId) => !completedResearchTechnologyIds.includes(technologyId)
+    )) {
+      throw new Error(
+        "V12 civilization and timed research technology facts are inconsistent"
+      );
+    }
+    simulation.civilizationStateValue.completedTechnologyIds = [
+      ...completedResearchTechnologyIds
+    ].sort() as typeof simulation.civilizationStateValue.completedTechnologyIds;
+    if (
+      simulation.civilizationStateValue.activeEraId ===
+        prepared.definition.transition.fromEraId
+    ) {
+      simulation.civilizationStateValue.readyEraId =
+        completedResearchTechnologyIds.length === transitionTechnologyIds.length
+          ? prepared.definition.transition.toEraId
+          : null;
+    }
+    simulation.civilizationStateValue = commitCivilizationCommand(
+      simulation.civilizationStateValue,
+      prepared.definition,
+      []
+    ).state;
     simulation.achievementAuthorityValue = new AchievementAuthority(
       achievementOptions.catalog,
       achievementState
@@ -1283,6 +1356,18 @@ export class Simulation {
     if (!this.civilizationStateValue || !this.civilizationDefinitionValue) return null;
     const snapshot = this.civilizationSnapshot();
     if (!snapshot) return null;
+    if (
+      projectId ===
+        this.civilizationDefinitionValue.headquarters.project.projectId &&
+      !this.areAllExecutableFireseedTechnologiesCompleted()
+    ) {
+      return {
+        ok: false,
+        reason: "technology-required",
+        events: [],
+        snapshot
+      };
+    }
     const result = prepareConstructionCommand(this.civilizationStateValue, this.civilizationDefinitionValue, projectId);
     if (!result.ok) return { ok: false, reason: result.reason, events: [], snapshot };
     const committed = commitCivilizationCommand(result.state, this.civilizationDefinitionValue, result.events);
@@ -1294,7 +1379,11 @@ export class Simulation {
         : committed.state.settlement.project?.projectId === projectId
           ? committed.state.settlement.project
           : null;
-    if (project) {
+    if (
+      project &&
+      projectId ===
+        this.civilizationDefinitionValue.headquarters.project.projectId
+    ) {
       const reservation = this.stockpileAuthorityValue.ensureReservation(
         { kind: "civilization-project", projectId },
         project.cost.map(({ itemId, amount }) => ({
@@ -1639,21 +1728,39 @@ export class Simulation {
       this.stockpileAuthorityValue.state()
     );
     const stockpileTickEvents: HeadquartersStockpileEventEnvelope[] = [];
+    const receiverEndpoints = this.bridgeCompositionValue
+      ? expandAggregateHubPhysicalEndpoints(
+          orderedBridgePhysicalEndpoints(this.bridgeCompositionValue),
+          this.compiledContent
+        )
+      : [];
     const result = runSimulationTickTransaction({
       seed: this.seed,
       tick: nextTick,
       content: this.content,
       compiledContent: this.compiledContent,
       buildings: this.buildings,
+      orderedBuildings: this.worldIndex.orderedBuildings(),
+      orderedBuildingKeys: this.worldIndex.orderedBuildingKeys(),
       buildingRuntime: this.buildingRuntime,
+      orderedRuntime: this.worldIndex.orderedRuntime(),
       progression: this.progression,
       delivered: this.deliveredValue,
       deliveredByItem: this.deliveredByItemValue,
       nextItemId: this.nextItemId,
       deliveryRecords: this.deliveryRecords,
+      deliveryStatistics: this.deliveryStatistics,
       buildingCounts: this.worldIndex.buildingCounts(),
+      transportTopology: this.worldIndex.transportTopology(receiverEndpoints),
+      buildingAnchorKeyAt: (position) => this.worldIndex.anchorKeyAt(position),
       bridgeComposition: this.bridgeCompositionValue,
       objectiveTechnologyMapping: this.objectiveTechnologyMappingValue,
+      ...(this.technologyControllerValue
+        ? {
+            completedTechnologyIds:
+              this.technologyControllerValue.state().completedTechnologyIds
+          }
+        : {}),
       technologyRateModifiers: this.technologyRateModifiers(),
       civilizationState: this.civilizationStateValue,
       receiveHeadquartersInbound: ({ itemId }) => {
@@ -1736,18 +1843,23 @@ export class Simulation {
     for (const write of result.commitPlan.buildingRuntime) Object.assign(write.target, write.next);
     this.progression = draft.progression;
     this.nextItemId = draft.nextItemId;
-    this.deliveryRecords = draft.deliveryRecords;
+    this.deliveryStatistics = draft.deliveryStatistics;
     this.deliveredValue = draft.delivered;
     this.deliveredByItemValue = draft.deliveredByItem;
     this.tickValue = nextTick;
     this.civilizationStateValue = result.civilizationState;
-    this.civilizationEvents.push(...result.civilizationEvents);
     this.lastBridgeDiagnostics = result.diagnostics;
     this.stockpileAuthorityValue = stockpileDraft;
     const orderedTechnologyTickEvents = resequenceTechnologyEvents(
       technologyTickEvents
     );
     if (technologyDraft) this.technologyControllerValue = technologyDraft;
+    const researchCivilizationEvents =
+      this.synchronizeCompletedResearchToCivilization();
+    this.civilizationEvents.push(
+      ...result.civilizationEvents,
+      ...researchCivilizationEvents
+    );
     this.technologyEvents.push(...orderedTechnologyTickEvents);
     this.stockpileEvents.push(...stockpileTickEvents);
     this.completeFundedHeadquartersProjectReservation();
@@ -1755,6 +1867,10 @@ export class Simulation {
     this.evaluateAchievements([
       ...draft.domainEvents.map((event) => ({ source: "domain" as const, event })),
       ...result.civilizationEvents.map(({ event }) => ({ source: "civilization" as const, event })),
+      ...researchCivilizationEvents.map(({ event }) => ({
+        source: "civilization" as const,
+        event
+      })),
       ...orderedTechnologyTickEvents.map(({ event }) => ({ source: "technology" as const, event }))
     ]);
     this.events.beginTick();
@@ -1767,6 +1883,39 @@ export class Simulation {
     return activeEraId
       ? { activeEraId: activeEraId as `era.${string}` }
       : null;
+  }
+
+  private synchronizeCompletedResearchToCivilization(): readonly CivilizationEventEnvelope[] {
+    if (
+      !this.civilizationStateValue ||
+      !this.civilizationDefinitionValue ||
+      !this.technologyControllerValue
+    ) {
+      return [];
+    }
+    const draft = cloneCivilizationState(
+      this.civilizationStateValue
+    ) as MutableCivilizationState;
+    const events: import("../domain/civilization-model").CivilizationEvent[] = [];
+    projectCompletedResearchToCivilization(
+      this.technologyControllerValue.state().completedTechnologyIds,
+      draft,
+      this.civilizationDefinitionValue,
+      events
+    );
+    if (events.length === 0) return [];
+    refreshEraQualification(
+      draft,
+      this.civilizationDefinitionValue,
+      events
+    );
+    const committed = commitCivilizationCommand(
+      draft,
+      this.civilizationDefinitionValue,
+      events
+    );
+    this.civilizationStateValue = committed.state;
+    return committed.events;
   }
 
   private hasCompletedTechnology(
@@ -2027,9 +2176,10 @@ export class Simulation {
   }
 
   private achievementFacts(events: readonly AchievementSourceEvent[] = []): AchievementRuntimeFacts {
-    const civilization = this.civilizationSnapshot();
+    const civilization = this.civilizationStateValue;
+    const civilizationDefinition = this.civilizationDefinitionValue;
     const technology = this.technologyControllerValue?.state() ?? null;
-    const orderedBuildings = this.worldIndex.orderedBuildings();
+    const buildingCounts = this.worldIndex.buildingCounts();
     const contributionFingerprint = technology?.contributions
       .map((entry) => `${entry.technologyId}:${entry.items.map((item) => `${item.itemId}=${item.amount}`).join(",")}`)
       .sort()
@@ -2038,11 +2188,13 @@ export class Simulation {
       tick: this.tickValue,
       delivered: this.deliveredValue,
       deliveredByItem: this.deliveredByItemValue,
-      buildingCounts: this.worldIndex.buildingCounts(),
-      buildingRuntimeKindById: Object.freeze(Object.fromEntries(
-        this.content.buildings.map(({ id, runtimeKind }) => [id, runtimeKind])
-      )),
-      distinctBuildingDefinitionIds: [...new Set(orderedBuildings.map(({ buildingId }) => buildingId))].sort(),
+      buildingCounts,
+      buildingRuntimeKindById: this.achievementBuildingRuntimeKindById,
+      distinctBuildingDefinitionIds: Object.keys(buildingCounts)
+        .filter((buildingId) =>
+          (buildingCounts[buildingId as BuildingDefinitionId] ?? 0) > 0
+        )
+        .sort(),
       completedTechnologyIds: technology?.completedTechnologyIds ?? [],
       selectedTechnologyId: technology?.selectedTechnologyId ?? null,
       technologyContributionFingerprint: contributionFingerprint,
@@ -2055,11 +2207,21 @@ export class Simulation {
           : [])
       ])].sort(),
       initiallyUnlockedContentIds: this.content.initiallyUnlockedContentIds,
-      headquartersAwakened: civilization?.requirements.headquartersAwakened ?? false,
-      constructionStarted: Boolean(civilization?.headquarters.project || civilization?.settlement.project),
+      headquartersAwakened: Boolean(
+        civilization && civilizationDefinition &&
+        civilization.headquarters.levelId ===
+          civilizationDefinition.headquarters.awakenedLevelId
+      ),
+      constructionStarted: Boolean(
+        civilization?.headquarters.project || civilization?.settlement.project
+      ),
       outpostEstablished: civilization?.settlement.established ?? false,
-      supplyQualified: civilization?.requirements.supplyQualified ?? false,
-      eraQualified: civilization?.readyEraId !== null && civilization?.readyEraId !== undefined,
+      supplyQualified: Boolean(
+        civilization && civilizationDefinition &&
+        isSupplyQualified(civilization, civilizationDefinition)
+      ),
+      eraQualified: civilization?.readyEraId !== null &&
+        civilization?.readyEraId !== undefined,
       activeEraId: civilization?.activeEraId ?? null,
       hasOutputInTick: events.some(({ event }) =>
         event.type === "item.extracted" || event.type === "item.delivered" || event.type === "recipe.completed"
@@ -2074,6 +2236,22 @@ export class Simulation {
    */
   private synchronizeObjectiveTechnologyProjection(): void {
     return;
+  }
+
+  private areAllExecutableFireseedTechnologiesCompleted(): boolean {
+    if (!this.technologyCatalogValue || !this.technologyControllerValue) {
+      return true;
+    }
+    const completed = new Set(
+      this.technologyControllerValue.state().completedTechnologyIds
+    );
+    return this.technologyCatalogValue.definitions
+      .filter((definition) =>
+        definition.eraId === "era.fireseed" &&
+        definition.authorityTier === "CURRENT-EXECUTABLE" &&
+        definition.runtimePublicationAllowed
+      )
+      .every((definition) => completed.has(definition.id));
   }
 
   private technologyObjectiveFacts(state: TechnologyResearchState): string {

@@ -10,6 +10,7 @@ import type { ProgressionRuntimeState } from "../domain/runtime-state";
 export interface TutorialProgressionInputs {
   readonly deliveredByItem: DeliveredByItem;
   readonly buildingCounts: BuildingCounts;
+  readonly completedTechnologyIds: readonly `technology.${string}`[];
 }
 
 export function recordTutorialAction(
@@ -96,6 +97,11 @@ function tutorialConditionMet(
   }
   if (completion.kind === "content.unlocked") {
     return state.unlockedContentIds.has(completion.contentId);
+  }
+  if (completion.kind === "technology.completed") {
+    return inputs.completedTechnologyIds.includes(
+      completion.technologyId
+    );
   }
   return state.completedObjectiveIds.has(
     completion.objectiveId

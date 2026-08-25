@@ -70,17 +70,21 @@ export class V5WorldEnvironmentLayer {
       resourceNodes,
       topology
     );
-    this.macro.clear();
-    this.water.clear();
-    this.ecology.clear();
-    this.networkBackings.clear();
-    this.details.clear();
+    this.clear();
     drawMacro(this.macro, model);
     drawWater(this.water, model);
     drawEcology(this.ecology, model.ecology);
     drawNetworkBackings(this.networkBackings, model.networkBackings);
     drawDetails(this.details, model.details);
     return model;
+  }
+
+  clear(): void {
+    this.macro.clear();
+    this.water.clear();
+    this.ecology.clear();
+    this.networkBackings.clear();
+    this.details.clear();
   }
 }
 

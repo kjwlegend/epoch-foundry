@@ -58,10 +58,10 @@ describe("content catalog", () => {
 
   it("derives simulation rules from the same definitions", () => {
     expect(CONTENT_CATALOG.contentVersion).toBe(
-      "materials.8.3.0-fireseed-frontier-steam-electric-automation-planetary-starseed-fireseed-tech-costs"
+      "materials.8.4.0-fireseed-frontier-steam-electric-automation-planetary-starseed-headquarters-awakening"
     );
     expect(SIMULATION_CONTENT.rulesetVersion).toBe(
-      "materials.8.3.0-fireseed-frontier-steam-electric-automation-planetary-starseed-fireseed-tech-costs"
+      "materials.8.4.0-fireseed-frontier-steam-electric-automation-planetary-starseed-headquarters-awakening"
     );
     expect(SIMULATION_CONTENT.beltProgressPerTick).toBe(145);
     expect(SIMULATION_CONTENT.buildings).toEqual(
@@ -108,7 +108,9 @@ describe("content catalog", () => {
             ? { lightingProfileId: lightingCarrier.profileId }
             : {}),
           ...(explorationRevealRadiusCells === undefined
-            ? {}
+            ? placeable
+              ? { explorationRevealRadiusCells: 1 }
+              : {}
             : { explorationRevealRadiusCells }),
           supportedRecipeIds,
           ...(buildCost
@@ -202,7 +204,22 @@ describe("content catalog", () => {
 
   it("validates structured tutorial actions against the content registry", () => {
     expect(
-      CONTENT_CATALOG.tutorialSteps[0]?.completion
+      CONTENT_CATALOG.tutorialSteps.map((step) => step.id)
+    ).toEqual([
+      "tutorial.material.open-build-catalog",
+      "tutorial.material.choose-extractor",
+      "tutorial.material.place-extractor",
+      "tutorial.material.place-belt",
+      "tutorial.material.drag-belt",
+      "tutorial.material.rotate-building",
+      "tutorial.material.deliver-wood",
+      "tutorial.material.open-assets",
+      "tutorial.material.open-technology",
+      "tutorial.material.research-wood",
+      "tutorial.material.explore"
+    ]);
+    expect(
+      CONTENT_CATALOG.tutorialSteps[1]?.completion
     ).toEqual({
       kind: "tutorial.fact",
       fact: {
@@ -214,8 +231,8 @@ describe("content catalog", () => {
       validateContentCatalog({
         ...CONTENT_CATALOG,
         tutorialSteps: CONTENT_CATALOG.tutorialSteps.map(
-          (tutorial, index) =>
-            index === 0
+          (tutorial) =>
+            tutorial.id === "tutorial.material.choose-extractor"
               ? {
                   ...tutorial,
                   completion: {

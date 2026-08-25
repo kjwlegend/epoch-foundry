@@ -28,6 +28,9 @@ import type { MaterialItemWorldAssetSet } from "./material-item-loader";
 import type { V5RuntimeVisualAssetSet } from "./v5-runtime-visual-manifest";
 import type { V5ConveyorRuntimeAssetSet } from "./v5-conveyor-runtime-manifest";
 import type {
+  V5PalisadeFenceRuntimeAssetSet
+} from "./v5-palisade-fence-runtime-manifest";
+import type {
   V5HeadquartersInputGateAsset
 } from "./v5-headquarters-input-gate-manifest";
 import type { CurrentPlayerVisualAssets } from "./v5-current-player-visuals";
@@ -61,6 +64,7 @@ export class WorldRenderer implements WorldRenderSurface {
       "(prefers-reduced-motion: reduce)"
     ).matches ?? false;
   private lastCameraTransform: CameraTransform | null = null;
+  private inputViewport: CameraViewport | null = null;
   private surfaceDirty = true;
   private destroyed = false;
   private lastResourceNodes: readonly ResourceNodeSnapshot[] = [];
@@ -74,8 +78,10 @@ export class WorldRenderer implements WorldRenderSurface {
     private readonly currentPlayerVisuals: CurrentPlayerVisualAssets,
     materialItemAssets: MaterialItemWorldAssetSet | null,
     conveyorAssets: V5ConveyorRuntimeAssetSet | null,
+    palisadeFenceAssets: V5PalisadeFenceRuntimeAssetSet,
     headquartersInputGate: V5HeadquartersInputGateAsset,
-    lightingEffects: V5FireseedLightingEffectsAssetSet | null
+    lightingEffects: V5FireseedLightingEffectsAssetSet | null,
+    private readonly releaseAssets: () => void
   ) {
     this.canvas = app.canvas;
     this.canvas.dataset.reducedMotion = String(this.reducedMotion);
@@ -90,6 +96,7 @@ export class WorldRenderer implements WorldRenderSurface {
       v5VisualAssets,
       currentPlayerVisuals,
       conveyorAssets,
+      palisadeFenceAssets,
       headquartersInputGate,
       lightingEffects
     );
@@ -118,11 +125,13 @@ export class WorldRenderer implements WorldRenderSurface {
     v5VisualAssets: V5RuntimeVisualAssetSet,
     headquartersInputGate: V5HeadquartersInputGateAsset,
     currentPlayerVisuals: CurrentPlayerVisualAssets,
+    palisadeFenceAssets: V5PalisadeFenceRuntimeAssetSet,
     catalog: BuildingRenderCatalog = CONTENT_CATALOG,
     beltRenderMode: BeltRenderMode = "continuous-v1",
     materialItemAssets: MaterialItemWorldAssetSet | null = null,
     conveyorAssets: V5ConveyorRuntimeAssetSet | null = null,
-    lightingEffects: V5FireseedLightingEffectsAssetSet | null = null
+    lightingEffects: V5FireseedLightingEffectsAssetSet | null = null,
+    releaseAssets: () => void = () => undefined
   ): Promise<WorldRenderer> {
     const app = new Application();
     await app.init({
@@ -146,8 +155,10 @@ export class WorldRenderer implements WorldRenderSurface {
       currentPlayerVisuals,
       materialItemAssets,
       conveyorAssets,
+      palisadeFenceAssets,
       headquartersInputGate,
-      lightingEffects
+      lightingEffects,
+      releaseAssets
     );
   }
 
@@ -165,7 +176,8 @@ export class WorldRenderer implements WorldRenderSurface {
   render(frame: RenderFrame): void {
     if (this.destroyed) return;
     this.lastResourceNodes = frame.snapshot.resourceNodes;
-    this.canvas.dataset.visualVariant = frame.visualVariant ?? "A";
+    this.canvas.dataset.headquartersEraId =
+      frame.headquartersEraId ?? "unavailable";
     this.syncSize();
     const resized = this.surfaceDirty;
     const cameraChanged = this.applyCameraTransform();
@@ -178,6 +190,19 @@ export class WorldRenderer implements WorldRenderSurface {
       frame,
       this.reducedMotion
     );
+    const headquartersVisual = this.layers.headquartersVisualStatus();
+    this.canvas.dataset.headquartersVisualStatus =
+      headquartersVisual.exactMatch ? "exact" : "unavailable";
+    this.canvas.dataset.headquartersVisualDiagnostic =
+      headquartersVisual.diagnostic ?? "none";
+    this.canvas.dataset.headquartersVisualAssetId =
+      headquartersVisual.visual?.assetId ?? "unavailable";
+    this.canvas.dataset.headquartersVisualFootprint =
+      headquartersVisual.visual?.footprint.join("x") ?? "unavailable";
+    this.canvas.dataset.headquartersVisualLogicalSize =
+      headquartersVisual.visual?.body.logicalSize.join("x") ?? "unavailable";
+    this.canvas.dataset.headquartersVisualAnchor =
+      headquartersVisual.visual?.body.anchor.join(",") ?? "unavailable";
     this.syncGridDiagnostics();
     if (
       resized ||
@@ -205,7 +230,6 @@ export class WorldRenderer implements WorldRenderSurface {
     clientX: number,
     clientY: number
   ): GridPosition {
-    if (!this.destroyed) this.syncSize();
     return this.camera.screenToGrid(
       clientX,
       clientY,
@@ -218,7 +242,6 @@ export class WorldRenderer implements WorldRenderSurface {
     clientY: number
   ): GridPosition | null {
     if (this.destroyed) return null;
-    this.syncSize();
     const point = this.camera.screenToWorld(
       clientX,
       clientY,
@@ -265,7 +288,6 @@ export class WorldRenderer implements WorldRenderSurface {
     ) {
       return;
     }
-    this.syncSize();
     this.camera.panByScreen(dx, dy, this.cameraViewport());
   }
 
@@ -281,7 +303,6 @@ export class WorldRenderer implements WorldRenderSurface {
     ) {
       return;
     }
-    this.syncSize();
     this.camera.zoomAt(
       clientX,
       clientY,
@@ -311,10 +332,12 @@ export class WorldRenderer implements WorldRenderSurface {
   destroy(): void {
     if (this.destroyed) return;
     this.destroyed = true;
+    this.layers.destroy();
     this.app.destroy(
       { removeView: true },
       { children: true }
     );
+    this.releaseAssets();
   }
 
   private syncSize(): void {
@@ -339,6 +362,7 @@ export class WorldRenderer implements WorldRenderSurface {
       this.app.screen.height !== height
     ) {
       this.app.renderer.resize(width, height);
+      this.inputViewport = null;
       this.surfaceDirty = true;
     }
   }
@@ -375,8 +399,9 @@ export class WorldRenderer implements WorldRenderSurface {
   }
 
   private cameraViewport(): CameraViewport {
+    if (this.inputViewport) return this.inputViewport;
     const rect = this.canvas.getBoundingClientRect();
-    return {
+    this.inputViewport = {
       screenWidth: this.app.screen.width,
       screenHeight: this.app.screen.height,
       clientLeft: rect.left,
@@ -384,6 +409,7 @@ export class WorldRenderer implements WorldRenderSurface {
       clientWidth: rect.width,
       clientHeight: rect.height
     };
+    return this.inputViewport;
   }
 
   private syncGridDiagnostics(): void {

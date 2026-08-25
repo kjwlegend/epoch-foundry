@@ -83,6 +83,7 @@ export async function loadV5HeadquartersInputGateAsset(
     URL.revokeObjectURL(blobUrl);
     throw new Error("HQ material input gate atlas load failed", { cause: error });
   }
+  atlas.source.label = blobUrl;
   const [x, y, width, height] = manifest.frameRect;
   const texture = new Texture({
     source: atlas.source,
@@ -208,7 +209,7 @@ async function fetchBytes(
   fetchImpl: typeof fetch,
   label: string
 ): Promise<Uint8Array> {
-  const response = await fetchImpl(url, { cache: "no-store" });
+  const response = await fetchImpl(url, { cache: "default" });
   if (!response.ok) {
     throw new Error(`HQ material input gate ${label} request returned ${response.status}`);
   }

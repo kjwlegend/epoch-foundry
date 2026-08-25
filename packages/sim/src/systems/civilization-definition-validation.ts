@@ -2,6 +2,7 @@ import type {
   CivilizationAdvancedEraRequirement,
   CivilizationDefinitionPort
 } from "../domain/civilization-definition";
+import { civilizationTransitionTechnologyIds } from "../domain/civilization-definition";
 
 export function validateCivilizationDefinition(
   definition: CivilizationDefinitionPort
@@ -41,6 +42,15 @@ export function validateCivilizationDefinition(
   }
   if (!definition.transition.requiredTechnologyId.startsWith("technology.")) {
     throw new Error("Civilization transition technology reference is invalid");
+  }
+  const transitionTechnologyIds = civilizationTransitionTechnologyIds(definition);
+  if (
+    transitionTechnologyIds.length === 0 ||
+    new Set(transitionTechnologyIds).size !== transitionTechnologyIds.length ||
+    transitionTechnologyIds.some((id) => !id.startsWith("technology.")) ||
+    !transitionTechnologyIds.includes(definition.transition.requiredTechnologyId)
+  ) {
+    throw new Error("Civilization transition technology set is invalid");
   }
   validateAdvancedTransitions(definition);
   validateBlockedEraQualifications(definition);
@@ -168,7 +178,7 @@ function validateProject(
   if (!project.projectId || !project.targetId || !Number.isSafeInteger(project.completionTicks) || project.completionTicks <= 0) {
     throw new Error("Civilization project definition is invalid");
   }
-  if (project.cost.length !== 1 || project.cost.some((stack) =>
+  if (project.cost.length === 0 || project.cost.some((stack) =>
     !stack.itemId || !Number.isSafeInteger(stack.amount) || stack.amount <= 0
   )) {
     throw new Error("Civilization project cost is invalid");

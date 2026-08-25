@@ -14,6 +14,10 @@ import { projectCurrentResearchTracker } from
 describe("Web timed research Runtime profile", () => {
   it("uses the root-public timed snapshot and V12 production save", () => {
     const simulation = MVP_V12_SIMULATION_PROFILE.createSimulation();
+    expect(simulation.executeTechnologyCommand({
+      type: "technology.select",
+      technologyId: "technology.fireseed.basic-construction"
+    })).toMatchObject({ ok: true });
     const snapshot = simulation.technologyResearchSnapshot();
     const basic = snapshot?.nodes.find(
       ({ technologyId }) =>

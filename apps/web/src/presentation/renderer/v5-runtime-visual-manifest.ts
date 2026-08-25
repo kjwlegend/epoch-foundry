@@ -1,4 +1,4 @@
-import { Assets, Rectangle, Texture } from "pixi.js";
+import { Assets, Cache, Rectangle, Texture } from "pixi.js";
 
 export const V5_RUNTIME_MANIFEST_URL =
   "/assets/manifests/v5-imagegen-asset-library-v1.json";
@@ -268,7 +268,7 @@ export async function loadV5RuntimeVisualAssets(
   const density = options.density ?? preferredDensity();
   let manifestResponse: Response;
   try {
-    manifestResponse = await fetchImpl(manifestUrl, { cache: "no-store" });
+    manifestResponse = await fetchImpl(manifestUrl, { cache: "default" });
   } catch (error) {
     throw manifestError("manifest request failed", error);
   }
@@ -300,7 +300,7 @@ export async function loadV5RuntimeVisualAssets(
       const url = resolveV5RuntimeAssetUrl(atlas.file, manifestUrl);
       let response: Response;
       try {
-        response = await fetchImpl(url, { cache: "no-store" });
+        response = await fetchImpl(url, { cache: "default" });
       } catch (error) {
         throw manifestError(`atlas request failed for ${atlas.atlasGroup}@${density}x`, error);
       }
@@ -318,7 +318,11 @@ export async function loadV5RuntimeVisualAssets(
           src: blobUrl,
           parser: "texture"
         });
+        texture.source.label = blobUrl;
         if (texture.width !== atlas.size.width || texture.height !== atlas.size.height) {
+          Cache.remove(blobUrl);
+          texture.destroy(true);
+          URL.revokeObjectURL(blobUrl);
           throw manifestError(`atlas dimensions are invalid for ${atlas.atlasGroup}@${density}x`);
         }
         atlasSources.set(atlas.atlasGroup, { texture, blobUrl });
@@ -503,7 +507,7 @@ async function loadImagegenAtlas(
   const url = resolveV5RuntimeAssetUrl(file, manifestUrl);
   let response: Response;
   try {
-    response = await fetchImpl(url, { cache: "no-store" });
+    response = await fetchImpl(url, { cache: "default" });
   } catch (error) {
     throw manifestError(`frozen atlas request failed for ${category}/${pass}`, error);
   }
@@ -523,7 +527,11 @@ async function loadImagegenAtlas(
       src: blobUrl,
       parser: "texture"
     });
+    texture.source.label = blobUrl;
     if (texture.width !== 1024 || texture.height !== 1024) {
+      Cache.remove(blobUrl);
+      texture.destroy(true);
+      URL.revokeObjectURL(blobUrl);
       throw manifestError(`frozen atlas dimensions are invalid for ${category}/${pass}`);
     }
     return {
@@ -904,7 +912,7 @@ async function fetchImagegenJson<T>(
   fetchImpl: typeof fetch
 ): Promise<T> {
   const response = await fetchImpl(resolveV5RuntimeAssetUrl(file, manifestUrl), {
-    cache: "no-store"
+    cache: "default"
   });
   if (!response.ok) {
     throw manifestError(`frozen generated report returned ${response.status}`);

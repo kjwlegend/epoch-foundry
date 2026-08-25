@@ -931,7 +931,7 @@ export async function fetchCurrentPlayerVisualAsset(
   fetchImpl: typeof fetch,
   label: string
 ): Promise<Uint8Array> {
-  const response = await fetchImpl(url, { cache: "no-store" });
+  const response = await fetchImpl(url, { cache: "default" });
   if (!response.ok) throw new Error(`${label} request returned ${response.status}`);
   const bytes = new Uint8Array(await response.arrayBuffer());
   const actual = await currentPlayerVisualSha256(bytes);

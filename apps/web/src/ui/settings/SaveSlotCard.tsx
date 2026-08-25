@@ -1,4 +1,7 @@
 import type { SaveSlotSummary } from "../../application/session/browser-save-repository";
+import {
+  currentEraLocalizationKey
+} from "../../application/civilization/era-id";
 import type { SaveFacts } from "../../application/session/save-management-model";
 import {
   useLocale,
@@ -193,7 +196,8 @@ function formatEra(
   eraId: string | null,
   translate: (key: string) => string
 ): string {
-  if (eraId === "era.fireseed") return translate("ui.mvp.era.fireseed");
-  if (eraId === "era.frontier") return translate("ui.mvp.era.frontier");
-  return eraId ?? translate("ui.settings.save-summary.unknown-era");
+  const key = currentEraLocalizationKey(eraId);
+  return key === null
+    ? translate("ui.settings.save-summary.unknown-era")
+    : translate(key);
 }

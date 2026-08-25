@@ -37,6 +37,7 @@ describe("Technology Tree keyboard ownership", () => {
     expect(appShell).toContain("runtime.current?.selectTechnology(technologyId)");
     expect(runtime).toContain("executeTechnologyCommand({");
     expect(runtime).toContain('type: "technology.select"');
+    expect(runtime).toContain('type: "technology.pause"');
     expect(runtime).toContain("technologyResearchSnapshot()");
     expect(dialog).not.toContain("executeTechnologyCommand");
     expect(dialog).not.toContain("@fluxloom/sim");

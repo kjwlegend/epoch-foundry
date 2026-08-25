@@ -30,6 +30,9 @@ export interface BuildingCommandEvaluationContext {
   readonly isResourceNodeExtractionUnlocked: (
     resourceNodeId: string
   ) => boolean;
+  readonly firstUnexploredPosition: (
+    footprint: readonly GridPosition[]
+  ) => GridPosition | null;
 }
 
 export interface BuildingRotationEvaluation {
@@ -92,6 +95,21 @@ export function evaluateBuildingCommandPlacement(
       ok: false,
       result: { ok: false, reason: "locked" }
     };
+  }
+  if (evaluation.ok) {
+    const unexplored = context.firstUnexploredPosition(
+      evaluation.layout.footprint
+    );
+    if (unexplored) {
+      return {
+        ok: false,
+        result: {
+          ok: false,
+          reason: "unexplored-area",
+          details: { position: unexplored }
+        }
+      };
+    }
   }
   return evaluation;
 }

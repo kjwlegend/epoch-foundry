@@ -16,8 +16,10 @@ import {
   type ConstructionProjectId,
   type GridBounds,
   type GridPosition,
+  type WorldExplorationSnapshot,
   type TechnologyCommandResult,
-  type TechnologyId
+  type TechnologyId,
+  type TutorialAction
 } from "@fluxloom/sim";
 import {
   BuildController,
@@ -95,6 +97,7 @@ import type {
   RuntimeCivilizationFailure,
   RuntimeCivilizationView,
   RuntimeMinimapResource,
+  RuntimeMinimapStructure,
   RuntimeMinimapView,
   RuntimeView
 } from "./runtime-view";
@@ -130,6 +133,10 @@ import {
 import {
   projectBuildFunding
 } from "./stockpile/headquarters-stockpile-view";
+import {
+  runtimeLoadingProgress,
+  type RuntimeLoadingProgressListener
+} from "./runtime-loading-progress";
 
 export type { RuntimeView } from "./runtime-view";
 
@@ -146,23 +153,30 @@ export interface GameRuntimeCreateDependencies {
   readonly profile?: SimulationPersistenceProfile;
   readonly createPreferences?:
     () => PlayerPreferencesController;
+  /** Test/embedding seam; production uses the published world renderer. */
+  readonly createRenderer?: typeof createWorldRenderer;
   readonly playEntryIntent?: PlayEntryIntent;
+  readonly onLoadingProgress?: RuntimeLoadingProgressListener;
 }
 
 export type PlayEntrySessionPort = Pick<
   GameSession,
-  "saveManagement" | "createSlot"
+  "saveManagement" | "createSlot" | "openLatestSlot"
 >;
 
-/** Apply the one-time new-session command without touching unavailable storage. */
+/** Apply a one-time homepage session command without touching unavailable storage. */
 export async function applyPlayEntryIntent(
   session: PlayEntrySessionPort,
   intent: PlayEntryIntent | null | undefined
 ): Promise<boolean> {
-  if (intent?.kind !== "new" || !session.saveManagement.available) {
+  if (!intent || !session.saveManagement.available) {
     return false;
   }
-  await session.createSlot(NEW_PLAY_SLOT_NAME);
+  if (intent.kind === "new") {
+    await session.createSlot(NEW_PLAY_SLOT_NAME);
+  } else {
+    await session.openLatestSlot();
+  }
   return true;
 }
 
@@ -178,8 +192,13 @@ export class GameRuntime implements WorldInputActions {
   private readonly catalog: ContentCatalog;
   private readonly system: RuntimeSystemController;
   private readonly loop: RuntimeLoop;
-  private readonly stopAudioGestureGate: () => void;
-  readonly playEntryIntentApplied: boolean;
+  private stopAudioGestureGate: (() => void) | null = null;
+  private pendingPlayEntryIntent: PlayEntryIntent | null;
+  private readonly preparedLoadStatus: SessionLoadStatus;
+  private playEntryIntentAppliedValue = false;
+  private entered = false;
+  private destroyed = false;
+  private enterPromise: Promise<boolean> | null = null;
   private readonly inspection = new InspectionController();
   readonly saves: RuntimeSaveActions;
   private hovered: GridPosition | null = null;
@@ -189,9 +208,12 @@ export class GameRuntime implements WorldInputActions {
   private presentationTimeSeconds: number;
   private civilizationEvents: readonly CivilizationEventEnvelope[] = [];
   private civilizationLastCommandFailure: string | null = null;
-  private minimapResourceCache: {
+  private minimapProjectionCache: {
     readonly key: string;
     readonly resources: readonly RuntimeMinimapResource[];
+    readonly structures: readonly RuntimeMinimapStructure[];
+    readonly revealedAreas: readonly GridBounds[];
+    readonly outpost: GridPosition | null;
   } | null = null;
   private worldOverviewCache: {
     readonly boundsKey: string;
@@ -216,20 +238,18 @@ export class GameRuntime implements WorldInputActions {
     listener: Listener,
     preferences: PlayerPreferencesController,
     catalog: ContentCatalog,
-    playEntryIntentApplied: boolean
+    playEntryIntent: PlayEntryIntent | null,
+    loadStatus: SessionLoadStatus
   ) {
     this.session = session;
     this.renderer = renderer;
     this.listener = listener;
     this.preferences = preferences;
     this.catalog = catalog;
-    this.playEntryIntentApplied = playEntryIntentApplied;
+    this.pendingPlayEntryIntent = playEntryIntent;
+    this.preparedLoadStatus = loadStatus;
     this.presentationTimeSeconds = simulationPresentationTime(
       session.simulation
-    );
-    this.stopAudioGestureGate = listenForFirstAudioGesture(
-      window,
-      () => this.preferences.unlockAudio()
     );
     this.system = new RuntimeSystemController(renderer);
     this.saves = new RuntimeSaveActions(
@@ -262,82 +282,155 @@ export class GameRuntime implements WorldInputActions {
     listener: Listener,
     dependencies: GameRuntimeCreateDependencies = {}
   ): Promise<GameRuntime> {
+    const reportLoading = (
+      stageId: Parameters<typeof runtimeLoadingProgress>[0],
+      progressPermille: number
+    ) => dependencies.onLoadingProgress?.(
+      runtimeLoadingProgress(stageId, progressPermille)
+    );
+    reportLoading("bootstrap", 20);
     const catalog =
       dependencies.catalog ?? CONTENT_CATALOG;
+    reportLoading("preferences", 60);
     const preferences =
       dependencies.createPreferences?.() ??
       await createRuntimePreferences();
+    reportLoading("save", 150);
     const loadSession =
       dependencies.loadSession ??
       (() =>
         GameSession.loadFromBrowser(
           dependencies.profile ?? LEGACY_V7_SIMULATION_PROFILE
         ));
-    const { session, loadStatus } =
-      await loadSession();
-    const renderer = await createWorldRenderer(
-      host,
-      catalog,
-      "continuous-v1"
-    );
-    let playEntryIntentApplied = false;
+    let session: GameSession | null = null;
+    let renderer: WorldRenderSurface | null = null;
     try {
-      // GameSession delegates to the existing serialized,
-      // createSlotValidated-backed slot service. Healthy active bytes are
-      // persisted first; protected/unreadable bytes remain untouched.
-      playEntryIntentApplied = await applyPlayEntryIntent(
-        session,
-        dependencies.playEntryIntent
+      const loaded = await loadSession();
+      session = loaded.session;
+      reportLoading("visuals", 240);
+      renderer = await (
+        dependencies.createRenderer ?? createWorldRenderer
+      )(
+        host,
+        catalog,
+        "continuous-v1",
+        (progress) => reportLoading(
+          "visuals",
+          240 + progress.completedWeight * 6.2
+        )
       );
+      reportLoading("world", 880);
+      const runtime = new GameRuntime(
+        session,
+        renderer,
+        listener,
+        preferences,
+        catalog,
+        dependencies.playEntryIntent ?? null,
+        loaded.loadStatus
+      );
+      reportLoading("world", 940);
+      runtime.renderer.setAccessibilityLabel(
+        preferences.canvasLabel()
+      );
+      runtime.renderer.setKeyboardShortcuts(
+        preferences.keybindings
+      );
+      reportLoading("ready", 1000);
+      return runtime;
     } catch (error) {
-      renderer.destroy();
+      renderer?.destroy();
+      if (session) await session.close();
+      preferences.destroy();
       throw error;
     }
-    const runtime = new GameRuntime(
-      session,
-      renderer,
-      listener,
-      preferences,
-      catalog,
-      playEntryIntentApplied
-    );
-    runtime.renderer.setAccessibilityLabel(
-      preferences.canvasLabel()
-    );
-    runtime.renderer.setKeyboardShortcuts(
-      preferences.keybindings
-    );
-    if (playEntryIntentApplied) {
-      runtime.message = notice("notice.slot.created", {
+  }
+
+  get playEntryIntentApplied(): boolean {
+    return this.playEntryIntentAppliedValue;
+  }
+
+  get worldEntered(): boolean {
+    return this.entered;
+  }
+
+  get preparedLocale(): Locale {
+    return this.preferences.locale;
+  }
+
+  /**
+   * Commit the prepared runtime exactly once. Until this method succeeds the
+   * runtime owns no input listeners, RAF loop, autosave lifecycle, or world
+   * tick advancement. This is the only boundary allowed to consume a public
+   * play-entry intent.
+   */
+  enterWorld(): Promise<boolean> {
+    if (this.destroyed) {
+      return Promise.reject(new Error("runtime has been destroyed"));
+    }
+    if (this.entered) return Promise.resolve(true);
+    if (this.enterPromise) return this.enterPromise;
+    this.enterPromise = this.commitWorldEntry().finally(() => {
+      this.enterPromise = null;
+    });
+    return this.enterPromise;
+  }
+
+  private async commitWorldEntry(): Promise<boolean> {
+    const intent = this.pendingPlayEntryIntent;
+    if (intent) {
+      // GameSession delegates to the serialized, createSlotValidated-backed
+      // service. The URL command is retained until this operation succeeds.
+      this.playEntryIntentAppliedValue = await applyPlayEntryIntent(
+        this.session,
+        intent
+      );
+      if (this.playEntryIntentAppliedValue) {
+        this.pendingPlayEntryIntent = null;
+        this.resetAfterSessionChange();
+      }
+    }
+
+    if (this.playEntryIntentAppliedValue && intent?.kind === "new") {
+      this.message = notice("notice.slot.created", {
         name: NEW_PLAY_SLOT_NAME
       });
     } else {
-      const loadNotice = noticeForLoadStatus(loadStatus);
-      if (loadNotice) runtime.message = loadNotice;
+      const loadNotice = noticeForLoadStatus(this.preparedLoadStatus);
+      if (loadNotice) this.message = loadNotice;
     }
-    runtime.inputController.attach();
+
+    // Do not allow time spent reading the prologue to become the first frame's
+    // catch-up delta.
+    this.system.resetClockBaseline();
+    this.stopAudioGestureGate ??= listenForFirstAudioGesture(
+      window,
+      () => this.preferences.unlockAudio()
+    );
+    this.inputController.attach();
     const visualQaCapture = isVisualQaCaptureMode();
     if (visualQaCapture) {
-      runtime.message = runtime.system.togglePause();
+      this.message = this.system.togglePause();
       const focus = visualQaFocusPosition();
       if (focus) {
-        runtime.buildController.selectTool(
+        this.buildController.selectTool(
           operationSelection("inspect")
         );
-        runtime.message = runtime.inspection.inspect(
-          runtime.session.simulation,
+        this.message = this.inspection.inspect(
+          this.session.simulation,
           focus
         );
       }
     }
-    runtime.emit(true);
-    void runtime.refreshSlotFacts();
+    this.emit(true);
+    void this.refreshSlotFacts();
     if (visualQaCapture) {
-      markVisualQaReady(runtime.session.simulation.tick);
+      markVisualQaReady(this.session.simulation.tick);
     } else {
-      runtime.loop.start();
+      this.loop.start();
     }
-    return runtime;
+    this.entered = true;
+    return true;
   }
 
   getSelectedTool(): ToolSelection {
@@ -352,8 +445,8 @@ export class GameRuntime implements WorldInputActions {
     return this.preferences.keybindings;
   }
 
-  isBeltSelection(): boolean {
-    return this.buildController.isBeltSelection();
+  isContinuousPlacementSelection(): boolean {
+    return this.buildController.isContinuousPlacementSelection();
   }
 
   setHovered(position: GridPosition | null): void {
@@ -417,8 +510,16 @@ export class GameRuntime implements WorldInputActions {
     this.emit(true);
   }
 
+  recordTutorialAction(action: TutorialAction): boolean {
+    return this.session.simulation.recordTutorialAction(action);
+  }
+
   togglePause(): void {
+    const wasPaused = this.system.paused;
     this.message = this.system.togglePause();
+    if (!wasPaused && this.system.paused) {
+      this.loop.requestLifecycleSave();
+    }
     this.emit(true);
   }
 
@@ -525,17 +626,20 @@ export class GameRuntime implements WorldInputActions {
     this.emit(true);
   }
 
-  extendBelt(
+  extendContinuousPlacement(
     start: GridPosition,
     target: GridPosition
   ): GridPosition {
-    const result = this.buildController.extendBelt(start, target);
+    const result = this.buildController.extendContinuousPlacement(
+      start,
+      target
+    );
     this.applyBuildAction(result);
     return result.lastCell;
   }
 
-  isBelt(position: GridPosition): boolean {
-    return this.buildController.isBelt(position);
+  isContinuousPlacementBuilding(position: GridPosition): boolean {
+    return this.buildController.isContinuousPlacementBuilding(position);
   }
 
   handleVisibilityChange(): void {
@@ -579,13 +683,9 @@ export class GameRuntime implements WorldInputActions {
         this.inspection.focusedPosition,
       tutorialStepId: snapshot.tutorialStepId,
       civilizationSnapshot: civilization.snapshot,
-      // This is a presentation projection of the same authoritative query
-      // used by RuntimeView.civilization. Missing or non-Frontier state is A.
-      visualVariant:
-        civilization.snapshot?.activeEraId ===
-        MVP_CIVILIZATION_DEFINITION.transition.toEraId
-          ? "B"
-          : "A"
+      // Presentation consumes the exact authoritative era. Asset selection
+      // and missing-publication diagnostics remain renderer responsibilities.
+      headquartersEraId: civilization.snapshot?.activeEraId ?? null
     };
     this.renderer.render(frame);
   }
@@ -603,7 +703,10 @@ export class GameRuntime implements WorldInputActions {
   }
 
   destroy(): void {
-    this.stopAudioGestureGate();
+    if (this.destroyed) return;
+    this.destroyed = true;
+    this.stopAudioGestureGate?.();
+    this.stopAudioGestureGate = null;
     this.loop.stop();
     void this.session.close();
     this.inputController.detach();
@@ -745,12 +848,23 @@ export class GameRuntime implements WorldInputActions {
 
   setSystemPanelOpen(open: boolean): void {
     this.system.setPanelOpen(open);
+    if (open) this.loop.requestLifecycleSave();
     this.emit(true);
   }
 
   selectTechnology(technologyId: TechnologyId): TechnologyCommandResult | null {
     const result = this.session.simulation.executeTechnologyCommand({
       type: "technology.select",
+      technologyId
+    });
+    if (result?.ok === true) void this.save();
+    this.emit(true);
+    return result;
+  }
+
+  pauseTechnology(technologyId: TechnologyId): TechnologyCommandResult | null {
+    const result = this.session.simulation.executeTechnologyCommand({
+      type: "technology.pause",
       technologyId
     });
     if (result?.ok === true) void this.save();
@@ -797,23 +911,26 @@ export class GameRuntime implements WorldInputActions {
   }
 
   authorizeFrontierTransition(): RuntimeCivilizationCommandOutcome {
-    const result =
-      this.session.simulation.authorizeFrontierTransition();
+    return this.authorizeEraTransition(
+      MVP_CIVILIZATION_DEFINITION.transition.fromEraId,
+      MVP_CIVILIZATION_DEFINITION.transition.toEraId
+    );
+  }
+
+  authorizeEraTransition(
+    fromEraId: `era.${string}`,
+    toEraId: `era.${string}`
+  ): RuntimeCivilizationCommandOutcome {
+    const result = this.session.simulation.authorizeEraTransition(
+      fromEraId,
+      toEraId
+    );
     const snapshot = this.session.simulation.civilizationSnapshot();
     const events = this.consumeCivilizationEvents();
     const committed =
       result?.ok === true &&
       snapshot !== null &&
-      snapshot.activeEraId ===
-        MVP_CIVILIZATION_DEFINITION.transition.toEraId &&
-      MVP_CIVILIZATION_DEFINITION.transition.grantedCapabilityIds.every(
-        (capabilityId) =>
-          snapshot.grantedCapabilityIds.includes(capabilityId)
-      ) &&
-      MVP_CIVILIZATION_DEFINITION.transition.grantedObjectiveIds.every(
-        (objectiveId) =>
-          snapshot.activeObjectiveIds.includes(objectiveId)
-      );
+      snapshot.activeEraId === toEraId;
     this.civilizationLastCommandFailure =
       result?.ok === false
         ? result.reason
@@ -821,7 +938,12 @@ export class GameRuntime implements WorldInputActions {
           ? "civilization-unavailable"
           : null;
     if (committed) void this.save();
-    this.emit(true);
+    // Keep the command boundary free of synchronous Pixi work. The caller
+    // must be allowed to close the technology tree and mount the transition
+    // screen before the next RAF presents the new-era headquarters skin.
+    // Rendering immediately here used to let one presentation error abort the
+    // click handler and leave the whole shell looking frozen.
+    this.emit(false);
     return {
       result,
       snapshot,
@@ -873,6 +995,11 @@ export class GameRuntime implements WorldInputActions {
     }
     const events = this.session.simulation.drainEvents();
     this.consumeCivilizationEvents();
+    // Web projects current state from authoritative snapshots. These two
+    // transition journals have no Web consumer, so retaining them makes busy
+    // factories grow memory without bound as headquarters receipts arrive.
+    this.session.simulation.drainHeadquartersStockpileEvents();
+    this.session.simulation.drainTechnologyEvents();
     this.preferences.handleEvents(events);
 
     if (
@@ -1081,6 +1208,7 @@ export class GameRuntime implements WorldInputActions {
     this.achievementCompletionQueue.clear();
     this.sessionRevision += 1;
     this.assetProjectionCaches = { structure: null, dynamic: null };
+    this.minimapProjectionCache = null;
     this.worldOverviewCache = null;
     this.assetModuleProjection = CLOSED_ASSET_MODULE_PROJECTION;
   }
@@ -1096,6 +1224,8 @@ export class GameRuntime implements WorldInputActions {
     const snapshot = this.session.simulation.civilizationSnapshot();
     const requirements =
       this.session.simulation.civilizationRequirements();
+    const advancedTransition =
+      this.session.simulation.advancedEraTransitionSnapshot();
     const bridgeDiagnostics =
       this.session.simulation.civilizationBridgeDiagnostics();
     if (!snapshot || !requirements) {
@@ -1105,6 +1235,7 @@ export class GameRuntime implements WorldInputActions {
         scenario: null,
         snapshot: null,
         requirements: null,
+        advancedTransition: null,
         events: this.civilizationEvents,
         bridgeDiagnostics,
         firstFailure: this.civilizationLastCommandFailure
@@ -1134,6 +1265,7 @@ export class GameRuntime implements WorldInputActions {
       },
       snapshot,
       requirements,
+      advancedTransition,
       events: this.civilizationEvents,
       bridgeDiagnostics,
       firstFailure,
@@ -1155,56 +1287,66 @@ export class GameRuntime implements WorldInputActions {
         activeEraId: civicSnapshot?.activeEraId ?? null
       };
     }
-    const resourceKey = [
+    const projectionKey = [
       civicSnapshot.seed,
       world?.topologyVersion ?? "none",
       worldBounds.minX,
       worldBounds.maxX,
       worldBounds.minY,
       worldBounds.maxY,
-      ...(world?.exploration.revealAreas ?? []).flatMap(({ bounds }) => [
-        bounds.minX,
-        bounds.maxX,
-        bounds.minY,
-        bounds.maxY
-      ])
+      world?.exploration.revision ?? "no-exploration",
+      ...(world?.resourceNodes ?? []).flatMap(({ position, resourceNodeId }) => [
+        resourceNodeId,
+        position.x,
+        position.y
+      ]),
+      civicSnapshot.settlement.position.x,
+      civicSnapshot.settlement.position.y,
+      Number(civicSnapshot.settlement.established)
     ].join(":");
-    if (this.minimapResourceCache?.key !== resourceKey) {
-      this.minimapResourceCache = {
-        key: resourceKey,
-        resources: (world?.resourceNodes ?? []).map(({ position, resourceNodeId }) => ({
+    if (this.minimapProjectionCache?.key !== projectionKey) {
+      const exploration = world?.exploration ?? null;
+      const revealedAreas = (exploration?.revealAreas ?? []).map(
+        ({ bounds }) => ({ ...bounds })
+      );
+      this.minimapProjectionCache = {
+        key: projectionKey,
+        resources: (world?.resourceNodes ?? []).map(
+          ({ position, resourceNodeId }) => ({
+            position: { ...position },
+            resourceNodeId
+          })
+        ),
+        structures: buildings.filter(({ position }) =>
+          explorationPositionRevealed(position, exploration)
+        ).map(({ position, buildingId, kind, direction }) => ({
           position: { ...position },
-          resourceNodeId
-        }))
+          buildingId,
+          kind: kind === "belt"
+            ? "transport" as const
+            : "building" as const,
+          direction
+        })),
+        revealedAreas,
+        outpost: explorationPositionRevealed(
+          civicSnapshot.settlement.position,
+          exploration
+        )
+          ? { ...civicSnapshot.settlement.position }
+          : null
       };
     }
-    const revealedAreas = (world?.exploration.revealAreas ?? []).map(
-      ({ bounds }) => ({ ...bounds })
-    );
-    const structures = buildings.filter(({ position }) =>
-      revealedAreas.some((bounds) => positionInsideBounds(position, bounds))
-    ).map(
-      ({ position, buildingId, kind, direction }) => ({
-        position: { ...position },
-        buildingId,
-        kind: kind === "belt" ? "transport" as const : "building" as const,
-        direction
-      })
-    );
+    const projection = this.minimapProjectionCache;
     return {
       status: "available",
       activeEraId: civicSnapshot.activeEraId,
       worldBounds: { ...worldBounds },
       viewportBounds: { ...this.renderer.visibleWorldBounds() },
-      resources: this.minimapResourceCache.resources,
-      structures,
-      revealedAreas,
+      resources: projection.resources,
+      structures: projection.structures,
+      revealedAreas: projection.revealedAreas,
       headquarters: { ...civicSnapshot.headquarters.position },
-      outpost: revealedAreas.some((bounds) =>
-        positionInsideBounds(civicSnapshot.settlement.position, bounds)
-      )
-        ? { ...civicSnapshot.settlement.position }
-        : null
+      outpost: projection.outpost
     };
   }
 
@@ -1436,6 +1578,23 @@ function positionInsideBounds(
 ): boolean {
   return position.x >= bounds.minX && position.x <= bounds.maxX &&
     position.y >= bounds.minY && position.y <= bounds.maxY;
+}
+
+function explorationPositionRevealed(
+  position: GridPosition,
+  exploration: WorldExplorationSnapshot | null
+): boolean {
+  if (!exploration) return false;
+  const grid = exploration.grid;
+  if (!grid) {
+    return exploration.revealAreas.some(({ bounds }) =>
+      positionInsideBounds(position, bounds)
+    );
+  }
+  if (!positionInsideBounds(position, grid.bounds)) return false;
+  const index = (position.y - grid.bounds.minY) * grid.width +
+    position.x - grid.bounds.minX;
+  return grid.revealedCells[index] === 1;
 }
 
 function samePosition(

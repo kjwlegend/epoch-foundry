@@ -75,7 +75,9 @@ function tutorialLineSave(): SaveGame {
     SIMULATION_CONTENT
   );
   place(simulation, "building.extractor", -6, 0, 1);
-  for (let x = -5; x <= -1; x += 1) {
+  // The authoritative 3x3 headquarters footprint occupies x=-1..1.
+  // Keep this deterministic tutorial line outside that protected footprint.
+  for (let x = -5; x <= -2; x += 1) {
     place(simulation, "building.belt", x, 0, 1);
   }
   simulation.tickSteps(100);

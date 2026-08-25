@@ -235,7 +235,8 @@
 }
 
 .civilization-chronicle-minimap__fog {
-  fill: rgba(24, 27, 25, 0.9);
+  fill: #171a18;
+  fill-opacity: 0.9;
 }
 
 .civilization-chronicle-minimap__viewport {

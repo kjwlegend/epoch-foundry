@@ -5,7 +5,7 @@ import {
 } from "../src/bootstrap/play-entry-intent";
 
 describe("/play entry intent", () => {
-  it("accepts only a new intent on the playable route", () => {
+  it("accepts new and continue intents only on the playable route", () => {
     expect(
       readPlayEntryIntent({
         pathname: "/play",
@@ -23,6 +23,12 @@ describe("/play entry intent", () => {
       readPlayEntryIntent({
         pathname: "/play",
         search: "?intent=continue"
+      })
+    ).toEqual({ kind: "continue" });
+    expect(
+      readPlayEntryIntent({
+        pathname: "/play",
+        search: "?intent=manage"
       })
     ).toBeNull();
   });

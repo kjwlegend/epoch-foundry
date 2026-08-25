@@ -1,6 +1,8 @@
 import type { SimulationContent } from "@fluxloom/sim";
 import type { ContentCatalog } from "./content-model";
 
+const DEFAULT_PLACEABLE_EXPLORATION_REVEAL_RADIUS_CELLS = 1;
+
 export function projectSimulationContent(
   catalog: ContentCatalog,
   rulesetVersion: string
@@ -79,7 +81,12 @@ export function projectSimulationContent(
           ? { lightingProfileId: lightingCarrier.profileId }
           : {}),
         ...(explorationRevealRadiusCells === undefined
-          ? {}
+          ? placeable
+            ? {
+                explorationRevealRadiusCells:
+                  DEFAULT_PLACEABLE_EXPLORATION_REVEAL_RADIUS_CELLS
+              }
+            : {}
           : { explorationRevealRadiusCells }),
         supportedRecipeIds,
         ...(buildCost

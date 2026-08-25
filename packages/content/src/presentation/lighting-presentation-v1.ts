@@ -1,6 +1,6 @@
 import {
-  MVP_CIVILIZATION_DEFINITION
-} from "../mvp/fireseed-frontier-mvp-content";
+  CURRENT_PLAYER_CIVILIZATION_DEFINITION as MVP_CIVILIZATION_DEFINITION
+} from "../runtime/current-player-content";
 import type { SolarCalendarPhaseId } from "./solar-calendar-v1";
 
 export type LightingProfileId =

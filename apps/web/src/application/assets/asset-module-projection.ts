@@ -171,7 +171,7 @@ export async function projectAssetModule(
       columns: capabilityMap({
         identity: true,
         category: true,
-        era: false,
+        era: true,
         inventory: headquartersInventoryAvailable,
         "network-holding": true,
         "headquarters-delivery-rate": true,
@@ -308,6 +308,7 @@ function projectMaterials(
     "headquartersStockpileSnapshot"
   );
   return input.content.items.map((item, catalogIndex): AssetMaterialRecord => {
+      const eraTag = materialEraTag(item.tags);
       const locations = heldByItem.get(item.id) ?? [];
       const relatedRecipes = input.content.recipes.filter((recipe) =>
         [...recipe.input, ...recipe.output].some((stack) => stack.itemId === item.id)
@@ -343,7 +344,9 @@ function projectMaterials(
         category: item.tags[0]
           ? availableFact(item.tags[0], contentSource)
           : unavailableFact("not-modeled", contentSource),
-        era: unavailableFact("not-modeled", contentSource),
+        era: eraTag
+          ? availableFact(eraTag, contentSource)
+          : unavailableFact("not-modeled", contentSource),
         headquartersStockpile: stockpileBalance
           ? availableFact({
               onHand: stockpileBalance.onHand,
@@ -470,10 +473,17 @@ function projectMaterialTaxonomy(
         material.tags.status === "available" && material.tags.value.includes(tag)
       ).length, source),
       available: availableFact(true, source)
-    })),
-    { id: "era", count: unavailableFact("not-modeled", source),
-      available: unavailableFact("not-modeled", source) }
+    }))
   ];
+}
+
+const MATERIAL_ERA_TAGS = new Set([
+  "fireseed", "frontier", "steam", "electric",
+  "automation", "planetary", "starseed"
+]);
+
+function materialEraTag(tags: readonly string[]): string | null {
+  return tags.find((tag) => MATERIAL_ERA_TAGS.has(tag)) ?? null;
 }
 
 function projectLineTaxonomy(

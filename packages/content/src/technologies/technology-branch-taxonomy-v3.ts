@@ -3,6 +3,10 @@ import type {
   TechnologyEraId,
   TechnologyId
 } from "@fluxloom/sim";
+import {
+  isCurrentEraId,
+  type CurrentEraId
+} from "../catalog/era-registry";
 
 export const TECHNOLOGY_BRANCH_TAXONOMY_V3_SHA256 =
   "2e5cd36437a75f471e72351a9e10179b3879a9965aaf7befe688556053c1871e";
@@ -27,14 +31,7 @@ export const TECHNOLOGY_BRANCH_LABELS_V3 = Object.freeze({
   Record<TechnologyBranchId, Readonly<{ "zh-CN": string; en: string }>>
 >);
 
-export type CurrentTechnologyEraId =
-  | "era.fireseed"
-  | "era.frontier"
-  | "era.steam"
-  | "era.electric"
-  | "era.automation"
-  | "era.planetary"
-  | "era.starseed";
+export type CurrentTechnologyEraId = CurrentEraId;
 
 export interface TechnologyEraBranchPolicy {
   readonly schemaVersion: 1;
@@ -53,6 +50,9 @@ const FIRESEED_BRANCH_IDS = Object.freeze([
   "logistics",
   "research"
 ] as const satisfies readonly TechnologyBranchId[]);
+const NO_BRANCH_IDS = Object.freeze(
+  [] as const satisfies readonly TechnologyBranchId[]
+);
 
 /** Root-public branch availability. Web must not infer lanes from node names. */
 export const TECHNOLOGY_ERA_BRANCH_POLICY_V3: TechnologyEraBranchPolicy =
@@ -149,7 +149,7 @@ export function isRetiredTechnologyV3(technologyId: TechnologyId): boolean {
 export function eraBranchIdsV3(
   eraId: TechnologyEraId
 ): readonly TechnologyBranchId[] {
-  return TECHNOLOGY_ERA_BRANCH_POLICY_V3.branchIdsByEra[
-    eraId as CurrentTechnologyEraId
-  ] ?? Object.freeze([]);
+  return isCurrentEraId(eraId)
+    ? TECHNOLOGY_ERA_BRANCH_POLICY_V3.branchIdsByEra[eraId]
+    : NO_BRANCH_IDS;
 }

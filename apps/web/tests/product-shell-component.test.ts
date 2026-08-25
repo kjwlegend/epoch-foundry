@@ -25,24 +25,30 @@ describe("public ProductShell component", () => {
     expect(text).toContain("Discord");
     expect(text).toContain("QQ 群");
     expect(text).toContain("微信群");
-    expect(text).toContain("v0.1.1");
+    expect(text).toContain("v0.1.2");
     expect(text).toContain("播放 BGM");
-    expect(text).toContain("从一簇火种，铺开一条文明生产线");
+    expect(text).toContain("从一簇火种开始，建造属于你的文明");
     expect(text).toContain("版本更新日志");
-    expect(text).toContain("科技树结构升级");
-    expect(text).toContain("六条成长路径");
-    expect(text).toContain("火种时代无战斗线");
-    expect(text).toContain("文明工厂基础");
-    expect(text).toContain("开始 v0.1.1");
+    expect(text).toContain("工厂更顺滑，世界更清晰");
+    expect(text).toContain("经营越久，依然流畅");
+    expect(text).toContain("地图边界一目了然");
+    expect(text).toContain("文明成长有了新的方向");
+    expect(text).toContain("更丰富的科技方向");
+    expect(text).toContain("火种时代专注建设");
+    expect(text).toContain("第一簇文明之火");
+    expect(text).toContain("开始 v0.1.2");
     expect(
       elements.filter((element) => "data-homepage-release-feature" in element.props)
-    ).toHaveLength(8);
+    ).toHaveLength(12);
     expect(
       elements.filter((element) => "data-homepage-release-entry" in element.props)
-    ).toHaveLength(2);
+    ).toHaveLength(3);
     expect(elements.some((element) => element.type === "h2")).toBe(true);
     expect(elements.some((element) => element.type === "h3")).toBe(true);
-    expect(text).not.toMatch(
+    const firstScreenPanel = elements.find(
+      (element) => element.props["data-homepage-centered-panel"] === "true"
+    );
+    expect(collectText(firstScreenPanel)).not.toMatch(
       /当前试玩|V5\s*目标|V5\s*概念画面|加入玩家社区|群链接整理中/i
     );
     const brandLogo = elements.find(
@@ -55,7 +61,7 @@ describe("public ProductShell component", () => {
     expect(brandLogo?.props.height).toBe("375");
   });
 
-  it("renders two new-game CTAs plus a local community jump", () => {
+  it("renders three continue-latest CTAs plus a local community jump", () => {
     const actions: ProductShellAction[] = [];
     const vnode = ProductShell({
       location: { search: "?ref=campaign&lang=zh", hash: "#cta" },
@@ -69,24 +75,28 @@ describe("public ProductShell component", () => {
       (element) => element.props["data-homepage-action"] === "community"
     );
 
-    expect(playLinks).toHaveLength(2);
+    expect(playLinks).toHaveLength(3);
     expect(
       playLinks.map((link) => link.props["data-product-shell-action"])
-    ).toEqual(["new", "new"]);
+    ).toEqual(["continue", "continue", "continue"]);
     expect(playLinks.map((link) => link.props.href)).toEqual([
-      "/play?ref=campaign&lang=zh&intent=new#cta",
-      "/play?ref=campaign&lang=zh&intent=new#cta"
+      "/play?ref=campaign&lang=zh&intent=continue#cta",
+      "/play?ref=campaign&lang=zh&intent=continue#cta",
+      "/play?ref=campaign&lang=zh&intent=continue#cta"
     ]);
     expect(communityLink?.props.href).toBe("#game-community");
 
     const demo = playLinks[0];
     const release = playLinks[1];
-    if (!demo || !release) throw new Error("Expected both new-game CTAs");
+    const final = playLinks[2];
+    if (!demo || !release || !final) throw new Error("Expected all play CTAs");
     (demo.props.onClick as () => void)();
     (release.props.onClick as () => void)();
+    (final.props.onClick as () => void)();
     expect(actions).toEqual([
-      { kind: "new", label: "试玩 Demo" },
-      { kind: "new", label: "开始 v0.1.1" }
+      { kind: "continue", label: "试玩 Demo" },
+      { kind: "continue", label: "开始 v0.1.2" },
+      { kind: "continue", label: "开始 v0.1.2" }
     ]);
   });
 
@@ -123,9 +133,15 @@ describe("public ProductShell component", () => {
     expect(text).toContain("Build the factory. Advance the eras.");
     expect(text).toContain("Play BGM");
     expect(text).toContain("Version changelog");
-    expect(text).toContain("Technology-tree structure update");
-    expect(text).toContain("Start v0.1.1");
-    expect(text).not.toMatch(/Current demo|V5 target|V5 concept frame/i);
+    expect(text).toContain("A smoother factory and a clearer world");
+    expect(text).toContain("New paths for civilization");
+    expect(text).toContain("Start v0.1.2");
+    const firstScreenPanel = collectElements(vnode).find(
+      (element) => element.props["data-homepage-centered-panel"] === "true"
+    );
+    expect(collectText(firstScreenPanel)).not.toMatch(
+      /Current demo|V5 target|V5 concept frame/i
+    );
   });
 });
 

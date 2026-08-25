@@ -1,0 +1,908 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "site.homepage-v0.1.2-longform-v1",
+  "mediaStatus": "site-only-runtime-independent",
+  "sourceAuthority": {
+    "path": "project-internal/outputs/ag06-homepage-visual-reference-20260819/asset-map.json",
+    "sha256": "b208528a5b2123af1b5bdc77bb73315fae6a4964730764c689864bfa8c0871dd",
+    "packetId": "ag06-homepage-visual-reference-20260819"
+  },
+  "policies": {
+    "gameplayAtlasLoadedByHomepage": false,
+    "firstScreenModified": false,
+    "belowFoldLoading": "lazy",
+    "reviewOnlyInputsPublished": false,
+    "woodPlankConflict": "fail-closed"
+  },
+  "records": [
+    {
+      "slot": "core.source-forest",
+      "stableAssetId": "asset.world.resource-node.forest",
+      "contentId": "resource-node.forest",
+      "source": {
+        "manifest": "assets/manifests/v5-fireseed-native-resource-design-v1.json",
+        "manifestSha256": "a0a1628705b6defafe4caa882b5c9aad58ca932d573fd956b232e454bef81942",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-nodes/body@2x.png",
+        "atlasRect": [
+          8,
+          8,
+          224,
+          224
+        ],
+        "frameSha256": "272ec60381acf909a4313d70b62e4851f0c1b6b06ab51d585658a42125eb7370"
+      },
+      "transform": {
+        "crop": "224x224+8+8",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "core-source-forest@1x.webp",
+          "sha256": "ebffbb4a1e499abdc3a968a11a62a41e9b601ea5875b8380339b93d8b62f11ea"
+        },
+        "twoX": {
+          "file": "core-source-forest@2x.webp",
+          "sha256": "ba4c5c2424d244af981c0ba00203510102738e76f99af9aa774afae25a751e42"
+        }
+      },
+      "alt": {
+        "zhCN": "火种时代的森林资源节点",
+        "en": "A Fireseed-era forest resource node"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "era.01-fireseed",
+      "stableAssetId": "asset.building.facility.research-core",
+      "contentId": "building.hub",
+      "source": {
+        "manifest": "assets/manifests/v5-fireseed-building-identities-v1.json",
+        "manifestSha256": "78afcbc5e6b44b3170542707c19b599d90b470c3a41f802560d0fe48f8c1f136",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/world/body@2x.png",
+        "atlasRect": [
+          8,
+          360,
+          336,
+          336
+        ],
+        "frameSha256": "1691845559214cc6e01205cca30491ec0d03d5631b3015b66a5d57c24840244a"
+      },
+      "transform": {
+        "crop": "336x336+8+360",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "era-01-fireseed@1x.webp",
+          "sha256": "c764ee131ebb2c1434cbab74c4da1dcb1c8148e0b247dca676af010f984e965f"
+        },
+        "twoX": {
+          "file": "era-01-fireseed@2x.webp",
+          "sha256": "f3428c3719ec26b41447151400a56241a17b02159c54770ded59025adbc9fb1a"
+        }
+      },
+      "alt": {
+        "zhCN": "火种时代研究核心",
+        "en": "Fireseed-era research core"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "era.02-frontier",
+      "stableAssetId": "asset.building.frontier.frontier-civic-hall.catalog-thumbnail",
+      "contentId": "building.frontier.frontier-civic-hall",
+      "source": {
+        "manifest": "assets/manifests/v5-frontier-building-identities-v1.json",
+        "manifestSha256": "cd856c4a63c05cd33f7758e6774edb9233db41d634e4fa838b86c00235c5f7b9",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-frontier-building-identities-v1/catalog-thumbnails/body@2x.png",
+        "atlasRect": [
+          56,
+          792,
+          256,
+          256
+        ],
+        "frameSha256": "8e2d83fdda031b6ad6a7f9d4dd12d9640ce252c5b5652d97c19f98bc6eb3884a"
+      },
+      "transform": {
+        "crop": "256x256+56+792",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "era-02-frontier@1x.webp",
+          "sha256": "3a1dd6d0f4e3cbdcd7a5052ddfcc8fe6087559d4c0a86396c31cd13f133fc876"
+        },
+        "twoX": {
+          "file": "era-02-frontier@2x.webp",
+          "sha256": "8a08ff653456aae47e0e63b5647d1ad6b17d33fbdf40b8c20fbd6ef32693e529"
+        }
+      },
+      "alt": {
+        "zhCN": "拓荒时代议事厅",
+        "en": "Frontier-era civic hall"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "era.03-steam",
+      "stableAssetId": "asset.building.steam.steam-power-house.catalog-thumbnail",
+      "contentId": "building.steam.steam-power-house",
+      "source": {
+        "manifest": "assets/manifests/v5-steam-building-identities-v1.json",
+        "manifestSha256": "f0451ba491b081c4e548b40de4f5d4b943c06685b505558fd3a5219719577585",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-steam-building-identities-v1/catalog-thumbnails/body@2x.png",
+        "atlasRect": [
+          1160,
+          424,
+          256,
+          256
+        ],
+        "frameSha256": "1eb0513bee5f0eb918529af56c8371b3dc4242546dc05e2441abbe7a26b8fbe6"
+      },
+      "transform": {
+        "crop": "256x256+1160+424",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "era-03-steam@1x.webp",
+          "sha256": "a3158cebd571a390af6ce9ad2d091014ac23173e98611ebd6bda923c4811bebd"
+        },
+        "twoX": {
+          "file": "era-03-steam@2x.webp",
+          "sha256": "cf2828fe4948e49c35f0bb665538b4aad100ad7e61330dbe62762921c3b43b76"
+        }
+      },
+      "alt": {
+        "zhCN": "蒸汽时代动力厅",
+        "en": "Steam-era power house"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "era.04-electric",
+      "stableAssetId": "asset.building.electric.electrification-hall.catalog-thumbnail",
+      "contentId": "building.electric.electrification-hall",
+      "source": {
+        "manifest": "assets/manifests/v5-electric-building-identities-v1.json",
+        "manifestSha256": "f9e3f7ecaa7d9641d2067b5ef4a600bf8ec4f2e725a3e463f8f0e567bcaba1e7",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-electric-building-identities-v1/catalog-thumbnails/body@2x.png",
+        "atlasRect": [
+          1528,
+          424,
+          256,
+          256
+        ],
+        "frameSha256": "6232513a646b6bd89eced51fbc0afc3013ed17a86c785c6b5cb22669f307b4fb"
+      },
+      "transform": {
+        "crop": "256x256+1528+424",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "era-04-electric@1x.webp",
+          "sha256": "63eaab024026ea28fb052220fdd605bdd5ff2c4f457620337e7ee8bd6ba80b70"
+        },
+        "twoX": {
+          "file": "era-04-electric@2x.webp",
+          "sha256": "429ab3666e6255976c9f8f2834ffb3203a42302f0c42361f6bab55adbe1441ed"
+        }
+      },
+      "alt": {
+        "zhCN": "电气时代电气化大厅",
+        "en": "Electric-era electrification hall"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "era.05-automation",
+      "stableAssetId": "asset.building.automation.autonomy-command.catalog-thumbnail",
+      "contentId": "building.automation.autonomy-command",
+      "source": {
+        "manifest": "assets/manifests/v5-automation-building-identities-v1.json",
+        "manifestSha256": "178d77a1e3f44d170bf32967c70d73782c78f6ca63ca606cbbeb106416f010a0",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-automation-building-identities-v1/catalog-thumbnails/body@2x.png",
+        "atlasRect": [
+          1160,
+          424,
+          256,
+          256
+        ],
+        "frameSha256": "bc8aa0d71f2ee3570a76d44edaae8ed63d02c658b3960c285981e868643ac3c0"
+      },
+      "transform": {
+        "crop": "256x256+1160+424",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "era-05-automation@1x.webp",
+          "sha256": "cda62730369b6e64ca3d57f11950d83e1c7e956ee25ece5f5a0def135e9662f9"
+        },
+        "twoX": {
+          "file": "era-05-automation@2x.webp",
+          "sha256": "cd88b3905f40022c17da9ce9d097ed9c49b224a754df48b31914e238c110b195"
+        }
+      },
+      "alt": {
+        "zhCN": "自动化时代自治指挥站",
+        "en": "Automation-era autonomy command"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "era.06-planetary",
+      "stableAssetId": "asset.building.planetary.orbital-yard.catalog-thumbnail",
+      "contentId": "building.planetary.orbital-yard",
+      "source": {
+        "manifest": "assets/manifests/v5-planetary-building-identities-v1.json",
+        "manifestSha256": "0dd13e131f4b85002bccde876a0f4297db937bae8ed878e545d2427c318edb52",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-planetary-building-identities-v1/catalog-thumbnails/body@2x.png",
+        "atlasRect": [
+          216,
+          424,
+          192,
+          192
+        ],
+        "frameSha256": "a9e2520a2022026fc3ae0915df8536901e6a3a1497b8c0cf65de57158f4f7f65"
+      },
+      "transform": {
+        "crop": "192x192+216+424",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "era-06-planetary@1x.webp",
+          "sha256": "34cda7bc8aed89b98c977db6ef119def324d2ea6801ccc3890d1a3faa4906dfe"
+        },
+        "twoX": {
+          "file": "era-06-planetary@2x.webp",
+          "sha256": "0441158f653a2589902a91864b84a57d919c491218bac114b6bc693de06cc6fb"
+        }
+      },
+      "alt": {
+        "zhCN": "行星时代轨道工场",
+        "en": "Planetary-era orbital yard"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "era.07-starseed",
+      "stableAssetId": "asset.building.starseed.ark-module-dock.catalog-thumbnail",
+      "contentId": "building.starseed.ark-module-dock",
+      "source": {
+        "manifest": "assets/manifests/v5-starseed-building-identities-v1.json",
+        "manifestSha256": "28d546c56b2f3fa17d06b3a0c3df0fbdf92ebcd6c2dce453eac341b27e779c5b",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-starseed-building-identities-v1/catalog-thumbnails/body@2x.png",
+        "atlasRect": [
+          216,
+          216,
+          192,
+          192
+        ],
+        "frameSha256": "1ac9d6cdb586dd222cac4f017b990a11436272cf9dd8caa0b30418924e488b52"
+      },
+      "transform": {
+        "crop": "192x192+216+216",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "era-07-starseed@1x.webp",
+          "sha256": "7abf855af119f0603e3c6fbd1b2af27bfcb84b1fa08d4e5a9b83789072a362a8"
+        },
+        "twoX": {
+          "file": "era-07-starseed@2x.webp",
+          "sha256": "fda4064abb947d57b6605b37a2a3a2ab15a8a818f5504f41092e409f7f0fbbd7"
+        }
+      },
+      "alt": {
+        "zhCN": "星种时代方舟模块坞",
+        "en": "Starseed-era ark module dock"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "resource.fireseed",
+      "stableAssetId": "asset.world.resource-node.fireseed.river-clay",
+      "contentId": "resource-node.fireseed.river-clay",
+      "source": {
+        "manifest": "assets/manifests/v5-fireseed-native-resource-design-v1.json",
+        "manifestSha256": "a0a1628705b6defafe4caa882b5c9aad58ca932d573fd956b232e454bef81942",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-fireseed-native-resource-design-v1/world-nodes/body@2x.png",
+        "atlasRect": [
+          488,
+          8,
+          224,
+          224
+        ],
+        "frameSha256": "6285f817ac45a1926a9e49f485341caf0cd1166fdb7f8e438c902eca063f6576"
+      },
+      "transform": {
+        "crop": "224x224+488+8",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "resource-fireseed@1x.webp",
+          "sha256": "de6e2733c57bd7900f6a733f89359004715a31fa630390325f8e44ef2bf7bec9"
+        },
+        "twoX": {
+          "file": "resource-fireseed@2x.webp",
+          "sha256": "ee3beeb3832a94a233114884ff61e9d1e9dd629b3b63a4b05b0f334246d9f311"
+        }
+      },
+      "alt": {
+        "zhCN": "火种时代河床黏土资源",
+        "en": "Fireseed-era river clay resource"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "resource.frontier",
+      "stableAssetId": "asset.world.resource-node.frontier.quartz-sand",
+      "contentId": "resource-node.frontier.quartz-sand",
+      "source": {
+        "manifest": "assets/manifests/v5-frontier-native-resource-design-v1.json",
+        "manifestSha256": "ac72a5f4cc9463c85921aa4f9ca667ced901be5530efcfd38a0bf192eadaa8bb",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-frontier-native-resource-design-v1/world-nodes/body@2x.png",
+        "atlasRect": [
+          488,
+          8,
+          224,
+          224
+        ],
+        "frameSha256": "5e34a82fabf6b18f8bbc1d1edac589bab5c939ff28542d44ddae4a1ccfd822fb"
+      },
+      "transform": {
+        "crop": "224x224+488+8",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "resource-frontier@1x.webp",
+          "sha256": "4e790bf24471b9b010ab4a0fd4759e2463726c2c34e1d531758dd017ec8a7da4"
+        },
+        "twoX": {
+          "file": "resource-frontier@2x.webp",
+          "sha256": "7a9318b68aa67659476a461bc2362031e91692d3d2c0e97df592f3fee136d33a"
+        }
+      },
+      "alt": {
+        "zhCN": "拓荒时代石英砂资源",
+        "en": "Frontier-era quartz sand resource"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "resource.steam",
+      "stableAssetId": "asset.world.resource-node.steam.graphite",
+      "contentId": "resource-node.steam.graphite",
+      "source": {
+        "manifest": "assets/manifests/v5-steam-native-resource-design-v1.json",
+        "manifestSha256": "77d37f723f1aeb06ae9aa7b17f17aeae08bbdf6c153cac70fcefb106503f370b",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-steam-native-resource-design-v1/body/body@2x.png",
+        "atlasRect": [
+          136,
+          8,
+          112,
+          112
+        ],
+        "frameSha256": "bc6a243ebdf355904747712bc3fd28f51e580932d1854045677ca1831a88a30a"
+      },
+      "transform": {
+        "crop": "112x112+136+8",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "resource-steam@1x.webp",
+          "sha256": "171da8080b3ec3d754a8e583e21d60d2c909b0ae66b632f325007836e6ac236f"
+        },
+        "twoX": {
+          "file": "resource-steam@2x.webp",
+          "sha256": "27ee7c3360327d261cfd1079e646d8abc36836cb89f811e45710eedd3cc671ff"
+        }
+      },
+      "alt": {
+        "zhCN": "蒸汽时代石墨资源",
+        "en": "Steam-era graphite resource"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "resource.electric",
+      "stableAssetId": "asset.world.resource-node.electric.quartz-crystal",
+      "contentId": "resource-node.electric.quartz-crystal",
+      "source": {
+        "manifest": "assets/manifests/v5-electric-native-resource-design-v1.json",
+        "manifestSha256": "67f6a434ff8c12af6f6ec9c0fae865c4ba1ba7bcff3f340ebbeeeb2ea8ac3fc4",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-electric-native-resource-design-v1/body/body@2x.png",
+        "atlasRect": [
+          520,
+          8,
+          112,
+          112
+        ],
+        "frameSha256": "d7105ff57e8cbd753494a9a00f5fec68266b30b1a828080f0ae47c6bb2dde2b7"
+      },
+      "transform": {
+        "crop": "112x112+520+8",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "resource-electric@1x.webp",
+          "sha256": "2682bf277f333bfb4439d6e76c5d81fd65e76989c591b89eacab0879b84da4a8"
+        },
+        "twoX": {
+          "file": "resource-electric@2x.webp",
+          "sha256": "55f9d20fbeb803eeaac84cf4dd8d644d8f3cfff3561b8e47dcf28537627d4a6c"
+        }
+      },
+      "alt": {
+        "zhCN": "电气时代石英晶体资源",
+        "en": "Electric-era quartz crystal resource"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "resource.automation",
+      "stableAssetId": "asset.world.resource-node.automation.optical-crystal.body",
+      "contentId": "resource-node.automation.optical-crystal",
+      "source": {
+        "manifest": "assets/manifests/v5-automation-native-resource-design-v1.json",
+        "manifestSha256": "713461c3f922ea2af7c78fef64f7ff0b40f951f81f565011c3eec639e65fa647",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-automation-native-resource-design-v1/body/body@2x.png",
+        "atlasRect": [
+          392,
+          8,
+          112,
+          112
+        ],
+        "frameSha256": "18ec72284aaf9a0ca8f703bada509456765386d5b12f76e2fb4a35631f873581"
+      },
+      "transform": {
+        "crop": "112x112+392+8",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "resource-automation@1x.webp",
+          "sha256": "0714f705d91aa8ffdbffc83a294e45684aee2d8dc862d1b71ef7a035a50fdebc"
+        },
+        "twoX": {
+          "file": "resource-automation@2x.webp",
+          "sha256": "2c8d5f075423f0d9f8407c042d6a6627832d7c593fda456cd09c580149c44fa3"
+        }
+      },
+      "alt": {
+        "zhCN": "自动化时代光学晶体资源",
+        "en": "Automation-era optical crystal resource"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "resource.planetary",
+      "stableAssetId": "asset.world.resource-node.planetary.algae-biomass.body",
+      "contentId": "resource-node.planetary.algae-biomass",
+      "source": {
+        "manifest": "assets/manifests/v5-planetary-native-resource-nodes-v1.json",
+        "manifestSha256": "c931adad702c71ab3e804aa670095efcab5381e7f8964bd6c1b8ebf9519fccc9",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-planetary-native-resource-nodes-v1/body/body@2x.png",
+        "atlasRect": [
+          8,
+          8,
+          112,
+          112
+        ],
+        "frameSha256": "8a53ca91c38cb003496d17020e473654a8c5e36f71f497198aa628dc73521c7a"
+      },
+      "transform": {
+        "crop": "112x112+8+8",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "resource-planetary@1x.webp",
+          "sha256": "61f3feb9b740af700005239bcb684f3ad096d8756442364f5e0b0d8d8f506426"
+        },
+        "twoX": {
+          "file": "resource-planetary@2x.webp",
+          "sha256": "94b59e749526115f04ed773651b8a487d20f9ca6b4812c2cde47868da0296491"
+        }
+      },
+      "alt": {
+        "zhCN": "行星时代藻类生物质资源",
+        "en": "Planetary-era algae biomass resource"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "resource.starseed",
+      "stableAssetId": "asset.world.resource-node.starseed.stellar-ice.body",
+      "contentId": "resource-node.starseed.stellar-ice",
+      "source": {
+        "manifest": "assets/manifests/v5-starseed-native-resource-nodes-v1.json",
+        "manifestSha256": "5fabfd6e24dc0ca6cb7e0e9cb2fe1f5c78eabe17f40dde31873e8b8e427085aa",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-starseed-native-resource-nodes-v1/body/body@2x.png",
+        "atlasRect": [
+          392,
+          8,
+          112,
+          112
+        ],
+        "frameSha256": "211ee85fa00f0cda1e0bcfc2bbe717556c3fdca1f245e1959fc9d6e7d9f7adf9"
+      },
+      "transform": {
+        "crop": "112x112+392+8",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "resource-starseed@1x.webp",
+          "sha256": "ba64c87e4ce5744bcd976bf23c8eb8856add7491d171f562ce242639f7acd0ef"
+        },
+        "twoX": {
+          "file": "resource-starseed@2x.webp",
+          "sha256": "d97fe20907e497aa9b0c10aa48fecd5b26f406a8c78ada39d06f5af8c0e3d4c4"
+        }
+      },
+      "alt": {
+        "zhCN": "星种时代恒星冰资源",
+        "en": "Starseed-era stellar ice resource"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "material.frontier",
+      "stableAssetId": "asset.item.frontier.structural-frame.icon",
+      "contentId": "item.frontier.structural-frame",
+      "source": {
+        "manifest": "assets/manifests/v5-frontier-material-items-v1.json",
+        "manifestSha256": "e1f865fe0911ae7ee26e9d98d2f1f7ecc9f996f4bb38801ebff465ff9485b5b7",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-frontier-material-items-v1/compact-icons/body@2x.png",
+        "atlasRect": [
+          680,
+          8,
+          96,
+          96
+        ],
+        "frameSha256": "c9748ece3d084a071fcf62031f633f1a28e5fd49f93657494365c99a2f0cd61a"
+      },
+      "transform": {
+        "crop": "96x96+680+8",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "material-frontier@1x.webp",
+          "sha256": "0ceeff3e71d26d822fdb0bebb37505c0da7583b12b1672af749bf500491da7c8"
+        },
+        "twoX": {
+          "file": "material-frontier@2x.webp",
+          "sha256": "2c22fdc599e7680398d63329ae0ffbce5e32d9bb8b2dc991c9b644214cef6b85"
+        }
+      },
+      "alt": {
+        "zhCN": "拓荒时代结构框架",
+        "en": "Frontier-era structural frame"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "material.steam",
+      "stableAssetId": "asset.item.steam.steam-engine-core.icon",
+      "contentId": "item.steam.steam-engine-core",
+      "source": {
+        "manifest": "assets/manifests/v5-steam-material-items-v1.json",
+        "manifestSha256": "53a89a510c535f8b707ccb65b416af579d01af20f59210d504f2375929a89474",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-steam-material-items-v1/compact-icons/body@2x.png",
+        "atlasRect": [
+          120,
+          120,
+          96,
+          96
+        ],
+        "frameSha256": "2147e0983cf72c3eb949ab00a5e817af4f162728c0806de1d970935fe573135d"
+      },
+      "transform": {
+        "crop": "96x96+120+120",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "material-steam@1x.webp",
+          "sha256": "56ab309a21414636c0f2ab942d53098da961677d53e13a32056361184860d80d"
+        },
+        "twoX": {
+          "file": "material-steam@2x.webp",
+          "sha256": "0ddcfd0282355d54837ccac50002b1bdad31d63141fd6a670eaf08c2b7535f37"
+        }
+      },
+      "alt": {
+        "zhCN": "蒸汽时代蒸汽机芯",
+        "en": "Steam-era engine core"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "material.electric",
+      "stableAssetId": "asset.item.electric.power-unit.icon",
+      "contentId": "item.electric.power-unit",
+      "source": {
+        "manifest": "assets/manifests/v5-electric-material-items-v1.json",
+        "manifestSha256": "0d822b4d5e5b40bfe4f147c78bfa0292f5043acfc6d69a98dc9339c372fcd646",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-electric-material-items-v1/compact-icons/body@2x.png",
+        "atlasRect": [
+          792,
+          120,
+          96,
+          96
+        ],
+        "frameSha256": "8ebad930ee23af515e1b7cedd2d5ef8849e3e65c8b07c657f7255ea44e095efa"
+      },
+      "transform": {
+        "crop": "96x96+792+120",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "material-electric@1x.webp",
+          "sha256": "ca775529b1641534aa2748e0fbb58eb4f2fd548ee663ae96e129894d0d093164"
+        },
+        "twoX": {
+          "file": "material-electric@2x.webp",
+          "sha256": "87835ca07438f840e13d982687a8b174752f5271015c82db1e2b543b74f510fc"
+        }
+      },
+      "alt": {
+        "zhCN": "电气时代动力单元",
+        "en": "Electric-era power unit"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "material.automation",
+      "stableAssetId": "asset.item.automation.machine-vision-core.icon",
+      "contentId": "item.automation.machine-vision-core",
+      "source": {
+        "manifest": "assets/manifests/v5-automation-material-items-v1.json",
+        "manifestSha256": "fba2498f9ebe67848a83b647a6f20942e3dd6d6f012c1d7c6432f13e8eed8c89",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-automation-material-items-v1/compact-icons/body@2x.png",
+        "atlasRect": [
+          232,
+          232,
+          96,
+          96
+        ],
+        "frameSha256": "474a1026cf01dcac5114fd59b98c2120b65df33a9ce525eaae54f6ead504395a"
+      },
+      "transform": {
+        "crop": "96x96+232+232",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "material-automation@1x.webp",
+          "sha256": "7d0b2d87443c9a230ab0bd76c96cc8e16818944c3c37a7b30ed5ac913e1354ea"
+        },
+        "twoX": {
+          "file": "material-automation@2x.webp",
+          "sha256": "e5c965c49dec916195b1c862bcc237b15bb924a5b7f630fb7b8f882ee77e79e7"
+        }
+      },
+      "alt": {
+        "zhCN": "自动化时代机器视觉核心",
+        "en": "Automation-era machine vision core"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "material.planetary",
+      "stableAssetId": "asset.item.planetary.life-support-medium.icon",
+      "contentId": "item.planetary.life-support-medium",
+      "source": {
+        "manifest": "assets/manifests/v5-planetary-material-items-v1.json",
+        "manifestSha256": "1572cbeaf9b20a455ac8b48e95cbf9e9d40b5078a849a2cc2690b90d39938136",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-planetary-material-items-v1/compact-icons/body@2x.png",
+        "atlasRect": [
+          120,
+          232,
+          96,
+          96
+        ],
+        "frameSha256": "6cdd858da008ec5fa87dea648a3ae3223fdff7a3e6d1c67ab976a2bd43959b36"
+      },
+      "transform": {
+        "crop": "96x96+120+232",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "material-planetary@1x.webp",
+          "sha256": "ca6842fd5ac7af8dfb79dbe3614800c330b780d4e18dab933014a39e39d3d6cd"
+        },
+        "twoX": {
+          "file": "material-planetary@2x.webp",
+          "sha256": "3d3b92483f18bf3748d6e5fc03b21cb5066fb82ec5962fe223d736d4cba02928"
+        }
+      },
+      "alt": {
+        "zhCN": "行星时代生命维持介质",
+        "en": "Planetary-era life-support medium"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    },
+    {
+      "slot": "material.starseed",
+      "stableAssetId": "asset.item.starseed.ark-hull-section.icon",
+      "contentId": "item.starseed.ark-hull-section",
+      "source": {
+        "manifest": "assets/manifests/v5-starseed-material-items-v1.json",
+        "manifestSha256": "554d9645563941a507cab651113e33909347563434ea44d652ee355b54b0342a",
+        "atlas": "assets/generated/atlases/atlas.sprite.v5-starseed-material-items-v1/compact-icons/body@2x.png",
+        "atlasRect": [
+          8,
+          232,
+          96,
+          96
+        ],
+        "frameSha256": "1fc9cc8c31f2cd58372e0889a72caddb5390c018ce17f989de6f586298ad6941"
+      },
+      "transform": {
+        "crop": "96x96+8+232",
+        "colorSpace": "sRGB",
+        "alpha": "preserved",
+        "format": "webp",
+        "quality": 88,
+        "oneXResize": "50%",
+        "twoXResize": "none"
+      },
+      "outputs": {
+        "oneX": {
+          "file": "material-starseed@1x.webp",
+          "sha256": "426a501dfc34bfa1aa13e1ec42eca56b6cd494ffda3134e7e466977e407facb6"
+        },
+        "twoX": {
+          "file": "material-starseed@2x.webp",
+          "sha256": "13dbb545b93e04617b122df36b1d202cc7618542ecb31a0977cc4a4a346b3a5d"
+        }
+      },
+      "alt": {
+        "zhCN": "星种时代方舟船体段",
+        "en": "Starseed-era ark hull section"
+      },
+      "mediaStatus": "site-published-from-current-runtime-publication",
+      "provenance": "Epoch Foundry first-party generated gameplay visual; site-only derivative"
+    }
+  ],
+  "excluded": [
+    {
+      "slot": "material.fireseed",
+      "stableAssetId": "asset.item.wood-plank.icon",
+      "reason": "Registry includes item.wood-plank, but source manifest remains runtimePublication=false and does not declare ag05Consumable."
+    }
+  ]
+}

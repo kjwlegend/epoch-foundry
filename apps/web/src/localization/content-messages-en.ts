@@ -6,21 +6,72 @@ import {
 import { ADVANCED_ERA_CONTENT_MESSAGES } from "./advanced-era-content-messages";
 import { FRONTIER_CONTENT_MESSAGES } from "./frontier-content-messages";
 
-const materialTutorialEn = Object.fromEntries(
-  [
-    ["choose-extractor", "Select an extractor and identify resource nodes by shape."],
-    ["place-extractor", "Place an extractor on a wood or iron resource node."],
-    ["deliver-wood", "Route wood into the research core with transport belts."],
-    ["research-wood", "Deliver 6 wood to complete the first material technology."],
-    ["explore", "Expand outward to find copper, coal, and gold."]
-  ].flatMap(([id, instruction]) => [
-    [`content.tutorial.material.${id}.instruction`, instruction],
-    [`content.tutorial.material.${id}.hint-1`, "Read the resource pattern and functional name."],
-    [`content.tutorial.material.${id}.hint-2`, "An extractor must sit directly on a resource node."],
-    [`content.tutorial.material.${id}.hint-3`, "Keep belt arrows continuous toward the research core."],
-    [`content.tutorial.material.${id}.hint-4`, "Inspect the nearest machine and repair any break or blockage."]
-  ])
-);
+const materialTutorialIds = [
+  "open-build-catalog",
+  "choose-extractor",
+  "place-extractor",
+  "place-belt",
+  "drag-belt",
+  "rotate-building",
+  "deliver-wood",
+  "open-assets",
+  "open-technology",
+  "research-wood",
+  "explore"
+] as const;
+
+const materialTutorialEn: Readonly<Record<string, string>> = {
+  ...Object.fromEntries(materialTutorialIds.flatMap((id) => [
+    [`content.tutorial.material.${id}.hint-1`, "Complete the current action once to continue."],
+    [`content.tutorial.material.${id}.hint-2`, "Watch the highlighted control, placement preview, and status message."],
+    [`content.tutorial.material.${id}.hint-3`, "If the line is idle, check building direction and adjacent connections."],
+    [`content.tutorial.material.${id}.hint-4`, "Use Inspect to verify the nearest building or resource node state."]
+  ])),
+  "content.tutorial.material.open-build-catalog.instruction":
+    "Gather resources and route them back to headquarters. Press B to open the build catalog.",
+  "content.tutorial.material.open-build-catalog.hint-1":
+    "The hammer button on the main action bar also opens the catalog.",
+  "content.tutorial.material.choose-extractor.instruction":
+    "Select the Basic extractor for your first resource site.",
+  "content.tutorial.material.choose-extractor.hint-1":
+    "Find the Basic extractor in the Gathering category.",
+  "content.tutorial.material.place-extractor.instruction":
+    "Place the Basic extractor directly on a discovered resource node.",
+  "content.tutorial.material.place-extractor.hint-1":
+    "The extractor must cover the node; a green preview means placement is valid.",
+  "content.tutorial.material.place-belt.instruction":
+    "Open the build catalog, choose Transport belt under Logistics, and place the first segment beside the extractor output; or press 1 to select it directly.",
+  "content.tutorial.material.place-belt.hint-1":
+    "The catalog path is Logistics → Transport. Press 1 to select a belt directly; its arrows show the material direction.",
+  "content.tutorial.material.drag-belt.instruction":
+    "Press and drag from a belt to build a continuous route quickly.",
+  "content.tutorial.material.drag-belt.hint-1":
+    "Start from an existing belt and drag toward headquarters.",
+  "content.tutorial.material.rotate-building.instruction":
+    "Keep the belt selected and press R to rotate its arrows. Extractors rotate with R too.",
+  "content.tutorial.material.rotate-building.hint-1":
+    "Point the extractor output and every belt arrow toward the next cell.",
+  "content.tutorial.material.deliver-wood.instruction":
+    "Keep the belt route pointing toward headquarters and deliver the first wood.",
+  "content.tutorial.material.deliver-wood.hint-1":
+    "If wood stops, inspect each belt arrow and the extractor output.",
+  "content.tutorial.material.open-assets.instruction":
+    "Press A to open Civilization Assets and review inventory, lines, and resource status.",
+  "content.tutorial.material.open-assets.hint-1":
+    "Civilization Assets separates inventory, reservations, and cumulative delivery.",
+  "content.tutorial.material.open-technology.instruction":
+    "Press T to open the technology tree and inspect the Fireseed research path.",
+  "content.tutorial.material.open-technology.hint-1":
+    "Research uses real headquarters inventory and takes simulation time.",
+  "content.tutorial.material.research-wood.instruction":
+    "Select and complete your first technology: Habitat reading.",
+  "content.tutorial.material.research-wood.hint-1":
+    "Select Habitat reading; missing wood and fiber grass are reserved from headquarters inventory.",
+  "content.tutorial.material.research-wood.hint-2":
+    "Research advances only while the simulation runs and pauses with the game.",
+  "content.tutorial.material.explore.instruction":
+    "Your first supply line is online. Keep exploring and expanding the factory."
+};
 
 export const CONTENT_MESSAGES_EN: Readonly<
   Record<string, string>

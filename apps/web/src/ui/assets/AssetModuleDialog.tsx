@@ -28,6 +28,7 @@ import {
 } from "../v5/MaterialResourceIcon";
 import { AssetVirtualResultList } from "./AssetVirtualResultList";
 import { useV5AssetModuleManifest } from "./v5-asset-module-manifest";
+import { formatResourceQuantity } from "../format-resource-quantity";
 
 type AssetRecord = AssetMaterialRecord | AssetLineRecord;
 
@@ -114,6 +115,10 @@ export function AssetModuleDialog({
     recordKey(record) === modePreferences.selectedKey) ?? records[0];
   const taxonomy = projection.status === "closed" ? [] :
     mode === "materials" ? projection.materialTaxonomy : projection.lineTaxonomy;
+  const materialTaxonomy = taxonomy.filter((node) =>
+    node.id === "all" || !ASSET_ERA_TAXONOMY.includes(node.id as AssetEraTaxonomy));
+  const eraTaxonomy = mode === "materials" ? taxonomy.filter((node) =>
+    ASSET_ERA_TAXONOMY.includes(node.id as AssetEraTaxonomy)) : [];
   const availableFilters = taxonomy.filter((node) =>
     node.id !== "all" && node.id !== "era" && node.available.status === "available");
   const savedViews = mode === "materials"
@@ -230,7 +235,7 @@ export function AssetModuleDialog({
           data-taxonomy-scrollable="true">
           <h2>{t(mode === "materials" ? "ui.asset.material-taxonomy" : "ui.asset.line-taxonomy")}</h2>
           <div class="asset-taxonomy-section" role="tree">
-          {taxonomy.filter((node) => node.id !== "era").map((node) => <button type="button" key={node.id}
+          {(mode === "materials" ? materialTaxonomy : taxonomy).map((node) => <button type="button" key={node.id}
             role="treeitem"
             disabled={node.available.status !== "available"}
             aria-selected={node.id === "all"
@@ -245,26 +250,23 @@ export function AssetModuleDialog({
             <b title={fact(node.count, t)}>{compactFact(node.count)}</b>
           </button>)}
           </div>
-          {mode === "materials" ? <TaxonomyUnavailableSection
-            title={t("ui.asset.taxonomy-material-scope")}
-            labels={ASSET_MATERIAL_TAXONOMY
-              .filter((id) => !taxonomy.some((node) => node.id === id))
-              .map((id) => t(`ui.asset.taxonomy.${id}`))}
-            reason={t("ui.asset.reason.not-modeled")}
-          /> : null}
-          <TaxonomyUnavailableSection
-            title={t("ui.asset.taxonomy-era-scope")}
-            labels={ASSET_ERA_TAXONOMY.map((id) => t(`ui.asset.taxonomy-era.${id}`))}
-            reason={t("ui.asset.reason.not-modeled")}
-          />
-          {mode === "production-lines" ? <TaxonomyUnavailableSection
-            title={t("ui.asset.taxonomy-location-scope")}
-            labels={ASSET_LOCATION_TAXONOMY.map((id) =>
-              t(`ui.asset.taxonomy-location.${id}`))}
-            reason={t("ui.asset.reason.not-modeled")}
-          /> : null}
+          {eraTaxonomy.length > 0 ? <section class="asset-taxonomy-section" role="tree"
+            aria-label={t("ui.asset.taxonomy-era-scope")}>
+            <h3>{t("ui.asset.taxonomy-era-scope")}</h3>
+            {eraTaxonomy.map((node) => <button type="button" key={node.id}
+              role="treeitem"
+              aria-selected={modePreferences.filterIds.includes(node.id)}
+              class={modePreferences.filterIds.includes(node.id) ? "is-active" : undefined}
+              onClick={() => persistMode({
+                filterIds: toggleString(modePreferences.filterIds, node.id)
+              })}>
+              <span>{t(`ui.asset.taxonomy-era.${node.id}`)}</span>
+              <b title={fact(node.count, t)}>{compactFact(node.count)}</b>
+            </button>)}
+          </section> : null}
         </aside>
-        <main class="asset-results-panel" data-mode={mode}>
+        <main class="asset-results-panel" data-mode={mode}
+          data-density={mode === "materials" ? modePreferences.density : "list"}>
           <div class="asset-results-group">
             <strong>{visibleGroup}</strong>
             <span>{resultWindow.first}–{resultWindow.last} / {resultWindow.total}</span>
@@ -291,7 +293,8 @@ export function AssetModuleDialog({
               setDetailLayer(null);
               persistMode({ selectedKey: recordKey(record) });
             }}
-            renderRow={(record) => <AssetRecordRow record={record} t={t} locale={locale} />} />
+            renderRow={(record) => <AssetRecordRow record={record} t={t} locale={locale}
+              density={mode === "materials" ? modePreferences.density : "list"} />} />
         </main>
         <aside id="asset-inspector" class="asset-inspector" aria-label={t("ui.asset.details")}>
           {selectedRecord ? <>
@@ -325,9 +328,9 @@ export function AssetModuleDialog({
               <Fact label={t("ui.asset.stock-capacity")}
                 value={t("ui.asset.stock-capacity-unavailable")} />
               <Fact label={t("ui.asset.cumulative-delivered")}
-                value={fact(selectedRecord.cumulativeDelivered, t)} />
+                value={resourceFact(selectedRecord.cumulativeDelivered, t)} />
               <Fact label={t("ui.asset.network-holding")} value={selectedRecord.networkHolding.status === "available" ? selectedRecord.networkHolding.value.total : "—"} />
-              <Fact label={t("ui.asset.delivery-rate")} value={fact(selectedRecord.headquartersDeliveryRatePerMinute, t)} />
+              <Fact label={t("ui.asset.delivery-rate")} value={resourceFact(selectedRecord.headquartersDeliveryRatePerMinute, t)} />
               <Fact label={t("ui.asset.recipes")} value={fact(selectedRecord.relatedRecipeIds, t)} />
               <Fact label={t("ui.asset.buildings")}
                 value={buildingLabels(selectedRecord.relatedBuildingIds, locale, t)} />
@@ -338,7 +341,7 @@ export function AssetModuleDialog({
                 empty={t("ui.asset.no-recipes")}
                 entries={recipeEntries(selectedRecord.relatedRecipeIds)} /> : null}
             </> : <>
-              <Fact label={t("ui.asset.throughput")} value={fact(selectedRecord.throughputPerMinute, t)} />
+              <Fact label={t("ui.asset.throughput")} value={resourceFact(selectedRecord.throughputPerMinute, t)} />
               <Fact label={t("ui.asset.utilization")} value={fact(selectedRecord.utilizationPermille, t)} />
               <Fact label={t("ui.asset.buffer")} value={fact(selectedRecord.bufferDurationSeconds, t)} />
               <Fact label={t("ui.asset.endpoints")} value={lineEndpoints(selectedRecord, t)} />
@@ -389,14 +392,46 @@ export function AssetModuleDialog({
   );
 }
 
-function AssetRecordRow({ record, t, locale }: {
+function AssetRecordRow({ record, t, locale, density }: {
   readonly record: AssetRecord;
   readonly t: (key: string) => string;
   readonly locale: "zh-CN" | "en";
+  readonly density: "list" | "grid";
 }) {
   if ("itemId" in record) {
     const icon = publishedIcon(record.iconAssetId.status === "available"
       ? record.iconAssetId.value : null);
+    if (density === "grid") {
+      const status = record.status.status === "available"
+        ? localizedFact(record.status, "ui.asset.status.", t)
+        : t("ui.asset.status.unavailable");
+      return <div class="asset-grid-card">
+        <div class="asset-grid-card__identity">{icon
+          ? <MaterialResourceIcon tone={icon.tone} iconAssetId={icon.assetId}
+              label={localizedName(record, t)} />
+          : <span class="asset-icon-unavailable"
+              aria-label={t("ui.asset.icon-unavailable")}>—</span>}
+          <span><strong>{localizedName(record, t)}</strong>
+            <small>{catalogOrdinal(record)} · {record.itemId}</small></span>
+        </div>
+        <div class="asset-grid-card__meta">
+          <span>{localizedFact(record.category, "ui.asset.taxonomy.", t)}</span>
+          {record.era.status === "available" ? <span>{eraFact(record.era, t)}</span> : null}
+        </div>
+        <dl class="asset-grid-card__facts">
+          <div><dt>{t("ui.asset.stock-on-hand")}</dt>
+            <dd data-asset-inventory={record.headquartersStockpile.status === "available"
+              ? String(record.headquartersStockpile.value.onHand) : "unavailable"}>
+              {record.headquartersStockpile.status === "available"
+                ? formatResourceQuantity(record.headquartersStockpile.value.onHand)
+                : "—"}</dd></div>
+          <div><dt>{t("ui.asset.delivery-rate")}</dt>
+            <dd>{resourceFact(record.headquartersDeliveryRatePerMinute, t)}</dd></div>
+        </dl>
+        <span class={`asset-grid-card__status${record.status.status === "available"
+          ? ` is-${record.status.value}` : " is-unavailable"}`}>{status}</span>
+      </div>;
+    }
     return <>
       <span class="asset-identity">{icon
         ? <MaterialResourceIcon
@@ -414,9 +449,10 @@ function AssetRecordRow({ record, t, locale }: {
       <span data-asset-inventory={record.headquartersStockpile.status === "available"
         ? String(record.headquartersStockpile.value.onHand) : "unavailable"}>
         {record.headquartersStockpile.status === "available"
-          ? record.headquartersStockpile.value.onHand : "—"}
+          ? formatResourceQuantity(record.headquartersStockpile.value.onHand)
+          : "—"}
       </span>
-      <span>{fact(record.headquartersDeliveryRatePerMinute, t)}</span>
+      <span>{resourceFact(record.headquartersDeliveryRatePerMinute, t)}</span>
       <span>{record.networkHolding.status === "available" ? record.networkHolding.value.locationCount : "—"}</span>
       <span>{factCount(record.relatedLineProjectionKeys, t)}</span>
       <span title={localizedFact(record.status, "ui.asset.status.", t)}>
@@ -431,7 +467,7 @@ function AssetRecordRow({ record, t, locale }: {
     <span>{fact(record.inputItemIds, t)} → {fact(record.outputItemIds, t)}</span>
     <span>{buildingLabels(record.buildingIds, locale, t)}</span>
     <span>{positionFact(record.focusPosition, t)}</span>
-    <span>{fact(record.throughputPerMinute, t)}</span>
+    <span>{resourceFact(record.throughputPerMinute, t)}</span>
     <span>{fact(record.utilizationPermille, t)}</span>
     <span title={fact(record.bufferDurationSeconds, t)}>
       {compactFact(record.bufferDurationSeconds)}
@@ -464,27 +500,7 @@ function AssetMaterialHero({ record, t }: {
 const ASSET_ERA_TAXONOMY = [
   "fireseed", "frontier", "steam", "electric", "automation", "planetary", "starseed"
 ] as const;
-const ASSET_MATERIAL_TAXONOMY = [
-  "raw", "primary-processed", "standard-materials", "structural-materials",
-  "machined-parts", "functional-materials", "electrical-materials",
-  "chemical-materials", "components", "civilization-supply"
-] as const;
-const ASSET_LOCATION_TAXONOMY = [
-  "all-settlements", "headquarters", "settlements", "other-coordinates"
-] as const;
-
-function TaxonomyUnavailableSection({ title, labels, reason }: {
-  readonly title: string;
-  readonly labels: readonly string[];
-  readonly reason: string;
-}) {
-  return <section class="asset-taxonomy-section is-unavailable" aria-label={title}>
-    <h3>{title}</h3>
-    {labels.map((label) => <button type="button" disabled title={reason} key={label}>
-      <span>{label}</span><b aria-label={reason}>—</b>
-    </button>)}
-  </section>;
-}
+type AssetEraTaxonomy = typeof ASSET_ERA_TAXONOMY[number];
 
 function preferencesForMode(preferences: AssetModulePreferences, mode: AssetModuleMode) {
   return mode === "materials" ? preferences.materials : preferences.productionLines;
@@ -506,6 +522,14 @@ function fact(
   }
   return String(value.value ?? `— (${t ? t("ui.asset.reason.not-modeled") : "not-modeled"})`);
 }
+function resourceFact(
+  value: { status: string; value?: unknown; reason?: string },
+  t?: (key: string) => string
+): string {
+  return value.status === "available" && typeof value.value === "number"
+    ? formatResourceQuantity(value.value)
+    : fact(value, t);
+}
 function localizedFact(
   value: { status: string; value?: unknown; reason?: string },
   prefix: string,
@@ -519,9 +543,13 @@ function eraFact(
   value: { status: string; value?: unknown; reason?: string },
   t: (key: string) => string
 ): string {
-  return value.status === "available" && typeof value.value === "string"
-    ? t(`ui.mvp.${value.value}`)
-    : fact(value, t);
+  if (value.status !== "available" || typeof value.value !== "string") {
+    return fact(value, t);
+  }
+  const eraTag = value.value.replace(/^era\./, "");
+  return ASSET_ERA_TAXONOMY.includes(eraTag as AssetEraTaxonomy)
+    ? t(`ui.asset.taxonomy-era.${eraTag}`)
+    : t(`ui.mvp.${value.value}`);
 }
 function taxonomyLabel(id: string, t: (key: string) => string): string {
   return t(`ui.asset.taxonomy.${id}`);
@@ -667,7 +695,7 @@ function stockpileReservationSummary(
   if (reservations.length === 0) return t("ui.asset.stock-none");
   const amount = reservations.reduce((sum, entry) => sum + entry.amount, 0);
   return t("ui.asset.stock-allocation-summary", {
-    amount,
+    amount: formatResourceQuantity(amount),
     count: reservations.length
   });
 }
@@ -685,14 +713,18 @@ function stockpileTransactionSummary(
     .slice(-3);
   return transactions.length === 0
     ? t("ui.asset.stock-none")
-    : transactions.map((entry) => `${entry.kind} ${entry.amount}`).join(" · ");
+    : transactions.map((entry) =>
+      `${entry.kind} ${formatResourceQuantity(entry.amount)}`
+    ).join(" · ");
 }
 function availableNumber(value: { status: string; value?: number }) {
   return value.status === "available" && typeof value.value === "number"
     ? value.value : Number.NEGATIVE_INFINITY;
 }
 function Fact({ label, value }: { label: string; value: unknown }) {
-  return <dl><dt>{label}</dt><dd>{String(value)}</dd></dl>;
+  return <dl><dt>{label}</dt><dd>{typeof value === "number"
+    ? formatResourceQuantity(value)
+    : String(value)}</dd></dl>;
 }
 interface AssetDetailEntry {
   readonly key: string;

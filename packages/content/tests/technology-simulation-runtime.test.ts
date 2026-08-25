@@ -18,9 +18,7 @@ describe("published technology catalog to Simulation runtime", () => {
     );
     const snapshot = simulation.technologyResearchSnapshot();
     expect(snapshot?.nodes).toHaveLength(189);
-    expect(snapshot?.activeTechnologyId).toBe(
-      "technology.fireseed.basic-construction"
-    );
+    expect(snapshot?.activeTechnologyId).toBeNull();
 
     const roadmap = TECHNOLOGY_RESEARCH_CATALOG.definitions.find(
       ({ authorityTier }) => authorityTier === "ROADMAP-VISIBLE"

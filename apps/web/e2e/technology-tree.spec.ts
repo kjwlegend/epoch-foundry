@@ -22,8 +22,8 @@ test("T opens taxonomy v3 with five Fireseed lanes and six later-era lanes", asy
   await expect(dialog).toBeVisible();
   await expect(dialog).toHaveAttribute("data-research-status", "available");
   await expect(dialog).toHaveAttribute("data-manifest-status", "ready");
-  await expect(dialog.locator('[data-node-id^="technology."]')).toHaveCount(189);
-  await expect(dialog.locator('[data-authority-tier="ROADMAP-VISIBLE"]')).toHaveCount(17);
+  await expect(dialog.locator('[data-node-id^="technology."]')).toHaveCount(176);
+  await expect(dialog.locator('[data-authority-tier="ROADMAP-VISIBLE"]')).toHaveCount(4);
   await expect(dialog.locator('[data-authority-tier="HOLD"]')).toHaveCount(48);
   await expect(dialog.locator('[data-authority-tier="CURRENT-EXECUTABLE"]')).toHaveCount(124);
   await expect(dialog.locator('[data-node-id^="technology.fireseed.battle."]'))
@@ -40,7 +40,7 @@ test("T opens taxonomy v3 with five Fireseed lanes and six later-era lanes", asy
     '.technology-branch-label[data-era-id="era.frontier"][data-branch-id="combat"]'
   )).toHaveCount(1);
   await dialog.locator('[data-era-id="era.fireseed"]').click();
-  await expect(dialog.locator('[data-node-status="researching"]')).toHaveCount(1);
+  await expect(dialog.locator('[data-node-status="researching"]')).toHaveCount(0);
   const eraRail = dialog.locator(".technology-era-rail");
   await expect(eraRail).toContainText("火种时代");
   await expect(eraRail).toContainText("拓荒时代");
@@ -48,11 +48,21 @@ test("T opens taxonomy v3 with five Fireseed lanes and six later-era lanes", asy
   await expect(eraRail.locator('[data-era-state="locked"]')).toHaveCSS("opacity", "0.5");
   await expect(eraRail.locator('[data-era-state="roadmap"]').first())
     .toHaveCSS("opacity", "0.5");
-  await expect(dialog.locator(
+  const basicConstruction = dialog.locator(
     '[data-node-id="technology.fireseed.basic-construction"]'
-  )).toHaveAttribute("data-node-status", "researching");
-  await expect(dialog.getByRole("button", { name: /当前研究|Current research/ }))
-    .toBeDisabled();
+  );
+  await expect(basicConstruction).toHaveAttribute("data-node-status", "available");
+  await basicConstruction.click();
+  await expect(dialog.locator(".technology-inspector")).toContainText("前哨");
+  await expect(dialog.getByRole("button", { name: /开始研究|Start research/ }))
+    .toBeEnabled();
+  await dialog.getByRole("button", { name: /开始研究|Start research/ }).click();
+  await expect(basicConstruction).toHaveAttribute("data-node-status", "researching");
+  await expect(dialog.getByRole("button", { name: /暂停研究|Pause research/ }))
+    .toBeEnabled();
+  await dialog.getByRole("button", { name: /暂停研究|Pause research/ }).click();
+  await expect(dialog.getByRole("button", { name: /继续研究|Resume research/ }))
+    .toBeEnabled();
 
   await page.keyboard.press("KeyA");
   await page.keyboard.press("KeyB");
@@ -61,8 +71,7 @@ test("T opens taxonomy v3 with five Fireseed lanes and six later-era lanes", asy
   await expect(page.locator(".asset-module-dialog")).toHaveCount(0);
   await expect(page.locator("#build-catalog-panel")).toHaveCount(0);
   const search = dialog.getByRole("searchbox");
-  await expect(search).toHaveValue("abr");
-  await search.fill("");
+  await expect(search).toHaveValue("");
 
   const shallowExtraction = dialog.locator(
     '[data-node-id="technology.fireseed.gather.04-shallow-extraction"]'

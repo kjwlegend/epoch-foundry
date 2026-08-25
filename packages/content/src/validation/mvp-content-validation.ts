@@ -4,13 +4,13 @@ import {
   type SimulationContent
 } from "@fluxloom/sim";
 import {
-  MVP_CIVILIZATION_DEFINITION
-} from "../mvp/fireseed-frontier-mvp-content";
+  CURRENT_PLAYER_CIVILIZATION_DEFINITION as MVP_CIVILIZATION_DEFINITION
+} from "../runtime/current-player-content";
 import {
-  MVP_SCENARIO,
-  type MvpScenarioFixture,
-  type MvpScenarioValidationEvidence
-} from "../mvp/fireseed-frontier-mvp-scenario";
+  CURRENT_PLAYER_SCENARIO as MVP_SCENARIO,
+  type CurrentPlayerScenarioFixture as MvpScenarioFixture,
+  type CurrentPlayerScenarioValidationEvidence as MvpScenarioValidationEvidence
+} from "../scenarios/current-player-scenario";
 import {
   validateMvpBalance,
   validateMvpRecipe

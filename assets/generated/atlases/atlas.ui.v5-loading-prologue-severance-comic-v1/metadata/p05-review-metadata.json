@@ -1,0 +1,50 @@
+{
+  "altTextKey": "ui.loadingPrologue.severance.p05.alt",
+  "altTextZh": "无脸的人形规划意志由羊皮纸、星图线与琥珀核心构成，俯瞰工程世界模型。",
+  "cardId": "P05",
+  "cleanAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p05.clean",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p05-planning-will-clean-1920x1080.png",
+    "sha256": "96479b45dd82c69b96984714b4a97747b3bc973b4a2c4eb5824ab4ab460c8368"
+  },
+  "compositionIntent": "抽象克制的人类记忆与工程规划意识，不锁定具体面孔或居民身份。",
+  "englishComposite": {
+    "status": "unavailable-awaiting-approved-localization"
+  },
+  "narrationKey": "ui.loadingPrologue.severance.p05.narration",
+  "narrationSafeRectPx": [
+    120,
+    720,
+    1800,
+    960
+  ],
+  "narrationTextZhCN": "我不是乘客。我是文明保存下来的规划意志。",
+  "order": 5,
+  "pixelSize": [
+    1920,
+    1080
+  ],
+  "reviewCopy": {
+    "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p05-planning-will-review-zh-cn-1920x1080.png",
+    "sha256": "a28ea9ba2b9e12d016b9b50cfd3a935ff386c6b19feb8d424fc4dc79e23c02c8"
+  },
+  "runtimeAccessibility": {
+    "domTextRequired": true,
+    "imageTextMustNotBeSoleAccessibleSource": true
+  },
+  "source": {
+    "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p05-planning-will-original.png",
+    "sha256": "1880fc531e5f2c67cf54f1ac93497f7e2274c8ae05f236f15068973d67d4e621",
+    "sourceImageId": "exec-7104f9d3-9dee-4baf-8460-ee629407b7bd"
+  },
+  "typography": {
+    "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+    "generatedBy": "deterministic-local-layout",
+    "notImageGenText": true
+  },
+  "zhCompositeAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p05.zh-cn",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p05-planning-will-zh-cn-1920x1080.png",
+    "sha256": "a28ea9ba2b9e12d016b9b50cfd3a935ff386c6b19feb8d424fc4dc79e23c02c8"
+  }
+}

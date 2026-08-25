@@ -271,6 +271,11 @@ export interface MvpCivilizationPanelModel {
 const ERA_LABEL_KEYS: Readonly<Record<string, MessageKey>> = {
   "era.fireseed": "ui.mvp.era.fireseed",
   "era.frontier": "ui.mvp.era.frontier",
+  "era.steam": "ui.technology.era.steam",
+  "era.electric": "ui.technology.era.electric",
+  "era.automation": "ui.technology.era.automation",
+  "era.planetary": "ui.technology.era.planetary",
+  "era.starseed": "ui.technology.era.starseed",
   fireseed: "ui.mvp.era.fireseed",
   frontier: "ui.mvp.era.frontier"
 };
@@ -282,7 +287,11 @@ const REQUIREMENT_LABEL_KEYS: Readonly<
   "headquarters.level-at-least":
     "ui.mvp.condition.headquarters",
   "settlement.stage-at-least": "ui.mvp.condition.outpost",
-  "supply.sustained": "ui.mvp.condition.supply"
+  "supply.sustained": "ui.mvp.condition.supply",
+  "building.placed": "ui.v5.civilization.qualification.era-project",
+  "headquarters.delivery-total": "ui.v5.civilization.qualification.supply",
+  "headquarters.cumulative-delivered-at-least":
+    "ui.v5.civilization.qualification.supply"
 };
 
 const NEXT_ACTION_KEYS: Readonly<Record<string, MessageKey>> = {
@@ -497,8 +506,8 @@ export function eraLabelKey(id: string): MessageKey {
 
 export function isValidTargetEraId(
   id: string | null
-): id is "era.frontier" {
-  return id === "era.frontier";
+): id is `era.${string}` {
+  return typeof id === "string" && /^era\.[a-z0-9-]+$/.test(id);
 }
 
 export function buildingLabelKey(id: string): MessageKey {

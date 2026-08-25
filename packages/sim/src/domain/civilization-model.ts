@@ -242,6 +242,8 @@ export interface CivilizationSupplySnapshot {
 
 export interface CivilizationRequirementsSnapshot {
   readonly technologyCompleted: boolean;
+  readonly completedTechnologyCount?: number;
+  readonly requiredTechnologyCount?: number;
   readonly headquartersAwakened: boolean;
   readonly settlementOutpost: boolean;
   readonly supplyQualified: boolean;

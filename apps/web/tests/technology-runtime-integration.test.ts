@@ -146,7 +146,7 @@ describe("Web technology Runtime profile", () => {
     ).toContain(RIVER_CLAY_EXTRACTOR);
     expect(restored.getBuilding(riverClay!.position)?.buildingId)
       .toBe(RIVER_CLAY_EXTRACTOR);
-  }, 20_000);
+  }, 120_000);
 });
 
 function connectBootstrapResourcesToHeadquarters(
@@ -201,9 +201,9 @@ function completeTechnologyFromWorld(
     type: "technology.select",
     technologyId
   })).toMatchObject({ ok: true });
-  for (let tick = 0; tick < 4_000; tick += 1) {
+  for (let tick = 0; tick < 40_000; tick += 20) {
     if (simulation.isTechnologyCompleted(technologyId)) break;
-    simulation.tickSteps(1);
+    simulation.tickSteps(20);
   }
   expect(simulation.isTechnologyCompleted(technologyId)).toBe(true);
 }

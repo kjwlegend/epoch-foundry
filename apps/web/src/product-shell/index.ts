@@ -1,5 +1,9 @@
 export { ProductShell, type ProductShellProps } from "./ProductShell";
 export {
+  HomepageFinalCallToAction,
+  HomepageLongform
+} from "./HomepageLongform";
+export {
   createProductShellModel,
   createPlayIntentHref,
   SITE_PLAY_INTENTS,

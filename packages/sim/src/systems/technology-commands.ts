@@ -112,6 +112,9 @@ export class TechnologyResearchController {
     if (command.type === "technology.select") {
       return this.select(command.technologyId, tick, gates);
     }
+    if (command.type === "technology.pause") {
+      return this.pause(command.technologyId, tick, gates);
+    }
     if (command.type === "technology.queue") {
       return this.queue(command.technologyId, tick, gates);
     }
@@ -411,6 +414,50 @@ export class TechnologyResearchController {
       {
         ...this.timingValue,
         queueTechnologyIds: [...this.timingValue.queueTechnologyIds, technologyId]
+      }
+    );
+    return this.success([
+      this.envelopeFromCommitted(event, tick, 0, 1)
+    ], gates);
+  }
+
+  private pause(
+    technologyId: TechnologyId,
+    tick: number,
+    gates: TechnologyGateSnapshot
+  ): TechnologyTransactionResult {
+    if (this.stateValue.completedTechnologyIds.includes(technologyId)) {
+      return this.failure("technology-completed", gates);
+    }
+    if (this.timingValue.activeTechnologyId !== technologyId) {
+      return this.failure("technology-not-scheduled", gates);
+    }
+    const activeRun = this.runForTechnology(technologyId);
+    if (!activeRun) return this.failure("queue-node-invalid", gates);
+    const event: TechnologyEvent = {
+      type: "technology.paused",
+      technologyId,
+      reason: "player-paused"
+    };
+    this.commitStateAndTiming(
+      {
+        ...this.stateValue,
+        selectedTechnologyId: null,
+        nextEventId: this.stateValue.nextEventId + 1
+      },
+      {
+        ...this.timingValue,
+        activeTechnologyId: null,
+        queueTechnologyIds: [
+          technologyId,
+          ...this.timingValue.queueTechnologyIds.filter(
+            (candidate) => candidate !== technologyId
+          )
+        ],
+        runs: replaceRunArray(this.timingValue.runs, {
+          ...activeRun,
+          runState: "paused"
+        })
       }
     );
     return this.success([

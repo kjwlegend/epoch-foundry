@@ -13,6 +13,30 @@ import {
 } from "./support/mvp-v8-session-candidate";
 
 describe("BrowserSaveRepository", () => {
+  it("lists slots by most recent successful save first", async () => {
+    const storage = new MemoryStorage();
+    let now = "2026-08-19T00:00:00.000Z";
+    const ids = ["slot.second", "slot.third"];
+    const repository = BrowserSaveRepository.fromStorage(storage, {
+      now: () => new Date(now),
+      createId: () => ids.shift() ?? "slot.unexpected"
+    });
+
+    await repository.writeActive("default");
+    now = "2026-08-19T00:01:00.000Z";
+    const second = await repository.createSlot("Second", "second");
+    now = "2026-08-19T00:02:00.000Z";
+    const third = await repository.createSlot("Third", "third");
+    now = "2026-08-19T00:03:00.000Z";
+    await repository.writeSlot(second.id, "second-newest");
+
+    expect(repository.listSlots().map((slot) => slot.id)).toEqual([
+      second.id,
+      third.id,
+      DEFAULT_SLOT_ID
+    ]);
+  });
+
   it("publishes a validated candidate only after read-back and explicit activation", async () => {
     const storage = new MemoryStorage();
     const repository = repositoryFor(storage, "slot.validated");

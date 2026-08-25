@@ -34,7 +34,11 @@ export type PlacementFailure =
     }
   | {
       readonly ok: false;
-      readonly reason: "occupied" | "hub" | "scenario.out-of-bounds";
+      readonly reason:
+        | "occupied"
+        | "hub"
+        | "scenario.out-of-bounds"
+        | "unexplored-area";
       readonly details: SpatialConflictDetails;
     }
   | {

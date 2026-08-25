@@ -36,7 +36,7 @@ export function AssetVirtualResultList<T>({
   const [scrollTop, setScrollTop] = useState(0);
   const grid = density === "grid";
   const columns = grid ? 5 : 1;
-  const rowHeight = grid ? 124 : ROW_HEIGHT;
+  const rowHeight = grid ? 156 : ROW_HEIGHT;
   const totalRows = Math.ceil(records.length / columns);
   const startRow = Math.max(0, Math.floor(scrollTop / rowHeight) - OVERSCAN);
   const endRow = Math.min(totalRows, startRow + (grid ? 5 : 14) + OVERSCAN * 2);

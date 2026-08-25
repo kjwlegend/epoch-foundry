@@ -34,7 +34,7 @@ export interface WorldInputActions {
   getSelectedTool(): ToolSelection;
   getBuildingShortcut(index: number): ToolSelection | null;
   getCoreKeybindings?(): CoreKeyBindings;
-  isBeltSelection(): boolean;
+  isContinuousPlacementSelection(): boolean;
   setHovered(position: GridPosition | null): void;
   moveKeyboardCursor(delta: GridPosition): void;
   useKeyboardTool(): void;
@@ -51,12 +51,11 @@ export interface WorldInputActions {
     end: GridPosition
   ): void;
   clearDemolishAreaSelection(): void;
-  extendBelt(
+  extendContinuousPlacement(
     start: GridPosition,
     target: GridPosition
   ): GridPosition;
-  isBelt(position: GridPosition): boolean;
-  render(): void;
+  isContinuousPlacementBuilding(position: GridPosition): boolean;
   save(): void;
   selectTool(tool: ToolSelection): void;
   rotateSelection(): void;
@@ -70,10 +69,10 @@ export class WorldInputController {
   private pointerMode:
     | "idle"
     | "pan"
-    | "belt"
+    | "continuous-placement"
     | "demolish-area" = "idle";
   private lastPointer = { x: 0, y: 0 };
-  private lastBeltCell: GridPosition | null = null;
+  private lastContinuousPlacementCell: GridPosition | null = null;
   private demolishAreaStart: GridPosition | null = null;
   private spaceHeld = false;
   private spaceTapPending = false;
@@ -165,11 +164,11 @@ export class WorldInputController {
         : null
     );
     if (
-      this.actions.isBeltSelection() &&
-      this.actions.isBelt(position)
+      this.actions.isContinuousPlacementSelection() &&
+      this.actions.isContinuousPlacementBuilding(position)
     ) {
-      this.pointerMode = "belt";
-      this.lastBeltCell = position;
+      this.pointerMode = "continuous-placement";
+      this.lastContinuousPlacementCell = position;
     }
   };
 
@@ -180,7 +179,10 @@ export class WorldInputController {
         event.clientY - this.lastPointer.y
       );
       this.lastPointer = { x: event.clientX, y: event.clientY };
-      this.actions.render();
+      // RuntimeLoop renders on the next animation frame. Rendering here would
+      // perform a second world query for every raw pointer event (often several
+      // times per frame on high-polling mice), which makes camera dragging
+      // visibly stutter.
       return;
     }
 
@@ -199,9 +201,13 @@ export class WorldInputController {
       return;
     }
     this.actions.setHovered(position);
-    if (this.pointerMode === "belt" && this.lastBeltCell) {
-      this.lastBeltCell = this.actions.extendBelt(
-        this.lastBeltCell,
+    if (
+      this.pointerMode === "continuous-placement" &&
+      this.lastContinuousPlacementCell
+    ) {
+      this.lastContinuousPlacementCell =
+        this.actions.extendContinuousPlacement(
+        this.lastContinuousPlacementCell,
         position
       );
     }
@@ -225,7 +231,7 @@ export class WorldInputController {
       return;
     }
     this.pointerMode = "idle";
-    this.lastBeltCell = null;
+    this.lastContinuousPlacementCell = null;
     this.actions.save();
   };
 
@@ -237,7 +243,7 @@ export class WorldInputController {
       this.actions.clearDemolishAreaSelection();
     }
     this.pointerMode = "idle";
-    this.lastBeltCell = null;
+    this.lastContinuousPlacementCell = null;
     this.demolishAreaStart = null;
   };
 
@@ -250,7 +256,6 @@ export class WorldInputController {
     event.preventDefault();
     const factor = Math.exp(-event.deltaY * 0.0012);
     this.renderer.zoomAt(event.clientX, event.clientY, factor);
-    this.actions.render();
   };
 
   private readonly onKeyDown = (event: KeyboardEvent): void => {
@@ -269,7 +274,6 @@ export class WorldInputController {
           movement.x === 0 ? 0 : -movement.x * CELL_SIZE,
           movement.y === 0 ? 0 : -movement.y * CELL_SIZE
         );
-        this.actions.render();
       } else {
         this.actions.moveKeyboardCursor(movement);
       }

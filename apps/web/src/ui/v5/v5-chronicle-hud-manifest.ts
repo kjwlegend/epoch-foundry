@@ -332,7 +332,7 @@ async function cropFrame(
 }
 
 async function fetchBytes(url: string): Promise<Uint8Array<ArrayBuffer>> {
-  const response = await fetch(url, { cache: "no-store" });
+  const response = await fetch(url, { cache: "default" });
   if (!response.ok) throw new Error(`chronicle HUD request returned ${response.status}`);
   return new Uint8Array(await response.arrayBuffer());
 }

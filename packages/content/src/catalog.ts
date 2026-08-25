@@ -1,100 +1,49 @@
-import { MATERIAL_BUILDINGS } from "./buildings/material-buildings";
-import { FRONTIER_BUILDINGS } from "./buildings/frontier-buildings";
-import { STEAM_BUILDINGS } from "./buildings/steam-buildings";
-import { ELECTRIC_BUILDINGS } from "./buildings/electric-buildings";
-import { AUTOMATION_BUILDINGS } from "./buildings/automation-buildings";
-import { PLANETARY_BUILDINGS } from "./buildings/planetary-buildings";
-import { STARSEED_BUILDINGS } from "./buildings/starseed-buildings";
-import {
-  MATERIAL_BUILD_CATALOG_CATEGORIES,
-  MATERIAL_BUILD_CATALOG_ENTRIES,
-  MATERIAL_BUILD_CATALOG_GROUPS
-} from "./build-catalog/material-build-catalog";
-import { FRONTIER_BUILD_CATALOG_ENTRIES } from "./build-catalog/frontier-build-catalog";
-import {
-  STEAM_ELECTRIC_BUILD_CATALOG_ENTRIES,
-  STEAM_ELECTRIC_BUILD_CATALOG_GROUPS
-} from "./build-catalog/steam-electric-build-catalog";
-import {
-  AUTOMATION_BUILD_CATALOG_ENTRIES,
-  AUTOMATION_BUILD_CATALOG_GROUPS
-} from "./build-catalog/automation-build-catalog";
-import {
-  PLANETARY_BUILD_CATALOG_ENTRIES,
-  PLANETARY_BUILD_CATALOG_GROUPS
-} from "./build-catalog/planetary-build-catalog";
-import {
-  STARSEED_BUILD_CATALOG_ENTRIES,
-  STARSEED_BUILD_CATALOG_GROUPS
-} from "./build-catalog/starseed-build-catalog";
 import type { AssetId, ContentCatalog } from "./content-model";
-import { FIVE_RESOURCE_ITEMS } from "./items/materials";
-import { FRONTIER_ITEMS } from "./items/frontier-materials";
-import { STEAM_ITEMS } from "./items/steam-materials";
-import { ELECTRIC_ITEMS } from "./items/electric-materials";
-import { AUTOMATION_ITEMS } from "./items/automation-materials";
-import { PLANETARY_ITEMS } from "./items/planetary-materials";
-import { STARSEED_ITEMS } from "./items/starseed-materials";
+import { composeEraCatalog } from "./catalog/compose-era-catalog";
+import type { EraContentSlice } from "./catalog/era-content-slice";
+import {
+  CURRENT_ERA_IDS,
+  type CurrentEraId
+} from "./catalog/era-registry";
+import { AUTOMATION_ERA_CONTENT_SLICE } from "./eras/automation";
+import { ELECTRIC_ERA_CONTENT_SLICE } from "./eras/electric";
+import { FIRESEED_ERA_CONTENT_SLICE } from "./eras/fireseed";
+import { FRONTIER_ERA_CONTENT_SLICE } from "./eras/frontier";
+import { PLANETARY_ERA_CONTENT_SLICE } from "./eras/planetary";
+import { STARSEED_ERA_CONTENT_SLICE } from "./eras/starseed";
+import { STEAM_ERA_CONTENT_SLICE } from "./eras/steam";
 import {
   MATERIAL_RESEARCH_OBJECTIVES,
   MATERIAL_RESEARCH_UNLOCKS
 } from "./objectives/material-research";
-import { MATERIAL_RECIPES } from "./recipes/material-recipes";
-import { FRONTIER_RECIPES } from "./recipes/frontier-recipes";
-import { STEAM_RECIPES } from "./recipes/steam-recipes";
-import { ELECTRIC_RECIPES } from "./recipes/electric-recipes";
-import { AUTOMATION_RECIPES } from "./recipes/automation-recipes";
-import { PLANETARY_RECIPES } from "./recipes/planetary-recipes";
-import { STARSEED_RECIPES } from "./recipes/starseed-recipes";
 import { MATERIAL_RESOURCE_DISTRIBUTION } from "./resources/material-distribution";
-import { FIVE_RESOURCE_NODES } from "./resources/material-nodes";
-import { FRONTIER_RESOURCE_NODES } from "./resources/frontier-nodes";
-import { STEAM_RESOURCE_NODES } from "./resources/steam-nodes";
-import { ELECTRIC_RESOURCE_NODES } from "./resources/electric-nodes";
-import { AUTOMATION_RESOURCE_NODES } from "./resources/automation-nodes";
-import { PLANETARY_RESOURCE_NODES } from "./resources/planetary-nodes";
-import { STARSEED_RESOURCE_NODES } from "./resources/starseed-nodes";
 import { projectSimulationContent } from "./simulation-content-projection";
 import { MATERIAL_FIRST_SESSION } from "./tutorials/material-first-session";
 import { TECHNOLOGY_RESEARCH_CATALOG } from "./technologies/technology-path-catalog";
 import { validateTechnologyContentGrants } from "./validation/technology-content-grants-validation";
 
-const ITEMS = Object.freeze([
-  ...FIVE_RESOURCE_ITEMS,
-  ...FRONTIER_ITEMS,
-  ...STEAM_ITEMS,
-  ...ELECTRIC_ITEMS,
-  ...AUTOMATION_ITEMS,
-  ...PLANETARY_ITEMS,
-  ...STARSEED_ITEMS
-]);
-const RESOURCE_NODES = Object.freeze([
-  ...FIVE_RESOURCE_NODES,
-  ...FRONTIER_RESOURCE_NODES,
-  ...STEAM_RESOURCE_NODES,
-  ...ELECTRIC_RESOURCE_NODES,
-  ...AUTOMATION_RESOURCE_NODES,
-  ...PLANETARY_RESOURCE_NODES,
-  ...STARSEED_RESOURCE_NODES
-]);
-const BUILDINGS = Object.freeze([
-  ...MATERIAL_BUILDINGS,
-  ...FRONTIER_BUILDINGS,
-  ...STEAM_BUILDINGS,
-  ...ELECTRIC_BUILDINGS,
-  ...AUTOMATION_BUILDINGS,
-  ...PLANETARY_BUILDINGS,
-  ...STARSEED_BUILDINGS
-]);
-const RECIPES = Object.freeze([
-  ...MATERIAL_RECIPES,
-  ...FRONTIER_RECIPES,
-  ...STEAM_RECIPES,
-  ...ELECTRIC_RECIPES,
-  ...AUTOMATION_RECIPES,
-  ...PLANETARY_RECIPES,
-  ...STARSEED_RECIPES
-]);
+const CURRENT_ERA_CONTENT_SLICE_BY_ID = Object.freeze({
+  "era.fireseed": FIRESEED_ERA_CONTENT_SLICE,
+  "era.frontier": FRONTIER_ERA_CONTENT_SLICE,
+  "era.steam": STEAM_ERA_CONTENT_SLICE,
+  "era.electric": ELECTRIC_ERA_CONTENT_SLICE,
+  "era.automation": AUTOMATION_ERA_CONTENT_SLICE,
+  "era.planetary": PLANETARY_ERA_CONTENT_SLICE,
+  "era.starseed": STARSEED_ERA_CONTENT_SLICE
+} satisfies Readonly<Record<CurrentEraId, EraContentSlice>>);
+
+export const CURRENT_ERA_CONTENT_SLICES = Object.freeze(
+  CURRENT_ERA_IDS.map((eraId) => CURRENT_ERA_CONTENT_SLICE_BY_ID[eraId])
+);
+
+export const CURRENT_ERA_CATALOG = composeEraCatalog(
+  CURRENT_ERA_CONTENT_SLICES
+);
+
+const ITEMS = CURRENT_ERA_CATALOG.items;
+const RESOURCE_NODES = CURRENT_ERA_CATALOG.resourceNodes;
+const BUILDINGS = CURRENT_ERA_CATALOG.buildings;
+const RECIPES = CURRENT_ERA_CATALOG.recipes;
 
 const ASSET_IDS: readonly AssetId[] = [
   ...ITEMS.flatMap((item) => [
@@ -109,48 +58,23 @@ const ASSET_IDS: readonly AssetId[] = [
     .filter((id): id is AssetId => id !== null),
   ...BUILDINGS.map((building) => building.assetSetId)
     .filter((id): id is AssetId => id !== null),
-  ...MATERIAL_BUILD_CATALOG_CATEGORIES.map(
+  ...CURRENT_ERA_CATALOG.buildCatalogCategories.map(
     (category) => category.iconAssetId
   ),
-  ...MATERIAL_BUILD_CATALOG_GROUPS.map(
-    (group) => group.iconAssetId
-  ),
-  ...STEAM_ELECTRIC_BUILD_CATALOG_GROUPS.map(
-    (group) => group.iconAssetId
-  ),
-  ...AUTOMATION_BUILD_CATALOG_GROUPS.map(
-    (group) => group.iconAssetId
-  ),
-  ...PLANETARY_BUILD_CATALOG_GROUPS.map(
-    (group) => group.iconAssetId
-  ),
-  ...STARSEED_BUILD_CATALOG_GROUPS.map(
+  ...CURRENT_ERA_CATALOG.buildCatalogGroups.map(
     (group) => group.iconAssetId
   )
 ];
 
 export const CONTENT_CATALOG: ContentCatalog = Object.freeze({
-  contentVersion: "materials.8.3.0-fireseed-frontier-steam-electric-automation-planetary-starseed-fireseed-tech-costs",
+  contentVersion: "materials.8.4.0-fireseed-frontier-steam-electric-automation-planetary-starseed-headquarters-awakening",
   items: ITEMS,
   resourceNodes: RESOURCE_NODES,
   resourceDistribution: MATERIAL_RESOURCE_DISTRIBUTION,
   buildings: BUILDINGS,
-  buildCatalogCategories: MATERIAL_BUILD_CATALOG_CATEGORIES,
-  buildCatalogGroups: Object.freeze([
-    ...MATERIAL_BUILD_CATALOG_GROUPS,
-    ...STEAM_ELECTRIC_BUILD_CATALOG_GROUPS,
-    ...AUTOMATION_BUILD_CATALOG_GROUPS,
-    ...PLANETARY_BUILD_CATALOG_GROUPS,
-    ...STARSEED_BUILD_CATALOG_GROUPS
-  ]),
-  buildCatalogEntries: Object.freeze([
-    ...MATERIAL_BUILD_CATALOG_ENTRIES,
-    ...FRONTIER_BUILD_CATALOG_ENTRIES,
-    ...STEAM_ELECTRIC_BUILD_CATALOG_ENTRIES,
-    ...AUTOMATION_BUILD_CATALOG_ENTRIES,
-    ...PLANETARY_BUILD_CATALOG_ENTRIES,
-    ...STARSEED_BUILD_CATALOG_ENTRIES
-  ]),
+  buildCatalogCategories: CURRENT_ERA_CATALOG.buildCatalogCategories,
+  buildCatalogGroups: CURRENT_ERA_CATALOG.buildCatalogGroups,
+  buildCatalogEntries: CURRENT_ERA_CATALOG.buildCatalogEntries,
   recipes: RECIPES,
   objectives: MATERIAL_RESEARCH_OBJECTIVES,
   unlocks: MATERIAL_RESEARCH_UNLOCKS,
@@ -174,5 +98,5 @@ validateTechnologyContentGrants(
 
 export const SIMULATION_CONTENT = projectSimulationContent(
   CONTENT_CATALOG,
-  "materials.8.3.0-fireseed-frontier-steam-electric-automation-planetary-starseed-fireseed-tech-costs"
+  "materials.8.4.0-fireseed-frontier-steam-electric-automation-planetary-starseed-headquarters-awakening"
 );

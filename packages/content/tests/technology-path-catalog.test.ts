@@ -102,6 +102,7 @@ describe("technology path authority with taxonomy v3", () => {
       eraId: "era.fireseed",
       materialCosts: [{ itemId: "item.wood", amount: 180 }],
       grants: {
+        buildingIds: ["building.fireseed.scouting-outpost"],
         projectIds: [
           "construction-project.headquarters.fireseed-awakening"
         ]
@@ -121,7 +122,6 @@ describe("technology path authority with taxonomy v3", () => {
       buildingIds: [
         "building.fireseed.campfire",
         "building.fireseed.palisade-fence",
-        "building.fireseed.scouting-outpost",
         "building.fireseed.torch",
         "building.logistics.four-phase-splitter"
       ],

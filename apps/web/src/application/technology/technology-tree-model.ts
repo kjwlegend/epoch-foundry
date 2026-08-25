@@ -1,12 +1,19 @@
-import type { ContentCatalog } from "@fluxloom/content";
+import {
+  MVP_CIVILIZATION_DEFINITION,
+  type ContentCatalog
+} from "@fluxloom/content";
 import type {
   CivilizationSnapshot,
+  CivilizationAdvancedEraTransitionSnapshot,
   SimulationSummarySnapshot,
   TechnologyBranchId,
   TechnologyEraId,
   TechnologyId,
   TechnologyResearchSnapshot
 } from "@fluxloom/sim";
+import type {
+  RuntimeHeadquartersStockpileView
+} from "../stockpile/headquarters-stockpile-view";
 import {
   type TechnologyAuthorityGrantSet,
   type TechnologyAuthorityTier,
@@ -60,6 +67,9 @@ export interface TechnologyTreeNode {
   readonly runtimePublicationAllowed: boolean;
   readonly blockers: readonly string[];
   readonly status: TechnologyNodeStatus;
+  readonly researchState:
+    | TechnologyResearchSnapshot["nodes"][number]["researchState"]
+    | null;
   readonly statusReason: string;
   readonly prerequisiteIds: readonly string[];
   readonly cost: readonly {
@@ -76,6 +86,7 @@ export interface TechnologyTreeNode {
   readonly x: number;
   readonly y: number;
   readonly researchCommandAvailable: boolean;
+  readonly pauseCommandAvailable: boolean;
 }
 
 export interface TechnologyGrantPresentation {
@@ -148,8 +159,6 @@ const NODE_START_X = 196;
 const NODE_STEP_X = 112;
 const BRANCH_START_Y = 116;
 const BRANCH_STEP_Y = 114;
-const BASIC_CONSTRUCTION_TECHNOLOGY_ID =
-  "technology.fireseed.basic-construction";
 const EMPTY_GRANTS: TechnologyAuthorityGrantSet = Object.freeze({
   buildingIds: Object.freeze([]),
   recipeIds: Object.freeze([]),
@@ -167,6 +176,8 @@ export function projectTechnologyTree(input: {
   readonly catalog: ContentCatalog;
   readonly summary: SimulationSummarySnapshot;
   readonly civilization: CivilizationSnapshot | null;
+  readonly advancedTransition?: CivilizationAdvancedEraTransitionSnapshot | null;
+  readonly headquartersStockpile?: RuntimeHeadquartersStockpileView;
 }): TechnologyTreeModel {
   const { authority } = input;
   const branchYById = new Map(authority.branchIds.map(
@@ -193,7 +204,31 @@ export function projectTechnologyTree(input: {
     throw new Error("Technology research query is incomplete");
   }
   const presentation = contentPresentation(input.catalog);
-  const nodes: TechnologyTreeNode[] = authority.nodes.map(
+  const visibleAuthorityNodes = authority.nodes.filter(
+    (node) => node.eraId !== "era.fireseed" || (
+      node.authorityTier === "CURRENT-EXECUTABLE" &&
+      node.runtimePublicationAllowed
+    )
+  );
+  const visibleTierCounts: Record<TechnologyAuthorityTier, number> = {
+    "CURRENT-EXECUTABLE": 0,
+    "ROADMAP-VISIBLE": 0,
+    HOLD: 0
+  };
+  for (const node of visibleAuthorityNodes) {
+    visibleTierCounts[node.authorityTier] += 1;
+  }
+  const visibleTechnologyIds = new Set(
+    visibleAuthorityNodes.map((node) => node.technologyId)
+  );
+  const executableFireseedTechnologyIds = visibleAuthorityNodes
+    .filter((node) =>
+      node.eraId === "era.fireseed" &&
+      node.authorityTier === "CURRENT-EXECUTABLE" &&
+      node.runtimePublicationAllowed
+    )
+    .map((node) => node.technologyId);
+  const nodes: TechnologyTreeNode[] = visibleAuthorityNodes.map(
     (authorityNode) => {
       const isCurrent =
         authorityNode.authorityTier === "CURRENT-EXECUTABLE" &&
@@ -240,6 +275,7 @@ export function projectTechnologyTree(input: {
         runtimePublicationAllowed: authorityNode.runtimePublicationAllowed,
         blockers: authorityNode.blockers,
         status,
+        researchState: researchNode?.researchState ?? null,
         statusReason: status === "completed"
           ? "objective-completed"
           : status === "researching"
@@ -278,61 +314,158 @@ export function projectTechnologyTree(input: {
         y: branchY(branchYById, authorityNode.branchId),
         researchCommandAvailable: Boolean(
           isCurrent &&
-          researchNode?.status === "available" &&
+          (researchNode?.researchState === "available" ||
+            researchNode?.researchState === "paused") &&
           authorityNode.runtimePublicationAllowed
+        ),
+        pauseCommandAvailable: Boolean(
+          isCurrent &&
+          researchNode?.status === "active" &&
+          (researchNode.researchState === "selected" ||
+            researchNode.researchState === "researching")
         )
       });
     }
   );
-  const edges: TechnologyTreeEdge[] = authority.nodes
-    .flatMap((node) => node.prerequisiteIds.map((prerequisiteId) =>
-      edge(prerequisiteId, node.technologyId, "normal")));
+  const edges: TechnologyTreeEdge[] = visibleAuthorityNodes
+    .flatMap((node) => node.prerequisiteIds
+      .filter((prerequisiteId) => visibleTechnologyIds.has(prerequisiteId))
+      .map((prerequisiteId) =>
+        edge(prerequisiteId, node.technologyId, "normal")));
 
   const civilization = input.civilization;
-  const technologyComplete = civilization?.requirements.technologyCompleted === true;
+  const completedTechnologyIds = new Set(
+    input.research?.completedTechnologyIds ?? []
+  );
+  const fireseedTechnologyComplete =
+    executableFireseedTechnologyIds.length > 0 &&
+    executableFireseedTechnologyIds.every((technologyId) =>
+      completedTechnologyIds.has(technologyId)
+    );
   const headquartersComplete = civilization?.requirements.headquartersAwakened === true;
   const outpostComplete = civilization?.requirements.settlementOutpost === true;
   const frontierComplete = civilization?.activeEraId === "era.frontier";
+  const stockpileBalanceByItemId = new Map(
+    input.headquartersStockpile?.status === "available"
+      ? input.headquartersStockpile.balances.map((balance) =>
+          [balance.itemId as string, balance.available] as const
+        )
+      : []
+  );
+  const headquartersCost = MVP_CIVILIZATION_DEFINITION.headquarters.project.cost
+    .map((cost) => Object.freeze({
+      ...cost,
+      itemNameKey: presentation.names.get(cost.itemId) ?? null,
+      itemIconAssetId: presentation.itemIconAssetIds.get(cost.itemId) ?? null,
+      current: stockpileBalanceByItemId.get(cost.itemId) ?? 0,
+      requiredEquipment:
+        presentation.equipmentByItemId.get(cost.itemId) ?? Object.freeze([])
+    }));
+  const headquartersCostGoal = headquartersCost.reduce(
+    (total, cost) => total + cost.amount,
+    0
+  );
+  const headquartersCostCurrent = headquartersCost.reduce(
+    (total, cost) => total + Math.min(cost.current, cost.amount),
+    0
+  );
   const headquartersNode = necessaryNode({
     id: "necessary-build.headquarters.fireseed-awakening",
     labelKey: "ui.technology.node.headquarters",
     descriptionKey: "ui.technology.node.headquarters.description",
-    status: headquartersComplete ? "completed" : technologyComplete ? "available" : "blocked",
+    status: headquartersComplete
+      ? "completed"
+      : fireseedTechnologyComplete
+        ? "available"
+        : "blocked",
     reason: headquartersComplete
       ? "construction-completed"
-      : technologyComplete
+      : fireseedTechnologyComplete
         ? "construction-authority-available"
         : "technology-required",
-    prerequisiteIds: [BASIC_CONSTRUCTION_TECHNOLOGY_ID],
+    prerequisiteIds: executableFireseedTechnologyIds,
+    cost: headquartersCost,
+    progress: input.headquartersStockpile?.status === "available"
+      ? availableProgress(headquartersCostCurrent, headquartersCostGoal)
+      : unavailableProgress(
+          input.headquartersStockpile?.reason ??
+            "stockpile-query-unavailable",
+          headquartersCostGoal
+        ),
     x: 812,
     y: branchY(branchYById, "construction") + 70
   });
+  const outpostProject = civilization?.settlement?.project ?? null;
+  const outpostCost = MVP_CIVILIZATION_DEFINITION.settlement.project.cost
+    .map((cost) => {
+      const contributed = outpostProject?.contributedItems.find(
+        ({ itemId }) => itemId === cost.itemId
+      )?.amount ?? 0;
+      return Object.freeze({
+        ...cost,
+        itemNameKey: presentation.names.get(cost.itemId) ?? null,
+        itemIconAssetId: presentation.itemIconAssetIds.get(cost.itemId) ?? null,
+        current: Math.min(cost.amount, contributed),
+        requiredEquipment:
+          presentation.equipmentByItemId.get(cost.itemId) ?? Object.freeze([])
+      });
+    });
+  const outpostCostGoal = outpostCost.reduce(
+    (total, cost) => total + cost.amount,
+    0
+  );
+  const outpostCostCurrent = outpostCost.reduce(
+    (total, cost) => total + Math.min(cost.current, cost.amount),
+    0
+  );
+  const outpostProjectActive = outpostProject !== null &&
+    outpostProject.status !== "completed";
   const outpostNode = necessaryNode({
     id: "necessary-build.outpost",
     labelKey: "ui.technology.node.outpost",
     descriptionKey: "ui.technology.node.outpost.description",
-    status: outpostComplete ? "completed" : headquartersComplete ? "available" : "blocked",
+    status: outpostComplete
+      ? "completed"
+      : outpostProjectActive
+        ? "researching"
+        : headquartersComplete
+          ? "available"
+          : "blocked",
     reason: outpostComplete
       ? "construction-completed"
+      : outpostProjectActive
+        ? "construction-in-progress"
       : headquartersComplete
         ? "construction-authority-available"
         : "headquarters-required",
     prerequisiteIds: [headquartersNode.id],
+    cost: outpostCost,
+    progress: outpostProjectActive && outpostProject?.status === "constructing"
+      ? availableProgress(
+          outpostProject.progressTicks,
+          outpostProject.completionTicks
+        )
+      : availableProgress(outpostCostCurrent, outpostCostGoal),
     x: 956,
     y: branchY(branchYById, "construction") + 70
   });
   nodes.push(headquartersNode, outpostNode);
-  edges.push(
-    edge(BASIC_CONSTRUCTION_TECHNOLOGY_ID, headquartersNode.id, "necessary"),
-    edge(headquartersNode.id, outpostNode.id, "necessary")
-  );
+  edges.push(...executableFireseedTechnologyIds.map((technologyId) =>
+    edge(technologyId, headquartersNode.id, "necessary")
+  ));
+  edges.push(edge(headquartersNode.id, outpostNode.id, "necessary"));
 
   for (let eraIndex = 0; eraIndex < authority.eraIds.length;
     eraIndex += 1) {
     const eraId = authority.eraIds[eraIndex]!;
-    const eraNodes = authority.nodes.filter((node) =>
+    const eraNodes = visibleAuthorityNodes.filter((node) =>
       node.eraId === eraId);
     const isFireseed = eraId === "era.fireseed";
+    const activeAdvancedTransition = input.advancedTransition?.fromEraId === eraId
+      ? input.advancedTransition
+      : null;
+    const eraAlreadyCompleted = input.civilization !== null &&
+      authority.eraIds.indexOf(input.civilization.activeEraId) > eraIndex;
     const gate = eraGate({
       id: isFireseed ? "era-gate.fireseed-frontier" : `era-gate.${eraId}`,
       eraId,
@@ -341,6 +474,10 @@ export function projectTechnologyTree(input: {
         ? frontierComplete
           ? "completed"
           : civilization?.requirements.ready === true ? "available" : "blocked"
+        : eraAlreadyCompleted
+          ? "completed"
+          : activeAdvancedTransition
+            ? activeAdvancedTransition.ready ? "available" : "blocked"
         : "roadmap",
       reason: isFireseed
         ? frontierComplete
@@ -348,9 +485,15 @@ export function projectTechnologyTree(input: {
           : civilization?.requirements.ready === true
             ? "era-transition-ready"
             : "era-requirements-incomplete"
-        : "roadmap-not-implemented",
+        : eraAlreadyCompleted
+          ? "era-transition-completed"
+          : activeAdvancedTransition
+            ? activeAdvancedTransition.ready
+              ? "era-transition-ready"
+              : "era-requirements-incomplete"
+            : "roadmap-not-implemented",
       prerequisites: isFireseed
-        ? [BASIC_CONSTRUCTION_TECHNOLOGY_ID, headquartersNode.id, outpostNode.id]
+        ? executableFireseedTechnologyIds
         : eraNodes.filter(({ tier }) => tier === 7).map(({ technologyId }) => technologyId),
       x: eraIndex * TECHNOLOGY_ERA_WIDTH + 972,
       y: 34
@@ -360,7 +503,7 @@ export function projectTechnologyTree(input: {
       edges.push(edge(
         prerequisiteId,
         gate.id,
-        prerequisiteId.startsWith("necessary-build.") ? "necessary" : "normal"
+        "normal"
       ));
     }
   }
@@ -383,6 +526,17 @@ export function projectTechnologyTree(input: {
           : index <= 1 ? "locked" : "roadmap"
     }));
 
+  const defaultSelectedNodeId =
+    nodes.find((node) =>
+      node.kind === "technology" &&
+      node.eraId === activeEraId &&
+      node.researchState === "available"
+    )?.id ??
+    nodes.find((node) =>
+      node.kind === "technology" && node.eraId === activeEraId
+    )?.id ??
+    nodes[0]!.id;
+
   return Object.freeze({
     status: "available" as const,
     revision: `${input.summary.seed}:${input.summary.tick}:${input.catalog.contentVersion}:` +
@@ -398,15 +552,15 @@ export function projectTechnologyTree(input: {
     nodes: Object.freeze(nodes),
     edges: Object.freeze(edges),
     selectedNodeId: input.research?.activeTechnologyId ??
-      authority.initialSelectedTechnologyId,
-    authorityNodeCount: authority.nodes.length,
-    authorityTierCounts: authority.tierCounts,
+      defaultSelectedNodeId,
+    authorityNodeCount: visibleAuthorityNodes.length,
+    authorityTierCounts: Object.freeze(visibleTierCounts),
     completedExecutableCount: nodes.filter((node) =>
       node.kind === "technology" &&
       node.authorityTier === "CURRENT-EXECUTABLE" &&
       node.runtimePublicationAllowed &&
       node.status === "completed").length,
-    executableCount: authority.nodes.filter((node) =>
+    executableCount: visibleAuthorityNodes.filter((node) =>
       node.authorityTier === "CURRENT-EXECUTABLE" &&
       node.runtimePublicationAllowed).length,
     graphWidth: TECHNOLOGY_ERA_WIDTH * authority.eraIds.length,
@@ -469,6 +623,8 @@ function necessaryNode(input: {
   readonly status: TechnologyNodeStatus;
   readonly reason: string;
   readonly prerequisiteIds: readonly string[];
+  readonly cost?: TechnologyTreeNode["cost"];
+  readonly progress?: TechnologyTreeProgress;
   readonly x: number;
   readonly y: number;
 }): TechnologyTreeNode {
@@ -490,15 +646,20 @@ function necessaryNode(input: {
     runtimePublicationAllowed: false,
     blockers: Object.freeze([]),
     status: input.status,
+    researchState: null,
     statusReason: input.reason,
     prerequisiteIds: Object.freeze([...input.prerequisiteIds]),
-    cost: Object.freeze([]),
+    cost: Object.freeze([...(input.cost ?? [])]),
     grants: EMPTY_GRANTS,
     grantPresentation: Object.freeze([]),
-    progress: unavailableProgress("construction-progress-owned-by-civilization", 0),
+    progress: input.progress ?? unavailableProgress(
+      "construction-progress-owned-by-civilization",
+      0
+    ),
     x: input.x,
     y: input.y,
-    researchCommandAvailable: false
+    researchCommandAvailable: false,
+    pauseCommandAvailable: false
   });
 }
 
@@ -530,6 +691,7 @@ function eraGate(input: {
     runtimePublicationAllowed: false,
     blockers: Object.freeze([]),
     status: input.status,
+    researchState: null,
     statusReason: input.reason,
     prerequisiteIds: Object.freeze([...input.prerequisites]),
     cost: Object.freeze([]),
@@ -543,7 +705,8 @@ function eraGate(input: {
     ),
     x: input.x,
     y: input.y,
-    researchCommandAvailable: false
+    researchCommandAvailable: false,
+    pauseCommandAvailable: false
   });
 }
 

@@ -19,9 +19,9 @@ export const SITE_PLAY_INTENTS: readonly SitePlayIntent[] = [
 ];
 
 /** Latest public development baseline; package versions and homepage copy must agree. */
-export const PRODUCT_VERSION = "v0.1.1" as const;
+export const PRODUCT_VERSION = "v0.1.2" as const;
 
-export type ProductShellReleaseVersion = "v0.1.1" | "v0.1.0";
+export type ProductShellReleaseVersion = "v0.1.2" | "v0.1.1" | "v0.1.0";
 
 export interface ProductShellAction {
   readonly kind: SitePlayIntent;
@@ -33,6 +33,10 @@ export interface ProductShellReleaseFeature {
     | "technology-six-branches"
     | "fireseed-five-branches"
     | "technology-migration-boundary"
+    | "long-session-stability"
+    | "render-lifecycle"
+    | "active-era-foundation"
+    | "finite-world-boundary"
     | "finite-world"
     | "automated-production"
     | "civilization-research"
@@ -64,7 +68,7 @@ export interface ProductShellModel {
   };
   readonly version: typeof PRODUCT_VERSION;
   readonly entry: {
-    readonly play: ProductShellAction & { readonly kind: "new" };
+    readonly play: ProductShellAction & { readonly kind: "continue" };
     readonly communityLabel: string;
     readonly communityHref: "#game-community";
   };
@@ -79,7 +83,7 @@ export interface ProductShellModel {
     readonly changelogHeading: string;
     readonly changelog: readonly ProductShellReleaseEntry[];
     readonly status: string;
-    readonly cta: ProductShellAction & { readonly kind: "new" };
+    readonly cta: ProductShellAction & { readonly kind: "continue" };
   };
 }
 
@@ -104,7 +108,7 @@ export function createProductShellModel(
     version: PRODUCT_VERSION,
     entry: {
       play: {
-        kind: "new",
+        kind: "continue",
         label: isChinese ? "试玩 Demo" : "Play Demo"
       },
       communityLabel: isChinese ? "加入游戏群" : "Join the community",
@@ -117,145 +121,211 @@ export function createProductShellModel(
     },
     release: {
       heading: isChinese
-        ? "从一簇火种，铺开一条文明生产线"
-        : "From one spark, build a civilization-scale production line",
+        ? "从一簇火种开始，建造属于你的文明"
+        : "Begin with one spark. Build a civilization of your own.",
       introduction: isChinese
-        ? "《纪元工厂》是一款以自动化生产、科技演进与文明建设为核心的俯视角工厂模拟游戏。在一座确定性的 100×100 实验世界中，你将辨识资源、布置采集器与传送带，把材料送回大本营，并通过加工、研究与建设，让一座工坊逐步成长为文明网络。"
-        : "Epoch Foundry is a top-down factory simulation about automated production, technological progress, and civilization building. In a deterministic 100×100 experimental world, you identify resources, place extractors and conveyors, return materials to headquarters, and grow one workshop into a civilization network through processing, research, and construction.",
+        ? "《纪元工厂》是一款关于自动化、探索与文明成长的工厂游戏。你会从一片未知的荒野出发，寻找资源、铺设传送带、点亮黑夜，让最初的小工坊一步步成长为跨越时代的文明网络。"
+        : "Epoch Foundry is a factory game about automation, exploration, and the growth of civilization. Begin in an unknown wilderness, discover resources, lay conveyors, light the night, and grow a humble workshop into a network that spans the eras.",
       changelogHeading: isChinese ? "版本更新日志" : "Version changelog",
       changelog: isChinese
         ? [
             {
-              version: "v0.1.1",
-              title: "科技树结构升级",
-              status: "目标结构已冻结 · Runtime 迁移中",
+              version: "v0.1.2",
+              title: "工厂更顺滑，世界更清晰",
+              status: "现已更新",
               introduction:
-                "v0.1.1 确立了下一版科技树的长期结构，并明确火种时代的成长重点。该结构会通过后续 Content 与存档版本迁移进入游戏。",
+                "这一版让长时间经营大型工厂变得更加顺畅，也让地图的边界、迷雾与可探索区域更容易理解。现在，你可以把更多心思放在扩建产线，而不是等待画面追上操作。",
+              features: [
+                {
+                  id: "long-session-stability",
+                  title: "经营越久，依然流畅",
+                  description:
+                    "减少长时间游玩后出现的周期性卡顿，让持续扩建的工厂保持更稳定的节奏。"
+                },
+                {
+                  id: "render-lifecycle",
+                  title: "移动视角更加轻快",
+                  description:
+                    "拖动画面、查看建筑与观察物流时更加跟手，复杂场景也能更快回应。"
+                },
+                {
+                  id: "finite-world-boundary",
+                  title: "地图边界一目了然",
+                  description:
+                    "可建设的土地与世界之外有了明确区别，不会再把远处的背景误认为可探索区域。"
+                },
+                {
+                  id: "active-era-foundation",
+                  title: "为更大的文明做准备",
+                  description:
+                    "为更多建筑、资源、产线和后续时代留下足够空间，让文明可以继续成长。"
+                }
+              ]
+            },
+            {
+              version: "v0.1.1",
+              title: "文明成长有了新的方向",
+              status: "成长路线更新",
+              introduction:
+                "科技不再只是一串向前延伸的节点。采集、建造、材料、物流与科研开始拥有各自的成长道路，让你能按自己的工厂风格选择下一步。",
               features: [
                 {
                   id: "technology-six-branches",
-                  title: "六条成长路径",
+                  title: "更丰富的科技方向",
                   description:
-                    "目标科技树扩展为采集、建造、材料、物流、科研与战斗六个分支。"
+                    "文明的长期成长将围绕采集、建造、材料、物流、科研与战斗展开。"
                 },
                 {
                   id: "fireseed-five-branches",
-                  title: "火种时代无战斗线",
+                  title: "火种时代专注建设",
                   description:
-                    "火种时代只显示前五个分支；原有 7 个火种战斗节点退役，不保留空白战斗栏。"
+                    "旅程的开端专注于生存、生产与探索，不让战斗打断第一座工厂的诞生。"
                 },
                 {
                   id: "technology-migration-boundary",
-                  title: "版本化迁移",
+                  title: "为每种玩法留下空间",
                   description:
-                    "现有 Runtime 在迁移完成前仍使用四分支，首页不会把目标结构误写成已上线功能。"
+                    "资源发现、材料加工、物流升级与文明研究会逐步形成更清晰的成长选择。"
                 }
               ]
             },
             {
               version: "v0.1.0",
-              title: "文明工厂基础",
-              status: "已实现基线",
+              title: "第一簇文明之火",
+              status: "最初版本",
               introduction:
-                "v0.1.0 建立了第一套可玩的文明工厂基础：资源经过真实采集、运输、加工与交付，科技与建筑解锁由模拟规则驱动。",
+                "第一座工坊在荒野中苏醒。寻找资源、建造采集器、接通传送带，并把产出的材料送回总部——文明从这一条真正运转的生产线开始。",
               features: [
                 {
                   id: "finite-world",
-                  title: "有限世界",
-                  description: "确定性 100×100 地图、资源分布与可检查的世界资源点。"
+                  title: "一片等待开拓的世界",
+                  description: "在迷雾与昼夜交替的地图上寻找资源，并逐步扩大文明的视野。"
                 },
                 {
                   id: "automated-production",
                   title: "自动化生产",
-                  description: "采集器、连续运输、分流、加工设备，以及输入/输出与堵塞诊断。"
+                  description: "用采集器、传送带、分流器与加工设备，搭建第一套会持续运转的产线。"
                 },
                 {
                   id: "civilization-research",
                   title: "文明研究",
-                  description: "科技树、材料投入、权威解锁与按模拟 Tick 推进的研究时间。"
+                  description: "投入真正生产出的材料，等待研究完成，再把新能力带回工厂。"
                 },
                 {
                   id: "world-rhythm",
                   title: "世界节律",
-                  description: "太阳历、昼夜变化，以及火把和篝火的局部照明。"
+                  description: "迎接黎明与黑夜，用火把和篝火守住工坊周围的光明。"
                 },
                 {
                   id: "player-tools",
                   title: "玩家工具",
-                  description: "建造与检查、区域图、文明物资库、本地存档和个人纪元志/成就提醒。"
+                  description: "检查建筑与资源、查看区域图和物资库，并在个人纪元志中留下每次突破。"
                 }
               ]
             }
           ]
         : [
             {
-              version: "v0.1.1",
-              title: "Technology-tree structure update",
-              status: "Target structure frozen · Runtime migration in progress",
+              version: "v0.1.2",
+              title: "A smoother factory and a clearer world",
+              status: "Available now",
               introduction:
-                "v0.1.1 establishes the long-term structure of the next technology tree and clarifies the Fireseed era's progression focus. It will enter the game through a later Content and save-version migration.",
+                "This update makes long factory sessions feel smoother and makes the edges, fog, and explorable parts of the world easier to understand. Spend more time expanding your lines and less time waiting for the view to catch up.",
+              features: [
+                {
+                  id: "long-session-stability",
+                  title: "Smoother long sessions",
+                  description:
+                    "Reduces periodic stutter during long sessions so a growing factory can keep a steadier rhythm."
+                },
+                {
+                  id: "render-lifecycle",
+                  title: "A more responsive world",
+                  description:
+                    "Panning the view, inspecting buildings, and following logistics now feel more immediate."
+                },
+                {
+                  id: "finite-world-boundary",
+                  title: "World edges you can read",
+                  description:
+                    "Buildable land now reads clearly against the world beyond, so distant background is not mistaken for playable ground."
+                },
+                {
+                  id: "active-era-foundation",
+                  title: "Room for a larger civilization",
+                  description:
+                    "Prepares the game for more buildings, resources, production lines, and future eras."
+                }
+              ]
+            },
+            {
+              version: "v0.1.1",
+              title: "New paths for civilization",
+              status: "Progression routes updated",
+              introduction:
+                "Technology is becoming more than a single line of nodes. Gathering, construction, materials, logistics, and research each gain a path of their own, letting you shape the factory around the way you play.",
               features: [
                 {
                   id: "technology-six-branches",
-                  title: "Six progression paths",
+                  title: "Richer technology paths",
                   description:
-                    "The target tree expands to Gathering, Construction, Materials, Logistics, Research, and Combat."
+                    "Civilization's long journey grows through Gathering, Construction, Materials, Logistics, Research, and Combat."
                 },
                 {
                   id: "fireseed-five-branches",
-                  title: "No Fireseed combat branch",
+                  title: "Fireseed is about building",
                   description:
-                    "The Fireseed era shows the first five branches only; its seven former combat nodes are retired instead of leaving an empty lane."
+                    "The opening era focuses on survival, production, and exploration without combat interrupting the birth of your first factory."
                 },
                 {
                   id: "technology-migration-boundary",
-                  title: "Versioned migration",
+                  title: "Space for every play style",
                   description:
-                    "The playable Runtime keeps the four-branch model until migration is complete; the homepage does not present the target structure as shipped."
+                    "Resource discovery, material crafting, logistics upgrades, and research are becoming clearer choices."
                 }
               ]
             },
             {
               version: "v0.1.0",
-              title: "Civilization-factory foundation",
-              status: "Implemented baseline",
+              title: "The first flame of civilization",
+              status: "The first release",
               introduction:
-                "v0.1.0 establishes the first playable civilization-factory foundation: resources move through real extraction, transport, processing, and delivery, while simulation rules drive technology and building unlocks.",
+                "The first workshop wakes in the wild. Find resources, place extractors, connect conveyors, and return useful materials to HQ—civilization begins with one production line that truly runs.",
               features: [
                 {
                   id: "finite-world",
-                  title: "Finite world",
-                  description: "A deterministic 100×100 map, resource distribution, and inspectable world resource nodes."
+                  title: "A world waiting to be opened",
+                  description: "Discover resources across a land of fog, day, and night, then widen civilization's view."
                 },
                 {
                   id: "automated-production",
                   title: "Automated production",
-                  description: "Extractors, continuous transport, splitting, processors, and input, output, and blockage diagnostics."
+                  description: "Build a working line with extractors, conveyors, splitters, and processors."
                 },
                 {
                   id: "civilization-research",
                   title: "Civilization research",
-                  description: "A technology tree, material funding, authoritative unlocks, and research time advanced by simulation ticks."
+                  description: "Invest materials your factory has actually produced, wait for research, and bring new abilities back to the works."
                 },
                 {
                   id: "world-rhythm",
                   title: "World rhythm",
-                  description: "A solar calendar, day and night changes, and local lighting from torches and campfires."
+                  description: "Meet dawn and night, and hold the darkness back with torches and campfires."
                 },
                 {
                   id: "player-tools",
                   title: "Player tools",
-                  description: "Building and inspection, a regional map, civilization assets, local saves, and personal chronicle achievement notices."
+                  description: "Inspect buildings and resources, read the region and stockpile, and remember breakthroughs in your personal chronicle."
                 }
               ]
             }
           ],
       status: isChinese
-        ? "这是仍在持续开发的早期版本。v0.1.1 记录了已经冻结的科技树目标结构，但不把尚未完成的 Runtime 迁移或后续时代写成已上线能力。"
-        : "This is an early version in active development. v0.1.1 records the frozen technology-tree target structure without presenting the unfinished Runtime migration or later eras as shipped features.",
+        ? "《纪元工厂》仍在成长。每一次更新，都会让这片世界更完整，也让你的文明可以走得更远。"
+        : "Epoch Foundry is still growing. Every update makes the world more complete and lets your civilization travel farther.",
       cta: {
-        kind: "new",
-        label: isChinese ? "开始 v0.1.1" : "Start v0.1.1"
+        kind: "continue",
+        label: isChinese ? "开始 v0.1.2" : "Start v0.1.2"
       }
     }
   };

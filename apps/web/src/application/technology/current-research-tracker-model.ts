@@ -1,3 +1,7 @@
+import {
+  CURRENT_ADVANCED_ERA_TRANSITIONS,
+  MVP_CIVILIZATION_DEFINITION
+} from "@fluxloom/content";
 import type {
   TechnologyBranchId,
   TechnologyNodeSnapshot,
@@ -5,6 +9,30 @@ import type {
   TechnologyResearchNodeState,
   TechnologyResearchSnapshot
 } from "@fluxloom/sim";
+import type {
+  TechnologyAuthorityNode,
+  TechnologyPathAuthority
+} from "./technology-path-authority";
+import type {
+  TechnologyNodeStatus,
+  TechnologyTreeNode
+} from "./technology-tree-model";
+
+const EMPTY_ARRAY: readonly never[] = Object.freeze([]);
+const AUTHORITY_NODE_INDEX = new WeakMap<
+  TechnologyPathAuthority,
+  ReadonlyMap<string, TechnologyAuthorityNode>
+>();
+const CIVILIZATION_GUIDANCE_TECHNOLOGY_IDS = Object.freeze([
+  ...new Set([
+    MVP_CIVILIZATION_DEFINITION.transition.requiredTechnologyId,
+    ...CURRENT_ADVANCED_ERA_TRANSITIONS.flatMap((transition) =>
+      transition.automaticFacts.flatMap((fact) =>
+        fact.kind === "technology.completed" ? [fact.technologyId] : []
+      )
+    )
+  ])
+]);
 
 export type CurrentResearchState = Extract<TechnologyResearchNodeState,
   | "selected"
@@ -95,8 +123,33 @@ export function projectCurrentResearchTrackers(input: {
   ];
   if (scheduledTechnologyIds.length === 0) return Object.freeze([]);
 
+  const itemById = new Map(input.items.map((item) => [item.itemId, item]));
+
   return Object.freeze(scheduledTechnologyIds.map((technologyId) =>
-    projectScheduledTechnology(input, technologyId)
+    projectScheduledTechnology(input, technologyId, itemById)
+  ));
+}
+
+/**
+ * Projects only the small set of technology facts consumed by civilization
+ * guidance while the full technology tree is closed. Labels and status still
+ * come from the public Content authority and the current Sim research query;
+ * layout, costs, grants and graph geometry are intentionally not rebuilt.
+ */
+export function projectCivilizationGuidanceTechnologyNodes(input: {
+  readonly authority: TechnologyPathAuthority;
+  readonly research: CurrentResearchSnapshot | null;
+}): readonly TechnologyTreeNode[] {
+  const authorityById = authorityNodeIndex(input.authority);
+  return Object.freeze(CIVILIZATION_GUIDANCE_TECHNOLOGY_IDS.flatMap(
+    (technologyId) => {
+      const authorityNode = authorityById.get(technologyId);
+      if (!authorityNode) return [];
+      const researchNode = input.research?.nodes.find(
+        (node) => node.technologyId === technologyId
+      ) ?? null;
+      return [guidanceTechnologyNode(authorityNode, researchNode)];
+    }
   ));
 }
 
@@ -107,7 +160,8 @@ function projectScheduledTechnology(
     readonly technologies: readonly CurrentResearchTechnologyPresentation[];
     readonly items: readonly CurrentResearchItemPresentation[];
   },
-  technologyId: string
+  technologyId: string,
+  itemById: ReadonlyMap<string, CurrentResearchItemPresentation>
 ): CurrentResearchTrackerModel {
   const activeTechnologyId = technologyId;
 
@@ -128,7 +182,6 @@ function projectScheduledTechnology(
     return unavailable("research-presentation-unavailable");
   }
 
-  const itemById = new Map(input.items.map((item) => [item.itemId, item]));
   const reservedById = costMap(activeNode.reservedCosts);
   const missingById = costMap(activeNode.missingCosts);
   const legacyConsumedById = costMap(activeNode.legacyConsumedCosts);
@@ -190,6 +243,95 @@ function projectScheduledTechnology(
     pauseReason: activeNode.pauseReason,
     costs: Object.freeze(costs)
   });
+}
+
+function authorityNodeIndex(
+  authority: TechnologyPathAuthority
+): ReadonlyMap<string, TechnologyAuthorityNode> {
+  const cached = AUTHORITY_NODE_INDEX.get(authority);
+  if (cached) return cached;
+  const index = new Map(authority.nodes.map((node) => [node.technologyId, node]));
+  AUTHORITY_NODE_INDEX.set(authority, index);
+  return index;
+}
+
+function guidanceTechnologyNode(
+  authorityNode: TechnologyAuthorityNode,
+  researchNode: TechnologyNodeSnapshot | null
+): TechnologyTreeNode {
+  const isCurrent = authorityNode.authorityTier === "CURRENT-EXECUTABLE" &&
+    authorityNode.runtimePublicationAllowed;
+  const status: TechnologyNodeStatus = !isCurrent
+    ? authorityNode.authorityTier === "HOLD" ? "hold" : "roadmap"
+    : researchNode === null
+      ? "blocked"
+      : researchNode.status === "active" ? "researching" : researchNode.status;
+  const totalCost = authorityNode.materialCosts.reduce(
+    (sum, cost) => sum + cost.amount,
+    0
+  );
+  const remainingCost = researchNode?.remainingCosts.reduce(
+    (sum, cost) => sum + cost.amount,
+    0
+  ) ?? totalCost;
+  return Object.freeze({
+    id: authorityNode.technologyId,
+    domainId: isCurrent ? authorityNode.technologyId : null,
+    kind: "technology",
+    branchId: authorityNode.branchId,
+    eraId: authorityNode.eraId,
+    tier: authorityNode.tier,
+    localizationKey: authorityNode.localizationKey,
+    labelKey: null,
+    labelZhCN: authorityNode.labelZhCN,
+    labelEn: authorityNode.labelEn,
+    descriptionKey: null,
+    descriptionZhCN: authorityNode.playerProblemZhCN,
+    revealConditionZhCN: authorityNode.revealConditionZhCN,
+    authorityTier: authorityNode.authorityTier,
+    runtimePublicationAllowed: authorityNode.runtimePublicationAllowed,
+    blockers: authorityNode.blockers,
+    status,
+    researchState: researchNode?.researchState ?? null,
+    statusReason: technologyStatusReason(status, researchNode),
+    prerequisiteIds: authorityNode.prerequisiteIds,
+    cost: EMPTY_ARRAY,
+    grants: authorityNode.grants,
+    grantPresentation: EMPTY_ARRAY,
+    progress: isCurrent && researchNode !== null
+      ? {
+          status: "available" as const,
+          current: totalCost - remainingCost,
+          goal: totalCost,
+          reason: null
+        }
+      : {
+          status: "unavailable" as const,
+          current: 0,
+          goal: totalCost,
+          reason: status === "hold"
+            ? "hold-not-runtime"
+            : status === "roadmap"
+              ? "roadmap-not-implemented"
+              : "research-query-unavailable"
+        },
+    x: 0,
+    y: 0,
+    researchCommandAvailable: false,
+    pauseCommandAvailable: false
+  });
+}
+
+function technologyStatusReason(
+  status: TechnologyNodeStatus,
+  researchNode: TechnologyNodeSnapshot | null
+): string {
+  if (status === "completed") return "objective-completed";
+  if (status === "researching") return "research-query-active";
+  if (status === "available") return "research-query-available";
+  if (status === "roadmap") return "roadmap-not-implemented";
+  if (status === "hold") return "hold-not-runtime";
+  return researchNode?.blockedReason ?? "research-query-unavailable";
 }
 
 export function formatResearchRemainingTicks(

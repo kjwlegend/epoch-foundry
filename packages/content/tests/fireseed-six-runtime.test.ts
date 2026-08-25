@@ -32,7 +32,7 @@ describe("Fireseed six-resource current Runtime", () => {
       "resource-node.fireseed.salt-crystal"
     ]);
     expect(CONTENT_CATALOG.resourceDistribution).toMatchObject({
-      version: 6,
+      version: 11,
       worldBounds: { minX: -50, maxX: 49, minY: -50, maxY: 49 }
     });
     expect(CONTENT_CATALOG.resourceDistribution.farField).toBeUndefined();

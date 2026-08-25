@@ -5,13 +5,13 @@ import {
   type SimulationContent
 } from "@fluxloom/sim";
 import {
-  MVP_SCENARIO,
-  type MvpScenarioFixture
-} from "../mvp/fireseed-frontier-mvp-scenario";
+  CURRENT_PLAYER_SCENARIO as MVP_SCENARIO,
+  type CurrentPlayerScenarioFixture as MvpScenarioFixture
+} from "../scenarios/current-player-scenario";
 import {
-  MVP_CIVILIZATION_LOGISTICS_BRIDGE_DEFINITION,
-  MVP_SIMULATION_CONTENT
-} from "../mvp/fireseed-frontier-mvp-bridge";
+  CURRENT_PLAYER_CIVILIZATION_LOGISTICS_BRIDGE_DEFINITION as MVP_CIVILIZATION_LOGISTICS_BRIDGE_DEFINITION,
+  CURRENT_PLAYER_SIMULATION_CONTENT as MVP_SIMULATION_CONTENT
+} from "../bridges/current-simulation-options";
 import { validateMvpBalance, validateMvpRecipe } from "./mvp-balance-validation";
 import { validateMvpClearance } from "./mvp-clearance-validation";
 import { validateMvpIdentity } from "./mvp-identity-validation";
@@ -58,10 +58,8 @@ export function validateMvpCivilizationLogisticsBridge(
   const geometry = validateMvpScenarioStructure(definition, scenario);
   validateMvpClearance(scenario, geometry, simulationContent);
 
-  const headquartersItemId = requireSingleWoodPlank(
-    definition.headquarters.project.cost.map((stack) => stack.itemId),
-    "HQ project"
-  );
+  const headquartersItemIds =
+    definition.headquarters.project.cost.map((stack) => stack.itemId);
   assertBinding(
     headquartersBinding,
     {
@@ -69,7 +67,7 @@ export function validateMvpCivilizationLogisticsBridge(
       anchor: scenario.hub.position,
       inputPortId: "input.all",
       targetId: definition.headquarters.project.targetId,
-      acceptedItemIds: [headquartersItemId]
+      acceptedItemIds: headquartersItemIds
     },
     "HQ"
   );

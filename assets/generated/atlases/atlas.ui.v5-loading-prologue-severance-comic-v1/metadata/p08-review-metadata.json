@@ -1,0 +1,50 @@
+{
+  "altTextKey": "ui.loadingPrologue.severance.p08.alt",
+  "altTextZh": "文明从火种工坊逐步成长为跨时代工程体系，最右侧的新星种驶向另一片群星。",
+  "cardId": "P08",
+  "cleanAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p08.clean",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p08-seven-eras-starseed-clean-1920x1080.png",
+    "sha256": "4d64405249534c3541609358f16a58833664efb8f9a12477b83c20b4374b93c5"
+  },
+  "compositionIntent": "七时代剪影式成长与长期终局愿景；不声明未获批机制已经可玩。",
+  "englishComposite": {
+    "status": "unavailable-awaiting-approved-localization"
+  },
+  "narrationKey": "ui.loadingPrologue.severance.p08.narration",
+  "narrationSafeRectPx": [
+    120,
+    720,
+    1800,
+    960
+  ],
+  "narrationTextZhCN": "从第一条生产线，到下一颗星种。只要文明能再次从零开始，它就从未真正熄灭。",
+  "order": 8,
+  "pixelSize": [
+    1920,
+    1080
+  ],
+  "reviewCopy": {
+    "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p08-seven-eras-starseed-review-zh-cn-1920x1080.png",
+    "sha256": "3ee192d3c8ec675e7442109271c10ca9040a2c11f25d2e9fc2b6d92e6f5b04ef"
+  },
+  "runtimeAccessibility": {
+    "domTextRequired": true,
+    "imageTextMustNotBeSoleAccessibleSource": true
+  },
+  "source": {
+    "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p08-seven-eras-starseed-original.png",
+    "sha256": "0ef4dc69011c8f94b5a732741f01b4e46662cce9781e4001a7b10263156fae2c",
+    "sourceImageId": "exec-82c85761-06d8-4c97-b12b-bb8d67c2851c"
+  },
+  "typography": {
+    "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+    "generatedBy": "deterministic-local-layout",
+    "notImageGenText": true
+  },
+  "zhCompositeAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p08.zh-cn",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p08-seven-eras-starseed-zh-cn-1920x1080.png",
+    "sha256": "3ee192d3c8ec675e7442109271c10ca9040a2c11f25d2e9fc2b6d92e6f5b04ef"
+  }
+}

@@ -233,7 +233,7 @@ function readU32(bytes: Uint8Array, offset: number): number {
 }
 
 async function fetchBytes(url: string, fetchImpl: typeof fetch): Promise<Uint8Array> {
-  const response = await fetchImpl(url, { cache: "no-store" });
+  const response = await fetchImpl(url, { cache: "default" });
   if (!response.ok) {
     throw new Error(`Technology tree request returned ${response.status}`);
   }

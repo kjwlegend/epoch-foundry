@@ -54,6 +54,9 @@ export function placementErrorNotice(
   if (reason === "insufficient-stock") {
     return notice("notice.placement.insufficient-stock");
   }
+  if (reason === "unexplored-area") {
+    return notice("notice.placement.unexplored-area");
+  }
   if (reason === "unknown-building") {
     return notice("notice.placement.unknown-building");
   }

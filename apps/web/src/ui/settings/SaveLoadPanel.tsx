@@ -1,14 +1,13 @@
 import { useEffect, useRef, useState } from "preact/hooks";
+import {
+  currentEraLocalizationKey
+} from "../../application/civilization/era-id";
 import type { SaveManagementState } from "../../application/session/game-session";
 import type { SaveFacts } from "../../application/session/save-management-model";
 import {
   useLocale,
   useTranslation
 } from "../../localization/localization-context";
-import {
-  loadSaveLoadUiAssets,
-  type SaveLoadUiAssets
-} from "./v5-save-load-manifest";
 
 export interface SaveLoadPanelProps {
   readonly saveManagement: SaveManagementState;
@@ -16,10 +15,40 @@ export interface SaveLoadPanelProps {
   readonly onCreateSlot: (name: string) => void;
   readonly onSwitchSlot: (slotId: string) => Promise<boolean>;
   readonly onRenameSlot: (slotId: string, name: string) => void;
+  readonly onRestoreSlot: (slotId: string) => void;
   readonly onDeleteSlot: (slotId: string) => void;
   readonly onExportSlot: (slotId: string) => void;
   readonly onExportProtected: () => void;
-  readonly onImportSlot: (serialized: string) => void;
+  readonly onImportSlot: (serialized: string) => Promise<boolean>;
+}
+
+export function saveSlotCanEnter(options: {
+  readonly hasSelection: boolean;
+  readonly loadable: boolean;
+  readonly protected: boolean;
+  readonly storageAvailable: boolean;
+  readonly operationPending: boolean;
+}): boolean {
+  return options.hasSelection &&
+    options.loadable &&
+    !options.protected &&
+    options.storageAvailable &&
+    !options.operationPending;
+}
+
+export function saveSlotLoadability(options: {
+  readonly active: boolean;
+  readonly protected: boolean;
+  readonly hasData: boolean;
+  readonly validatedLoadable: boolean | undefined;
+}): "ready" | "pending-validation" | "unavailable" {
+  if (options.protected) return "unavailable";
+  if (options.active) return "ready";
+  if (options.validatedLoadable === true) return "ready";
+  if (options.validatedLoadable === false || !options.hasData) {
+    return "unavailable";
+  }
+  return "pending-validation";
 }
 
 export function SaveLoadPanel({
@@ -28,6 +57,7 @@ export function SaveLoadPanel({
   onCreateSlot,
   onSwitchSlot,
   onRenameSlot,
+  onRestoreSlot,
   onDeleteSlot,
   onExportSlot,
   onExportProtected,
@@ -36,7 +66,7 @@ export function SaveLoadPanel({
   const t = useTranslation();
   const locale = useLocale();
   const rowRefs = useRef<Array<HTMLButtonElement | null>>([]);
-  const [assets, setAssets] = useState<SaveLoadUiAssets | null>(null);
+  const previousActiveSlotId = useRef(saveManagement.activeSlotId);
   const [selectedSlotId, setSelectedSlotId] = useState(
     saveManagement.activeSlotId || saveManagement.slots[0]?.id || null
   );
@@ -44,7 +74,8 @@ export function SaveLoadPanel({
   const [newName, setNewName] = useState("");
   const [renaming, setRenaming] = useState(false);
   const [renameDraft, setRenameDraft] = useState("");
-  const [moreOpen, setMoreOpen] = useState(false);
+  const [importing, setImporting] = useState(false);
+  const [importResult, setImportResult] = useState<"success" | "failure" | null>(null);
 
   const selectedIndex = Math.max(
     0,
@@ -61,25 +92,34 @@ export function SaveLoadPanel({
     selectedSlot &&
       saveManagement.protectedRecovery?.slotId === selectedSlot.id
   );
-  const canEnter = Boolean(
-    selectedSlot &&
-      selectedFacts &&
-      !selectedProtected &&
-      saveManagement.available &&
-      !saveManagement.operationPending
-  );
+  const selectedLoadability = selectedSlot
+    ? saveSlotLoadability({
+        active: selectedSlot.id === saveManagement.activeSlotId,
+        protected: selectedProtected,
+        hasData: selectedSlot.hasData,
+        validatedLoadable:
+          saveManagement.slotLoadable?.[selectedSlot.id]
+      })
+    : "unavailable";
+  // Slot facts and loadability are asynchronous projections. While validation
+  // is pending, a named canonical may still be attempted: GameSlotService is
+  // the authoritative fail-closed decoder before it changes the active slot.
+  const canEnter = saveSlotCanEnter({
+    hasSelection: selectedSlot !== null,
+    loadable: selectedLoadability !== "unavailable",
+    protected: selectedProtected,
+    storageAvailable: saveManagement.available,
+    operationPending: saveManagement.operationPending
+  });
 
   useEffect(() => {
-    let active = true;
-    void loadSaveLoadUiAssets().then((value) => {
-      if (active) setAssets(value);
-    });
-    return () => {
-      active = false;
-    };
-  }, []);
-
-  useEffect(() => {
+    if (previousActiveSlotId.current !== saveManagement.activeSlotId) {
+      previousActiveSlotId.current = saveManagement.activeSlotId;
+      setSelectedSlotId(
+        saveManagement.activeSlotId || saveManagement.slots[0]?.id || null
+      );
+      return;
+    }
     if (
       selectedSlotId &&
       saveManagement.slots.some((slot) => slot.id === selectedSlotId)
@@ -98,22 +138,11 @@ export function SaveLoadPanel({
     return () => window.cancelAnimationFrame(frame);
   }, []);
 
-  const assetStyle = assets
-    ? ({
-        "--save-load-dialog-frame-image": `url("${assets.dialogFrameUrl}")`,
-        "--save-load-dialog-frame-slice": String(24 * assets.density),
-        "--save-load-primary-frame-image": `url("${assets.primaryButtonFrameUrl}")`,
-        "--save-load-primary-slice-top": String(20 * assets.density),
-        "--save-load-primary-slice-inline": String(22 * assets.density)
-      } as Record<string, string>)
-    : undefined;
-
   function chooseIndex(index: number, focus = false): void {
     const slot = saveManagement.slots[index];
     if (!slot) return;
     setSelectedSlotId(slot.id);
     setRenaming(false);
-    setMoreOpen(false);
     if (focus) rowRefs.current[index]?.focus();
   }
 
@@ -149,33 +178,7 @@ export function SaveLoadPanel({
   }
 
   return (
-    <div
-      class="save-load-v3"
-      data-assets={assets ? "ready" : "fallback"}
-      style={assetStyle}
-    >
-      <header class="save-load-v3__header">
-        <div>
-          <p>{t("ui.save-load.kicker")}</p>
-          <h2 id="settings-title">{t("ui.save-load.title")}</h2>
-          <span>{t("ui.save-load.subtitle")}</span>
-        </div>
-        <button
-          type="button"
-          class="save-load-v3__close"
-          aria-label={t("ui.settings.close")}
-          onClick={onClose}
-        >
-          ×
-        </button>
-      </header>
-
-      <div class="save-load-v3__divider" aria-hidden="true">
-        <span />
-        {assets ? <img src={assets.headerOrnamentUrl} alt="" /> : <i />}
-        <span />
-      </div>
-
+    <div class="save-load-v3 save-load-v3--embedded">
       <div class="save-load-v3__body" aria-busy={saveManagement.operationPending}>
         <section class="save-load-v3__list-pane" aria-labelledby="save-load-list-title">
           <div class="save-load-v3__pane-heading">
@@ -189,6 +192,88 @@ export function SaveLoadPanel({
           {!saveManagement.available && (
             <p class="save-load-v3__unavailable" role="status">
               {t("ui.settings.storage-unavailable")}
+            </p>
+          )}
+
+          <div
+            class="save-load-v3__list-actions"
+            aria-label={t("ui.settings.secondary-actions")}
+          >
+            {creating ? (
+              <form
+                class="save-load-v3__inline-form"
+                onSubmit={(event) => {
+                  event.preventDefault();
+                  if (!newName.trim()) return;
+                  onCreateSlot(newName);
+                  setNewName("");
+                  setCreating(false);
+                }}
+              >
+                <input
+                  autoFocus
+                  value={newName}
+                  maxLength={40}
+                  placeholder={t("ui.settings.new-name")}
+                  aria-label={t("ui.settings.new-name")}
+                  onInput={(event) => setNewName(event.currentTarget.value)}
+                />
+                <button type="submit">{t("ui.settings.create")}</button>
+              </form>
+            ) : (
+              <button
+                type="button"
+                class="save-load-v3__list-action"
+                onClick={() => setCreating(true)}
+              >
+                <span aria-hidden="true">＋</span>
+                {t("ui.save-load.new-workshop")}
+              </button>
+            )}
+            <label
+              class={`save-load-v3__import save-load-v3__list-action${importing ? " is-pending" : ""}`}
+              aria-disabled={
+                importing ||
+                saveManagement.operationPending ||
+                !saveManagement.available
+              }
+            >
+              <span aria-hidden="true">↥</span>
+              <span>{importing ? t("ui.save-load.importing") : t("ui.settings.import")}</span>
+              <input
+                type="file"
+                disabled={
+                  importing ||
+                  saveManagement.operationPending ||
+                  !saveManagement.available
+                }
+                accept=".json,.epoch-foundry.json,.fluxloom.json,application/json"
+                onChange={async (event) => {
+                  const input = event.currentTarget;
+                  const file = input.files?.[0];
+                  if (!file) return;
+                  setImporting(true);
+                  setImportResult(null);
+                  try {
+                    const imported = await onImportSlot(await file.text());
+                    setImportResult(imported ? "success" : "failure");
+                  } catch {
+                    setImportResult("failure");
+                  } finally {
+                    setImporting(false);
+                    input.value = "";
+                  }
+                }}
+              />
+            </label>
+          </div>
+
+          {importResult && (
+            <p
+              class={`save-load-v3__import-result is-${importResult}`}
+              role="status"
+            >
+              {t(`ui.save-load.import-${importResult}`)}
             </p>
           )}
 
@@ -229,49 +314,6 @@ export function SaveLoadPanel({
               );
             })}
           </div>
-
-          <div class="save-load-v3__list-actions">
-            {creating ? (
-              <form
-                class="save-load-v3__inline-form"
-                onSubmit={(event) => {
-                  event.preventDefault();
-                  if (!newName.trim()) return;
-                  onCreateSlot(newName);
-                  setNewName("");
-                  setCreating(false);
-                }}
-              >
-                <input
-                  autoFocus
-                  value={newName}
-                  maxLength={40}
-                  placeholder={t("ui.settings.new-name")}
-                  aria-label={t("ui.settings.new-name")}
-                  onInput={(event) => setNewName(event.currentTarget.value)}
-                />
-                <button type="submit">{t("ui.settings.create")}</button>
-              </form>
-            ) : (
-              <button type="button" onClick={() => setCreating(true)}>
-                {t("ui.save-load.new-workshop")}
-              </button>
-            )}
-            <label class="save-load-v3__import">
-              <span>{t("ui.settings.import")}</span>
-              <input
-                type="file"
-                disabled={saveManagement.operationPending}
-                accept=".json,.epoch-foundry.json,.fluxloom.json,application/json"
-                onChange={(event) => {
-                  const file = event.currentTarget.files?.[0];
-                  if (!file) return;
-                  void file.text().then(onImportSlot);
-                  event.currentTarget.value = "";
-                }}
-              />
-            </label>
-          </div>
         </section>
 
         <section class="save-load-v3__details" aria-live="polite">
@@ -308,21 +350,23 @@ export function SaveLoadPanel({
                     {t("ui.settings.protected.export")}
                   </button>
                 </div>
-              ) : (
-                <button
-                  type="button"
-                  class="save-load-v3__primary"
-                  data-save-action-id="save.continue-selected-canonical"
-                  disabled={!canEnter}
-                  onClick={() => void enterSelected()}
-                >
-                  <span class="save-load-v3__primary-label">
-                    {t("ui.settings.continue-workshop")}
-                  </span>
-                </button>
-              )}
+              ) : null}
 
-              <div class="save-load-v3__secondary" aria-label={t("ui.settings.secondary-actions") }>
+              <div class="save-load-v3__cta-row" aria-label={t("ui.settings.secondary-actions") }>
+                {!selectedProtected && (
+                  <button
+                    type="button"
+                    class="save-load-v3__primary"
+                    data-save-action-id="save.continue-selected-canonical"
+                    data-save-slot-loadability={selectedLoadability}
+                    disabled={!canEnter}
+                    onClick={() => void enterSelected()}
+                  >
+                    <span class="save-load-v3__primary-label">
+                      {t("ui.settings.continue-workshop")}
+                    </span>
+                  </button>
+                )}
                 <button
                   type="button"
                   disabled={saveManagement.operationPending}
@@ -340,8 +384,40 @@ export function SaveLoadPanel({
                 >
                   {t("ui.settings.export")}
                 </button>
-                <button type="button" aria-expanded={moreOpen} onClick={() => setMoreOpen((value) => !value)}>
-                  {t("ui.save-load.more")}
+                <button
+                  type="button"
+                  data-save-action-id="save.restore-previous-backup"
+                  disabled={
+                    saveManagement.operationPending ||
+                    selectedProtected ||
+                    !selectedSlot.hasBackup
+                  }
+                  onClick={() => {
+                    if (window.confirm(t("ui.settings.restore-confirm", {
+                      name: selectedSlot.name
+                    }))) {
+                      onRestoreSlot(selectedSlot.id);
+                    }
+                  }}
+                >
+                  {t("ui.settings.restore")}
+                </button>
+                <button
+                  type="button"
+                  class="danger-button"
+                  disabled={
+                    saveManagement.operationPending ||
+                    saveManagement.slots.length <= 1
+                  }
+                  onClick={() => {
+                    if (window.confirm(t("ui.settings.delete-confirm", {
+                      name: selectedSlot.name
+                    }))) {
+                      onDeleteSlot(selectedSlot.id);
+                    }
+                  }}
+                >
+                  {t("ui.settings.delete")}
                 </button>
               </div>
 
@@ -366,35 +442,12 @@ export function SaveLoadPanel({
                 </form>
               )}
 
-              {moreOpen && (
-                <div class="save-load-v3__danger">
-                  <span>{t("ui.settings.danger.copy")}</span>
-                  <button
-                    type="button"
-                    class="danger-button"
-                    disabled={saveManagement.operationPending || saveManagement.slots.length <= 1}
-                    onClick={() => {
-                      if (window.confirm(t("ui.settings.delete-confirm", { name: selectedSlot.name }))) {
-                        onDeleteSlot(selectedSlot.id);
-                      }
-                    }}
-                  >
-                    {t("ui.settings.delete")}
-                  </button>
-                </div>
-              )}
             </>
           ) : (
             <p class="save-load-v3__unavailable">{t("ui.save-load.empty")}</p>
           )}
         </section>
       </div>
-
-      <footer class="save-load-v3__footer">
-        <span>{t("ui.save-load.keys.navigate")}</span>
-        <span>{t("ui.save-load.keys.enter")}</span>
-        <span>{t("ui.save-load.keys.close")}</span>
-      </footer>
     </div>
   );
 }
@@ -429,15 +482,10 @@ function formatEra(
   eraId: string | null,
   translate: (key: string) => string
 ): string {
-  if (!eraId) return translate("ui.settings.save-summary.unknown-era");
-  const suffix = eraId.replace(/^era\./, "");
-  const key = suffix === "fireseed" || suffix === "frontier"
-    ? `ui.mvp.era.${suffix}`
-    : `ui.technology.era.${suffix}`;
-  const localized = translate(key);
-  return localized === key
+  const key = currentEraLocalizationKey(eraId);
+  return key === null
     ? translate("ui.settings.save-summary.unknown-era")
-    : localized;
+    : translate(key);
 }
 
 function sumDelivered(facts: SaveFacts): number {

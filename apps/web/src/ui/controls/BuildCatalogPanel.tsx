@@ -26,6 +26,7 @@ import {
 import { CatalogSemanticGlyph } from "./CatalogSemanticGlyph";
 import { V5CatalogVisual } from "../v5/V5CatalogVisual";
 import { MaterialResourceIcon } from "../v5/MaterialResourceIcon";
+import { formatResourceQuantity } from "../format-resource-quantity";
 import {
   BUILD_CATALOG_BACK_ID,
   BUILD_CATALOG_PANEL_ID,
@@ -475,34 +476,42 @@ function CatalogEntryCost({
         </strong>
       ) : null}
       {funding.lines.length > 0 ? funding.lines.map((line) => {
-        const available = line.available.status === "available"
+        const availableValue = line.available.status === "available"
           ? line.available.value
           : "—";
-        const onHand = line.onHand.status === "available"
+        const onHandValue = line.onHand.status === "available"
           ? line.onHand.value
           : "—";
-        const reserved = line.reserved.status === "available"
+        const reservedValue = line.reserved.status === "available"
           ? line.reserved.value
           : "—";
-        const shortage = line.shortage.status === "available"
+        const shortageValue = line.shortage.status === "available"
           ? line.shortage.value
           : "—";
+        const available = typeof availableValue === "number"
+          ? formatResourceQuantity(availableValue) : availableValue;
+        const onHand = typeof onHandValue === "number"
+          ? formatResourceQuantity(onHandValue) : onHandValue;
+        const reserved = typeof reservedValue === "number"
+          ? formatResourceQuantity(reservedValue) : reservedValue;
+        const shortage = typeof shortageValue === "number"
+          ? formatResourceQuantity(shortageValue) : shortageValue;
         return (
           <span
             class={`catalog-cost-line${
-              typeof shortage === "number" && shortage > 0
+              typeof shortageValue === "number" && shortageValue > 0
                 ? " has-shortage"
                 : ""
             }`}
             data-item-id={line.itemId}
             data-required={line.required}
-            data-on-hand={onHand}
-            data-available={available}
-            data-reserved={reserved}
-            data-shortage={shortage}
+            data-on-hand={onHandValue}
+            data-available={availableValue}
+            data-reserved={reservedValue}
+            data-shortage={shortageValue}
             aria-label={t("ui.catalog.cost-line", {
               item: t(line.nameKey),
-              required: line.required,
+              required: formatResourceQuantity(line.required),
               onHand,
               available,
               reserved,
@@ -517,7 +526,7 @@ function CatalogEntryCost({
               displaySize={18}
             />
             <span aria-hidden="true">
-              <strong>{line.required}</strong>
+              <strong>{formatResourceQuantity(line.required)}</strong>
               <small>{available}</small>
             </span>
           </span>

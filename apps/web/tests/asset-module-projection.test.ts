@@ -38,6 +38,16 @@ describe("asset module projection", () => {
     });
     expect(wood?.catalogOrdinal).toMatchObject({ status: "available", value: 1 });
     expect(wood?.era).toMatchObject({ status: "unavailable", reason: "not-modeled" });
+    expect(result.projection.materials.records.find((item) =>
+      item.itemId === "item.fireseed.fiber-grass")?.era).toMatchObject({
+        status: "available", value: "fireseed"
+      });
+    expect(result.projection.materialTaxonomy.find((node) =>
+      node.id === "fireseed")).toMatchObject({
+        available: { status: "available", value: true }
+      });
+    expect(result.projection.materialTaxonomy.some((node) =>
+      node.available.status !== "available")).toBe(false);
     const sourceRevisions = result.projection.materials.records.flatMap((material) =>
       [material.nameKey, material.networkHolding, material.era]
         .flatMap((fact) => fact.source.map((source) => source.revision))

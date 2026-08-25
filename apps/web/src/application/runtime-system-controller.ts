@@ -86,4 +86,8 @@ export class RuntimeSystemController {
   handleVisibilityChange(): void {
     this.clock.handleVisibilityChange(performance.now());
   }
+
+  resetClockBaseline(): void {
+    this.clock.resetBaseline(performance.now());
+  }
 }

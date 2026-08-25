@@ -1,8 +1,8 @@
 {
   "name": "epoch-foundry",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "type": "module",
   "workspaces": [
     "apps/*",

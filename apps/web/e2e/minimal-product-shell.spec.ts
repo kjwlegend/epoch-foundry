@@ -3,11 +3,19 @@ import { expect, test, type Page } from "@playwright/test";
 
 const FIRST_SCREEN_EVIDENCE = path.join(
   process.cwd(),
-  "test-results/homepage-v0.1.1-first-screen-1920x1080.png"
+  "test-results/homepage-v0.1.2-first-screen-1920x1080.png"
 );
 const SECOND_SCREEN_EVIDENCE = path.join(
   process.cwd(),
-  "test-results/homepage-v0.1.1-second-screen-1920x1080.png"
+  "test-results/homepage-v0.1.2-second-screen-1920x1080.png"
+);
+const LONGFORM_DESKTOP_EVIDENCE = path.join(
+  process.cwd(),
+  "test-results/homepage-longform-desktop-1920x1080.png"
+);
+const LONGFORM_NARROW_EVIDENCE = path.join(
+  process.cwd(),
+  "test-results/homepage-longform-narrow-390x844.png"
 );
 
 test.describe("public Epoch Foundry homepage", () => {
@@ -38,16 +46,16 @@ test.describe("public Epoch Foundry homepage", () => {
         exact: true
       })
     ).toBeVisible();
-    await expect(page.locator("[data-homepage-version]")).toHaveText("v0.1.1");
+    await expect(page.locator("[data-homepage-version]")).toHaveText("v0.1.2");
     await expect(page.getByRole("button", { name: "播放 BGM" })).toBeVisible();
-    await expect(page.locator("body")).not.toContainText("当前试玩");
-    await expect(page.locator("body")).not.toContainText("V5 目标");
-    await expect(page.locator("body")).not.toContainText("V5 概念画面");
-    await expect(page.locator("body")).not.toContainText("加入玩家社区");
-    await expect(page.locator("body")).not.toContainText("群链接整理中");
+    await expect(panel).not.toContainText("当前试玩");
+    await expect(panel).not.toContainText("V5 目标");
+    await expect(panel).not.toContainText("V5 概念画面");
+    await expect(panel).not.toContainText("加入玩家社区");
+    await expect(panel).not.toContainText("群链接整理中");
 
     const play = page.getByRole("link", { name: "试玩 Demo" });
-    await expect(play).toHaveAttribute("href", "/play?intent=new");
+    await expect(play).toHaveAttribute("href", "/play?intent=continue");
     await expect(page.getByRole("link", { name: "加入游戏群" })).toHaveAttribute(
       "href",
       "#game-community"
@@ -59,13 +67,19 @@ test.describe("public Epoch Foundry homepage", () => {
 
     await expect(page.getByRole("link", { name: "试玩 Demo" })).toHaveAttribute(
       "href",
-      "/play?ref=campaign&focus=entry&intent=new#cta"
+      "/play?ref=campaign&focus=entry&intent=continue#cta"
     );
     await expect(
-      page.getByRole("link", { name: "开始 v0.1.1" })
+      page.locator('[data-homepage-action="start-version"]')
     ).toHaveAttribute(
       "href",
-      "/play?ref=campaign&focus=entry&intent=new#cta"
+      "/play?ref=campaign&focus=entry&intent=continue#cta"
+    );
+    await expect(
+      page.locator('[data-homepage-action="longform-play"]')
+    ).toHaveAttribute(
+      "href",
+      "/play?ref=campaign&focus=entry&intent=continue#cta"
     );
     await expect(page.getByRole("link", { name: "加入游戏群" })).toHaveAttribute(
       "href",
@@ -108,7 +122,7 @@ test.describe("public Epoch Foundry homepage", () => {
     expect(panelBox.height).toBeLessThanOrEqual(710);
   });
 
-  test("keeps the 1920x1080 hero intact and reveals the append-only v0.1.1 changelog", async ({
+  test("keeps the 1920x1080 hero intact and reveals the append-only v0.1.2 changelog", async ({
     page
   }) => {
     await page.setViewportSize({ width: 1920, height: 1080 });
@@ -116,7 +130,7 @@ test.describe("public Epoch Foundry homepage", () => {
 
     const firstScreen = page.locator("[data-homepage-first-screen]");
     const releaseScreen = page.locator(
-      '[data-homepage-release-section="v0.1.1"]'
+      '[data-homepage-release-section="v0.1.2"]'
     );
     const firstBox = await firstScreen.boundingBox();
     const releaseBox = await releaseScreen.boundingBox();
@@ -133,12 +147,12 @@ test.describe("public Epoch Foundry homepage", () => {
     await expect(
       page.getByRole("heading", {
         level: 2,
-        name: "从一簇火种，铺开一条文明生产线"
+        name: "从一簇火种开始，建造属于你的文明"
       })
     ).toBeVisible();
     await expect(
       page.getByText(
-        "《纪元工厂》是一款以自动化生产、科技演进与文明建设为核心的俯视角工厂模拟游戏。在一座确定性的 100×100 实验世界中，你将辨识资源、布置采集器与传送带，把材料送回大本营，并通过加工、研究与建设，让一座工坊逐步成长为文明网络。",
+        "《纪元工厂》是一款关于自动化、探索与文明成长的工厂游戏。你会从一片未知的荒野出发，寻找资源、铺设传送带、点亮黑夜，让最初的小工坊一步步成长为跨越时代的文明网络。",
         { exact: true }
       )
     ).toBeVisible();
@@ -146,30 +160,33 @@ test.describe("public Epoch Foundry homepage", () => {
       .toBeVisible();
     await expect(
       page.locator("[data-homepage-release-feature]")
-    ).toHaveCount(8);
+    ).toHaveCount(12);
+    await expect(
+      page.locator('[data-homepage-release-entry="v0.1.2"]')
+    ).toContainText("工厂更顺滑，世界更清晰");
     await expect(
       page.locator('[data-homepage-release-entry="v0.1.1"]')
-    ).toContainText("科技树结构升级");
+    ).toContainText("文明成长有了新的方向");
     await expect(
       page.locator('[data-homepage-release-entry="v0.1.1"]')
-    ).toContainText("Runtime 迁移中");
+    ).toContainText("成长路线更新");
     await expect(
       page.locator('[data-homepage-release-entry="v0.1.0"]')
-    ).toContainText("文明工厂基础");
+    ).toContainText("第一簇文明之火");
     for (const title of [
-      "六条成长路径",
-      "火种时代无战斗线",
-      "版本化迁移",
-      "有限世界",
+      "更丰富的科技方向",
+      "火种时代专注建设",
+      "为每种玩法留下空间",
+      "一片等待开拓的世界",
       "自动化生产",
       "文明研究",
       "世界节律",
       "玩家工具"
     ]) {
-      await expect(page.getByText(title, { exact: true })).toBeVisible();
+      await expect(releaseScreen.getByText(title, { exact: true })).toBeVisible();
     }
-    const versionCta = page.getByRole("link", { name: "开始 v0.1.1" });
-    await expect(versionCta).toHaveAttribute("href", "/play?intent=new");
+    const versionCta = page.locator('[data-homepage-action="start-version"]');
+    await expect(versionCta).toHaveAttribute("href", "/play?intent=continue");
     await versionCta.focus();
     await expect(versionCta).toBeFocused();
     await expect
@@ -257,11 +274,11 @@ test.describe("public Epoch Foundry homepage", () => {
     await expect(page.getByRole("link", { name: "微信群" })).toBeVisible();
     const releaseHeading = page.getByRole("heading", {
       level: 2,
-      name: "从一簇火种，铺开一条文明生产线"
+      name: "从一簇火种开始，建造属于你的文明"
     });
     await releaseHeading.scrollIntoViewIfNeeded();
     await expect(releaseHeading).toBeVisible();
-    const releaseCta = page.getByRole("link", { name: "开始 v0.1.1" });
+    const releaseCta = page.locator('[data-homepage-action="start-version"]');
     await releaseCta.focus();
     await expect(releaseCta).toBeFocused();
     await expect
@@ -292,6 +309,7 @@ test.describe("public Epoch Foundry homepage", () => {
       );
 
       expect(requests.filter(isGameRequest)).toEqual([]);
+      expect(requests.filter(isGameplayAtlasRequest)).toEqual([]);
       await expectRouteBoundaryProbe(page, {
         indexedDbOpen: 0,
         localStorageReads: 0,
@@ -301,6 +319,94 @@ test.describe("public Epoch Foundry homepage", () => {
       });
     }
   );
+
+  test("renders the longform desktop story and keeps anchor focus deterministic", async ({
+    page
+  }) => {
+    await page.setViewportSize({ width: 1920, height: 1080 });
+    const consoleErrors: string[] = [];
+    const pageErrors: string[] = [];
+    page.on("console", (message) => {
+      if (message.type() === "error") consoleErrors.push(message.text());
+    });
+    page.on("pageerror", (error) => pageErrors.push(error.message));
+
+    await page.goto("/");
+    const core = page.locator("#core-loop");
+    await core.scrollIntoViewIfNeeded();
+    await expect(page.getByRole("heading", {
+      level: 2,
+      name: "从一片森林开始，亲手点亮一座文明"
+    })).toBeVisible();
+    for (const sectionId of [
+      "core-loop",
+      "eras",
+      "resources",
+      "world-rhythm",
+      "progression",
+      "changelog",
+      "play"
+    ]) {
+      await expect(page.locator(`#${sectionId}`)).toBeAttached();
+    }
+
+    await page.screenshot({ path: LONGFORM_DESKTOP_EVIDENCE });
+
+    await page.getByRole("link", { name: "资源与物流", exact: true }).click();
+    await expect(page.locator("#resources-title")).toBeFocused();
+    await expect(page).toHaveURL(/#resources$/);
+    expect(consoleErrors).toEqual([]);
+    expect(pageErrors).toEqual([]);
+  });
+
+  test("supports reduced motion and a keyboard-scrollable seven-era rail", async ({
+    page
+  }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.addInitScript(() => {
+      const original = Element.prototype.scrollIntoView;
+      Element.prototype.scrollIntoView = function (options?: boolean | ScrollIntoViewOptions) {
+        (window as Window & { __homepageScrollBehavior?: ScrollBehavior }).__homepageScrollBehavior =
+          typeof options === "object" ? options.behavior : undefined;
+        return original.call(this, options);
+      };
+    });
+    const consoleErrors: string[] = [];
+    const pageErrors: string[] = [];
+    page.on("console", (message) => {
+      if (message.type() === "error") consoleErrors.push(message.text());
+    });
+    page.on("pageerror", (error) => pageErrors.push(error.message));
+
+    await page.goto("/");
+    await page.getByRole("link", { name: "文明时代", exact: true }).click();
+    await expect(page.locator("#eras-title")).toBeFocused();
+    await expect
+      .poll(() => page.evaluate(() => (
+        window as Window & { __homepageScrollBehavior?: ScrollBehavior }
+      ).__homepageScrollBehavior))
+      .toBe("auto");
+
+    const rail = page.locator("#homepage-era-rail");
+    await expect(rail).toBeVisible();
+    await expect(page.getByRole("button", { name: "上一个时代" })).toBeVisible();
+    await expect(page.getByRole("button", { name: "下一个时代" })).toBeVisible();
+    const before = await rail.evaluate((element) => element.scrollLeft);
+    await rail.focus();
+    await page.keyboard.press("ArrowRight");
+    await expect.poll(() => rail.evaluate((element) => element.scrollLeft)).toBeGreaterThan(before);
+    await expect(page.locator(".homepage-era-text-list")).toBeAttached();
+    await expect
+      .poll(() => page.evaluate(
+        () => document.documentElement.scrollWidth <= window.innerWidth + 1
+      ))
+      .toBe(true);
+
+    await page.screenshot({ path: LONGFORM_NARROW_EVIDENCE });
+    expect(consoleErrors).toEqual([]);
+    expect(pageErrors).toEqual([]);
+  });
 });
 
 interface RouteBoundaryProbe {
@@ -407,4 +513,8 @@ function isBackgroundMusicRequest(rawUrl: string): boolean {
       "/assets/generated/audio/general-background-music-v1/"
     )
   );
+}
+
+function isGameplayAtlasRequest(rawUrl: string): boolean {
+  return new URL(rawUrl).pathname.startsWith("/assets/generated/atlases/");
 }

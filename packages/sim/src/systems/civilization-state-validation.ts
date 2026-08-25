@@ -1,4 +1,9 @@
-import type { CivilizationDefinitionPort } from "../domain/civilization-definition";
+import {
+  civilizationEraChain,
+  civilizationTransitionTechnologyIds,
+  usesTechnologyOnlyEraQualification,
+  type CivilizationDefinitionPort
+} from "../domain/civilization-definition";
 import type { CivilizationState, CivilizationConstructionState } from "../domain/civilization-model";
 import { validateCivilizationDefinition } from "./civilization-definition-validation";
 import { hasAllEraRequirements } from "./civilization-era";
@@ -33,11 +38,7 @@ export function validateCivilizationState(
       validated.worldBounds.minY !== definition.worldBounds.minY || validated.worldBounds.maxY !== definition.worldBounds.maxY) {
     throw new Error("Civilization state bounds do not match definition");
   }
-  const validEraIds = new Set([
-    definition.transition.fromEraId,
-    definition.transition.toEraId,
-    ...(definition.advancedTransitions ?? []).map(({ toEraId }) => toEraId)
-  ]);
+  const validEraIds = new Set(civilizationEraChain(definition));
   if (!validEraIds.has(validated.activeEraId)) {
     throw new Error("Civilization active era is invalid");
   }
@@ -58,7 +59,10 @@ export function validateCivilizationState(
   if (validated.headquarters.levelId !== definition.headquarters.initialLevelId && validated.headquarters.levelId !== definition.headquarters.awakenedLevelId) throw new Error("Civilization HQ level is invalid");
   if (validated.settlement.stageId === definition.settlement.outpostStageId && validated.settlement.project?.status !== "completed") throw new Error("Outpost state is incomplete");
   if (validated.settlement.stageId === definition.settlement.dormantStageId && validated.settlement.project?.status === "completed") throw new Error("Settlement stage and project disagree");
-  if (validated.completedTechnologyIds.some((id) => id !== definition.transition.requiredTechnologyId) || new Set(validated.completedTechnologyIds).size !== validated.completedTechnologyIds.length) throw new Error("Civilization technology facts are invalid");
+  const transitionTechnologyIds = new Set(
+    civilizationTransitionTechnologyIds(definition)
+  );
+  if (validated.completedTechnologyIds.some((id) => !transitionTechnologyIds.has(id)) || new Set(validated.completedTechnologyIds).size !== validated.completedTechnologyIds.length) throw new Error("Civilization technology facts are invalid");
   if (validated.headquarters.project !== null && !validated.completedTechnologyIds.includes(definition.headquarters.requiredTechnologyId)) {
     throw new Error("Headquarters project lacks its required technology fact");
   }
@@ -183,7 +187,7 @@ function validateEraReadinessAndGrants(
   if (state.activeEraId === transition.fromEraId) {
     if (state.grantedCapabilityIds.length !== 0 || state.activeObjectiveIds.length !== 0) throw new Error("Fireseed state cannot contain Frontier grants");
     if (state.readyEraId !== null && state.readyEraId !== transition.toEraId) throw new Error("Fireseed ready era is invalid");
-    if ((state.readyEraId === transition.toEraId) !== currentFacts) throw new Error("Fireseed ready era does not match its four current facts");
+    if ((state.readyEraId === transition.toEraId) !== currentFacts) throw new Error("Fireseed ready era does not match current transition facts");
     return;
   }
   if (state.readyEraId !== null) throw new Error("Activated era state cannot remain ready");
@@ -196,8 +200,13 @@ function validateEraReadinessAndGrants(
       ) || !sameIds(state.activeObjectiveIds, transition.grantedObjectiveIds)) {
     throw new Error("Activated era grants do not match definition");
   }
-  if (!state.completedTechnologyIds.includes(transition.requiredTechnologyId) ||
-      state.headquarters.levelId !== transition.requiredHeadquartersLevelId ||
+  if (!civilizationTransitionTechnologyIds(definition).every((technologyId) =>
+        state.completedTechnologyIds.includes(technologyId)
+      )) {
+    throw new Error("Frontier irreversible facts are incomplete");
+  }
+  if (usesTechnologyOnlyEraQualification(definition)) return;
+  if (state.headquarters.levelId !== transition.requiredHeadquartersLevelId ||
       state.headquarters.project?.status !== "completed" ||
       state.settlement.stageId !== transition.requiredSettlementStageId ||
       state.settlement.project?.status !== "completed") {

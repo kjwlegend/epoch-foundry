@@ -1070,7 +1070,7 @@ async function fetchBytes(
   url: string,
   fetchImpl: typeof fetch
 ): Promise<Uint8Array> {
-  const response = await fetchImpl(url, { cache: "no-store" });
+  const response = await fetchImpl(url, { cache: "default" });
   if (!response.ok) {
     throw new Error(`Achievement completion request returned ${response.status}`);
   }

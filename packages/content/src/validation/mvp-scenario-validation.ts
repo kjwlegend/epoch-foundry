@@ -4,10 +4,12 @@ import type {
   GridPosition
 } from "@fluxloom/sim";
 import type {
-  MvpScenarioFixture,
-  MvpScenarioGeometry
-} from "../mvp/fireseed-frontier-mvp-scenario";
-import { MVP_SCENARIO } from "../mvp/fireseed-frontier-mvp-scenario";
+  CurrentPlayerScenarioFixture as MvpScenarioFixture,
+  CurrentPlayerScenarioGeometry as MvpScenarioGeometry
+} from "../scenarios/current-player-scenario";
+import {
+  CURRENT_PLAYER_SCENARIO as MVP_SCENARIO
+} from "../scenarios/current-player-scenario";
 import {
   MVP_HUB_ID,
   MVP_OUTPOST_ID

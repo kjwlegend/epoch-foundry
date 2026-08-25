@@ -2,6 +2,10 @@ import desktopBackgroundUrl from "../site-assets/epoch-foundry-homepage-h2-cente
 import narrowBackgroundUrl from "../site-assets/epoch-foundry-homepage-h2-centered-v1/world-background-narrow.webp";
 import { BrandLogo } from "./BrandLogo";
 import { HomepageBackgroundMusicControl } from "./HomepageBackgroundMusicControl";
+import {
+  HomepageFinalCallToAction,
+  HomepageLongform
+} from "./HomepageLongform";
 import { SocialIcon, type SocialIconKind } from "./SocialIcon";
 import {
   createPlayIntentHref,
@@ -112,17 +116,20 @@ export function ProductShell({
         </article>
       </div>
 
+      <HomepageLongform locale={model.locale} />
+
       <section
+        id="changelog"
         class="minimal-product-shell__release-screen"
         data-homepage-release-section={model.version}
-        aria-labelledby="homepage-release-title"
+        aria-labelledby="changelog-title"
       >
         <div class="minimal-product-shell__release-panel">
           <header class="minimal-product-shell__release-header">
             <p class="minimal-product-shell__release-eyebrow">
               EPOCH FOUNDRY / {model.version}
             </p>
-            <h2 id="homepage-release-title">{model.release.heading}</h2>
+            <h2 id="changelog-title" tabIndex={-1}>{model.release.heading}</h2>
             <p class="minimal-product-shell__release-introduction">
               {model.release.introduction}
             </p>
@@ -198,6 +205,13 @@ export function ProductShell({
           </footer>
         </div>
       </section>
+
+      <HomepageFinalCallToAction
+        locale={model.locale}
+        href={createPlayIntentHref(model.release.cta.kind, location)}
+        action={model.release.cta}
+        {...(onAction ? { onAction } : {})}
+      />
     </main>
   );
 }

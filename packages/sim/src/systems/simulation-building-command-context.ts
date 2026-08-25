@@ -30,6 +30,9 @@ export interface SimulationBuildingCommandContext {
   readonly isResourceNodeExtractionUnlocked: (
     resourceNodeId: string
   ) => boolean;
+  readonly firstUnexploredPosition: (
+    footprint: readonly GridPosition[]
+  ) => GridPosition | null;
   readonly payForBuilding: (
     buildingId: import("../domain/simulation-model").BuildingDefinitionId,
     position: GridPosition,

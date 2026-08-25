@@ -2,6 +2,7 @@ import type {
   CivilizationDefinitionPort,
   CivilizationScenarioInitialization
 } from "../domain/civilization-definition";
+import { civilizationTransitionTechnologyIds } from "../domain/civilization-definition";
 import type {
   CivilizationConstructionState,
   CivilizationState,
@@ -35,7 +36,10 @@ export function createCivilizationState(
   const technologies = initialization
     ? [...new Set(initialization.completedTechnologyIds)].sort()
     : [];
-  if (technologies.some((technologyId) => technologyId !== definition.transition.requiredTechnologyId)) {
+  const transitionTechnologyIds = new Set(
+    civilizationTransitionTechnologyIds(definition)
+  );
+  if (technologies.some((technologyId) => !transitionTechnologyIds.has(technologyId))) {
     throw new Error("Scenario initialization contains an unknown technology fact");
   }
   return {

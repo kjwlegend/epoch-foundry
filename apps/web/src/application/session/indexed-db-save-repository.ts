@@ -11,7 +11,10 @@ import {
   type IndexedSaveSlotRecord,
   type MetadataRecord
 } from "./indexed-db-schema";
-import { normalizeSlotName } from "./save-index";
+import {
+  latestSavedFirst,
+  normalizeSlotName
+} from "./save-index";
 import type { SaveSlotSummary } from "./browser-save-repository";
 import {
   SaveSlotValidatedError,
@@ -68,7 +71,7 @@ export class IndexedDbSaveRepository implements SaveRepository {
   }
 
   listSlots(): readonly SaveSlotSummary[] {
-    return this.slots;
+    return latestSavedFirst(this.slots);
   }
 
   readActive(): Promise<string | null> {

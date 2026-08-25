@@ -29,6 +29,7 @@ describe("public route boundary", () => {
     expect(dispatch).toContain('import("../styles/index.css")');
     expect(dispatch).toContain('import("../public-home")');
     expect(dispatch).toContain('import("../styles/public-home.css")');
+    expect(dispatch).toContain('import("../styles/homepage-longform.css")');
     expect(dispatch).not.toMatch(/^import .*mount-app/m);
     expect(dispatch).not.toMatch(/^import .*styles\/index\.css/m);
   });
@@ -37,7 +38,10 @@ describe("public route boundary", () => {
     const files = [
       ...sourceFilesUnder(path.join(SOURCE_ROOT, "public-home")),
       path.join(SOURCE_ROOT, "product-shell", "ProductShell.tsx"),
-      path.join(SOURCE_ROOT, "product-shell", "product-shell-model.ts")
+      path.join(SOURCE_ROOT, "product-shell", "product-shell-model.ts"),
+      path.join(SOURCE_ROOT, "product-shell", "HomepageLongform.tsx"),
+      path.join(SOURCE_ROOT, "product-shell", "homepage-longform-assets.ts"),
+      path.join(SOURCE_ROOT, "product-shell", "homepage-longform-model.ts")
     ];
     const forbidden = [
       "pixi.js",
@@ -49,6 +53,7 @@ describe("public route boundary", () => {
       "save-repository",
       "save-management",
       "runtime-manifest",
+      "assets/generated/atlases",
       "styles/index.css"
     ];
     const violations = files.flatMap((file) => {

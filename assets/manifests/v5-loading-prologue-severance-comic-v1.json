@@ -1,0 +1,169 @@
+{
+  "ag05Consumable": true,
+  "cards": [
+    {
+      "altTextKey": "ui.loadingPrologue.severance.p01.alt",
+      "cardId": "P01",
+      "cleanAssetId": "asset.ui.loading-prologue.severance-comic.p01.clean",
+      "cleanPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p01-old-civilization-network-clean-1920x1080.png",
+      "cleanSha256": "c1b03008af9cc0590c7ff85e2422225653024fa5cc0067f4ea4751a0d0890f74",
+      "narrationKey": "ui.loadingPrologue.severance.p01.narration",
+      "order": 1,
+      "zhAssetId": "asset.ui.loading-prologue.severance-comic.p01.zh-cn",
+      "zhPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p01-old-civilization-network-zh-cn-1920x1080.png",
+      "zhSha256": "1b2358a9540922a27f47c2ac042279db860fff33f85a586bc2c2f23a0aeafa88"
+    },
+    {
+      "altTextKey": "ui.loadingPrologue.severance.p02.alt",
+      "cardId": "P02",
+      "cleanAssetId": "asset.ui.loading-prologue.severance-comic.p02.clean",
+      "cleanPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p02-severance-clean-1920x1080.png",
+      "cleanSha256": "0b5929db2c315ea0cb6abe8c6e0f5ec901b68fe521272902ad7ce076c82b1543",
+      "narrationKey": "ui.loadingPrologue.severance.p02.narration",
+      "order": 2,
+      "zhAssetId": "asset.ui.loading-prologue.severance-comic.p02.zh-cn",
+      "zhPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p02-severance-zh-cn-1920x1080.png",
+      "zhSha256": "d2267ab94797c48b2e6e38fefb35d7d4329ef72f6453f4255c6d52edf58de519"
+    },
+    {
+      "altTextKey": "ui.loadingPrologue.severance.p03.alt",
+      "cardId": "P03",
+      "cleanAssetId": "asset.ui.loading-prologue.severance-comic.p03.clean",
+      "cleanPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p03-blueprints-silent-industry-clean-1920x1080.png",
+      "cleanSha256": "5cbdc8e210fc3542792ed7291c1c6fafc043e93f796a4da4fcf00aede79bba7a",
+      "narrationKey": "ui.loadingPrologue.severance.p03.narration",
+      "order": 3,
+      "zhAssetId": "asset.ui.loading-prologue.severance-comic.p03.zh-cn",
+      "zhPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p03-blueprints-silent-industry-zh-cn-1920x1080.png",
+      "zhSha256": "b52f751ce068465cb9f03cbb3d82e902b328a17cd93bc67d25ca072cbf9799c1"
+    },
+    {
+      "altTextKey": "ui.loadingPrologue.severance.p04.alt",
+      "cardId": "P04",
+      "cleanAssetId": "asset.ui.loading-prologue.severance-comic.p04.clean",
+      "cleanPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p04-seedship-launch-clean-1920x1080.png",
+      "cleanSha256": "161f614cd67e1d269802a40291a1ceb5f552cfe1d1cbb9031a0df42616bacf7a",
+      "narrationKey": "ui.loadingPrologue.severance.p04.narration",
+      "order": 4,
+      "zhAssetId": "asset.ui.loading-prologue.severance-comic.p04.zh-cn",
+      "zhPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p04-seedship-launch-zh-cn-1920x1080.png",
+      "zhSha256": "77cd1e3ae50391fcc8d68353cc49f540b91365779adf81e5e23a38c254272434"
+    },
+    {
+      "altTextKey": "ui.loadingPrologue.severance.p05.alt",
+      "cardId": "P05",
+      "cleanAssetId": "asset.ui.loading-prologue.severance-comic.p05.clean",
+      "cleanPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p05-planning-will-clean-1920x1080.png",
+      "cleanSha256": "96479b45dd82c69b96984714b4a97747b3bc973b4a2c4eb5824ab4ab460c8368",
+      "narrationKey": "ui.loadingPrologue.severance.p05.narration",
+      "order": 5,
+      "zhAssetId": "asset.ui.loading-prologue.severance-comic.p05.zh-cn",
+      "zhPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p05-planning-will-zh-cn-1920x1080.png",
+      "zhSha256": "a28ea9ba2b9e12d016b9b50cfd3a935ff386c6b19feb8d424fc4dc79e23c02c8"
+    },
+    {
+      "altTextKey": "ui.loadingPrologue.severance.p06.alt",
+      "cardId": "P06",
+      "cleanAssetId": "asset.ui.loading-prologue.severance-comic.p06.clean",
+      "cleanPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p06-alien-dawn-clean-1920x1080.png",
+      "cleanSha256": "dc2344e3169e9ca87e30f922cecdfe1743f39ec3f417cf04fa181bbd92d87a92",
+      "narrationKey": "ui.loadingPrologue.severance.p06.narration",
+      "order": 6,
+      "zhAssetId": "asset.ui.loading-prologue.severance-comic.p06.zh-cn",
+      "zhPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p06-alien-dawn-zh-cn-1920x1080.png",
+      "zhSha256": "23f2ad410860fd78c2d969ea15248835401e2956d636fc7e184e1babd2dd9a86"
+    },
+    {
+      "altTextKey": "ui.loadingPrologue.severance.p07.alt",
+      "cardId": "P07",
+      "cleanAssetId": "asset.ui.loading-prologue.severance-comic.p07.clean",
+      "cleanPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p07-first-production-line-clean-1920x1080.png",
+      "cleanSha256": "26a3f46c265cb36bc4d9891c4e99756adb25c857125e8737267f129956db1f0c",
+      "narrationKey": "ui.loadingPrologue.severance.p07.narration",
+      "order": 7,
+      "zhAssetId": "asset.ui.loading-prologue.severance-comic.p07.zh-cn",
+      "zhPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p07-first-production-line-zh-cn-1920x1080.png",
+      "zhSha256": "c9526a0f345b31f4474162b435b72ab17548e21159bcf84b79516c398f84400a"
+    },
+    {
+      "altTextKey": "ui.loadingPrologue.severance.p08.alt",
+      "cardId": "P08",
+      "cleanAssetId": "asset.ui.loading-prologue.severance-comic.p08.clean",
+      "cleanPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p08-seven-eras-starseed-clean-1920x1080.png",
+      "cleanSha256": "4d64405249534c3541609358f16a58833664efb8f9a12477b83c20b4374b93c5",
+      "narrationKey": "ui.loadingPrologue.severance.p08.narration",
+      "order": 8,
+      "zhAssetId": "asset.ui.loading-prologue.severance-comic.p08.zh-cn",
+      "zhPath": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p08-seven-eras-starseed-zh-cn-1920x1080.png",
+      "zhSha256": "3ee192d3c8ec675e7442109271c10ca9040a2c11f25d2e9fc2b6d92e6f5b04ef"
+    }
+  ],
+  "failClosed": true,
+  "familyId": "v5-loading-prologue-severance-comic-v1",
+  "integrationStatus": "runtime-integrated-same-revision-qa-pass",
+  "manifestId": "v5-loading-prologue-severance-comic-v1",
+  "manifestVersion": 1,
+  "pixelSize": [
+    1920,
+    1080
+  ],
+  "publicationApproval": {
+    "ag02GameplayStoryReview": "ACCEPT",
+    "commanderVisualHashReview": "PASS",
+    "date": "2026-08-21",
+    "pixelBytesChangedDuringPromotion": false
+  },
+  "reviewOnly": false,
+  "runtimeConsumerMustUseManifest": true,
+  "runtimeIntegration": true,
+  "runtimeIntegrationEvidence": {
+    "consumedManifestSha256": "7d00208e1ae79c2fe5e3912d99ab062226c556e42c384c6665fcfe72c3d13853",
+    "copyAuthority": {
+      "path": "project-internal/docs/game-design/v5/data/loading-prologue-copy-authority-v1.json",
+      "sha256": "d4e645bfb47c9897dc4241931fa92b45c96049b310b6d95929851b8f6f0cc441"
+    },
+    "focusedCopyTest": {
+      "path": "apps/web/tests/loading-prologue-copy.test.ts",
+      "sha256": "f806ce86c3dd4b82caf44cdd968dc1831fd37d4039d37b9f998b368e342868c2"
+    },
+    "playwrightSource": {
+      "path": "apps/web/e2e/loading-prologue.spec.ts",
+      "sha256": "496be8d726d908d8e921e998e19ac6901d7713f793b40edf3f8339e169ca4b1f"
+    },
+    "runtimeScreenshot": {
+      "path": "test-results/loading-prologue-first-new-15c46-before-explicit-world-entry-chromium/loading-prologue-p08-1920x1080.png",
+      "pixelSize": [
+        1920,
+        1080
+      ],
+      "sha256": "6c279b72c128925eb1cc5a7df5514adbb6e45b679f0bc450901761628182297c"
+    },
+    "verification": {
+      "diffCheck": "PASS",
+      "focusedTests": "6 files / 16 tests PASS",
+      "playwright": "5 / 5 PASS",
+      "productionBuild": "PASS",
+      "webTypecheck": "PASS"
+    }
+  },
+  "runtimePublication": true,
+  "status": "runtime-integrated-same-revision-qa-pass",
+  "sourceAuthority": "project-internal-imagegen-originals",
+  "storyContract": {
+    "firstEntryLoadingPrologue": true,
+    "notWorldTutorial": true,
+    "orderFixed": true,
+    "progressButtonsLogoPageNumbersCodeRendered": true
+  },
+  "textPolicy": {
+    "englishComposite": "unavailable-awaiting-approved-localization",
+    "narrationSafeRectPx": [
+      120,
+      720,
+      1800,
+      960
+    ],
+    "runtimeDomNarrationRequired": true,
+    "zhCompositeTextGeneratedLocally": true
+  }
+}

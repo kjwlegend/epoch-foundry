@@ -17,6 +17,14 @@ export const V5_CONVEYOR_RUNTIME_PUBLICATION_ATLAS_ROOT =
   "assets/generated/sprites/v5-fireseed-conveyor-svg-v1";
 export const V5_CONVEYOR_RUNTIME_PUBLICATION_MANIFEST_SHA256 =
   "c6c696f1f0f0a3b0d513e90d24af57ccb1d8ef8ecebab60bdfa2c5d5be634e8e";
+export const V5_PALISADE_FENCE_RUNTIME_PUBLICATION_MANIFEST_URL =
+  "/assets/manifests/v5-fireseed-palisade-fence-svg-v1.json";
+export const V5_PALISADE_FENCE_RUNTIME_PUBLICATION_MANIFEST_PATH =
+  "assets/manifests/v5-fireseed-palisade-fence-svg-v1.json";
+export const V5_PALISADE_FENCE_RUNTIME_PUBLICATION_ASSET_ROOT =
+  "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1";
+export const V5_PALISADE_FENCE_RUNTIME_PUBLICATION_MANIFEST_SHA256 =
+  "6dd569f62ca1dec96efa942ae2843e5baaf7ba539f54e10a274eddd7ae8f35ab";
 export const V5_UI_SHELL_PUBLICATION_MANIFEST_URL =
   "/assets/manifests/fullscreen-ui-shell-v1.json";
 export const V5_UI_SHELL_PUBLICATION_MANIFEST_PATH =
@@ -163,6 +171,14 @@ export const V5_AUTOMATION_BUILDING_PUBLICATION_MANIFEST_PATH =
   "assets/manifests/v5-automation-building-identities-v1.json";
 export const V5_AUTOMATION_BUILDING_PUBLICATION_MANIFEST_SHA256 =
   "178d77a1e3f44d170bf32967c70d73782c78f6ca63ca606cbbeb106416f010a0";
+export const V5_LOADING_PROLOGUE_PUBLICATION_MANIFEST_URL =
+  "/assets/manifests/v5-loading-prologue-severance-comic-v1.json";
+export const V5_LOADING_PROLOGUE_PUBLICATION_MANIFEST_PATH =
+  "assets/manifests/v5-loading-prologue-severance-comic-v1.json";
+export const V5_LOADING_PROLOGUE_PUBLICATION_ROOT =
+  "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1";
+export const V5_LOADING_PROLOGUE_PUBLICATION_MANIFEST_SHA256 =
+  "67b22f2e7ee1001fe59f0006395dde7ea5a7840139d551358d750a99d1d06345";
 export const GENERAL_BACKGROUND_MUSIC_PUBLICATION_MANIFEST_URL =
   "/assets/manifests/audio/general-background-music-v1.json";
 export const GENERAL_BACKGROUND_MUSIC_PUBLICATION_MANIFEST_PATH =
@@ -228,6 +244,12 @@ export interface V5ConveyorRuntimePublication {
   readonly assets: readonly V5RuntimePublishedAsset[];
 }
 
+export interface V5PalisadeFenceRuntimePublication {
+  readonly repoRoot: string;
+  readonly manifest: V5RuntimePublishedAsset;
+  readonly assets: readonly V5RuntimePublishedAsset[];
+}
+
 export interface V5UiShellRuntimePublication {
   readonly repoRoot: string;
   readonly manifest: V5RuntimePublishedAsset;
@@ -271,6 +293,12 @@ export interface V5AchievementCompletionRuntimePublication {
 }
 
 export interface V5SaveLoadRuntimePublication {
+  readonly repoRoot: string;
+  readonly manifest: V5RuntimePublishedAsset;
+  readonly assets: readonly V5RuntimePublishedAsset[];
+}
+
+export interface V5LoadingPrologueRuntimePublication {
   readonly repoRoot: string;
   readonly manifest: V5RuntimePublishedAsset;
   readonly assets: readonly V5RuntimePublishedAsset[];
@@ -404,6 +432,7 @@ export function createV5RuntimeVisualPublication(): V5RuntimeVisualPublication {
 export function createV5RuntimeVisualPublicationPlugin(): Plugin {
   const publication = createV5RuntimeVisualPublication();
   const conveyorPublication = createV5ConveyorRuntimePublication();
+  const palisadeFencePublication = createV5PalisadeFenceRuntimePublication();
   const uiShellPublication = createV5UiShellRuntimePublication();
   const chronicleHudPublication = createV5ChronicleHudRuntimePublication();
   const currentPlayerVisualsPublication = createV5CurrentPlayerVisualsPublication();
@@ -416,11 +445,13 @@ export function createV5RuntimeVisualPublicationPlugin(): Plugin {
   const achievementCompletionPublication =
     createV5AchievementCompletionRuntimePublication();
   const saveLoadPublication = createV5SaveLoadRuntimePublication();
+  const loadingProloguePublication = createV5LoadingPrologueRuntimePublication();
   const generalBackgroundMusicPublication =
     createGeneralBackgroundMusicPublication();
   const publishedAssets = [
     ...publication.assets,
     ...conveyorPublication.assets,
+    ...palisadeFencePublication.assets,
     uiShellPublication.manifest,
     ...uiShellPublication.assets,
     ...chronicleHudPublication.assets,
@@ -431,6 +462,7 @@ export function createV5RuntimeVisualPublicationPlugin(): Plugin {
     ...technologyTreePublication.assets,
     ...achievementCompletionPublication.assets,
     ...saveLoadPublication.assets,
+    ...loadingProloguePublication.assets,
     ...generalBackgroundMusicPublication.assets
   ];
   const byUrl = new Map(
@@ -2625,6 +2657,175 @@ export function createV5SaveLoadRuntimePublication(): V5SaveLoadRuntimePublicati
   };
 }
 
+/**
+ * Publish the approved eight-card first-entry prologue without deriving any
+ * runtime path from filenames. The manifest is the single authority for the
+ * exact clean and zh-CN image bytes; story controls and accessible narration
+ * remain code-rendered by the eventual Runtime consumer.
+ */
+export function createV5LoadingPrologueRuntimePublication(): V5LoadingPrologueRuntimePublication {
+  const repoRoot = findRepositoryRoot();
+  const manifestFilePath = resolve(
+    repoRoot,
+    V5_LOADING_PROLOGUE_PUBLICATION_MANIFEST_PATH
+  );
+  const manifestBytes = readFile(
+    manifestFilePath,
+    "loading prologue publication manifest"
+  );
+  const manifestHash = sha256(manifestBytes);
+  if (manifestHash !== V5_LOADING_PROLOGUE_PUBLICATION_MANIFEST_SHA256) {
+    throw new Error(
+      `Loading prologue manifest hash mismatch: expected ${
+        V5_LOADING_PROLOGUE_PUBLICATION_MANIFEST_SHA256
+      }, got ${manifestHash}`
+    );
+  }
+  const manifest = parseJsonObject(
+    manifestBytes,
+    "loading prologue publication manifest"
+  );
+  const storyContract = manifest.storyContract;
+  const textPolicy = manifest.textPolicy;
+  const publicationApproval = manifest.publicationApproval;
+  if (
+    manifest.manifestVersion !== 1 ||
+    manifest.manifestId !== "v5-loading-prologue-severance-comic-v1" ||
+    manifest.familyId !== "v5-loading-prologue-severance-comic-v1" ||
+    manifest.status !== "runtime-integrated-same-revision-qa-pass" ||
+    manifest.integrationStatus !==
+      "runtime-integrated-same-revision-qa-pass" ||
+    manifest.ag05Consumable !== true ||
+    manifest.runtimePublication !== true ||
+    manifest.runtimeIntegration !== true ||
+    manifest.reviewOnly !== false ||
+    manifest.failClosed !== true ||
+    manifest.runtimeConsumerMustUseManifest !== true ||
+    !sameNumberPair(manifest.pixelSize, [1920, 1080]) ||
+    !storyContract ||
+    typeof storyContract !== "object" ||
+    Array.isArray(storyContract) ||
+    !textPolicy ||
+    typeof textPolicy !== "object" ||
+    Array.isArray(textPolicy) ||
+    !publicationApproval ||
+    typeof publicationApproval !== "object" ||
+    Array.isArray(publicationApproval)
+  ) {
+    throw new Error("Loading prologue publication manifest is not consumable");
+  }
+  const story = storyContract as Record<string, unknown>;
+  const text = textPolicy as Record<string, unknown>;
+  const approval = publicationApproval as Record<string, unknown>;
+  if (
+    story.firstEntryLoadingPrologue !== true ||
+    story.notWorldTutorial !== true ||
+    story.orderFixed !== true ||
+    story.progressButtonsLogoPageNumbersCodeRendered !== true ||
+    text.runtimeDomNarrationRequired !== true ||
+    text.englishComposite !== "unavailable-awaiting-approved-localization" ||
+    !Array.isArray(text.narrationSafeRectPx) ||
+    text.narrationSafeRectPx.length !== 4 ||
+    !text.narrationSafeRectPx.every(
+      (entry, index) => entry === [120, 720, 1800, 960][index]
+    ) ||
+    approval.ag02GameplayStoryReview !== "ACCEPT" ||
+    approval.commanderVisualHashReview !== "PASS" ||
+    approval.pixelBytesChangedDuringPromotion !== false
+  ) {
+    throw new Error("Loading prologue publication contract is invalid");
+  }
+  if (!Array.isArray(manifest.cards) || manifest.cards.length !== 8) {
+    throw new Error("Loading prologue publication must contain exactly eight cards");
+  }
+
+  const manifestAsset: V5RuntimePublishedAsset = {
+    urlPath: V5_LOADING_PROLOGUE_PUBLICATION_MANIFEST_URL,
+    filePath: manifestFilePath,
+    bytes: manifestBytes,
+    sha256: manifestHash,
+    contentType: "application/json; charset=utf-8"
+  };
+  const publicationRoot = resolve(repoRoot, V5_LOADING_PROLOGUE_PUBLICATION_ROOT);
+  const imageAssets = (manifest.cards as unknown[]).flatMap((value, index) => {
+    if (!value || typeof value !== "object" || Array.isArray(value)) {
+      throw new Error(`Loading prologue card ${index + 1} is invalid`);
+    }
+    const card = value as Record<string, unknown>;
+    const number = String(index + 1).padStart(2, "0");
+    const cardId = `P${number}`;
+    const stablePrefix = `asset.ui.loading-prologue.severance-comic.p${number}`;
+    const localizationPrefix = `ui.loadingPrologue.severance.p${number}`;
+    if (
+      card.cardId !== cardId ||
+      card.order !== index + 1 ||
+      card.cleanAssetId !== `${stablePrefix}.clean` ||
+      card.zhAssetId !== `${stablePrefix}.zh-cn` ||
+      card.narrationKey !== `${localizationPrefix}.narration` ||
+      card.altTextKey !== `${localizationPrefix}.alt` ||
+      typeof card.cleanPath !== "string" ||
+      typeof card.zhPath !== "string" ||
+      !isSha256(card.cleanSha256) ||
+      !isSha256(card.zhSha256)
+    ) {
+      throw new Error(`Loading prologue ${cardId} identity is invalid`);
+    }
+    const cleanPath = loadingPrologueGeneratedPath(
+      card.cleanPath,
+      "clean",
+      `${cardId} clean plate`
+    );
+    const zhPath = loadingPrologueGeneratedPath(
+      card.zhPath,
+      "zh-cn",
+      `${cardId} zh-CN composite`
+    );
+    const cleanAsset = publishedGeneratedAsset(
+      repoRoot,
+      publicationRoot,
+      cleanPath,
+      card.cleanSha256,
+      `${cardId} loading prologue clean plate`
+    );
+    const zhAsset = publishedGeneratedAsset(
+      repoRoot,
+      publicationRoot,
+      zhPath,
+      card.zhSha256,
+      `${cardId} loading prologue zh-CN composite`
+    );
+    assertPngDimensions(cleanAsset.bytes, [1920, 1080], `${cardId} clean plate`);
+    assertPngDimensions(zhAsset.bytes, [1920, 1080], `${cardId} zh-CN composite`);
+    return [cleanAsset, zhAsset];
+  });
+
+  return {
+    repoRoot,
+    manifest: manifestAsset,
+    assets: [manifestAsset, ...imageAssets]
+  };
+}
+
+function loadingPrologueGeneratedPath(
+  value: string,
+  roleRoot: "clean" | "zh-cn",
+  label: string
+): string {
+  const normalized = value.replace(/^\/+/, "");
+  if (
+    !normalized.startsWith(
+      `${V5_LOADING_PROLOGUE_PUBLICATION_ROOT}/${roleRoot}/`
+    ) ||
+    normalized.includes("..") ||
+    !normalized.endsWith(".png")
+  ) {
+    throw new Error(
+      `Loading prologue ${label} escapes its approved generated role root`
+    );
+  }
+  return normalized;
+}
+
 function saveLoadGeneratedPath(value: string, label: string): string {
   const normalized = value.replace(/^\/+/, "");
   if (
@@ -3962,6 +4163,132 @@ function parseConveyorPublicationManifest(
       sha256: asset.sha256.toLowerCase()
     };
   });
+  return { stableAssets };
+}
+
+/** Publish the complete 0..15 four-neighbour SVG fence topology. */
+export function createV5PalisadeFenceRuntimePublication(): V5PalisadeFenceRuntimePublication {
+  const repoRoot = findRepositoryRoot();
+  const manifestFilePath = resolve(
+    repoRoot,
+    V5_PALISADE_FENCE_RUNTIME_PUBLICATION_MANIFEST_PATH
+  );
+  const manifestBytes = readFile(manifestFilePath, "palisade fence manifest");
+  const manifestHash = sha256(manifestBytes);
+  if (manifestHash !== V5_PALISADE_FENCE_RUNTIME_PUBLICATION_MANIFEST_SHA256) {
+    throw new Error(
+      `V5 palisade fence runtime manifest hash mismatch: expected ${V5_PALISADE_FENCE_RUNTIME_PUBLICATION_MANIFEST_SHA256}, got ${manifestHash}`
+    );
+  }
+  const manifest = parsePalisadeFencePublicationManifest(manifestBytes);
+  const manifestAsset: V5RuntimePublishedAsset = {
+    urlPath: V5_PALISADE_FENCE_RUNTIME_PUBLICATION_MANIFEST_URL,
+    filePath: manifestFilePath,
+    bytes: manifestBytes,
+    sha256: manifestHash,
+    contentType: "application/json; charset=utf-8"
+  };
+  const assetRoot = resolve(
+    repoRoot,
+    V5_PALISADE_FENCE_RUNTIME_PUBLICATION_ASSET_ROOT
+  );
+  const svgAssets = manifest.stableAssets.map((stableAsset) =>
+    publishedSvgAsset(
+      repoRoot,
+      assetRoot,
+      stableAsset.file,
+      stableAsset.sha256,
+      `palisade fence ${stableAsset.edgeMask}`
+    )
+  );
+  return {
+    repoRoot,
+    manifest: manifestAsset,
+    assets: [manifestAsset, ...svgAssets]
+  };
+}
+
+interface PalisadeFencePublicationManifest {
+  readonly stableAssets: readonly {
+    readonly edgeMask: string;
+    readonly connectionMask: number;
+    readonly file: string;
+    readonly sha256: string;
+  }[];
+}
+
+const PALISADE_FENCE_EDGE_MASKS = new Map<number, string>([
+  [0, "none"], [1, "n"], [2, "e"], [3, "ne"],
+  [4, "s"], [5, "ns"], [6, "es"], [7, "nes"],
+  [8, "w"], [9, "wn"], [10, "ew"], [11, "new"],
+  [12, "sw"], [13, "nsw"], [14, "esw"], [15, "nesw"]
+]);
+
+function parsePalisadeFencePublicationManifest(
+  bytes: Buffer
+): PalisadeFencePublicationManifest {
+  let value: unknown;
+  try {
+    value = JSON.parse(bytes.toString("utf8"));
+  } catch (error) {
+    throw new Error("V5 palisade fence runtime manifest is not valid JSON", {
+      cause: error
+    });
+  }
+  if (!value || typeof value !== "object" || Array.isArray(value)) {
+    throw new Error("V5 palisade fence runtime manifest must be an object");
+  }
+  const record = value as Record<string, unknown>;
+  if (
+    record.schemaVersion !== 1 ||
+    record.manifestId !== "v5-fireseed-palisade-fence-svg-v1" ||
+    record.status !== "runtime-approved" ||
+    record.runtimeApproved !== true ||
+    record.runtimePublication !== true ||
+    record.runtimeIntegration !== true ||
+    record.runtimeConsumer !== "apps/web" ||
+    record.failClosed !== true ||
+    record.visualSource !== "original-clean-room-svg" ||
+    record.rasterAtlasFallback !== false ||
+    record.buildingId !== "building.fireseed.palisade-fence" ||
+    record.topology !== "four-neighbour-connection-mask" ||
+    !Array.isArray(record.stableAssets) ||
+    record.stableAssets.length !== PALISADE_FENCE_EDGE_MASKS.size
+  ) {
+    throw new Error("V5 palisade fence runtime manifest is incomplete");
+  }
+  const seenMasks = new Set<number>();
+  const stableAssets = record.stableAssets.map((entry, index) => {
+    if (!entry || typeof entry !== "object" || Array.isArray(entry)) {
+      throw new Error(`V5 palisade fence stable asset ${index} is invalid`);
+    }
+    const asset = entry as Record<string, unknown>;
+    const connectionMask = asset.connectionMask;
+    const expectedEdgeMask = typeof connectionMask === "number"
+      ? PALISADE_FENCE_EDGE_MASKS.get(connectionMask)
+      : undefined;
+    if (
+      expectedEdgeMask === undefined ||
+      seenMasks.has(connectionMask as number) ||
+      asset.edgeMask !== expectedEdgeMask ||
+      typeof asset.file !== "string" ||
+      !asset.file.endsWith(`palisade-fence-${expectedEdgeMask}.svg`) ||
+      !sameNumberPair(asset.renderSize, [60, 60]) ||
+      !isSha256(asset.sha256)
+    ) {
+      throw new Error(`V5 palisade fence stable asset ${index} SVG is incomplete`);
+    }
+    seenMasks.add(connectionMask as number);
+    return {
+      edgeMask: expectedEdgeMask,
+      connectionMask: connectionMask as number,
+      file: asset.file,
+      sha256: asset.sha256.toLowerCase()
+    };
+  });
+  if ([...PALISADE_FENCE_EDGE_MASKS].some(([mask]) => !seenMasks.has(mask))) {
+    throw new Error("V5 palisade fence runtime topology coverage is incomplete");
+  }
   return { stableAssets };
 }
 

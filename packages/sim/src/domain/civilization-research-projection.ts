@@ -1,4 +1,7 @@
-import type { CivilizationDefinitionPort } from "./civilization-definition";
+import {
+  civilizationTransitionTechnologyIds,
+  type CivilizationDefinitionPort
+} from "./civilization-definition";
 import type {
   CivilizationEvent,
   CivilizationState,
@@ -70,6 +73,34 @@ function sameKeys(value: object, expectedKeys: readonly string[]): boolean {
 export interface ResearchProjectionResult {
   readonly projectedTechnologyIds: readonly CivilizationTechnologyId[];
   readonly events: readonly CivilizationEvent[];
+}
+
+/**
+ * Projects the authoritative timed-research completion needed by the current
+ * civilization transition. Objective milestones are deliberately not read.
+ */
+export function projectCompletedResearchToCivilization(
+  completedTechnologyIds: readonly CivilizationTechnologyId[],
+  state: MutableCivilizationState,
+  definition: CivilizationDefinitionPort,
+  events: CivilizationEvent[]
+): ResearchProjectionResult {
+  const projectedTechnologyIds = civilizationTransitionTechnologyIds(definition)
+    .filter((technologyId) =>
+      completedTechnologyIds.includes(technologyId) &&
+      !state.completedTechnologyIds.includes(technologyId)
+    );
+  if (projectedTechnologyIds.length === 0) {
+    return { projectedTechnologyIds: [], events };
+  }
+  state.completedTechnologyIds = [
+    ...state.completedTechnologyIds,
+    ...projectedTechnologyIds
+  ].sort() as typeof state.completedTechnologyIds;
+  for (const technologyId of projectedTechnologyIds) {
+    events.push({ type: "technology.completed", technologyId });
+  }
+  return { projectedTechnologyIds, events };
 }
 
 /** Applies only already-completed base objectives to the Civ draft. */

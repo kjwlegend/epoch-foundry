@@ -20,8 +20,7 @@ import type {
 } from "../domain/runtime-state";
 import { positionKey } from "../world/world-query";
 import {
-  deliveryRatesByItem,
-  retainRecentDeliveryRecords
+  DeliveryStatisticsRing
 } from "./delivery-statistics";
 import {
   applyTransferInputSuccess,
@@ -62,14 +61,19 @@ interface SimulationStepContext {
   readonly orderedRuntime: readonly BuildingRuntimeState[];
   readonly buildingCounts: BuildingCounts;
   readonly transportTopology: TransportTopology;
+  /** Ordered sources which can physically transfer during this tick. */
+  readonly transportSourceIndexes?: readonly number[];
   readonly content: SimulationContent;
   readonly beltProgressPerTick: number;
   readonly compiledContent: CompiledSimulationContent;
   readonly progression: ProgressionRuntimeState;
   readonly nextItemId: number;
   readonly extractionPlan: ExtractionStagePlan;
-  readonly deliveryRecords: readonly DeliveryRecord[];
+  readonly deliveryStatistics: DeliveryStatisticsRing;
   readonly deliveredByItem: DeliveredByItem;
+  readonly completedTechnologyIds: readonly `technology.${string}`[];
+  /** Physical indexes whose diagnostics may change during this tick. */
+  readonly diagnosticBuildingIndexes?: readonly number[];
   readonly emit: (event: DomainEvent) => void;
   readonly onDelivery: (
     itemId: ItemId,
@@ -79,7 +83,6 @@ interface SimulationStepContext {
 
 export interface SimulationStepResult {
   readonly nextItemId: number;
-  readonly deliveryRecords: DeliveryRecord[];
 }
 
 export function runSimulationStep(
@@ -201,14 +204,11 @@ export function runSimulationStep(
       }
       return true;
     },
-    context.transportTopology
+    context.transportTopology,
+    context.transportSourceIndexes
   );
   applySplitterTransferResults(context, splitterResults);
 
-  const deliveryRecords = retainRecentDeliveryRecords(
-    context.tick,
-    context.deliveryRecords
-  );
   updateBuildingDiagnostics(
     context.seed,
     context.tick,
@@ -217,22 +217,23 @@ export function runSimulationStep(
     context.orderedRuntime,
     context.content,
     context.compiledContent,
-    context.emit
+    context.emit,
+    context.diagnosticBuildingIndexes
   );
   evaluateProgression(
     context.progression,
     context.content,
     {
       deliveredByItem: context.deliveredByItem,
-      deliveryRatePerMinuteByItem: deliveryRatesByItem(
-        deliveryRecords,
+      deliveryRatePerMinuteByItem: context.deliveryStatistics.rates(
         context.content
       ),
-      buildingCounts: context.buildingCounts
+      buildingCounts: context.buildingCounts,
+      completedTechnologyIds: context.completedTechnologyIds
     },
     context.emit
   );
-  return { nextItemId, deliveryRecords };
+  return { nextItemId };
 }
 
 function advanceBufferedProcessing(

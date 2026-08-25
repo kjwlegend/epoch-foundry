@@ -190,21 +190,35 @@ function ChronicleMap({
           <clipPath id="chronicle-minimap-world-clip">
             <rect x="7" y="7" width="236" height="102" rx="2" />
           </clipPath>
+          <filter
+            id="chronicle-minimap-fog-feather"
+            x="3"
+            y="3"
+            width="244"
+            height="110"
+            filterUnits="userSpaceOnUse"
+            colorInterpolationFilters="sRGB"
+          >
+            <feGaussianBlur stdDeviation="2.4" />
+          </filter>
           <mask id="chronicle-minimap-fog-mask">
             <rect x="7" y="7" width="236" height="102" fill="white" />
-            {view.revealedAreas.map((bounds, index) => {
-              const revealed = projectMinimapBounds(bounds, view.worldBounds);
-              return (
-                <rect
-                  key={`${bounds.minX},${bounds.minY}:${index}`}
-                  x={revealed.x}
-                  y={revealed.y}
-                  width={revealed.width}
-                  height={revealed.height}
-                  fill="black"
-                />
-              );
-            })}
+            <g filter="url(#chronicle-minimap-fog-feather)">
+              {view.revealedAreas.map((bounds, index) => {
+                const revealed = projectMinimapBounds(bounds, view.worldBounds);
+                return (
+                  <rect
+                    key={`${bounds.minX},${bounds.minY}:${index}`}
+                    x={revealed.x}
+                    y={revealed.y}
+                    width={revealed.width}
+                    height={revealed.height}
+                    rx="1.5"
+                    fill="black"
+                  />
+                );
+              })}
+            </g>
           </mask>
         </defs>
         <rect class="civilization-chronicle-minimap__overflow" width="250" height="116" />

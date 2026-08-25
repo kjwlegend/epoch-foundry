@@ -200,7 +200,7 @@ function readU32(bytes: Uint8Array, offset: number) {
     ((bytes[offset + 2] ?? 0) << 8) + (bytes[offset + 3] ?? 0);
 }
 async function fetchBytes(url: string, fetchImpl: typeof fetch) {
-  const response = await fetchImpl(url, { cache: "no-store" });
+  const response = await fetchImpl(url, { cache: "default" });
   if (!response.ok) throw new Error(`Asset request returned ${response.status}`);
   return new Uint8Array(await response.arrayBuffer());
 }

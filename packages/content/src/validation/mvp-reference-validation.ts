@@ -1,9 +1,10 @@
 import type { CivilizationDefinitionPort } from "@fluxloom/sim";
 import {
-  MVP_FRONTIER_ERA_METADATA,
-  MVP_FRONTIER_FACTS,
-  MVP_TECHNOLOGY
-} from "../mvp/fireseed-frontier-mvp-content";
+  CURRENT_PLAYER_FRONTIER_ERA_METADATA as MVP_FRONTIER_ERA_METADATA,
+  CURRENT_PLAYER_FRONTIER_FACTS as MVP_FRONTIER_FACTS,
+  CURRENT_PLAYER_TRANSITION_TECHNOLOGY as MVP_TECHNOLOGY
+} from "../runtime/current-player-content";
+import { FIRESEED_CURRENT_TECHNOLOGY_IDS } from "../eras/fireseed/technology-current-executable";
 import {
   MVP_HQ_PROJECT_ID,
   MVP_HQ_SUPPLY_ID,
@@ -101,6 +102,10 @@ function validateTransitionReferences(
     transition.fromEraId !== MVP_FRONTIER_ERA_METADATA.fromEraId ||
     transition.toEraId !== MVP_FRONTIER_ERA_METADATA.toEraId ||
     transition.requiredTechnologyId !== MVP_TECHNOLOGY_ID ||
+    !sameStringArray(
+      transition.requiredTechnologyIds ?? [],
+      FIRESEED_CURRENT_TECHNOLOGY_IDS
+    ) ||
     transition.requiredHeadquartersLevelId !==
       "headquarters-level.fireseed-awakened" ||
     transition.requiredSettlementStageId !== "settlement-stage.outpost" ||
@@ -123,29 +128,25 @@ function validateTransitionReferences(
       "Frontier transition must grant exactly one capability and one objective"
     );
   }
-  assertFourFrontierFacts(transition);
+  assertFrontierTechnologyFacts(transition);
 }
 
-function assertFourFrontierFacts(
+function assertFrontierTechnologyFacts(
   definition: CivilizationDefinitionPort["transition"]
 ): void {
-  const [technology, headquarters, settlement, supply] = MVP_FRONTIER_FACTS;
   if (
-    technology.kind !== "technology.completed" ||
-    technology.technologyId !== definition.requiredTechnologyId ||
-    headquarters.kind !== "headquarters.awakened" ||
-    headquarters.levelId !== definition.requiredHeadquartersLevelId ||
-    settlement.kind !== "settlement.outpost" ||
-    settlement.stageId !== definition.requiredSettlementStageId ||
-    supply.kind !== "supply.qualified" ||
-    supply.targetId !== definition.sustainedSupplyTargetId ||
-    supply.targetRatePerMinute !== 18 ||
-    supply.measurementWindowTicks !== 400 ||
-    supply.qualificationTicks !== 200 ||
-    supply.graceTicks !== 80
+    MVP_FRONTIER_FACTS.length !== FIRESEED_CURRENT_TECHNOLOGY_IDS.length ||
+    MVP_FRONTIER_FACTS.some((fact, index) =>
+      fact.kind !== "technology.completed" ||
+      fact.technologyId !== FIRESEED_CURRENT_TECHNOLOGY_IDS[index]
+    ) ||
+    !sameStringArray(
+      definition.requiredTechnologyIds ?? [],
+      FIRESEED_CURRENT_TECHNOLOGY_IDS
+    )
   ) {
     throw new Error(
-      "Frontier transition must read exactly four independent automatic facts"
+      "Frontier transition must read exactly all executable Fireseed technologies"
     );
   }
 }

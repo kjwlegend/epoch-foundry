@@ -24,7 +24,10 @@ type Equal<First, Second> =
     : false;
 const TECHNOLOGY_COMMAND_SURFACE_IS_EXACT: Equal<
   TechnologyCommand["type"],
-  "technology.select" | "technology.queue" | "technology.cancel"
+  | "technology.select"
+  | "technology.pause"
+  | "technology.queue"
+  | "technology.cancel"
 > = true;
 
 const CATALOG: TechnologyResearchCatalog = {
@@ -54,7 +57,7 @@ describe("Simulation technology runtime authority", () => {
 
     expect(simulation.technologyResearchSnapshot()).toMatchObject({
       catalogVersion: CATALOG.version,
-      activeTechnologyId: BASIC,
+      activeTechnologyId: null,
       completedTechnologyIds: []
     });
     expect(TECHNOLOGY_COMMAND_SURFACE_IS_EXACT).toBe(true);
@@ -74,12 +77,11 @@ describe("Simulation technology runtime authority", () => {
     expect(selected).toMatchObject({
       ok: true,
       events: [
-        { tick: 0, event: { type: "technology.paused", technologyId: BASIC } },
         {
           tick: 0,
           event: {
             type: "technology.selection-changed",
-            previousTechnologyId: BASIC,
+            previousTechnologyId: null,
             technologyId: SECOND
           }
         }
@@ -144,7 +146,7 @@ describe("Simulation technology runtime authority", () => {
       TECHNOLOGY_OPTIONS
     );
     expect(migratedV8.technologyResearchSnapshot()?.activeTechnologyId).toBe(
-      BASIC
+      null
     );
     expect(migratedV8.protectedImportedSaveRaw()).toBe(rawV8);
     expect(JSON.parse(migratedV8.serializeSaveGameV9()!).schemaVersion).toBe(9);
@@ -157,6 +159,10 @@ describe("Simulation technology runtime authority", () => {
       createBridgeOptions(),
       TECHNOLOGY_OPTIONS
     );
+    expect(simulation.executeTechnologyCommand({
+      type: "technology.select",
+      technologyId: BASIC
+    })?.ok).toBe(true);
     placeBridgeWoodAndConverterRoutes(simulation);
     advanceUntil(
       simulation,
@@ -175,9 +181,13 @@ describe("Simulation technology runtime authority", () => {
 
     advanceUntil(
       simulation,
-      () => simulation.civilizationRequirements()?.technologyCompleted === true,
-      "objective-derived technology completion"
+      () => simulation.technologyResearchSnapshot()?.nodes.find(
+        ({ technologyId }) => technologyId === BASIC
+      )?.researchState === "researching",
+      "authoritative timed research start"
     );
+    expect(simulation.civilizationRequirements()?.technologyCompleted)
+      .toBe(false);
     expect(simulation.technologyResearchSnapshot()).toMatchObject({
       activeTechnologyId: BASIC,
       completedTechnologyIds: []
@@ -187,9 +197,46 @@ describe("Simulation technology runtime authority", () => {
     )).toMatchObject({ researchState: "researching", elapsedTicks: 0 });
     simulation.tickSteps(1200);
     expect(simulation.isTechnologyCompleted(BASIC)).toBe(true);
+    expect(simulation.civilizationRequirements()?.technologyCompleted)
+      .toBe(true);
     expect(simulation.drainCivilizationEvents().filter(
       ({ event }) => event.type === "technology.completed"
     )).toHaveLength(1);
+  });
+
+  it("requires every executable Fireseed technology before headquarters awakening can be authorized", () => {
+    const simulation = new Simulation(
+      92,
+      BRIDGE_SIMULATION_CONTENT,
+      createBridgeOptions(),
+      TECHNOLOGY_OPTIONS
+    );
+    expect(simulation.executeTechnologyCommand({
+      type: "technology.select",
+      technologyId: BASIC
+    })?.ok).toBe(true);
+    placeBridgeWoodAndConverterRoutes(simulation);
+    advanceUntil(
+      simulation,
+      () => simulation.isTechnologyCompleted(BASIC),
+      "basic construction completion"
+    );
+    expect(simulation.authorizeCivilizationConstruction(
+      "construction-project.headquarters.fireseed-awakening"
+    )).toMatchObject({ ok: false, reason: "technology-required" });
+
+    expect(simulation.executeTechnologyCommand({
+      type: "technology.select",
+      technologyId: SECOND
+    })?.ok).toBe(true);
+    advanceUntil(
+      simulation,
+      () => simulation.isTechnologyCompleted(SECOND),
+      "second Fireseed technology completion"
+    );
+    expect(simulation.authorizeCivilizationConstruction(
+      "construction-project.headquarters.fireseed-awakening"
+    )).toMatchObject({ ok: true });
   });
 
   it("books physical HQ deliveries before consuming a selected research reservation", () => {
@@ -213,7 +260,7 @@ describe("Simulation technology runtime authority", () => {
     );
 
     expect(simulation.technologyResearchSnapshot()).toMatchObject({
-      activeTechnologyId: BASIC,
+      activeTechnologyId: null,
       completedTechnologyIds: [SECOND]
     });
     expect(simulation.deliveredByItem["item.wood-plank"]).toBeGreaterThanOrEqual(1);

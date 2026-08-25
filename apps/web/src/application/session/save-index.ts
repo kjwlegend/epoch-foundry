@@ -13,6 +13,20 @@ export interface SaveIndexV1 {
   readonly slots: readonly SaveSlotMetadata[];
 }
 
+/**
+ * Present saves in the order players most recently persisted them. Modern
+ * JavaScript sorting is stable, so equal timestamps retain repository order
+ * instead of making the list jump nondeterministically.
+ */
+export function latestSavedFirst<T extends Pick<
+  SaveSlotMetadata,
+  "updatedAtIso"
+>>(slots: readonly T[]): readonly T[] {
+  return [...slots].sort((first, second) =>
+    Date.parse(second.updatedAtIso) - Date.parse(first.updatedAtIso)
+  );
+}
+
 export function createDefaultIndex(timestamp: string): SaveIndexV1 {
   return {
     version: 1,

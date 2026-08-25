@@ -1,4 +1,5 @@
 import { useTranslation } from "../../localization/localization-context";
+import { formatResourceQuantity } from "../format-resource-quantity";
 import {
   buildingLabelKey,
   constructionStatusKey,
@@ -273,7 +274,7 @@ function MvpDeliveryReceiver({
     .filter((stack) => stack.amount > 0)
     .map(
       (stack) =>
-        `${t(itemLabelKey(stack.itemId))} ×${formatNumber(stack.amount)}`
+        `${t(itemLabelKey(stack.itemId))} ×${formatResourceQuantity(stack.amount)}`
     )
     .join(" · ");
   return (
@@ -354,6 +355,7 @@ function MvpConstructionControls({
   readonly onAuthorizeOutpost?: (() => void) | undefined;
 }) {
   const t = useTranslation();
+  if (!onAuthorizeHeadquarters && !onAuthorizeOutpost) return null;
   return (
     <section
       class="mvp-construction-controls"
@@ -362,18 +364,22 @@ function MvpConstructionControls({
       <h3 id="mvp-construction-controls-title">
         {t("ui.mvp.construction.title")}
       </h3>
-      <ConstructionControl
-        label={t("ui.mvp.headquarters")}
-        authorization={headquarters}
-        actionLabel={t("ui.mvp.construction.authorize-headquarters")}
-        onAuthorize={onAuthorizeHeadquarters}
-      />
-      <ConstructionControl
-        label={t("ui.mvp.outpost")}
-        authorization={outpost}
-        actionLabel={t("ui.mvp.construction.authorize-outpost")}
-        onAuthorize={onAuthorizeOutpost}
-      />
+      {onAuthorizeHeadquarters ? (
+        <ConstructionControl
+          label={t("ui.mvp.headquarters")}
+          authorization={headquarters}
+          actionLabel={t("ui.mvp.construction.authorize-headquarters")}
+          onAuthorize={onAuthorizeHeadquarters}
+        />
+      ) : null}
+      {onAuthorizeOutpost ? (
+        <ConstructionControl
+          label={t("ui.mvp.outpost")}
+          authorization={outpost}
+          actionLabel={t("ui.mvp.construction.authorize-outpost")}
+          onAuthorize={onAuthorizeOutpost}
+        />
+      ) : null}
     </section>
   );
 }

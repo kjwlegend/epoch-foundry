@@ -27,7 +27,8 @@ export async function dispatchRoute(
   const [{ PublicHome, PublicNotFound }] = await Promise.all([
     import("../public-home"),
     import("../styles/public-home.css"),
-    import("../styles/minimal-product-shell.css")
+    import("../styles/minimal-product-shell.css"),
+    import("../styles/homepage-longform.css")
   ]);
 
   render(

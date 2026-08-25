@@ -1,0 +1,118 @@
+{
+  "familyId": "v5-loading-prologue-severance-comic-v1",
+  "licenseClass": "project-generated-original",
+  "modificationChain": [
+    "OpenAI built-in image_gen produced text-free 1672x941 originals",
+    "original bytes copied to project-internal before any derivative work",
+    "deterministic center crop and Lanczos resize to 1920x1080",
+    "controlled local zh-CN narration layout with Hiragino Sans GB",
+    "review copies, metadata, contact sheet, manifest and hashes"
+  ],
+  "noExternalGameAssets": true,
+  "sources": [
+    {
+      "cardId": "P01",
+      "generator": "OpenAI built-in image_gen",
+      "pixelSize": [
+        1672,
+        941
+      ],
+      "promptIntent": "P01：冷白辉煌的旧文明群星网络同时点亮；无字、无UI、原创横版2D漫画/绘本叙事，保留下方字幕安全区。",
+      "sourceImageId": "exec-b7f732ab-3fca-4454-944a-dade67c8f626",
+      "sourceTaskId": "019fea5f-951d-76e2-a5f8-4c702b678fee",
+      "workspaceSourcePath": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p01-old-civilization-network-original.png",
+      "workspaceSourceSha256": "e99ba23320db81003dca4c13de16066e56b5da485385b86c7e806967df210e7a"
+    },
+    {
+      "cardId": "P02",
+      "generator": "OpenAI built-in image_gen",
+      "pixelSize": [
+        1672,
+        941
+      ],
+      "promptIntent": "P02：星图节点与跨星供应链逐一熄灭；以断链和失联而非战争毁灭为叙事，无字、无UI。",
+      "sourceImageId": "exec-d48fbc6c-a0ba-4c97-bde1-8c8d76013c3e",
+      "sourceTaskId": "019fea5f-951d-76e2-a5f8-4c702b678fee",
+      "workspaceSourcePath": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p02-severance-original.png",
+      "workspaceSourceSha256": "bd3d92cb722c8827001927e25df919b220a10c56e2da1a415bbcf502d194ae43"
+    },
+    {
+      "cardId": "P03",
+      "generator": "OpenAI built-in image_gen",
+      "pixelSize": [
+        1672,
+        941
+      ],
+      "promptIntent": "P03：工程档案与蓝图仍完整，矿井、工厂、能源和运输却整体沉默；无可读伪字、无UI。",
+      "sourceImageId": "exec-d6a72e5d-a2d3-4123-be01-cbce6e83f077",
+      "sourceTaskId": "019fea5f-951d-76e2-a5f8-4c702b678fee",
+      "workspaceSourcePath": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p03-blueprints-silent-industry-original.png",
+      "workspaceSourceSha256": "37f38e36a43c50e407446c4369bf41aa019da71f037143101590bdb7d8f055da"
+    },
+    {
+      "cardId": "P04",
+      "generator": "OpenAI built-in image_gen",
+      "pixelSize": [
+        1672,
+        941
+      ],
+      "promptIntent": "P04：知识、文化、生命档案与火种核心被有计划地送入群星；播种舰，不是逃生舱、导弹或坠毁叙事。",
+      "sourceImageId": "exec-5fa45fea-8b01-4369-ae95-b7e4da387c92",
+      "sourceTaskId": "019fea5f-951d-76e2-a5f8-4c702b678fee",
+      "workspaceSourcePath": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p04-seedship-launch-original.png",
+      "workspaceSourceSha256": "100802173d7074cde18d1afe1ceeed1bce3f407467d85795788e3a747459af80"
+    },
+    {
+      "cardId": "P05",
+      "generator": "OpenAI built-in image_gen",
+      "pixelSize": [
+        1672,
+        941
+      ],
+      "promptIntent": "P05：抽象、无脸、非具名角色的文明规划意志，以羊皮纸、星图线与工程模型表达人类记忆。",
+      "sourceImageId": "exec-7104f9d3-9dee-4baf-8460-ee629407b7bd",
+      "sourceTaskId": "019fea5f-951d-76e2-a5f8-4c702b678fee",
+      "workspaceSourcePath": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p05-planning-will-original.png",
+      "workspaceSourceSha256": "1880fc531e5f2c67cf54f1ac93497f7e2274c8ae05f236f15068973d67d4e621"
+    },
+    {
+      "cardId": "P06",
+      "generator": "OpenAI built-in image_gen",
+      "pixelSize": [
+        1672,
+        941
+      ],
+      "promptIntent": "P06：陌生行星黎明，单一最低功率火种核心在广阔未开发世界中苏醒；突出从零开始。",
+      "sourceImageId": "exec-6d1278c3-236e-4c7f-b7f5-1ec4d089a545",
+      "sourceTaskId": "019fea5f-951d-76e2-a5f8-4c702b678fee",
+      "workspaceSourcePath": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p06-alien-dawn-original.png",
+      "workspaceSourceSha256": "ceba2c2e605d1208274061927105136950da334ea49628a414b8fb19e96a478c"
+    },
+    {
+      "cardId": "P07",
+      "generator": "OpenAI built-in image_gen",
+      "pixelSize": [
+        1672,
+        941
+      ],
+      "promptIntent": "P07：自然资源→早期采集→连续运输→简单加工→首份材料的真实物理因果链；无箭头、端口或HUD。",
+      "sourceImageId": "exec-2fd08632-b2da-43b7-9c4c-cbc98040651b",
+      "sourceTaskId": "019fea5f-951d-76e2-a5f8-4c702b678fee",
+      "workspaceSourcePath": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p07-first-production-line-original.png",
+      "workspaceSourceSha256": "e501401906ae45d99c27eb26e9c3a5c53564a0a15416accb5e78f6c1a147494b"
+    },
+    {
+      "cardId": "P08",
+      "generator": "OpenAI built-in image_gen",
+      "pixelSize": [
+        1672,
+        941
+      ],
+      "promptIntent": "P08：以连续剪影展现火种到星种的复杂度成长，最终播出下一颗星种；是长期目标，不是既有Runtime能力声明。",
+      "sourceImageId": "exec-82c85761-06d8-4c97-b12b-bb8d67c2851c",
+      "sourceTaskId": "019fea5f-951d-76e2-a5f8-4c702b678fee",
+      "workspaceSourcePath": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p08-seven-eras-starseed-original.png",
+      "workspaceSourceSha256": "0ef4dc69011c8f94b5a732741f01b4e46662cce9781e4001a7b10263156fae2c"
+    }
+  ]
+}

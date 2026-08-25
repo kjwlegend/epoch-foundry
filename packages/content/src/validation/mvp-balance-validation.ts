@@ -2,7 +2,9 @@ import type {
   CivilizationDefinitionPort,
   SimulationContent
 } from "@fluxloom/sim";
-import { MVP_TECHNOLOGY } from "../mvp/fireseed-frontier-mvp-content";
+import {
+  CURRENT_PLAYER_TRANSITION_TECHNOLOGY as MVP_TECHNOLOGY
+} from "../runtime/current-player-content";
 import {
   MVP_HQ_PROJECT_ID,
   MVP_HQ_SUPPLY_ID,
@@ -11,7 +13,24 @@ import {
 } from "./mvp-identity-validation";
 import { sameStringArray } from "./mvp-identity-validation";
 
-const MVP_ITEMS = new Set(["item.wood", "item.wood-plank"]);
+const MVP_ITEMS = new Set([
+  "item.wood",
+  "item.wood-plank",
+  "item.fireseed.fiber-grass",
+  "item.fireseed.river-clay",
+  "item.fireseed.flint",
+  "item.fireseed.moss-gel",
+  "item.fireseed.salt-crystal"
+]);
+
+const HEADQUARTERS_AWAKENING_COST = Object.freeze([
+  Object.freeze({ itemId: "item.wood", amount: 1_000 }),
+  Object.freeze({ itemId: "item.fireseed.fiber-grass", amount: 1_000 }),
+  Object.freeze({ itemId: "item.fireseed.river-clay", amount: 1_000 }),
+  Object.freeze({ itemId: "item.fireseed.flint", amount: 1_000 }),
+  Object.freeze({ itemId: "item.fireseed.moss-gel", amount: 1_000 }),
+  Object.freeze({ itemId: "item.fireseed.salt-crystal", amount: 1_000 })
+]);
 
 export function validateMvpBalance(
   definition: CivilizationDefinitionPort
@@ -32,14 +51,14 @@ export function validateMvpBalance(
     hqProject,
     MVP_HQ_PROJECT_ID,
     MVP_HQ_SUPPLY_ID,
-    4
+    HEADQUARTERS_AWAKENING_COST
   );
   const outpostProject = definition.settlement.project;
   assertProjectBalance(
     outpostProject,
     MVP_OUTPOST_PROJECT_ID,
     MVP_OUTPOST_SUPPLY_ID,
-    6
+    [{ itemId: "item.wood-plank", amount: 6 }]
   );
 
   const supply = definition.settlement.sustainedSupply;
@@ -100,21 +119,30 @@ function assertProjectBalance(
   project: CivilizationDefinitionPort["headquarters"]["project"],
   projectId: string,
   targetId: string,
-  amount: number
+  cost: readonly { readonly itemId: string; readonly amount: number }[]
 ): void {
   if (
     project.projectId !== projectId ||
     project.targetId !== targetId ||
-    project.cost.length !== 1 ||
-    project.cost[0]?.itemId !== "item.wood-plank" ||
-    project.cost[0]?.amount !== amount ||
+    !sameStacks(project.cost, cost) ||
     project.completionTicks !== 60
   ) {
     throw new Error(
-      `${projectId} must target ${targetId}, cost item.wood-plank x${amount}, and complete in 60 ticks`
+      `${projectId} must target ${targetId}, use the accepted exact cost, and complete in 60 ticks`
     );
   }
   assertStacks(project.cost, `${projectId}.cost`);
+}
+
+function sameStacks(
+  actual: readonly { readonly itemId: string; readonly amount: number }[],
+  expected: readonly { readonly itemId: string; readonly amount: number }[]
+): boolean {
+  return actual.length === expected.length && actual.every(
+    (stack, index) =>
+      stack.itemId === expected[index]?.itemId &&
+      stack.amount === expected[index]?.amount
+  );
 }
 
 function assertStacks(

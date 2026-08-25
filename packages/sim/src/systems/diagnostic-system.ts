@@ -157,15 +157,25 @@ export function updateBuildingDiagnostics(
   orderedRuntime: readonly BuildingRuntimeState[],
   content: SimulationContent,
   compiledContent: CompiledSimulationContent,
-  emit: (event: DomainEvent) => void
+  emit: (event: DomainEvent) => void,
+  buildingIndexes?: readonly number[]
 ): void {
-  for (let index = 0; index < buildings.length; index += 1) {
+  const indexes = buildingIndexes ?? buildings.keys();
+  for (const index of indexes) {
     const building = buildings[index];
     const runtime = orderedRuntime[index];
     if (!building || !runtime) {
       throw new Error(
         "Building/runtime topology order is inconsistent"
       );
+    }
+    if (isCleanMovingBelt(building, runtime)) {
+      const next = building.item ? "moving" : "ready";
+      if (runtime.operatingState !== next) {
+        runtime.operatingState = next;
+        runtime.stateSinceTick = tick;
+      }
+      continue;
     }
     pruneOutputTicks(
       runtime.outputTicks,
@@ -218,6 +228,19 @@ export function updateBuildingDiagnostics(
       }
     }
   }
+}
+
+function isCleanMovingBelt(
+  building: BuildingState,
+  runtime: BuildingRuntimeState
+): building is Extract<BuildingState, { readonly kind: "belt" }> {
+  return building.kind === "belt" &&
+    (!building.item || building.item.progress < ITEM_PROGRESS_MAX) &&
+    runtime.blockedTicks === 0 &&
+    runtime.lastRejection === null &&
+    runtime.outputTicks.length === 0 &&
+    runtime.recentSplitterBranchAttempts === undefined &&
+    runtime.operatingState !== "blocked-output";
 }
 
 function pruneOutputTicks(

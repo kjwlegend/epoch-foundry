@@ -14,6 +14,7 @@ import {
 } from "../v5/MaterialResourceIcon";
 import { V5CatalogVisual } from "../v5/V5CatalogVisual";
 import { useV5TechnologyTreeManifest } from "./v5-technology-tree-manifest";
+import { formatResourceQuantity } from "../format-resource-quantity";
 
 const MIN_ZOOM = 0.72;
 const MAX_ZOOM = 1.35;
@@ -28,6 +29,13 @@ interface TechnologyTreeDialogProps {
   readonly reducedMotion: boolean;
   readonly onClose: () => void;
   readonly onSelectTechnology: (technologyId: `technology.${string}`) => void;
+  readonly onPauseTechnology: (technologyId: `technology.${string}`) => void;
+  readonly onAuthorizeHeadquartersConstruction?: (() => void) | undefined;
+  readonly onAuthorizeOutpostConstruction?: (() => void) | undefined;
+  readonly onAuthorizeEraTransition?: ((
+    fromEraId: `era.${string}`,
+    toEraId: `era.${string}`
+  ) => void) | undefined;
 }
 
 export function TechnologyTreeDialog(props: TechnologyTreeDialogProps) {
@@ -43,7 +51,11 @@ function AvailableTechnologyTreeDialog({
   paused,
   reducedMotion,
   onClose,
-  onSelectTechnology
+  onSelectTechnology,
+  onPauseTechnology,
+  onAuthorizeHeadquartersConstruction,
+  onAuthorizeOutpostConstruction,
+  onAuthorizeEraTransition
 }: {
   readonly open: boolean;
   readonly model: TechnologyTreeModel;
@@ -54,6 +66,13 @@ function AvailableTechnologyTreeDialog({
   readonly reducedMotion: boolean;
   readonly onClose: () => void;
   readonly onSelectTechnology: (technologyId: `technology.${string}`) => void;
+  readonly onPauseTechnology: (technologyId: `technology.${string}`) => void;
+  readonly onAuthorizeHeadquartersConstruction?: (() => void) | undefined;
+  readonly onAuthorizeOutpostConstruction?: (() => void) | undefined;
+  readonly onAuthorizeEraTransition?: ((
+    fromEraId: `era.${string}`,
+    toEraId: `era.${string}`
+  ) => void) | undefined;
 }) {
   const t = useTranslation();
   const manifest = useV5TechnologyTreeManifest(open);
@@ -386,7 +405,12 @@ function AvailableTechnologyTreeDialog({
         </section>
 
         <TechnologyInspector node={selectedNode} nodeById={nodeById} paused={paused}
-          onSelectTechnology={onSelectTechnology} />
+          onSelectTechnology={onSelectTechnology}
+          onPauseTechnology={onPauseTechnology}
+          onAuthorizeHeadquartersConstruction={onAuthorizeHeadquartersConstruction}
+          onAuthorizeOutpostConstruction={onAuthorizeOutpostConstruction}
+          eraTransitionTargetId={nextEraId(model, selectedNode)}
+          onAuthorizeEraTransition={onAuthorizeEraTransition} />
       </div>
 
       <footer class="technology-tree-footer">
@@ -438,19 +462,63 @@ function TechnologyConnector({
     d={`M ${startX} ${startY} H ${middleX} V ${endY} H ${endX}`} />;
 }
 
+function nextEraId(
+  model: TechnologyTreeModel,
+  node: TechnologyTreeNode
+): `era.${string}` | null {
+  if (node.kind !== "era-gate") return null;
+  const eraIndex = model.eras.findIndex(({ id }) => id === node.eraId);
+  return eraIndex >= 0
+    ? model.eras[eraIndex + 1]?.id ?? null
+    : null;
+}
+
 function TechnologyInspector({
   node,
   nodeById,
   paused,
-  onSelectTechnology
+  onSelectTechnology,
+  onPauseTechnology,
+  onAuthorizeHeadquartersConstruction,
+  onAuthorizeOutpostConstruction,
+  eraTransitionTargetId,
+  onAuthorizeEraTransition
 }: {
   readonly node: TechnologyTreeNode;
   readonly nodeById: ReadonlyMap<string, TechnologyTreeNode>;
   readonly paused: boolean;
   readonly onSelectTechnology: (technologyId: `technology.${string}`) => void;
+  readonly onPauseTechnology: (technologyId: `technology.${string}`) => void;
+  readonly onAuthorizeHeadquartersConstruction?: (() => void) | undefined;
+  readonly onAuthorizeOutpostConstruction?: (() => void) | undefined;
+  readonly eraTransitionTargetId: `era.${string}` | null;
+  readonly onAuthorizeEraTransition?: ((
+    fromEraId: `era.${string}`,
+    toEraId: `era.${string}`
+  ) => void) | undefined;
 }) {
   const t = useTranslation();
   const label = localizedNodeLabel(node, t);
+  const constructionAction = node.status === "available"
+    ? node.id === "necessary-build.headquarters.fireseed-awakening"
+      ? onAuthorizeHeadquartersConstruction
+      : node.id === "necessary-build.outpost"
+        ? onAuthorizeOutpostConstruction
+        : undefined
+    : undefined;
+  const constructionActionLabel = node.id ===
+    "necessary-build.headquarters.fireseed-awakening"
+    ? "ui.mvp.construction.authorize-headquarters"
+    : "ui.mvp.construction.authorize-outpost";
+  const constructionInProgress = node.kind === "necessary-build" &&
+    node.status === "researching";
+  const eraTransitionAction =
+    node.kind === "era-gate" &&
+    node.status === "available" &&
+    eraTransitionTargetId !== null &&
+    onAuthorizeEraTransition
+      ? () => onAuthorizeEraTransition(node.eraId, eraTransitionTargetId)
+      : undefined;
   const description = node.descriptionKey
     ? t(node.descriptionKey)
     : node.descriptionZhCN;
@@ -512,15 +580,21 @@ function TechnologyInspector({
                 </span>
               </div>
               <strong class="technology-research-cost-amount">
-                {entry.current} / {entry.amount}
+                {formatResourceQuantity(entry.current)} / {formatResourceQuantity(entry.amount)}
               </strong>
               <progress max={Math.max(1, entry.amount)} value={entry.current} />
               <TechnologyEquipmentList equipment={entry.requiredEquipment} />
             </div>
           )) : <p>— · {t("ui.technology.cost-unavailable")}</p>}
-          {node.status === "researching" ? (
+          {node.status === "researching" && node.kind === "technology" ? (
             <p class="technology-research-delivery-hint">
               {t("ui.technology.research-delivery-hint")}
+            </p>
+          ) : null}
+          {node.status === "researching" &&
+          node.id === "necessary-build.outpost" ? (
+            <p class="technology-research-delivery-hint">
+              {t("ui.technology.outpost-delivery-hint")}
             </p>
           ) : null}
         </section>
@@ -552,7 +626,7 @@ function TechnologyInspector({
         {node.progress.status === "available" && node.progress.goal > 0 ? (
           <div class="technology-inspector-progress">
             <span>{t("ui.technology.progress")}</span>
-            <strong>{node.progress.current} / {node.progress.goal}</strong>
+            <strong>{formatResourceQuantity(node.progress.current)} / {formatResourceQuantity(node.progress.goal)}</strong>
             <progress max={Math.max(1, node.progress.goal)}
               value={node.progress.current} />
           </div>
@@ -560,27 +634,71 @@ function TechnologyInspector({
       </div>
       <footer>
         <button type="button" class="technology-research-action"
-          disabled={!node.researchCommandAvailable}
-          aria-disabled={!node.researchCommandAvailable}
-          title={node.researchCommandAvailable
-            ? t("ui.technology.select-research")
+          disabled={!(
+            node.researchCommandAvailable ||
+            node.pauseCommandAvailable ||
+            constructionAction ||
+            eraTransitionAction
+          )}
+          aria-disabled={!(
+            node.researchCommandAvailable ||
+            node.pauseCommandAvailable ||
+            constructionAction ||
+            eraTransitionAction
+          )}
+          title={node.pauseCommandAvailable
+            ? t("ui.technology.pause-research")
+            : eraTransitionAction
+              ? t("ui.technology.authorize-era-transition")
+            : constructionAction
+              ? t(constructionActionLabel)
+            : constructionInProgress
+              ? t("ui.technology.status.researching")
+            : node.researchState === "paused"
+              ? t("ui.technology.resume-research")
+              : node.researchCommandAvailable
+                ? t("ui.technology.select-research")
             : t("ui.technology.research-unavailable")}
           onClick={() => {
-            if (node.researchCommandAvailable && node.domainId) {
+            if (eraTransitionAction) {
+              eraTransitionAction();
+            } else if (constructionAction) {
+              constructionAction();
+            } else if (node.pauseCommandAvailable && node.domainId) {
+              onPauseTechnology(node.domainId as `technology.${string}`);
+            } else if (node.researchCommandAvailable && node.domainId) {
               onSelectTechnology(node.domainId as `technology.${string}`);
             }
           }}>
           {node.status === "roadmap" || node.status === "hold"
             ? t("ui.technology.not-implemented")
-            : node.status === "researching"
-              ? t("ui.technology.research-selected")
-              : node.status === "completed"
+            : eraTransitionAction
+              ? t("ui.technology.authorize-era-transition")
+            : constructionAction
+              ? t(constructionActionLabel)
+            : constructionInProgress
+              ? t("ui.technology.status.researching")
+            : node.pauseCommandAvailable
+              ? t("ui.technology.pause-research")
+              : node.researchState === "paused"
+                ? t("ui.technology.resume-research")
+            : node.status === "completed"
                 ? t("ui.technology.status.completed")
                 : t("ui.technology.select-research")}
         </button>
-        <small class="technology-research-reason">{node.researchCommandAvailable
-          ? t("ui.technology.select-research-detail")
-          : t(`ui.technology.reason.${node.statusReason}`)}</small>
+        <small class="technology-research-reason">
+          {node.pauseCommandAvailable
+            ? t("ui.technology.pause-research-detail")
+            : eraTransitionAction
+              ? t("ui.technology.authorize-era-transition-detail")
+            : constructionAction
+              ? t("ui.technology.reason.construction-authority-available")
+            : node.researchState === "paused" && node.researchCommandAvailable
+              ? t("ui.technology.resume-research-detail")
+              : node.researchCommandAvailable
+                ? t("ui.technology.select-research-detail")
+                : t(`ui.technology.reason.${node.statusReason}`)}
+        </small>
         {paused ? <strong>{t("ui.asset.paused")}</strong> : null}
       </footer>
     </aside>

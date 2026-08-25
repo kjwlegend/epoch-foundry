@@ -48,10 +48,11 @@ interface SettingsPanelProps {
   readonly onCreateSlot: (name: string) => void;
   readonly onSwitchSlot: (slotId: string) => Promise<boolean>;
   readonly onRenameSlot: (slotId: string, name: string) => void;
+  readonly onRestoreSlot: (slotId: string) => void;
   readonly onDeleteSlot: (slotId: string) => void;
   readonly onExportSlot: (slotId: string) => void;
   readonly onExportProtected: () => void;
-  readonly onImportSlot: (serialized: string) => void;
+  readonly onImportSlot: (serialized: string) => Promise<boolean>;
   readonly audioMuted?: boolean;
   readonly audioVolume?: number;
   readonly sfxMuted?: boolean;
@@ -92,6 +93,7 @@ export function SettingsPanel({
   onCreateSlot,
   onSwitchSlot,
   onRenameSlot,
+  onRestoreSlot,
   onDeleteSlot,
   onExportSlot,
   onExportProtected,
@@ -191,9 +193,7 @@ export function SettingsPanel({
   return (
     <dialog
       ref={dialog}
-      class={`settings-dialog settings-dialog--v5${
-        activeCategory === "saves" ? " settings-dialog--save-load" : ""
-      }`}
+      class="settings-dialog settings-dialog--v5"
       data-settings-category={activeCategory}
       aria-labelledby="settings-title"
       onCancel={(event) => {
@@ -201,20 +201,6 @@ export function SettingsPanel({
         onClose();
       }}
     >
-      {activeCategory === "saves" ? (
-        <SaveLoadPanel
-          saveManagement={saveManagement}
-          onClose={onClose}
-          onCreateSlot={onCreateSlot}
-          onSwitchSlot={onSwitchSlot}
-          onRenameSlot={onRenameSlot}
-          onDeleteSlot={onDeleteSlot}
-          onExportSlot={onExportSlot}
-          onExportProtected={onExportProtected}
-          onImportSlot={onImportSlot}
-        />
-      ) : (
-      <>
       <header class="settings-header">
         <div>
           <p class="settings-kicker">{t("ui.settings.kicker")}</p>
@@ -307,10 +293,22 @@ export function SettingsPanel({
               onReset={onResetCoreKeybindings}
             />
           )}
+          {activeCategory === "saves" && (
+            <SaveLoadPanel
+              saveManagement={saveManagement}
+              onClose={onClose}
+              onCreateSlot={onCreateSlot}
+              onSwitchSlot={onSwitchSlot}
+              onRenameSlot={onRenameSlot}
+              onRestoreSlot={onRestoreSlot}
+              onDeleteSlot={onDeleteSlot}
+              onExportSlot={onExportSlot}
+              onExportProtected={onExportProtected}
+              onImportSlot={onImportSlot}
+            />
+          )}
         </SettingsWorkbench>
       </div>
-      </>
-      )}
     </dialog>
   );
 }

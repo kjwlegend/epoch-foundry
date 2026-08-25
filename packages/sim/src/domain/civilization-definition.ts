@@ -60,11 +60,45 @@ export interface CivilizationEraTransitionDefinition {
   readonly fromEraId: EraId;
   readonly toEraId: EraId;
   readonly requiredTechnologyId: CivilizationTechnologyId;
+  /**
+   * When present, this is the complete authoritative technology set for the
+   * player-confirmed transition. Older controlled fixtures omit it and retain
+   * the original four-fact qualification contract.
+   */
+  readonly requiredTechnologyIds?: readonly CivilizationTechnologyId[];
   readonly requiredHeadquartersLevelId: HeadquartersLevelId;
   readonly requiredSettlementStageId: SettlementStageId;
   readonly sustainedSupplyTargetId: SupplyTargetId;
   readonly grantedCapabilityIds: readonly CapabilityId[];
   readonly grantedObjectiveIds: readonly CivilizationObjectiveId[];
+}
+
+export function civilizationTransitionTechnologyIds(
+  definition: CivilizationDefinitionPort
+): readonly CivilizationTechnologyId[] {
+  return definition.transition.requiredTechnologyIds ?? Object.freeze([
+    definition.transition.requiredTechnologyId
+  ]);
+}
+
+export function usesTechnologyOnlyEraQualification(
+  definition: CivilizationDefinitionPort
+): boolean {
+  return definition.transition.requiredTechnologyIds !== undefined;
+}
+
+/**
+ * Ordered, definition-derived era facts for generic Sim consumers. Content
+ * owns the concrete graph; persistence and state validation only project it.
+ */
+export function civilizationEraChain(
+  definition: CivilizationDefinitionPort
+): readonly EraId[] {
+  return Object.freeze([
+    definition.transition.fromEraId,
+    definition.transition.toEraId,
+    ...(definition.advancedTransitions ?? []).map(({ toEraId }) => toEraId)
+  ]);
 }
 
 export type CivilizationAdvancedEraRequirement =

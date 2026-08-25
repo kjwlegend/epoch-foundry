@@ -44,10 +44,40 @@ export interface RuntimeCivilizationViewContract {
   } | null;
   readonly snapshot: RuntimeCivilizationSnapshotContract | null;
   readonly requirements: RuntimeCivilizationRequirementsContract | null;
+  readonly advancedTransition: RuntimeAdvancedEraTransitionContract | null;
   readonly events: readonly unknown[];
   readonly bridgeDiagnostics: readonly RuntimeBridgeDiagnosticContract[];
   readonly firstFailure: RuntimeCivilizationFailureContract | null;
   readonly lastCommandFailure: string | null;
+}
+
+export interface RuntimeAdvancedEraTransitionContract {
+  readonly transitionId: `era-transition.${string}`;
+  readonly fromEraId: `era.${string}`;
+  readonly toEraId: `era.${string}`;
+  readonly activeEraId: `era.${string}`;
+  readonly ready: boolean;
+  readonly requirements: readonly {
+    readonly requirement:
+      | {
+          readonly kind: "technology.completed";
+          readonly technologyId: `technology.${string}`;
+        }
+      | {
+          readonly kind: "building.placed";
+          readonly buildingId: string;
+          readonly minimumCount: number;
+        }
+      | {
+          readonly kind:
+            | "headquarters.delivery-total"
+            | "headquarters.cumulative-delivered-at-least";
+          readonly itemId: string;
+          readonly amount: number;
+        };
+    readonly currentAmount: number;
+    readonly satisfied: boolean;
+  }[];
 }
 
 export interface RuntimeCivilizationSnapshotContract {
@@ -228,6 +258,10 @@ function projectCivilizationPanelInput(
 
   const snapshot = civilization.snapshot;
   const requirements = civilization.requirements;
+  const advancedTransition = civilization.advancedTransition;
+  const usesAdvancedTransition =
+    snapshot.activeEraId !== "era.fireseed" &&
+    advancedTransition?.fromEraId === snapshot.activeEraId;
   const supply = settlementSupply(snapshot);
   const firstFailure = projectFailure(civilization, supply);
   return {
@@ -241,7 +275,9 @@ function projectCivilizationPanelInput(
     },
     civilization: {
       activeEraId: snapshot.activeEraId,
-      targetEraId: snapshot.readyEraId,
+      targetEraId: usesAdvancedTransition
+        ? advancedTransition.toEraId
+        : snapshot.readyEraId,
       headquarters: projectHeadquarters(
         snapshot.headquarters,
         requirements.headquartersAwakened,
@@ -260,21 +296,27 @@ function projectCivilizationPanelInput(
         )
       ),
       firstBlocker: civilization.firstFailure?.reasonCode ?? null,
-      ready: requirements.ready
+      ready: usesAdvancedTransition
+        ? advancedTransition.ready
+        : requirements.ready
     },
     requirements: {
-      requirements: projectRequirements(
-        snapshot,
-        requirements,
-        supply
-      ),
-      ready: requirements.ready
+      requirements: usesAdvancedTransition
+        ? projectAdvancedRequirements(advancedTransition)
+        : projectRequirements(snapshot, requirements, supply),
+      ready: usesAdvancedTransition
+        ? advancedTransition.ready
+        : requirements.ready
     },
-    authorizationReady: requirements.ready,
+    authorizationReady: usesAdvancedTransition
+      ? advancedTransition.ready
+      : requirements.ready,
     queryRevision: snapshot.tick,
     grantedCapabilityIds: snapshot.grantedCapabilityIds,
     activeObjectiveIds: snapshot.activeObjectiveIds,
-    targetEraId: snapshot.readyEraId,
+    targetEraId: usesAdvancedTransition
+      ? advancedTransition.toEraId
+      : snapshot.readyEraId,
     construction: projectConstructionAuthorizations(
       snapshot,
       requirements,
@@ -429,6 +471,28 @@ function projectRequirements(
         : supply?.interruptionReason ?? "supply-unavailable"
     }
   ];
+}
+
+function projectAdvancedRequirements(
+  transition: RuntimeAdvancedEraTransitionContract
+): readonly MvpEraRequirement[] {
+  return transition.requirements.map(({ requirement, satisfied }, index) => ({
+    id: `condition.${transition.transitionId}.${index}`,
+    kind: requirement.kind,
+    status: satisfied ? "complete" : "blocked",
+    current: null,
+    target: null,
+    deficit: null,
+    reasonCode: satisfied ? null : advancedRequirementReason(requirement.kind)
+  }));
+}
+
+function advancedRequirementReason(
+  kind: RuntimeAdvancedEraTransitionContract["requirements"][number]["requirement"]["kind"]
+): string {
+  if (kind === "technology.completed") return "technology-required";
+  if (kind === "building.placed") return "era-project-required";
+  return "supply-required";
 }
 
 function projectConstructionAuthorizations(
@@ -685,6 +749,7 @@ export const INITIAL_RUNTIME_VIEW: RuntimeView = {
     scenario: null,
     snapshot: null,
     requirements: null,
+    advancedTransition: null,
     events: [],
     bridgeDiagnostics: [],
     firstFailure: null,

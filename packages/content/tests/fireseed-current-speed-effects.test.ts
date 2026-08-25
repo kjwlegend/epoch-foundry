@@ -13,7 +13,7 @@ describe("Fireseed CURRENT speed effects", () => {
       "7950db58e25faa6ba789e8e42746d19a8b4fa1e5fce413ba41c2e47d3f362fb9"
     );
     expect(FIRESEED_CURRENT_SPEED_EFFECTS_CATALOG_VERSION).toBe(
-      "technology-path.current-executable.seven-era-taxonomy-v3-fireseed-cost-progression-speed-effects-v1"
+      "technology-path.current-executable.seven-era-taxonomy-v3-fireseed-cost-progression-speed-effects-outpost-early-v2"
     );
     expect(TECHNOLOGY_RESEARCH_CATALOG.version).toBe(
       FIRESEED_CURRENT_SPEED_EFFECTS_CATALOG_VERSION

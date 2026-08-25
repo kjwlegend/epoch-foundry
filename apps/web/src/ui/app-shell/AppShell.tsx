@@ -14,6 +14,9 @@ import {
 } from "@fluxloom/content";
 import { TICKS_PER_SECOND } from "@fluxloom/sim";
 import {
+  parseRuntimeEraId
+} from "../../application/civilization/era-id";
+import {
   consumePlayEntryIntent,
   type PlayEntryIntent
 } from "../../bootstrap/play-entry-intent";
@@ -75,7 +78,6 @@ import {
 import {
   createMvpEraTransitionPresentation,
   createMvpEraTransitionTerminalModel,
-  isAuthoritativeFrontierTransition,
   projectMvpEraTransitionInput,
   type MvpEraTransitionSnapshot,
   type MvpEraTransitionPresentationInput,
@@ -83,6 +85,8 @@ import {
   type MvpEraTransitionTerminalModel
 } from "../../application/civilization/mvp-era-transition";
 import type { MvpTransitionOutcome } from "../hud/mvp-civilization-panel-model";
+import { MvpEraTransitionOverlay } from
+  "../hud/MvpEraTransitionOverlay";
 import { V5PlayHud } from "../v5/V5PlayHud";
 import { AssetModuleDialog } from "../assets/AssetModuleDialog";
 import { TechnologyTreeDialog } from "../technology/TechnologyTreeDialog";
@@ -92,16 +96,56 @@ import {
 import {
   AchievementCompletionToast
 } from "../achievements/AchievementCompletionToast";
+import { PlayLoadingScreen } from "../loading/PlayLoadingScreen";
+import { LoadingPrologueScreen } from
+  "../loading/LoadingPrologueScreen";
+import { FirstSessionTutorial } from "../tutorial/FirstSessionTutorial";
+import {
+  INITIAL_RUNTIME_LOADING_PROGRESS,
+  runtimeLoadingProgress,
+  type RuntimeLoadingProgressListener
+} from "../../application/runtime-loading-progress";
+import {
+  advanceLoadingPrologueScene,
+  completeLoadingPrologueEntry,
+  createLoadingPrologueFlow,
+  failLoadingPrologueEntry,
+  LOADING_PROLOGUE_SCENE_DURATION_MS,
+  requestLoadingPrologueEntry,
+  setLoadingPrologueAssetsReady,
+  startLoadingPrologue
+} from "../../application/loading/loading-prologue-flow";
+import { LoadingPrologueMarkerStore } from
+  "../../application/loading/loading-prologue-marker";
+import {
+  fetchLoadingProloguePublication,
+  LOADING_PROLOGUE_CARD_COUNT,
+  LOADING_PROLOGUE_FAMILY_ID,
+  preloadLoadingPrologueImages,
+  type LoadingPrologueAssetProgress,
+  type LoadingProloguePublication
+} from
+  "../../application/loading/loading-prologue-publication";
 import { projectTechnologyTree } from
   "../../application/technology/technology-tree-model";
 import { parseTechnologyPathAuthority } from
   "../../application/technology/technology-path-authority";
-import { projectCurrentResearchTrackers } from
+import type { TechnologyAuthorityNode } from
+  "../../application/technology/technology-path-authority";
+import {
+  type CurrentResearchItemPresentation,
+  type CurrentResearchTechnologyPresentation,
+  projectCivilizationGuidanceTechnologyNodes,
+  projectCurrentResearchTrackers
+} from
   "../../application/technology/current-research-tracker-model";
 
 const TECHNOLOGY_AUTHORITY = parseTechnologyPathAuthority(
   TECHNOLOGY_PATH_CATALOG
 );
+const EMPTY_BUILD_CATALOG_PROJECTION: ReturnType<
+  typeof projectBuildCatalog
+> = Object.freeze({ categories: Object.freeze([]) });
 
 export interface AppShellProps {
   readonly catalog?: ContentCatalog;
@@ -115,18 +159,21 @@ export type AppRuntimeFactory = (
   host: HTMLElement,
   listener: (view: RuntimeView) => void,
   profile?: SimulationPersistenceProfile,
-  playEntryIntent?: PlayEntryIntent | null
+  playEntryIntent?: PlayEntryIntent | null,
+  onLoadingProgress?: RuntimeLoadingProgressListener
 ) => Promise<GameRuntime>;
 
 const DEFAULT_RUNTIME_FACTORY: AppRuntimeFactory = (
   host,
   listener,
   profile,
-  playEntryIntent
+  playEntryIntent,
+  onLoadingProgress
 ) =>
   GameRuntime.create(host, listener, {
     ...(profile ? { profile } : {}),
-    ...(playEntryIntent ? { playEntryIntent } : {})
+    ...(playEntryIntent ? { playEntryIntent } : {}),
+    ...(onLoadingProgress ? { onLoadingProgress } : {})
   });
 
 export function AppShell({
@@ -138,11 +185,45 @@ export function AppShell({
 }: AppShellProps = {}) {
   const canvasHost = useRef<HTMLDivElement>(null);
   const runtime = useRef<GameRuntime | null>(null);
+  const prologueMarker = useRef(
+    LoadingPrologueMarkerStore.create()
+  );
+  const [showLoadingPrologue] = useState(() =>
+    playEntryIntent?.kind === "new" &&
+    !(prologueMarker.current?.isCompleted(
+      LOADING_PROLOGUE_FAMILY_ID
+    ) ?? false)
+  );
   const [view, setView] = useState<RuntimeView>(
     INITIAL_RUNTIME_VIEW
   );
+  const [presentationLocale, setPresentationLocale] =
+    useState<RuntimeView["locale"]>(INITIAL_RUNTIME_VIEW.locale);
   const [ready, setReady] = useState(false);
+  const [runtimePrepared, setRuntimePrepared] = useState(false);
   const [fatalError, setFatalError] = useState("");
+  const [loadingAttempt, setLoadingAttempt] = useState(0);
+  const [prologuePublication, setProloguePublication] =
+    useState<LoadingProloguePublication | null>(null);
+  const [prologueFlow, setPrologueFlow] = useState(() =>
+    createLoadingPrologueFlow(LOADING_PROLOGUE_CARD_COUNT)
+  );
+  const [prologueAssetProgress, setPrologueAssetProgress] =
+    useState<LoadingPrologueAssetProgress>({
+      taskId: "images",
+      completed: 0,
+      total: LOADING_PROLOGUE_CARD_COUNT
+    });
+  const [prologueImagesReady, setPrologueImagesReady] =
+    useState(false);
+  const [prologueError, setPrologueError] = useState("");
+  const [entryError, setEntryError] = useState("");
+  const prologueScenePlaying =
+    prologueFlow.phase === "prologuePlaying" ||
+    prologueFlow.phase === "assetsReadyWaitingPrologue";
+  const [loadingProgress, setLoadingProgress] = useState(
+    INITIAL_RUNTIME_LOADING_PROGRESS
+  );
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [resetConfirmOpen, setResetConfirmOpen] = useState(false);
   const [assetModuleOpen, setAssetModuleOpen] = useState(false);
@@ -189,21 +270,21 @@ export function AppShell({
           transitionOutcome: mvpTransitionOutcome
         }
       : mvpBasePresentation;
-  const catalogProjection = useMemo(
-    () =>
-      projectBuildCatalog({
-        catalog,
-        unlockedContentIds:
-          view.snapshot.progression.unlockedContentIds,
-        activeEraId:
-          view.civilization.snapshot?.activeEraId ?? null,
-        eraOrder:
-          TECHNOLOGY_PATH_CATALOG.deterministicOrder.era,
-        technologyDefinitions:
-          TECHNOLOGY_RESEARCH_CATALOG.definitions,
-        shortcuts: buildCatalogShortcuts(view.coreKeybindings),
-        headquartersStockpile: view.headquartersStockpile
-      }),
+  const catalogOpen = catalogState.level !== "closed";
+  const projectCurrentBuildCatalog = useCallback(
+    () => projectBuildCatalog({
+      catalog,
+      unlockedContentIds:
+        view.snapshot.progression.unlockedContentIds,
+      activeEraId:
+        view.civilization.snapshot?.activeEraId ?? null,
+      eraOrder:
+        TECHNOLOGY_PATH_CATALOG.deterministicOrder.era,
+      technologyDefinitions:
+        TECHNOLOGY_RESEARCH_CATALOG.definitions,
+      shortcuts: buildCatalogShortcuts(view.coreKeybindings),
+      headquartersStockpile: view.headquartersStockpile
+    }),
     [
       catalog,
       view.snapshot.progression.unlockedContentIds,
@@ -212,41 +293,107 @@ export function AppShell({
       view.headquartersStockpile
     ]
   );
-  const catalogOpen = catalogState.level !== "closed";
-  const technologyTree = useMemo(
-    () => projectTechnologyTree({
-      authority: TECHNOLOGY_AUTHORITY,
-      researchCatalogVersion: TECHNOLOGY_RESEARCH_CATALOG.version,
-      research: view.technologyResearch,
-      catalog,
-      summary: view.snapshot,
-      civilization: view.civilization.snapshot
-    }),
-    [catalog, view.civilization.snapshot, view.snapshot, view.technologyResearch]
+  const projectCurrentBuildCatalogRef = useRef(projectCurrentBuildCatalog);
+  projectCurrentBuildCatalogRef.current = projectCurrentBuildCatalog;
+  const catalogProjection = useMemo(
+    () => catalogOpen ? projectCurrentBuildCatalog() : null,
+    [catalogOpen, projectCurrentBuildCatalog]
   );
-  const currentResearchTracker = useMemo(() => {
-    if (view.technologyResearch === null) return [];
-    return projectCurrentResearchTrackers({
-      snapshot: view.technologyResearch,
-      ticksPerSecond: TICKS_PER_SECOND,
-      technologies: technologyTree.nodes
-        .filter((node) => node.kind === "technology")
-        .map((node) => ({
-          technologyId: node.id,
-          name: localizedTechnologyName(
-            node,
-            view.locale,
-            messageOverlay
-          ),
-          branchId: node.branchId
-        })),
-      items: catalog.items.map((item) => ({
+  const technologyTree = useMemo(
+    () => technologyTreeOpen
+      ? projectTechnologyTree({
+          authority: TECHNOLOGY_AUTHORITY,
+          researchCatalogVersion: TECHNOLOGY_RESEARCH_CATALOG.version,
+          research: view.technologyResearch,
+          catalog,
+          summary: view.snapshot,
+          civilization: view.civilization.snapshot,
+          advancedTransition: view.civilization.advancedTransition,
+          headquartersStockpile: view.headquartersStockpile
+        })
+      : null,
+    [
+      catalog,
+      technologyTreeOpen,
+      view.civilization.snapshot,
+      view.civilization.advancedTransition,
+      view.headquartersStockpile,
+      view.snapshot,
+      view.technologyResearch
+    ]
+  );
+  const technologyTreeCache = useRef(technologyTree);
+  if (technologyTree !== null) technologyTreeCache.current = technologyTree;
+  const technologyTreeDialogModel = technologyTree ?? technologyTreeCache.current;
+  const technologyGuidanceNodes = useMemo(
+    () => technologyTree?.nodes ?? projectCivilizationGuidanceTechnologyNodes({
+      authority: TECHNOLOGY_AUTHORITY,
+      research: view.technologyResearch
+    }),
+    [
+      technologyTree,
+      view.technologyResearch
+    ]
+  );
+  const technologyPresentationById = useMemo(() => new Map<
+    string,
+    CurrentResearchTechnologyPresentation
+  >(
+    TECHNOLOGY_AUTHORITY.nodes.map((node) => [
+      node.technologyId,
+      {
+        technologyId: node.technologyId,
+        name: localizedTechnologyName(node, view.locale, messageOverlay),
+        branchId: node.branchId
+      }
+    ] as const)
+  ), [messageOverlay, view.locale]);
+  const itemPresentationById = useMemo(() => new Map<
+    string,
+    CurrentResearchItemPresentation
+  >(catalog.items.map((item) => [
+      item.id,
+      {
         itemId: item.id,
         name: translate(item.nameKey, view.locale, {}, messageOverlay),
         iconAssetId: item.iconAssetId
-      }))
+      }
+    ] as const)), [catalog, messageOverlay, view.locale]);
+  const buildingNameKeyById = useMemo(() => new Map(catalog.buildings.map(
+    (building) => [building.id, building.nameKey] as const
+  )), [catalog]);
+  const currentResearchTracker = useMemo(() => {
+    if (view.technologyResearch === null) return [];
+    const scheduledTechnologyIds = [
+      ...(view.technologyResearch.activeTechnologyId === null
+        ? []
+        : [view.technologyResearch.activeTechnologyId]),
+      ...view.technologyResearch.queueTechnologyIds
+    ];
+    const technologies = scheduledTechnologyIds.flatMap((technologyId) => {
+      const presentation = technologyPresentationById.get(technologyId);
+      return presentation ? [presentation] : [];
     });
-  }, [catalog, messageOverlay, technologyTree, view.locale, view.technologyResearch]);
+    const requiredItemIds = new Set<string>();
+    for (const technologyId of scheduledTechnologyIds) {
+      const node = view.technologyResearch.nodes.find(
+        (candidate) => candidate.technologyId === technologyId
+      );
+      for (const cost of node?.requiredCosts ?? []) {
+        requiredItemIds.add(cost.itemId);
+      }
+    }
+    const items = [...requiredItemIds].flatMap((itemId) => {
+      const presentation = itemPresentationById.get(itemId);
+      return presentation ? [presentation] : [];
+    });
+    return projectCurrentResearchTrackers({
+      snapshot: view.technologyResearch,
+      ticksPerSecond: TICKS_PER_SECOND,
+      technologies,
+      items
+    });
+  }, [itemPresentationById, technologyPresentationById, view.technologyResearch]);
   const civilizationSnapshot = view.civilization.snapshot;
   const selectedCivicPosition = view.selectedPosition;
   const civicInspectorOpen =
@@ -267,17 +414,90 @@ export function AppShell({
       view.selectedResourceNode !== null ||
       civicInspectorOpen
     );
+  const tutorialStep = catalog.tutorialSteps.find(
+    (step) => step.id === view.snapshot.progression.tutorialStepId
+  ) ?? null;
+  const tutorialSequence = catalog.tutorialSteps.filter(
+    (step) => step.id !== "tutorial.material.explore"
+  );
+  const tutorialIndex = tutorialStep === null
+    ? -1
+    : tutorialSequence.findIndex((step) => step.id === tutorialStep.id);
+  const tutorialVisible = tutorialStep !== null && tutorialIndex >= 0;
+  const tutorialHintKey = tutorialStep && view.tutorialHintLevel > 0
+    ? tutorialStep.hintKeys[view.tutorialHintLevel - 1] ?? null
+    : null;
+  const tutorialHint = tutorialHintKey
+    ? translate(
+        tutorialHintKey,
+        view.locale,
+        {},
+        messageOverlay
+      )
+    : null;
+  const tutorialShortcut = tutorialStep
+    ? tutorialShortcutForStep(
+        tutorialStep.id,
+        view.coreKeybindings
+      )
+    : null;
+  const tutorialAction = tutorialStep
+    ? tutorialActionForStep(tutorialStep.id)
+    : null;
+
+  useEffect(() => {
+    if (!showLoadingPrologue) return;
+    const abort = new AbortController();
+    let active = true;
+    setProloguePublication(null);
+    setPrologueImagesReady(false);
+    setPrologueError("");
+    setPrologueAssetProgress({
+      taskId: "manifest",
+      completed: 0,
+      total: LOADING_PROLOGUE_CARD_COUNT
+    });
+    setPrologueFlow(createLoadingPrologueFlow(
+      LOADING_PROLOGUE_CARD_COUNT
+    ));
+
+    void fetchLoadingProloguePublication({
+      locale: view.locale,
+      signal: abort.signal
+    }).then(async (publication) => {
+      if (!active) return;
+      setProloguePublication(publication);
+      setPrologueFlow((current) => startLoadingPrologue(current));
+      await preloadLoadingPrologueImages({
+        publication,
+        signal: abort.signal,
+        onProgress: (progress) => {
+          if (active) setPrologueAssetProgress(progress);
+        }
+      });
+      if (active) setPrologueImagesReady(true);
+    }).catch((error: unknown) => {
+      if (!active || abort.signal.aborted) return;
+      setPrologueError(readLoadingError(error));
+    });
+
+    return () => {
+      active = false;
+      abort.abort();
+    };
+  }, [loadingAttempt, showLoadingPrologue]);
 
   useEffect(() => {
     let active = true;
+    let preparedGame: GameRuntime | null = null;
     const host = canvasHost.current;
     if (!host) return;
 
-    // A retry/remount starts from a clean UI state.  In particular, an old
-    // manifest failure must not keep the HUD in a permanent fail-closed toast
-    // while a new runtime attempt is loading.
     setReady(false);
+    setRuntimePrepared(false);
     setFatalError("");
+    setEntryError("");
+    setLoadingProgress(INITIAL_RUNTIME_LOADING_PROGRESS);
 
     void runtimeFactory(
       host,
@@ -285,44 +505,95 @@ export function AppShell({
         if (active) setView(nextView);
       },
       runtimeProfile,
-      playEntryIntent
-    )
-      .then((game) => {
-        if (!active) {
-          game.destroy();
-          return;
-        }
-        if (game.playEntryIntentApplied) {
-          consumePlayEntryIntent();
-        }
-        runtime.current = game;
-        setReady(true);
-      })
-      .catch((error: unknown) => {
-        if (!active) return;
-        setReady(false);
-        setFatalError(
-          error instanceof Error
-            ? error.message
-            : translate(
-                "ui.fatal.title",
-                view.locale,
-                {},
-                messageOverlay
-              )
-        );
-      });
+      playEntryIntent,
+      (progress) => {
+        if (active) setLoadingProgress(progress);
+      }
+    ).then(async (game) => {
+      if (!active) {
+        game.destroy();
+        return;
+      }
+      preparedGame = game;
+      runtime.current = game;
+      setPresentationLocale(game.preparedLocale);
+      setLoadingProgress(runtimeLoadingProgress("ready", 1000));
+      setRuntimePrepared(true);
+      if (showLoadingPrologue) return;
+      await game.enterWorld();
+      if (!active) return;
+      if (game.playEntryIntentApplied) consumePlayEntryIntent();
+      setReady(true);
+    }).catch((error: unknown) => {
+      if (!active) return;
+      setReady(false);
+      setFatalError(readLoadingError(error));
+    });
 
     return () => {
       active = false;
-      runtime.current?.destroy();
-      runtime.current = null;
+      if (runtime.current === preparedGame) runtime.current = null;
+      preparedGame?.destroy();
     };
-  }, [messageOverlay, playEntryIntent, runtimeFactory, runtimeProfile]);
+  }, [loadingAttempt, playEntryIntent, runtimeFactory, runtimeProfile,
+    showLoadingPrologue]);
 
   useEffect(() => {
-    document.documentElement.lang = view.locale;
-  }, [view.locale]);
+    if (!showLoadingPrologue || !runtimePrepared ||
+      !prologueImagesReady) return;
+    setPrologueFlow((current) =>
+      setLoadingPrologueAssetsReady(current)
+    );
+  }, [prologueImagesReady, runtimePrepared, showLoadingPrologue]);
+
+  useEffect(() => {
+    if (!showLoadingPrologue || prologuePublication === null ||
+      prologueFlow.prologueComplete || !prologueScenePlaying) {
+      return;
+    }
+    const timer = window.setTimeout(() => {
+      setPrologueFlow((current) =>
+        advanceLoadingPrologueScene(current)
+      );
+    }, LOADING_PROLOGUE_SCENE_DURATION_MS);
+    return () => window.clearTimeout(timer);
+  }, [
+    prologueFlow.cardIndex,
+    prologueFlow.prologueComplete,
+    prologueScenePlaying,
+    prologuePublication,
+    showLoadingPrologue
+  ]);
+
+  const activeLocale = ready ? view.locale : presentationLocale;
+
+  useEffect(() => {
+    document.documentElement.lang = activeLocale;
+  }, [activeLocale]);
+
+  useEffect(() => {
+    if (!ready || !catalogOpen) return;
+    runtime.current?.recordTutorialAction({
+      type: "panel.opened",
+      panelId: "build-catalog"
+    });
+  }, [catalogOpen, ready]);
+
+  useEffect(() => {
+    if (!ready || !assetModuleOpen) return;
+    runtime.current?.recordTutorialAction({
+      type: "panel.opened",
+      panelId: "assets"
+    });
+  }, [assetModuleOpen, ready]);
+
+  useEffect(() => {
+    if (!ready || !technologyTreeOpen) return;
+    runtime.current?.recordTutorialAction({
+      type: "panel.opened",
+      panelId: "technology"
+    });
+  }, [ready, technologyTreeOpen]);
 
   useEffect(() => {
     return () => {
@@ -333,6 +604,7 @@ export function AppShell({
   }, []);
 
   useLayoutEffect(() => {
+    if (!ready) return;
     const handleCatalogShortcut = (event: KeyboardEvent) => {
       if (settingsOpen || view.paused || technologyTreeOpen || assetModuleOpen || journalOpen) return;
       if (
@@ -345,7 +617,7 @@ export function AppShell({
           transitionBuildCatalogNavigation(
             current,
             { type: "escape" },
-            catalogProjection
+            catalogProjection ?? projectCurrentBuildCatalogRef.current()
           )
         );
         return;
@@ -398,12 +670,14 @@ export function AppShell({
       if (catalogState.level === "closed") {
         runtime.current?.closeInspector();
       }
+      const projection = catalogProjection ??
+        projectCurrentBuildCatalogRef.current();
       setCatalogState((current) =>
         current.level === "closed"
           ? transitionBuildCatalogNavigation(
               current,
               { type: "open" },
-              catalogProjection
+              projection
             )
           : CLOSED_BUILD_CATALOG_STATE
       );
@@ -426,11 +700,13 @@ export function AppShell({
     settingsOpen,
     technologyTreeOpen,
     journalOpen,
+    ready,
     view.paused,
     view.coreKeybindings
   ]);
 
   useLayoutEffect(() => {
+    if (!ready) return;
     const handleTechnologyShortcut = (event: KeyboardEvent) => {
       if (event.code === "Escape" && technologyTreeOpen) {
         event.preventDefault();
@@ -472,11 +748,13 @@ export function AppShell({
     settingsOpen,
     technologyTreeOpen,
     journalOpen,
+    ready,
     view.coreKeybindings,
     view.paused
   ]);
 
   useLayoutEffect(() => {
+    if (!ready) return;
     const handleAssetShortcut = (event: KeyboardEvent) => {
       const action = resolveCoreKeyAction(event.code, view.coreKeybindings);
       if (action === "simulation.pause" && assetModuleOpen) {
@@ -498,9 +776,10 @@ export function AppShell({
     window.addEventListener("keydown", handleAssetShortcut, true);
     return () => window.removeEventListener("keydown", handleAssetShortcut, true);
   }, [assetModuleOpen, resetConfirmOpen, settingsOpen, technologyTreeOpen, journalOpen,
-    view.coreKeybindings]);
+    ready, view.coreKeybindings]);
 
   useLayoutEffect(() => {
+    if (!ready) return;
     const handleJournalShortcut = (event: KeyboardEvent) => {
       const action = resolveCoreKeyAction(event.code, view.coreKeybindings);
       if (action === "simulation.pause" && journalOpen) {
@@ -541,11 +820,13 @@ export function AppShell({
     resetConfirmOpen,
     settingsOpen,
     technologyTreeOpen,
+    ready,
     view.coreKeybindings,
     view.paused
   ]);
 
   useEffect(() => {
+    if (!ready) return;
     const handlePauseEscape = (event: KeyboardEvent) => {
       if (
         event.code !== "Escape" ||
@@ -575,6 +856,7 @@ export function AppShell({
     settingsOpen,
     technologyTreeOpen,
     journalOpen,
+    ready,
     view.paused
   ]);
 
@@ -601,11 +883,12 @@ export function AppShell({
     if (action.type === "open") {
       runtime.current?.closeInspector();
     }
+    const projection = catalogProjection ?? projectCurrentBuildCatalog();
     setCatalogState((current) =>
       transitionBuildCatalogNavigation(
         current,
         action,
-        catalogProjection
+        projection
       )
     );
   }
@@ -634,6 +917,26 @@ export function AppShell({
   function openAssetModule(): void {
     setAssetModuleOpen(true);
     runtime.current?.setAssetModuleOpen(true);
+  }
+
+  function performTutorialAction(
+    action: "build-catalog" | "assets" | "technology"
+  ): void {
+    if (action === "build-catalog") {
+      if (!catalogOpen) toggleCatalog();
+      return;
+    }
+    if (action === "assets") {
+      if (!assetModuleOpen) openAssetModule();
+      return;
+    }
+    setCatalogState(CLOSED_BUILD_CATALOG_STATE);
+    if (assetModuleOpen) closeAssetModule();
+    runtime.current?.closeInspector();
+    setTechnologyFocusNodeId(
+      "technology.fireseed.gather.01-habitat-reading"
+    );
+    setTechnologyTreeOpen(true);
   }
 
   function closeAssetModule(): void {
@@ -702,17 +1005,38 @@ export function AppShell({
     setMvpTransitionTerminal(
       presentation.terminal ? terminal : null
     );
-    if (!presentation.terminal) {
+    if (presentation.terminal) {
+      scheduleMvpTransitionDismiss(700);
+    } else {
+      const terminalHoldMs = 400;
       mvpTransitionTimer.current = window.setTimeout(() => {
         mvpTransitionTimer.current = null;
         setMvpTransitionTerminal(terminal);
-      }, presentation.durationMs);
+        scheduleMvpTransitionDismiss(terminalHoldMs);
+      }, Math.max(0, presentation.durationMs - terminalHoldMs));
     }
   }
 
-  function authorizeMvpFrontierTransition(): void {
-    const outcome =
-      mvpActions?.authorizeFrontierTransition() ?? null;
+  function scheduleMvpTransitionDismiss(delayMs: number): void {
+    if (mvpTransitionTimer.current !== null) {
+      window.clearTimeout(mvpTransitionTimer.current);
+    }
+    mvpTransitionTimer.current = window.setTimeout(() => {
+      mvpTransitionTimer.current = null;
+      mvpTransitionInput.current = null;
+      setMvpTransition(null);
+      setMvpTransitionTerminal(null);
+    }, delayMs);
+  }
+
+  function authorizeMvpEraTransition(
+    fromEraId: `era.${string}`,
+    toEraId: `era.${string}`
+  ): void {
+    const outcome = runtime.current?.authorizeEraTransition(
+      fromEraId,
+      toEraId
+    ) ?? null;
     if (!outcome) return;
     const previousEraId =
       mvpSnapshot?.panel.status === "available"
@@ -728,9 +1052,6 @@ export function AppShell({
       snapshot.queryRevision
     );
     if (!input) return;
-    if (input.committed && !isAuthoritativeFrontierTransition(input)) {
-      return;
-    }
     setMvpTransitionOutcome(
       input.committed
         ? null
@@ -747,6 +1068,7 @@ export function AppShell({
                 : "retry-authorization"
           }
     );
+    if (input.committed) setTechnologyTreeOpen(false);
     presentMvpTransition(input);
   }
 
@@ -763,11 +1085,49 @@ export function AppShell({
     setMvpTransitionTerminal(
       createMvpEraTransitionTerminalModel(input, presentation)
     );
+    scheduleMvpTransitionDismiss(450);
+  }
+
+  function retryLoading(): void {
+    setFatalError("");
+    setPrologueError("");
+    setEntryError("");
+    setLoadingAttempt((attempt) => attempt + 1);
+  }
+
+  function enterPreparedWorld(): void {
+    if (prologueFlow.phase !== "enterReady") return;
+    const game = runtime.current;
+    if (!game) return;
+    setEntryError("");
+    setPrologueFlow((current) =>
+      requestLoadingPrologueEntry(current)
+    );
+    void game.enterWorld().then(() => {
+      // An unmount or retry destroys and unpublishes the prepared runtime.
+      // A late promise must never consume the URL intent or mark the story as
+      // completed for a world the player did not actually enter.
+      if (runtime.current !== game || !game.worldEntered) return;
+      if (game.playEntryIntentApplied) consumePlayEntryIntent();
+      prologueMarker.current?.markCompleted(
+        LOADING_PROLOGUE_FAMILY_ID
+      );
+      setPrologueFlow((current) =>
+        completeLoadingPrologueEntry(current)
+      );
+      setReady(true);
+    }).catch((error: unknown) => {
+      if (runtime.current !== game) return;
+      setEntryError(readLoadingError(error));
+      setPrologueFlow((current) =>
+        failLoadingPrologueEntry(current)
+      );
+    });
   }
 
   return (
     <LocalizationProvider
-      locale={view.locale}
+      locale={activeLocale}
       messageOverlay={messageOverlay}
     >
       <main
@@ -795,6 +1155,24 @@ export function AppShell({
         data-render-profile={view.renderProfile}
         data-testid="game-canvas-host"
       />
+      {!ready && showLoadingPrologue && prologuePublication ? (
+        <LoadingPrologueScreen
+          publication={prologuePublication}
+          flow={prologueFlow}
+          assetProgress={prologueAssetProgress}
+          runtimeProgress={loadingProgress}
+          runtimePrepared={runtimePrepared}
+          error={prologueError || fatalError || entryError}
+          onEnter={enterPreparedWorld}
+          onRetry={retryLoading}
+        />
+      ) : !ready ? (
+        <PlayLoadingScreen
+          progress={loadingProgress}
+          error={prologueError || fatalError || entryError}
+          onRetry={retryLoading}
+        />
+      ) : null}
       <KeyboardGridCursor
         host={canvasHost.current}
         position={view.keyboardCursorPosition}
@@ -806,7 +1184,7 @@ export function AppShell({
           ready={ready}
           fatalError={fatalError}
           selectedBuildingName={selectedBuildingName(
-            catalogProjection,
+            buildingNameKeyById,
             view.selectedTool,
             (key) => translate(key, view.locale, {}, messageOverlay)
           )}
@@ -819,6 +1197,7 @@ export function AppShell({
           assetsOpen={assetModuleOpen}
           onOpenAssets={openAssetModule}
           technologyOpen={technologyTreeOpen}
+          technologyNodes={technologyGuidanceNodes}
           currentResearch={currentResearchTracker}
           onOpenTechnology={(technologyId = null) => {
             setTechnologyFocusNodeId(technologyId);
@@ -836,32 +1215,73 @@ export function AppShell({
           onZoomOut={() => runtime.current?.zoomBy(0.8)}
           onZoomIn={() => runtime.current?.zoomBy(1.25)}
           onToggleAudioMuted={() => runtime.current?.toggleAudioMuted()}
-          onAuthorizeHeadquartersConstruction={
-            mvpActions
-              ? () => mvpActions.authorizeHeadquartersConstruction()
-              : undefined
-          }
-          onAuthorizeOutpostConstruction={
-            mvpActions
-              ? () => mvpActions.authorizeOutpostConstruction()
-              : undefined
-          }
-          onAuthorizeTransition={
-            mvpActions
-              ? authorizeMvpFrontierTransition
-              : undefined
-          }
           onLocateWorldCell={(position) =>
             runtime.current?.focusInspectionCell(position)
           }
           onNavigateMinimap={(position) =>
             runtime.current?.navigateMinimap(position)
           }
-          transition={mvpTransition}
-          transitionTerminal={mvpTransitionTerminal}
-          onSkipTransition={skipMvpTransition}
           reducedMotion={prefersReducedMotion()}
         />
+      {mvpTransition ? (
+        <MvpEraTransitionOverlay
+          presentation={mvpTransition}
+          terminal={mvpTransitionTerminal}
+          onSkip={skipMvpTransition}
+        />
+      ) : null}
+      {ready && tutorialVisible && tutorialStep ? (
+        <FirstSessionTutorial
+          instruction={translate(
+            tutorialStep.instructionKey,
+            view.locale,
+            {},
+            messageOverlay
+          )}
+          hint={tutorialHint}
+          progressLabel={translate(
+            "ui.tutorial.progress",
+            view.locale,
+            {
+              current: tutorialIndex + 1,
+              total: tutorialSequence.length
+            },
+            messageOverlay
+          )}
+          shortcut={tutorialShortcut}
+          actionLabel={tutorialAction === null
+            ? null
+            : translate(
+                `ui.tutorial.action.${tutorialAction}`,
+                view.locale,
+                {},
+                messageOverlay
+              )}
+          ariaLabel={translate(
+            "ui.tutorial.aria",
+            view.locale,
+            {},
+            messageOverlay
+          )}
+          guideLabel={translate(
+            "ui.tutorial.guide",
+            view.locale,
+            {},
+            messageOverlay
+          )}
+          helpLabel={translate(
+            "ui.tutorial.help",
+            view.locale,
+            {},
+            messageOverlay
+          )}
+          {...(tutorialAction === null
+            ? {}
+            : {
+                onAction: () => performTutorialAction(tutorialAction)
+              })}
+        />
+      ) : null}
       <AssetModuleDialog
         open={assetModuleOpen}
         projection={view.assetModule}
@@ -875,19 +1295,35 @@ export function AppShell({
           }
         }}
       />
-      <TechnologyTreeDialog
-        open={technologyTreeOpen}
-        model={technologyTree}
-        focusNodeId={technologyFocusNodeId}
-        technologyShortcut={view.coreKeybindings["panel.technology"]}
-        pauseShortcut={view.coreKeybindings["simulation.pause"]}
-        paused={view.paused}
-        reducedMotion={prefersReducedMotion()}
-        onSelectTechnology={(technologyId) => {
-          runtime.current?.selectTechnology(technologyId);
-        }}
-        onClose={() => setTechnologyTreeOpen(false)}
-      />
+      {technologyTreeDialogModel !== null ? (
+        <TechnologyTreeDialog
+          open={technologyTreeOpen}
+          model={technologyTreeDialogModel}
+          focusNodeId={technologyFocusNodeId}
+          technologyShortcut={view.coreKeybindings["panel.technology"]}
+          pauseShortcut={view.coreKeybindings["simulation.pause"]}
+          paused={view.paused}
+          reducedMotion={prefersReducedMotion()}
+          onSelectTechnology={(technologyId) => {
+            runtime.current?.selectTechnology(technologyId);
+          }}
+          onPauseTechnology={(technologyId) => {
+            runtime.current?.pauseTechnology(technologyId);
+          }}
+          onAuthorizeHeadquartersConstruction={
+            mvpActions
+              ? () => mvpActions.authorizeHeadquartersConstruction()
+              : undefined
+          }
+          onAuthorizeOutpostConstruction={
+            mvpActions
+              ? () => mvpActions.authorizeOutpostConstruction()
+              : undefined
+          }
+          onAuthorizeEraTransition={authorizeMvpEraTransition}
+          onClose={() => setTechnologyTreeOpen(false)}
+        />
+      ) : null}
       <AchievementChronicleDialog
         open={journalOpen}
         snapshot={view.achievements}
@@ -934,7 +1370,9 @@ export function AppShell({
       />
       <BuildCatalogPanel
         state={catalogState}
-        projection={catalogProjection}
+        projection={
+          catalogProjection ?? EMPTY_BUILD_CATALOG_PROJECTION
+        }
         selectedTool={view.selectedTool}
         onNavigate={navigateCatalog}
         onChooseBuilding={(entry) =>
@@ -1008,14 +1446,20 @@ export function AppShell({
         onRenameSlot={(slotId, name) =>
           runtime.current?.saves.rename(slotId, name)
         }
+        onRestoreSlot={(slotId) =>
+          runtime.current?.saves.restore(slotId)
+        }
         onDeleteSlot={(slotId) =>
           runtime.current?.saves.delete(slotId)
         }
         onExportSlot={(slotId) => void exportSlot(slotId)}
         onExportProtected={() => void exportProtectedSave()}
-        onImportSlot={(serialized) =>
-          runtime.current?.saves.import(serialized)
-        }
+        onImportSlot={async (serialized) => {
+          const activeRuntime = runtime.current;
+          if (!activeRuntime) return false;
+          const outcome = await activeRuntime.saves.import(serialized);
+          return outcome.simulationChanged;
+        }}
       />
       </main>
     </LocalizationProvider>
@@ -1023,15 +1467,17 @@ export function AppShell({
 }
 
 function localizedTechnologyName(
-  node: ReturnType<typeof projectTechnologyTree>["nodes"][number],
+  node: TechnologyAuthorityNode,
   locale: RuntimeView["locale"],
   messageOverlay: LocaleMessageOverlay | null
 ): string {
-  for (const key of [node.labelKey, node.localizationKey]) {
-    if (!key) continue;
-    const localized = translate(key, locale, {}, messageOverlay);
-    if (localized !== key) return localized;
-  }
+  const localized = translate(
+    node.localizationKey,
+    locale,
+    {},
+    messageOverlay
+  );
+  if (localized !== node.localizationKey) return localized;
   return locale === "en" && node.labelEn ? node.labelEn : node.labelZhCN;
 }
 
@@ -1041,13 +1487,15 @@ function projectTransitionSnapshot(
 ): MvpEraTransitionSnapshot | null {
   const snapshot = outcome.snapshot;
   if (!snapshot) return null;
+  const activeEraId = parseRuntimeEraId(snapshot.activeEraId);
+  if (!activeEraId) return null;
   return {
     queryRevision: snapshot.tick,
-    fromEraId: previousEraId ?? snapshot.activeEraId,
-    toEraId: snapshot.activeEraId,
+    fromEraId: parseRuntimeEraId(previousEraId) ?? activeEraId,
+    toEraId: activeEraId,
     result: outcome.committed ? "committed" : "rejected",
-    activeEraId: snapshot.activeEraId,
-    frontierGrantIds: [
+    activeEraId,
+    grantIds: [
       ...snapshot.grantedCapabilityIds,
       ...snapshot.activeObjectiveIds
     ],
@@ -1059,13 +1507,7 @@ function projectTransitionSnapshot(
           : "civilization-unavailable",
     startedAtMs:
       typeof performance === "undefined" ? 0 : performance.now(),
-    visualVariant:
-      outcome.committed &&
-      snapshot.activeEraId === "era.frontier" &&
-      snapshot.grantedCapabilityIds.length > 0 &&
-      snapshot.activeObjectiveIds.length > 0
-        ? "B"
-        : "A",
+    visualVariant: activeEraId,
     assetPair: "valid"
   };
 }
@@ -1088,19 +1530,61 @@ function sameGridCell(
 }
 
 function selectedBuildingName(
-  projection: ReturnType<typeof projectBuildCatalog>,
+  buildingNameKeyById: ReadonlyMap<string, string>,
   selection: ToolSelection,
   t: (key: string) => string
 ): string | null {
   if (selection.type !== "building") return null;
-  for (const category of projection.categories) {
-    for (const group of category.groups) {
-      const entry = group.entries.find(
-        ({ buildingId }) =>
-          buildingId === selection.buildingId
-      );
-      if (entry) return t(entry.nameKey);
-    }
+  const nameKey = buildingNameKeyById.get(selection.buildingId);
+  return nameKey ? t(nameKey) : null;
+}
+
+function tutorialShortcutForStep(
+  stepId: string,
+  bindings: RuntimeView["coreKeybindings"]
+): string | null {
+  if (
+    stepId === "tutorial.material.open-build-catalog" ||
+    stepId === "tutorial.material.choose-extractor"
+  ) {
+    return keyCodeLabel(bindings["catalog.toggle"]);
+  }
+  if (stepId === "tutorial.material.place-belt") {
+    return keyCodeLabel(bindings["build.1"]);
+  }
+  if (stepId === "tutorial.material.rotate-building") {
+    return keyCodeLabel(bindings["selection.rotate"]);
+  }
+  if (stepId === "tutorial.material.open-assets") {
+    return keyCodeLabel(bindings["panel.assets"]);
+  }
+  if (
+    stepId === "tutorial.material.open-technology" ||
+    stepId === "tutorial.material.research-wood"
+  ) {
+    return keyCodeLabel(bindings["panel.technology"]);
+  }
+  return null;
+}
+
+function tutorialActionForStep(
+  stepId: string
+): "build-catalog" | "assets" | "technology" | null {
+  if (
+    stepId === "tutorial.material.open-build-catalog" ||
+    stepId === "tutorial.material.choose-extractor" ||
+    stepId === "tutorial.material.place-belt"
+  ) {
+    return "build-catalog";
+  }
+  if (stepId === "tutorial.material.open-assets") {
+    return "assets";
+  }
+  if (
+    stepId === "tutorial.material.open-technology" ||
+    stepId === "tutorial.material.research-wood"
+  ) {
+    return "technology";
   }
   return null;
 }
@@ -1117,4 +1601,10 @@ function positionDataset(
   position: { readonly x: number; readonly y: number } | null
 ): string | undefined {
   return position ? `${position.x},${position.y}` : undefined;
+}
+
+function readLoadingError(error: unknown): string {
+  return error instanceof Error && error.message.trim().length > 0
+    ? error.message
+    : "unknown loading failure";
 }

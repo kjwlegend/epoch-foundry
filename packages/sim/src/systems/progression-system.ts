@@ -21,6 +21,7 @@ export interface ProgressionInputs {
   readonly deliveredByItem: DeliveredByItem;
   readonly deliveryRatePerMinuteByItem: DeliveredByItem;
   readonly buildingCounts: BuildingCounts;
+  readonly completedTechnologyIds: readonly `technology.${string}`[];
 }
 
 export function createInitialProgression(

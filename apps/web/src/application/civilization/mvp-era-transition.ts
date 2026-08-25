@@ -1,6 +1,8 @@
+import type { RuntimeEraId } from "./era-id";
+
 export const MVP_ERA_TRANSITION_MAX_MS = 1_500;
 
-export type MvpEraVisualVariant = "A" | "B" | "procedural";
+export type MvpEraVisualVariant = RuntimeEraId | "procedural";
 export type MvpTransitionAssetPair = "valid" | "missing" | "malformed";
 
 /**
@@ -10,11 +12,11 @@ export type MvpTransitionAssetPair = "valid" | "missing" | "malformed";
  */
 export interface MvpEraTransitionSnapshot {
   readonly queryRevision: number;
-  readonly fromEraId: string;
-  readonly toEraId: string;
+  readonly fromEraId: RuntimeEraId;
+  readonly toEraId: RuntimeEraId;
   readonly result: "committed" | "rejected";
-  readonly activeEraId: string | null;
-  readonly frontierGrantIds: readonly string[];
+  readonly activeEraId: RuntimeEraId | null;
+  readonly grantIds: readonly string[];
   readonly reasonCode: string | null;
   readonly startedAtMs: number;
   readonly visualVariant: MvpEraVisualVariant;
@@ -23,14 +25,14 @@ export interface MvpEraTransitionSnapshot {
 
 /** Presentation-only input. Sim owns commands, events, validation and state. */
 export interface MvpEraTransitionPresentationInput {
-  readonly fromEraId: string;
-  readonly toEraId: string;
+  readonly fromEraId: RuntimeEraId;
+  readonly toEraId: RuntimeEraId;
   readonly startedAtMs: number;
   readonly committed: boolean;
-  readonly activeEraId: string | null;
+  readonly activeEraId: RuntimeEraId | null;
   readonly reasonCode: string | null;
   readonly queryRevision?: number;
-  readonly frontierGrantIds?: readonly string[];
+  readonly grantIds?: readonly string[];
   readonly visualVariant?: MvpEraVisualVariant;
   readonly assetPair?: MvpTransitionAssetPair;
 }
@@ -50,8 +52,8 @@ export interface MvpEraTransitionOptions {
 }
 
 export interface MvpEraTransitionPresentation {
-  readonly fromEraId: string;
-  readonly toEraId: string;
+  readonly fromEraId: RuntimeEraId;
+  readonly toEraId: RuntimeEraId;
   readonly startedAtMs: number;
   readonly durationMs: number;
   readonly mode: MvpEraTransitionMode;
@@ -74,9 +76,9 @@ export interface MvpEraTransitionTerminalModel {
 
 /**
  * Build a presentation input only after the result belongs to the same
- * authoritative query revision as the panel snapshot. A committed Frontier
- * result additionally needs the active era and at least one grant from that
- * same post-swap query. Rejected results remain presentation-only recovery.
+ * authoritative query revision as the panel snapshot. A committed result
+ * additionally needs the target active era from that same post-swap query.
+ * Rejected results remain presentation-only recovery.
  */
 export function projectMvpEraTransitionInput(
   snapshot: MvpEraTransitionSnapshot,
@@ -91,25 +93,23 @@ export function projectMvpEraTransitionInput(
     activeEraId: snapshot.activeEraId,
     reasonCode: snapshot.reasonCode,
     queryRevision: snapshot.queryRevision,
-    frontierGrantIds: snapshot.frontierGrantIds,
+    grantIds: snapshot.grantIds,
     visualVariant: snapshot.visualVariant,
     assetPair: snapshot.assetPair
   };
-  if (input.committed && !isAuthoritativeFrontierTransition(input)) {
+  if (input.committed && !isAuthoritativeEraTransition(input)) {
     return null;
   }
   return input;
 }
 
-export function isAuthoritativeFrontierTransition(
+export function isAuthoritativeEraTransition(
   input: MvpEraTransitionPresentationInput
 ): boolean {
   return (
     input.committed === true &&
-    input.toEraId === "era.frontier" &&
-    input.activeEraId === "era.frontier" &&
-    input.frontierGrantIds !== undefined &&
-    input.frontierGrantIds.length > 0
+    input.fromEraId !== input.toEraId &&
+    input.activeEraId === input.toEraId
   );
 }
 
@@ -141,10 +141,12 @@ export function createMvpEraTransitionPresentation(
   const visualVariant =
     input.assetPair !== undefined && input.assetPair !== "valid"
       ? "procedural"
-      : input.visualVariant === "B" &&
-          !isAuthoritativeFrontierTransition(input)
-        ? "procedural"
-        : input.visualVariant ?? "A";
+      : input.visualVariant === undefined
+        ? input.toEraId
+        : input.visualVariant === input.toEraId ||
+            input.visualVariant === "procedural"
+          ? input.visualVariant
+          : "procedural";
 
   return {
     fromEraId: input.fromEraId,

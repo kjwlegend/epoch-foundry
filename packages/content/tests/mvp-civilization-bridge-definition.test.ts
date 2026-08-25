@@ -21,7 +21,14 @@ describe("MVP civilization bridge definition profile", () => {
           anchor: MVP_SCENARIO.hub.position,
           inputPortId: "input.all",
           targetId: MVP_CIVILIZATION_DEFINITION.headquarters.project.targetId,
-          acceptedItemIds: ["item.wood-plank"]
+          acceptedItemIds: [
+            "item.wood",
+            "item.fireseed.fiber-grass",
+            "item.fireseed.river-clay",
+            "item.fireseed.flint",
+            "item.fireseed.moss-gel",
+            "item.fireseed.salt-crystal"
+          ]
         },
         {
           receiverDefinitionId: MVP_CIVILIZATION_DEFINITION.settlement.id,
@@ -51,10 +58,10 @@ describe("MVP civilization bridge definition profile", () => {
 
   it("reuses the one current catalog without creating a second authority", () => {
     expect(SIMULATION_CONTENT.contentVersion).toBe(
-      "materials.8.3.0-fireseed-frontier-steam-electric-automation-planetary-starseed-fireseed-tech-costs"
+      "materials.8.4.0-fireseed-frontier-steam-electric-automation-planetary-starseed-headquarters-awakening"
     );
     expect(SIMULATION_CONTENT.rulesetVersion).toBe(
-      "materials.8.3.0-fireseed-frontier-steam-electric-automation-planetary-starseed-fireseed-tech-costs"
+      "materials.8.4.0-fireseed-frontier-steam-electric-automation-planetary-starseed-headquarters-awakening"
     );
     expect(MVP_SIMULATION_CONTENT.contentVersion).toBe(
       MVP_CIVILIZATION_DEFINITION.contentVersion

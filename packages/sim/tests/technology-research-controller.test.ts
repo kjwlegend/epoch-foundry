@@ -77,7 +77,7 @@ describe("technology research authority", () => {
       createTechnologyResearchState(CATALOG)
     );
     expect(controller.snapshot(GATES).nodes).toEqual([
-      expect.objectContaining({ technologyId: BASIC, status: "active" }),
+      expect.objectContaining({ technologyId: BASIC, status: "available" }),
       expect.objectContaining({
         technologyId: ROADMAP,
         status: "blocked",
@@ -104,6 +104,11 @@ describe("technology research authority", () => {
       CATALOG,
       createTechnologyResearchState(CATALOG)
     );
+    expect(controller.execute(
+      { type: "technology.select", technologyId: BASIC },
+      19,
+      GATES
+    ).ok).toBe(true);
     controller.acceptTechnologyDelivery(
       { deliveryId: "delivery.basic", technologyId: BASIC, itemId: "item.wood", amount: 2 },
       20,
@@ -144,6 +149,11 @@ describe("technology research authority", () => {
       CATALOG,
       createTechnologyResearchState(CATALOG)
     );
+    expect(controller.execute(
+      { type: "technology.select", technologyId: BASIC },
+      9,
+      GATES
+    ).ok).toBe(true);
     for (const [delivery, reason] of [
       [{ deliveryId: "bad", technologyId: BASIC, itemId: "item.coal", amount: 1 }, "unsupported-item"],
       [{ deliveryId: "bad", technologyId: BASIC, itemId: "item.wood", amount: 7 }, "excess-amount"],
@@ -160,6 +170,11 @@ describe("technology research authority", () => {
       CATALOG,
       createTechnologyResearchState(CATALOG)
     );
+    expect(controller.execute(
+      { type: "technology.select", technologyId: BASIC },
+      19,
+      GATES
+    ).ok).toBe(true);
     expect(
       controller.acceptTechnologyDelivery(
         { deliveryId: "delivery.1", technologyId: BASIC, itemId: "item.wood", amount: 2 },
@@ -176,7 +191,7 @@ describe("technology research authority", () => {
     expect(completed.events.map(({ event }) => event.type)).toEqual([
       "technology.contribution-accepted"
     ]);
-    expect(completed.events.map(({ eventId }) => eventId)).toEqual([2]);
+    expect(completed.events.map(({ eventId }) => eventId)).toEqual([3]);
     expect(controller.state().completedTechnologyIds).toEqual([]);
     expect(technologyEffectiveGrants(controller.state(), CATALOG).projectIds).toEqual([]);
     expect(controller.snapshot(GATES).nodes.find(
@@ -193,5 +208,60 @@ describe("technology research authority", () => {
         GATES
       )
     ).toMatchObject({ ok: false, reason: "duplicate-delivery" });
+  });
+
+  it("pauses and resumes without losing elapsed work or the reservation", () => {
+    const controller = new TechnologyResearchController(
+      CATALOG,
+      createTechnologyResearchState(CATALOG)
+    );
+    expect(controller.execute(
+      { type: "technology.select", technologyId: BASIC },
+      10,
+      GATES
+    ).ok).toBe(true);
+    expect(controller.bindActiveReservation(
+      "technology-reservation:basic",
+      true,
+      11,
+      GATES
+    ).ok).toBe(true);
+    expect(controller.advanceActiveResearch(12, GATES).ok).toBe(true);
+
+    expect(controller.execute(
+      { type: "technology.pause", technologyId: BASIC },
+      13,
+      GATES
+    )).toMatchObject({
+      ok: true,
+      events: [{ event: { type: "technology.paused", reason: "player-paused" } }],
+      snapshot: { activeTechnologyId: null }
+    });
+    expect(controller.snapshot(GATES).nodes.find(
+      ({ technologyId }) => technologyId === BASIC
+    )).toMatchObject({
+      researchState: "paused",
+      elapsedTicks: 1,
+      reservationId: "technology-reservation:basic"
+    });
+
+    expect(controller.execute(
+      { type: "technology.select", technologyId: BASIC },
+      14,
+      GATES
+    ).ok).toBe(true);
+    expect(controller.bindActiveReservation(
+      "technology-reservation:basic",
+      true,
+      14,
+      GATES
+    ).ok).toBe(true);
+    expect(controller.snapshot(GATES).nodes.find(
+      ({ technologyId }) => technologyId === BASIC
+    )).toMatchObject({
+      researchState: "researching",
+      elapsedTicks: 1,
+      reservationId: "technology-reservation:basic"
+    });
   });
 });

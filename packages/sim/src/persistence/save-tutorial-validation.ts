@@ -18,7 +18,9 @@ export function validateTutorialAction(
   }
   if (
     value.type === "building.selected" ||
-    value.type === "building.inspected"
+    value.type === "building.inspected" ||
+    value.type === "building.rotated" ||
+    value.type === "belt.dragged"
   ) {
     if (typeof value.buildingId !== "string") {
       throw new Error("Invalid tutorial building action");
@@ -52,6 +54,19 @@ export function validateTutorialAction(
     return {
       type: value.type,
       recipeId: recipe.id
+    };
+  }
+  if (value.type === "panel.opened") {
+    if (
+      value.panelId !== "build-catalog" &&
+      value.panelId !== "assets" &&
+      value.panelId !== "technology"
+    ) {
+      throw new Error("Invalid tutorial panel action");
+    }
+    return {
+      type: "panel.opened",
+      panelId: value.panelId
     };
   }
   throw new Error(`Unknown tutorial action ${value.type}`);

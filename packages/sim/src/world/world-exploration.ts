@@ -41,9 +41,14 @@ export function projectWorldExploration(
     ));
   }
   revealAreas.sort(compareRevealAreas);
+  const grid = worldBounds
+    ? createExplorationGrid(worldBounds, revealAreas)
+    : null;
   return {
     worldBounds: worldBounds ? { ...worldBounds } : null,
-    revealAreas
+    revealAreas,
+    revision: explorationRevision(worldBounds, revealAreas),
+    grid
   };
 }
 
@@ -51,10 +56,81 @@ export function isWorldPositionRevealed(
   position: GridPosition,
   exploration: WorldExplorationSnapshot
 ): boolean {
+  const grid = exploration.grid;
+  if (grid) {
+    if (position.x < grid.bounds.minX || position.x > grid.bounds.maxX ||
+        position.y < grid.bounds.minY || position.y > grid.bounds.maxY) {
+      return false;
+    }
+    const index = (position.y - grid.bounds.minY) * grid.width +
+      position.x - grid.bounds.minX;
+    return grid.revealedCells[index] === 1;
+  }
   return exploration.revealAreas.some(({ bounds }) =>
     position.x >= bounds.minX && position.x <= bounds.maxX &&
     position.y >= bounds.minY && position.y <= bounds.maxY
   );
+}
+
+function createExplorationGrid(
+  bounds: GridBounds,
+  revealAreas: readonly WorldExplorationRevealArea[]
+) {
+  const width = bounds.maxX - bounds.minX + 1;
+  const height = bounds.maxY - bounds.minY + 1;
+  const revealedCells = new Uint8Array(width * height);
+  for (const area of revealAreas) {
+    const minX = Math.max(bounds.minX, area.bounds.minX);
+    const maxX = Math.min(bounds.maxX, area.bounds.maxX);
+    const minY = Math.max(bounds.minY, area.bounds.minY);
+    const maxY = Math.min(bounds.maxY, area.bounds.maxY);
+    for (let y = minY; y <= maxY; y += 1) {
+      const rowStart = (y - bounds.minY) * width;
+      revealedCells.fill(
+        1,
+        rowStart + minX - bounds.minX,
+        rowStart + maxX - bounds.minX + 1
+      );
+    }
+  }
+  return {
+    bounds: { ...bounds },
+    width,
+    height,
+    revealedCells
+  };
+}
+
+function explorationRevision(
+  worldBounds: GridBounds | null,
+  revealAreas: readonly WorldExplorationRevealArea[]
+): string {
+  let hash = 0x811c9dc5;
+  const mixNumber = (value: number): void => {
+    hash ^= value >>> 0;
+    hash = Math.imul(hash, 0x01000193) >>> 0;
+  };
+  const mixText = (value: string): void => {
+    for (let index = 0; index < value.length; index += 1) {
+      mixNumber(value.charCodeAt(index));
+    }
+  };
+  if (worldBounds) {
+    mixNumber(worldBounds.minX);
+    mixNumber(worldBounds.maxX);
+    mixNumber(worldBounds.minY);
+    mixNumber(worldBounds.maxY);
+  }
+  for (const area of revealAreas) {
+    mixText(area.sourceBuildingId);
+    mixNumber(area.anchor.x);
+    mixNumber(area.anchor.y);
+    mixNumber(area.bounds.minX);
+    mixNumber(area.bounds.maxX);
+    mixNumber(area.bounds.minY);
+    mixNumber(area.bounds.maxY);
+  }
+  return hash.toString(16).padStart(8, "0");
 }
 
 function revealArea(

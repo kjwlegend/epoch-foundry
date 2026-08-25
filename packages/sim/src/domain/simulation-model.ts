@@ -504,6 +504,18 @@ export interface WorldExplorationRevealArea {
 export interface WorldExplorationSnapshot {
   readonly worldBounds: GridBounds | null;
   readonly revealAreas: readonly WorldExplorationRevealArea[];
+  /** Stable topology-derived key; unchanged simulation ticks reuse the grid. */
+  readonly revision: string;
+  /** O(1) authoritative cell visibility for bounded worlds. */
+  readonly grid: WorldExplorationGrid | null;
+}
+
+export interface WorldExplorationGrid {
+  readonly bounds: GridBounds;
+  readonly width: number;
+  readonly height: number;
+  /** Row-major visibility bytes, indexed from bounds.minX/minY. */
+  readonly revealedCells: Uint8Array;
 }
 
 export type SimObjectiveDefinition =
@@ -567,6 +579,10 @@ export type TutorialCompletionDefinition =
       readonly objectiveId: ObjectiveId;
     }
   | {
+      readonly kind: "technology.completed";
+      readonly technologyId: `technology.${string}`;
+    }
+  | {
       readonly kind: "none";
     };
 
@@ -596,17 +612,32 @@ export type TutorialAction =
       readonly buildingId: BuildingDefinitionId;
     }
   | {
+      readonly type: "building.rotated";
+      readonly buildingId: BuildingDefinitionId;
+    }
+  | {
+      readonly type: "belt.dragged";
+      readonly buildingId: BuildingDefinitionId;
+    }
+  | {
       readonly type: "building.inspected";
       readonly buildingId: BuildingDefinitionId;
     }
   | {
       readonly type: "recipe.inspected";
       readonly recipeId: RecipeId;
+    }
+  | {
+      readonly type: "panel.opened";
+      readonly panelId: "build-catalog" | "assets" | "technology";
     };
 
 export function tutorialActionKey(action: TutorialAction): string {
   if (action.type === "recipe.inspected") {
     return `${action.type}:${action.recipeId}`;
+  }
+  if (action.type === "panel.opened") {
+    return `${action.type}:${action.panelId}`;
   }
   return `${action.type}:${action.buildingId}`;
 }

@@ -24,10 +24,10 @@ describe("active Fireseed extraction content within the Frontier catalog", () =>
     expect(() => validateContentCatalog(CONTENT_CATALOG)).not.toThrow();
     expect(() => validateSimulationContent(SIMULATION_CONTENT)).not.toThrow();
     expect(CONTENT_CATALOG.contentVersion).toBe(
-      "materials.8.3.0-fireseed-frontier-steam-electric-automation-planetary-starseed-fireseed-tech-costs"
+      "materials.8.4.0-fireseed-frontier-steam-electric-automation-planetary-starseed-headquarters-awakening"
     );
     expect(SIMULATION_CONTENT.contentVersion).toBe(
-      "materials.8.3.0-fireseed-frontier-steam-electric-automation-planetary-starseed-fireseed-tech-costs"
+      "materials.8.4.0-fireseed-frontier-steam-electric-automation-planetary-starseed-headquarters-awakening"
     );
     expect(SIMULATION_CONTENT.resourceNodes).toHaveLength(42);
     expect(compileSimulationContent(SIMULATION_CONTENT)

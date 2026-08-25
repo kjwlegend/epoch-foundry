@@ -21,7 +21,7 @@ describe("public product shell model", () => {
       description: "从文明火种核心出发，建立一条真正运转的生产线。"
     });
     expect(model.entry).toEqual({
-      play: { kind: "new", label: "试玩 Demo" },
+      play: { kind: "continue", label: "试玩 Demo" },
       communityLabel: "加入游戏群",
       communityHref: "#game-community"
     });
@@ -32,40 +32,52 @@ describe("public product shell model", () => {
     });
   });
 
-  it("keeps an append-only v0.1.1 and v0.1.0 changelog with truthful status", () => {
+  it("keeps an append-only v0.1.2 through v0.1.0 changelog with truthful status", () => {
     const model = createProductShellModel();
 
     expect(model.release.heading).toBe(
-      "从一簇火种，铺开一条文明生产线"
+      "从一簇火种开始，建造属于你的文明"
     );
     expect(model.release.introduction).toBe(
-      "《纪元工厂》是一款以自动化生产、科技演进与文明建设为核心的俯视角工厂模拟游戏。在一座确定性的 100×100 实验世界中，你将辨识资源、布置采集器与传送带，把材料送回大本营，并通过加工、研究与建设，让一座工坊逐步成长为文明网络。"
+      "《纪元工厂》是一款关于自动化、探索与文明成长的工厂游戏。你会从一片未知的荒野出发，寻找资源、铺设传送带、点亮黑夜，让最初的小工坊一步步成长为跨越时代的文明网络。"
     );
     expect(model.release.changelogHeading).toBe("版本更新日志");
     expect(model.release.changelog.map((entry) => entry.version)).toEqual([
+      "v0.1.2",
       "v0.1.1",
       "v0.1.0"
     ]);
     expect(model.release.changelog[0]).toMatchObject({
-      version: "v0.1.1",
-      title: "科技树结构升级",
-      status: "目标结构已冻结 · Runtime 迁移中"
+      version: "v0.1.2",
+      title: "工厂更顺滑，世界更清晰",
+      status: "现已更新"
     });
     expect(model.release.changelog[0]?.features.map((feature) => feature.id)).toEqual([
+      "long-session-stability",
+      "render-lifecycle",
+      "finite-world-boundary",
+      "active-era-foundation"
+    ]);
+    expect(model.release.changelog[1]).toMatchObject({
+      version: "v0.1.1",
+      title: "文明成长有了新的方向",
+      status: "成长路线更新"
+    });
+    expect(model.release.changelog[1]?.features.map((feature) => feature.id)).toEqual([
       "technology-six-branches",
       "fireseed-five-branches",
       "technology-migration-boundary"
     ]);
-    expect(model.release.changelog[1]).toMatchObject({
+    expect(model.release.changelog[2]).toMatchObject({
       version: "v0.1.0",
-      title: "文明工厂基础",
-      status: "已实现基线"
+      title: "第一簇文明之火",
+      status: "最初版本"
     });
-    expect(model.release.changelog[1]?.features).toHaveLength(5);
+    expect(model.release.changelog[2]?.features).toHaveLength(5);
     expect(model.release.status).toBe(
-      "这是仍在持续开发的早期版本。v0.1.1 记录了已经冻结的科技树目标结构，但不把尚未完成的 Runtime 迁移或后续时代写成已上线能力。"
+      "《纪元工厂》仍在成长。每一次更新，都会让这片世界更完整，也让你的文明可以走得更远。"
     );
-    expect(model.release.cta).toEqual({ kind: "new", label: "开始 v0.1.1" });
+    expect(model.release.cta).toEqual({ kind: "continue", label: "开始 v0.1.2" });
   });
 
   it("has one homepage version source consistent with both package versions", () => {
@@ -76,7 +88,7 @@ describe("public product shell model", () => {
       webPackage.version,
       contentPackage.version,
       simPackage.version
-    ]).toEqual(["0.1.1", "0.1.1", "0.1.1", "0.1.1"]);
+    ]).toEqual(["0.1.2", "0.1.2", "0.1.2", "0.1.2"]);
     expect(PRODUCT_VERSION).toBe(`v${rootPackage.version}`);
     expect(model.version).toBe(PRODUCT_VERSION);
   });
@@ -91,7 +103,7 @@ describe("public product shell model", () => {
     );
   });
 
-  it("keeps the registered SITE-002 values while exposing only new from the homepage", () => {
+  it("keeps registered SITE-002 values while the homepage continues the latest save", () => {
     const model = createProductShellModel();
 
     expect(SITE_PLAY_INTENTS).toEqual([
@@ -102,7 +114,7 @@ describe("public product shell model", () => {
       "recovery",
       "manage"
     ]);
-    expect(model.entry.play.kind).toBe("new");
+    expect(model.entry.play.kind).toBe("continue");
     expect(JSON.stringify(model)).not.toContain("saveProjection");
   });
 
@@ -123,9 +135,9 @@ describe("public product shell model", () => {
     expect(model.brand.tagline).toBe(
       "Build the factory. Advance the eras. Carry civilization forward."
     );
-    expect(model.release.changelog).toHaveLength(2);
-    expect(model.release.changelog[0]?.features).toHaveLength(3);
-    expect(model.release.cta).toEqual({ kind: "new", label: "Start v0.1.1" });
+    expect(model.release.changelog).toHaveLength(3);
+    expect(model.release.changelog[0]?.features).toHaveLength(4);
+    expect(model.release.cta).toEqual({ kind: "continue", label: "Start v0.1.2" });
     expect(model.music).toEqual({
       playLabel: "Play BGM",
       pauseLabel: "Pause BGM"

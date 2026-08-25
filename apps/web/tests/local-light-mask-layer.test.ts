@@ -112,6 +112,32 @@ describe("local light mask layer", () => {
     expect(childSprite(ground, "local-light-mask").width).toBe(448);
     expect(childSprite(effects, "flame").label).toContain(":flame:2");
   });
+
+  it("reuses ground masks across ticks, camera cells, and flame frames", () => {
+    const layer = new LocalLightMaskLayer(testAssets());
+    const initial = night([torch()]);
+    expect(layer.draw(visible, initial, 4.1, false)).toBe(true);
+    const ground = layer.localClarity.children[0];
+    const flame = layer.flameContainer.children[0];
+
+    expect(layer.draw(
+      visible,
+      { ...initial, simulationTick: 8_001 },
+      4.11,
+      false
+    )).toBe(false);
+    expect(layer.localClarity.children[0]).toBe(ground);
+    expect(layer.flameContainer.children[0]).toBe(flame);
+
+    expect(layer.draw(
+      { ...visible, minX: visible.minX + 1, maxX: visible.maxX + 1 },
+      { ...initial, simulationTick: 8_002 },
+      4.2,
+      false
+    )).toBe(true);
+    expect(layer.localClarity.children[0]).toBe(ground);
+    expect(layer.flameContainer.children[0]).not.toBe(flame);
+  });
 });
 
 function hq() {

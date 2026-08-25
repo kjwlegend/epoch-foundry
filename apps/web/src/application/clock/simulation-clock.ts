@@ -50,10 +50,16 @@ export class SimulationClock {
     return this.speed;
   }
 
+  resetBaseline(time: number): void {
+    this.lastFrameTime = time;
+    this.pendingSimulationSeconds = 0;
+  }
+
   resetSessionState(): void {
     this.pausedValue = false;
     this.speedIndex = 0;
     this.pendingSimulationSeconds = 0;
+    this.lastFrameTime = performance.now();
   }
 
   handleVisibilityChange(time: number): void {

@@ -135,7 +135,8 @@ export function projectSimulationSummary(
       {
         deliveredByItem: state.deliveredByItem,
         deliveryRatePerMinuteByItem: rates,
-        buildingCounts: state.buildingCounts
+        buildingCounts: state.buildingCounts,
+        completedTechnologyIds: []
       }
     ),
     buildingCounts: { ...state.buildingCounts }
@@ -204,7 +205,16 @@ export function projectSimulationWorldSnapshot(
         sourceBuildingId: area.sourceBuildingId,
         anchor: { ...area.anchor },
         bounds: { ...area.bounds }
-      }))
+      })),
+      revision: state.exploration.revision,
+      grid: state.exploration.grid ? {
+        bounds: { ...state.exploration.grid.bounds },
+        width: state.exploration.grid.width,
+        height: state.exploration.grid.height,
+        revealedCells: new Uint8Array(
+          state.exploration.grid.revealedCells
+        )
+      } : null
     },
     resourceNodes: state.resourceNodes.map((resourceNode) => ({
       position: { ...resourceNode.position },

@@ -1,4 +1,7 @@
-import type { CivilizationDefinitionPort } from "../domain/civilization-definition";
+import {
+  civilizationTransitionTechnologyIds,
+  type CivilizationDefinitionPort
+} from "../domain/civilization-definition";
 import type { SimulationContent } from "../domain/simulation-model";
 import type { TechnologyResearchCatalog } from "../domain/technology-model";
 import { validateTechnologyResearchState } from "../systems/technology-state";
@@ -67,12 +70,14 @@ export function validateSaveGameV9(
       definition,
       content
     );
+    const transitionTechnologyIds = new Set(
+      civilizationTransitionTechnologyIds(definition)
+    );
     if (
       JSON.stringify(saveV8.completedTechnologyIds) !==
       JSON.stringify(
         technologyResearch.completedTechnologyIds.filter(
-          (technologyId) =>
-            technologyId === definition.transition.requiredTechnologyId
+          (technologyId) => transitionTechnologyIds.has(technologyId)
         )
       )
     ) {

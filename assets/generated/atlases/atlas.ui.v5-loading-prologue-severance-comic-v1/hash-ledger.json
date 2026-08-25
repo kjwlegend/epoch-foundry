@@ -1,0 +1,220 @@
+{
+  "familyId": "v5-loading-prologue-severance-comic-v1",
+  "files": [
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p01-old-civilization-network-clean-1920x1080.png",
+      "role": "clean-plate",
+      "sha256": "c1b03008af9cc0590c7ff85e2422225653024fa5cc0067f4ea4751a0d0890f74"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p02-severance-clean-1920x1080.png",
+      "role": "clean-plate",
+      "sha256": "0b5929db2c315ea0cb6abe8c6e0f5ec901b68fe521272902ad7ce076c82b1543"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p03-blueprints-silent-industry-clean-1920x1080.png",
+      "role": "clean-plate",
+      "sha256": "5cbdc8e210fc3542792ed7291c1c6fafc043e93f796a4da4fcf00aede79bba7a"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p04-seedship-launch-clean-1920x1080.png",
+      "role": "clean-plate",
+      "sha256": "161f614cd67e1d269802a40291a1ceb5f552cfe1d1cbb9031a0df42616bacf7a"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p05-planning-will-clean-1920x1080.png",
+      "role": "clean-plate",
+      "sha256": "96479b45dd82c69b96984714b4a97747b3bc973b4a2c4eb5824ab4ab460c8368"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p06-alien-dawn-clean-1920x1080.png",
+      "role": "clean-plate",
+      "sha256": "dc2344e3169e9ca87e30f922cecdfe1743f39ec3f417cf04fa181bbd92d87a92"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p07-first-production-line-clean-1920x1080.png",
+      "role": "clean-plate",
+      "sha256": "26a3f46c265cb36bc4d9891c4e99756adb25c857125e8737267f129956db1f0c"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p08-seven-eras-starseed-clean-1920x1080.png",
+      "role": "clean-plate",
+      "sha256": "4d64405249534c3541609358f16a58833664efb8f9a12477b83c20b4374b93c5"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/metadata/p01-review-metadata.json",
+      "role": "card-metadata",
+      "sha256": "8bc8873f33bda6f86b23e4bc6f37e3a8ded33a9a589f1351e8501e5a02c8ddce"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/metadata/p02-review-metadata.json",
+      "role": "card-metadata",
+      "sha256": "beea07f6acec57ef2df67d16c561ecb80889ad9a6e91989c37436d6484061087"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/metadata/p03-review-metadata.json",
+      "role": "card-metadata",
+      "sha256": "dd5e469a0a861b9df4d1b645a2d4344911572c2d212d565f8e7fff5f2babf17d"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/metadata/p04-review-metadata.json",
+      "role": "card-metadata",
+      "sha256": "b6cb033ef89c14c3f420d48b32b686e7f9afc8ba01b1e3e4bbe4f06beaf38694"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/metadata/p05-review-metadata.json",
+      "role": "card-metadata",
+      "sha256": "cd92e6b4bfeae941b260b8648842a4c7804fff52d89272b68260054da67d3515"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/metadata/p06-review-metadata.json",
+      "role": "card-metadata",
+      "sha256": "6ce1a1fc14d9620baaed8874e992a3c6190158cf008c1c099b12c9bb552d3505"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/metadata/p07-review-metadata.json",
+      "role": "card-metadata",
+      "sha256": "ed0bde7846fd60881cacef18bc62777f1628101a824f2ebefe61983c09ec3bfc"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/metadata/p08-review-metadata.json",
+      "role": "card-metadata",
+      "sha256": "e648f991066780fef1bd1cbfdc67f9a4e42eab6efc928a59e951242a86815f67"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p01-old-civilization-network-zh-cn-1920x1080.png",
+      "role": "zh-cn-composite",
+      "sha256": "1b2358a9540922a27f47c2ac042279db860fff33f85a586bc2c2f23a0aeafa88"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p02-severance-zh-cn-1920x1080.png",
+      "role": "zh-cn-composite",
+      "sha256": "d2267ab94797c48b2e6e38fefb35d7d4329ef72f6453f4255c6d52edf58de519"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p03-blueprints-silent-industry-zh-cn-1920x1080.png",
+      "role": "zh-cn-composite",
+      "sha256": "b52f751ce068465cb9f03cbb3d82e902b328a17cd93bc67d25ca072cbf9799c1"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p04-seedship-launch-zh-cn-1920x1080.png",
+      "role": "zh-cn-composite",
+      "sha256": "77cd1e3ae50391fcc8d68353cc49f540b91365779adf81e5e23a38c254272434"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p05-planning-will-zh-cn-1920x1080.png",
+      "role": "zh-cn-composite",
+      "sha256": "a28ea9ba2b9e12d016b9b50cfd3a935ff386c6b19feb8d424fc4dc79e23c02c8"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p06-alien-dawn-zh-cn-1920x1080.png",
+      "role": "zh-cn-composite",
+      "sha256": "23f2ad410860fd78c2d969ea15248835401e2956d636fc7e184e1babd2dd9a86"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p07-first-production-line-zh-cn-1920x1080.png",
+      "role": "zh-cn-composite",
+      "sha256": "c9526a0f345b31f4474162b435b72ab17548e21159bcf84b79516c398f84400a"
+    },
+    {
+      "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p08-seven-eras-starseed-zh-cn-1920x1080.png",
+      "role": "zh-cn-composite",
+      "sha256": "3ee192d3c8ec675e7442109271c10ca9040a2c11f25d2e9fc2b6d92e6f5b04ef"
+    },
+    {
+      "path": "assets/licenses/v5-loading-prologue-severance-comic-v1/provenance.json",
+      "role": "provenance",
+      "sha256": "fcb1010fa95e6ac812cc595c6fa1e6742e955c6391f855fd894570252772e77a"
+    },
+    {
+      "path": "assets/manifests/v5-loading-prologue-severance-comic-v1.json",
+      "role": "manifest",
+      "sha256": "67b22f2e7ee1001fe59f0006395dde7ea5a7840139d551358d750a99d1d06345"
+    },
+    {
+      "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p01-old-civilization-network-original.png",
+      "role": "imagegen-source",
+      "sha256": "e99ba23320db81003dca4c13de16066e56b5da485385b86c7e806967df210e7a"
+    },
+    {
+      "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p02-severance-original.png",
+      "role": "imagegen-source",
+      "sha256": "bd3d92cb722c8827001927e25df919b220a10c56e2da1a415bbcf502d194ae43"
+    },
+    {
+      "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p03-blueprints-silent-industry-original.png",
+      "role": "imagegen-source",
+      "sha256": "37f38e36a43c50e407446c4369bf41aa019da71f037143101590bdb7d8f055da"
+    },
+    {
+      "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p04-seedship-launch-original.png",
+      "role": "imagegen-source",
+      "sha256": "100802173d7074cde18d1afe1ceeed1bce3f407467d85795788e3a747459af80"
+    },
+    {
+      "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p05-planning-will-original.png",
+      "role": "imagegen-source",
+      "sha256": "1880fc531e5f2c67cf54f1ac93497f7e2274c8ae05f236f15068973d67d4e621"
+    },
+    {
+      "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p06-alien-dawn-original.png",
+      "role": "imagegen-source",
+      "sha256": "ceba2c2e605d1208274061927105136950da334ea49628a414b8fb19e96a478c"
+    },
+    {
+      "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p07-first-production-line-original.png",
+      "role": "imagegen-source",
+      "sha256": "e501401906ae45d99c27eb26e9c3a5c53564a0a15416accb5e78f6c1a147494b"
+    },
+    {
+      "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p08-seven-eras-starseed-original.png",
+      "role": "imagegen-source",
+      "sha256": "0ef4dc69011c8f94b5a732741f01b4e46662cce9781e4001a7b10263156fae2c"
+    },
+    {
+      "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/contact-sheet/v5-loading-prologue-severance-comic-v1-contact-sheet-1920x1080.png",
+      "role": "contact-sheet",
+      "sha256": "4f50f60f9366375702fc0c8f044725c1da665009a7cadb90a2385c573e5b7b80"
+    },
+    {
+      "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p01-old-civilization-network-review-zh-cn-1920x1080.png",
+      "role": "reference-review-copy",
+      "sha256": "1b2358a9540922a27f47c2ac042279db860fff33f85a586bc2c2f23a0aeafa88"
+    },
+    {
+      "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p02-severance-review-zh-cn-1920x1080.png",
+      "role": "reference-review-copy",
+      "sha256": "d2267ab94797c48b2e6e38fefb35d7d4329ef72f6453f4255c6d52edf58de519"
+    },
+    {
+      "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p03-blueprints-silent-industry-review-zh-cn-1920x1080.png",
+      "role": "reference-review-copy",
+      "sha256": "b52f751ce068465cb9f03cbb3d82e902b328a17cd93bc67d25ca072cbf9799c1"
+    },
+    {
+      "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p04-seedship-launch-review-zh-cn-1920x1080.png",
+      "role": "reference-review-copy",
+      "sha256": "77cd1e3ae50391fcc8d68353cc49f540b91365779adf81e5e23a38c254272434"
+    },
+    {
+      "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p05-planning-will-review-zh-cn-1920x1080.png",
+      "role": "reference-review-copy",
+      "sha256": "a28ea9ba2b9e12d016b9b50cfd3a935ff386c6b19feb8d424fc4dc79e23c02c8"
+    },
+    {
+      "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p06-alien-dawn-review-zh-cn-1920x1080.png",
+      "role": "reference-review-copy",
+      "sha256": "23f2ad410860fd78c2d969ea15248835401e2956d636fc7e184e1babd2dd9a86"
+    },
+    {
+      "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p07-first-production-line-review-zh-cn-1920x1080.png",
+      "role": "reference-review-copy",
+      "sha256": "c9526a0f345b31f4474162b435b72ab17548e21159bcf84b79516c398f84400a"
+    },
+    {
+      "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p08-seven-eras-starseed-review-zh-cn-1920x1080.png",
+      "role": "reference-review-copy",
+      "sha256": "3ee192d3c8ec675e7442109271c10ca9040a2c11f25d2e9fc2b6d92e6f5b04ef"
+    }
+  ]
+}

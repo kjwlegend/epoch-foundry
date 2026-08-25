@@ -7,6 +7,9 @@ import {
   type GridPosition,
   type ResourceNodeSnapshot
 } from "@fluxloom/sim";
+import type {
+  RuntimeEraId
+} from "../../application/civilization/era-id";
 import {
   MVP_CIVILIZATION_LOGISTICS_BRIDGE_COMPOSITION
 } from "@fluxloom/content";
@@ -67,11 +70,13 @@ import {
   MaterialItemProjectionHistory
 } from "./material-item-continuity";
 import {
+  clipWorldRenderCoverage,
   expandedWorldRenderCoverage,
   worldCacheTextureResolution,
   worldRenderCoverageContains,
   WORLD_STRUCTURE_OVERSCAN_CELLS
 } from "./world-render-coverage";
+import { WorldBoundaryLayer } from "./world-boundary-layer";
 import type { V5RuntimeVisualAssetSet } from "./v5-runtime-visual-manifest";
 import { V5RuntimeVisualLayer } from "./v5-runtime-visual-layer";
 import type { V5ConveyorRuntimeAssetSet } from "./v5-conveyor-runtime-manifest";
@@ -94,6 +99,12 @@ import type {
   V5FireseedLightingEffectsAssetSet
 } from "./v5-fireseed-lighting-effects-manifest";
 import { FogOfWarLayer } from "./fog-of-war-layer";
+import {
+  PalisadeFenceNetworkLayer
+} from "./palisade-fence-network-drawing";
+import type {
+  V5PalisadeFenceRuntimeAssetSet
+} from "./v5-palisade-fence-runtime-manifest";
 
 export interface GridPresentationDiagnostics {
   readonly mode: GridPresentationMode;
@@ -110,6 +121,7 @@ export function attachHeadquartersIdentityLayerStack(
   groundLighting: Container,
   shadows: Container,
   gateBodies: Container,
+  fenceNetwork: Container,
   identities: Container,
   emissive: Container,
   flame: Container,
@@ -119,6 +131,7 @@ export function attachHeadquartersIdentityLayerStack(
     groundLighting,
     shadows,
     gateBodies,
+    fenceNetwork,
     identities,
     emissive,
     flame,
@@ -127,6 +140,7 @@ export function attachHeadquartersIdentityLayerStack(
 }
 
 export class WorldLayers {
+  private readonly playableWorld = new Container();
   private readonly groundWorld = new Container();
   private readonly grid = new Graphics();
   private readonly localGrid = new Graphics();
@@ -135,6 +149,7 @@ export class WorldLayers {
   private readonly v5Environment: V5WorldEnvironmentLayer;
   private readonly headquartersGateBodies = new Container();
   private readonly headquartersGateFunctional = new Container();
+  private readonly palisadeFenceNetwork: PalisadeFenceNetworkLayer;
   private readonly solarLighting: LocalLightMaskLayer;
   private readonly routeFocus = new Graphics();
   private readonly directionPorts = new Graphics();
@@ -147,6 +162,7 @@ export class WorldLayers {
   private readonly preview = new Graphics();
   private readonly tutorial = new Graphics();
   private readonly fogOfWar = new FogOfWarLayer();
+  private readonly worldBoundary = new WorldBoundaryLayer();
   private readonly inspectionFocus = new Graphics();
   private readonly maximumAnchorReach: number;
   private readonly beltProgressPerTick: number;
@@ -162,11 +178,11 @@ export class WorldLayers {
     readonly headquartersPosition: GridPosition | null;
   } | null = null;
   private lastDrawState: WorldDrawState | null = null;
-  private lastVisualVariant: "A" | "B" | null = null;
+  private lastHeadquartersEraId: RuntimeEraId | null = null;
   private gridPresentation: GridPresentationModel | null = null;
   private cacheTextureResolution = 1;
   private lastGroundState: {
-    readonly visible: VisibleCells;
+    readonly visible: VisibleCells | null;
     readonly seed: number;
     readonly resourceNodesKey: string;
   } | null = null;
@@ -193,6 +209,7 @@ export class WorldLayers {
     v5VisualAssets: V5RuntimeVisualAssetSet,
     currentPlayerVisuals: CurrentPlayerVisualAssets,
     conveyorAssets: V5ConveyorRuntimeAssetSet | null,
+    palisadeFenceAssets: V5PalisadeFenceRuntimeAssetSet,
     private readonly headquartersInputGate: V5HeadquartersInputGateAsset,
     lightingEffects: V5FireseedLightingEffectsAssetSet | null
   ) {
@@ -209,8 +226,12 @@ export class WorldLayers {
     this.v5Visuals = new V5RuntimeVisualLayer(
       v5VisualAssets,
       conveyorAssets,
+      palisadeFenceAssets,
       currentPlayerVisuals,
       catalog
+    );
+    this.palisadeFenceNetwork = new PalisadeFenceNetworkLayer(
+      palisadeFenceAssets
     );
     this.v5Environment = new V5WorldEnvironmentLayer();
     this.headquartersGateBodies.label = "v5-headquarters-receiving-gate-bodies";
@@ -225,20 +246,22 @@ export class WorldLayers {
   }
 
   attachTo(world: Container): void {
-    world.addChild(
+    this.playableWorld.label = "playable-world";
+    this.playableWorld.addChild(
       this.groundWorld
     );
     attachHeadquartersIdentityLayerStack(
-      world,
+      this.playableWorld,
       this.solarLighting.groundContainer,
       this.v5Visuals.shadowContainer,
       this.headquartersGateBodies,
+      this.palisadeFenceNetwork.container,
       this.v5Visuals.identityContainer,
       this.v5Visuals.emissiveContainer,
       this.solarLighting.flameContainer,
       this.headquartersGateFunctional
     );
-    world.addChild(
+    this.playableWorld.addChild(
       this.grid,
       this.localGrid,
       this.directionPorts,
@@ -252,9 +275,12 @@ export class WorldLayers {
       this.tutorial,
       this.fogOfWar.container,
       this.inspectionFocus,
+      this.v5Visuals.placementPreviewContainer,
       this.preview,
       this.resonatorCount
     );
+    world.addChild(this.playableWorld);
+    this.worldBoundary.attachTo(world, this.playableWorld);
   }
 
   draw(
@@ -262,7 +288,9 @@ export class WorldLayers {
     frame: RenderFrame,
     reducedMotion: boolean
   ): boolean {
-    const visualVariant = resolveV5VisualVariant(frame.visualVariant);
+    const headquartersEraId = resolveHeadquartersEraId(
+      frame.headquartersEraId
+    );
     const drawState = createWorldDrawState(
       visible,
       frame,
@@ -270,6 +298,9 @@ export class WorldLayers {
     );
     const resourceNodesKey = resourceNodeDrawKey(
       frame.snapshot.resourceNodes
+    );
+    const boundaryChanged = this.worldBoundary.draw(
+      frame.snapshot.exploration.worldBounds
     );
     const lightingChanged = this.solarLighting.draw(
       visible,
@@ -284,12 +315,13 @@ export class WorldLayers {
     if (
       this.lastDrawState &&
       isSameWorldDrawState(this.lastDrawState, drawState) &&
-      this.lastVisualVariant === visualVariant &&
+      this.lastHeadquartersEraId === headquartersEraId &&
       !this.v5Visuals.needsCivilizationVisualRedraw(
         frame.civilizationSnapshot ?? null
       ) &&
       !lightingChanged &&
-      !fogChanged
+      !fogChanged &&
+      !boundaryChanged
     ) {
       return false;
     }
@@ -302,7 +334,7 @@ export class WorldLayers {
         frame.snapshot.topologyVersion,
         resourceNodesKey
       ) ||
-      this.lastVisualVariant !== visualVariant ||
+      this.lastHeadquartersEraId !== headquartersEraId ||
       this.v5Visuals.needsCivilizationVisualRedraw(
         frame.civilizationSnapshot ?? null
       );
@@ -329,41 +361,55 @@ export class WorldLayers {
       visible,
       frame.preview
     );
+    const playableVisible = clipWorldRenderCoverage(
+      visible,
+      frame.snapshot.exploration.worldBounds
+    );
     const groundChanged =
       !this.lastGroundState ||
       !sameGroundState(
         this.lastGroundState,
-        visible,
+        playableVisible,
         frame.snapshot.seed,
         resourceNodesKey
-      );
+      ) ||
+      boundaryChanged;
     const v5RoutesChanged =
       !this.lastStructuresState ||
       this.lastStructuresState.topologyVersion !==
         frame.snapshot.topologyVersion;
     if (groundChanged || v5RoutesChanged) {
-      const groundCoverage = expandedWorldRenderCoverage(visible);
-      this.v5Visuals.drawGround(
-        groundCoverage,
-        frame.snapshot.seed,
-        frame.snapshot.resourceNodes,
-        beltTopology
+      const groundCoverage = clipWorldRenderCoverage(
+        expandedWorldRenderCoverage(visible),
+        frame.snapshot.exploration.worldBounds
       );
-      this.v5Environment.draw(
-        groundCoverage,
-        frame.snapshot.seed,
-        frame.snapshot.resourceNodes,
-        beltTopology
-      );
-      const observationGrid = projectGridPresentation(
-        groundCoverage,
-        frame.preview
-      ).observation;
-      drawV5ObservationGridLayer(
-        this.grid,
-        groundCoverage,
-        observationGrid
-      );
+      if (groundCoverage) {
+        this.v5Visuals.drawGround(
+          groundCoverage,
+          frame.snapshot.seed,
+          frame.snapshot.resourceNodes,
+          beltTopology
+        );
+        this.v5Environment.draw(
+          groundCoverage,
+          frame.snapshot.seed,
+          frame.snapshot.resourceNodes,
+          beltTopology
+        );
+        const observationGrid = projectGridPresentation(
+          groundCoverage,
+          frame.preview
+        ).observation;
+        drawV5ObservationGridLayer(
+          this.grid,
+          groundCoverage,
+          observationGrid
+        );
+      } else {
+        this.v5Visuals.clearGround();
+        this.v5Environment.clear();
+        this.grid.clear();
+      }
       this.lastGroundState = {
         visible: groundCoverage,
         seed: frame.snapshot.seed,
@@ -371,9 +417,10 @@ export class WorldLayers {
       };
     }
     if (structuresChanged) {
+      this.palisadeFenceNetwork.draw(visibleBuildings);
       this.v5Visuals.drawStructures(
         visibleBuildings,
-        visualVariant === "B" ? "B" : "A",
+        headquartersEraId,
         frame.snapshot.resourceNodes,
         beltTopology,
         frame.civilizationSnapshot ?? null
@@ -387,7 +434,7 @@ export class WorldLayers {
         topologyVersion: frame.snapshot.topologyVersion,
         resourceNodesKey
       };
-      this.lastVisualVariant = visualVariant;
+      this.lastHeadquartersEraId = headquartersEraId;
     }
     drawLocalGridLayer(this.localGrid, gridPresentation.local);
     const headquartersPosition =
@@ -485,6 +532,10 @@ export class WorldLayers {
       frame.inspectionFocusPosition,
       frame.selectedPosition
     );
+    this.v5Visuals.drawBuildingPlacementPreview(
+      frame.hovered ? frame.preview : null,
+      frame.selectedDirection
+    );
     drawPreviewLayer(
       this.preview,
       frame,
@@ -528,6 +579,12 @@ export class WorldLayers {
       focus: presentation ? gridFocusData(presentation) : null,
       localCellCount: presentation?.local?.cells.length ?? 0
     };
+  }
+
+  destroy(): void {
+    this.materialItems?.destroy();
+    this.palisadeFenceNetwork.destroy();
+    this.v5Visuals.destroy();
   }
 
   private resolveBeltTopology(
@@ -629,6 +686,10 @@ export class WorldLayers {
       });
     }
     return edges;
+  }
+
+  headquartersVisualStatus() {
+    return this.v5Visuals.headquartersVisualStatus();
   }
 
 }
@@ -800,25 +861,28 @@ function clamp01(value: number): number {
 
 function sameGroundState(
   previous: {
-    readonly visible: VisibleCells;
+    readonly visible: VisibleCells | null;
     readonly seed: number;
     readonly resourceNodesKey: string;
   },
-  visible: VisibleCells,
+  visible: VisibleCells | null,
   seed: number,
   resourceNodesKey: string
 ): boolean {
+  const coverageMatches = previous.visible && visible
+    ? worldRenderCoverageContains(previous.visible, visible)
+    : previous.visible === visible;
   return (
     previous.seed === seed &&
     previous.resourceNodesKey === resourceNodesKey &&
-    worldRenderCoverageContains(previous.visible, visible)
+    coverageMatches
   );
 }
 
-function resolveV5VisualVariant(
-  injected: RenderFrame["visualVariant"]
-): "A" | "B" {
-  return injected === "B" ? "B" : "A";
+function resolveHeadquartersEraId(
+  injected: RenderFrame["headquartersEraId"]
+): RuntimeEraId | null {
+  return injected ?? null;
 }
 
 function sameStructuresState(

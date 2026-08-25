@@ -121,6 +121,7 @@ export async function loadV5FireseedLightingEffects(
     URL.revokeObjectURL(blobUrl);
     throw new Error("Fireseed lighting effects atlas load failed", { cause: error });
   }
+  atlas.source.label = blobUrl;
   if (atlas.width !== manifest.atlasSize[0] ||
       atlas.height !== manifest.atlasSize[1]) {
     throw new Error("Fireseed lighting effects atlas dimensions are invalid");
@@ -244,6 +245,7 @@ async function loadStandaloneLightingProfiles(
     copy.set(atlasBytes);
     const blobUrl = URL.createObjectURL(new Blob([copy], { type: "image/png" }));
     const atlas = await Assets.load<Texture>({ src: blobUrl, parser: "texture" });
+    atlas.source.label = blobUrl;
     if (atlas.width !== atlasMeta.size[0] || atlas.height !== atlasMeta.size[1]) {
       throw new Error(`standalone ${roleName} atlas dimensions are invalid`);
     }
@@ -449,7 +451,7 @@ function expectedStableFrameOrder(): readonly string[] {
 }
 
 async function fetchBytes(url: string, fetchImpl: typeof fetch, label: string) {
-  const response = await fetchImpl(url, { cache: "no-store" });
+  const response = await fetchImpl(url, { cache: "default" });
   if (!response.ok) throw new Error(`Fireseed lighting ${label} returned ${response.status}`);
   return new Uint8Array(await response.arrayBuffer());
 }

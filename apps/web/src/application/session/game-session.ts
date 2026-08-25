@@ -17,6 +17,7 @@ import {
 } from "./save-management-model";
 import {
   saveFactsFromSnapshots,
+  saveFactsFromSerializedCatalog,
   type SaveFacts
 } from "./save-slot-facts";
 import type { SaveRepository } from "./save-repository";
@@ -62,6 +63,7 @@ export class GameSession {
   private simulationValue: Simulation;
   private protectedSave: ProtectedSaveSource | null;
   private slotFacts = new Map<string, SaveFacts | null>();
+  private slotLoadable = new Map<string, boolean>();
   private readonly slots: GameSlotService | null;
   private ephemeralQaResetFactory:
     | (() => Simulation)
@@ -226,38 +228,47 @@ export class GameSession {
       slots: this.slots.repository.listSlots(),
       protectedRecovery: this.protectedRecovery,
       activeFacts: this.protectedSave
-        ? null
+        ? saveFactsFromSerializedCatalog(
+            this.protectedSave.serialized,
+            TICKS_PER_SECOND
+          )
         : saveFactsFromSnapshots(
             this.simulationValue.summarySnapshot(),
             this.simulationValue.civilizationSnapshot(),
             TICKS_PER_SECOND
           ),
-      slotFacts: Object.fromEntries(this.slotFacts)
+      slotFacts: Object.fromEntries(this.slotFacts),
+      slotLoadable: Object.fromEntries(this.slotLoadable)
     };
   }
 
   /**
    * Decode each slot through the active persistence profile while holding the
-   * same serialized queue used by writes. Any missing, legacy, future or
-   * unreadable bytes fail closed to null rather than fabricating facts.
+   * same serialized queue used by writes. Older content tuples may expose only
+   * their stable catalog facts; restore eligibility remains a separate result.
+   * Missing or structurally unsafe bytes still fail closed to null.
    */
   refreshSlotFacts(): Promise<void> {
-    if (!this.slots || this.protectedSave) {
+    if (!this.slots) {
       this.slotFacts = new Map();
+      this.slotLoadable = new Map();
       return Promise.resolve();
     }
     return this.slots.runSerialized(async () => {
       const facts = new Map<string, SaveFacts | null>();
+      const loadable = new Map<string, boolean>();
       for (const slot of this.slots!.repository.listSlots()) {
         let serialized: string | null;
         try {
           serialized = await this.slots!.repository.readSlot(slot.id);
         } catch {
           facts.set(slot.id, null);
+          loadable.set(slot.id, false);
           continue;
         }
         if (serialized === null) {
           facts.set(slot.id, null);
+          loadable.set(slot.id, false);
           continue;
         }
         try {
@@ -271,11 +282,20 @@ export class GameSession {
               TICKS_PER_SECOND
             )
           );
+          loadable.set(slot.id, true);
         } catch {
-          facts.set(slot.id, null);
+          facts.set(
+            slot.id,
+            saveFactsFromSerializedCatalog(
+              serialized,
+              TICKS_PER_SECOND
+            )
+          );
+          loadable.set(slot.id, false);
         }
       }
       this.slotFacts = facts;
+      this.slotLoadable = loadable;
     });
   }
 
@@ -306,6 +326,52 @@ export class GameSession {
     return this.slots
       ? this.slots.save()
       : Promise.resolve("storage-unavailable");
+  }
+
+  /**
+   * Homepage continuation is a startup-only operation: no simulation has run
+   * yet, so select the newest persisted slot without first rewriting the old
+   * active slot and accidentally making it look newest.
+   */
+  openLatestSlot(): Promise<void> {
+    const slots = this.requireSlots();
+    return slots.runSerialized(async () => {
+      const latest = slots.repository
+        .listSlots()
+        .find((slot) => slot.hasData);
+      if (!latest || latest.id === slots.repository.activeSlotId) return;
+
+      let serialized: string | null;
+      try {
+        serialized = await slots.repository.readSlot(latest.id);
+      } catch {
+        throw new SaveOperationError("unknown-slot");
+      }
+      if (serialized === null) return;
+
+      let simulation: Simulation;
+      try {
+        simulation = this.profile.simulationFromSerialized(serialized);
+      } catch {
+        await slots.repository.setActiveSlot(latest.id);
+        this.simulationValue = this.profile.createSimulation();
+        this.protectedSave = {
+          slotId: latest.id,
+          slotName: latest.name,
+          reason: protectedReason(serialized, this.profile.schemaVersion),
+          serialized
+        };
+        return;
+      }
+
+      try {
+        await slots.repository.setActiveSlot(latest.id);
+      } catch {
+        throw new SaveOperationError("write-failed");
+      }
+      this.simulationValue = simulation;
+      this.protectedSave = null;
+    });
   }
 
   createSlot(name: string): Promise<void> {

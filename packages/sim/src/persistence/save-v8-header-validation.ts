@@ -1,4 +1,8 @@
-import type { CivilizationDefinitionPort } from "../domain/civilization-definition";
+import {
+  civilizationEraChain,
+  civilizationTransitionTechnologyIds,
+  type CivilizationDefinitionPort
+} from "../domain/civilization-definition";
 import type { CivilizationState, EraId } from "../domain/civilization-model";
 import type { SimulationContent } from "../domain/simulation-model";
 import { validateSave } from "./save-validation";
@@ -76,18 +80,25 @@ export function validateV8EraReferences(
 } {
   const activeEraId = value.activeEraId;
   if (typeof activeEraId !== "string") throw new Error("Invalid saveV8.activeEraId");
-  if (activeEraId !== definition.transition.fromEraId && activeEraId !== definition.transition.toEraId) throw new Error("Invalid saveV8.activeEraId");
+  const registeredEraIds = new Set<string>(civilizationEraChain(definition));
+  if (!registeredEraIds.has(activeEraId)) throw new Error("Invalid saveV8.activeEraId");
   const readyEraId = value.readyEraId;
   if (readyEraId !== null && readyEraId !== definition.transition.toEraId) throw new Error("Invalid saveV8.readyEraId");
-  if (activeEraId === definition.transition.toEraId && readyEraId !== null) throw new Error("Completed era cannot remain ready");
+  if (activeEraId !== definition.transition.fromEraId && readyEraId !== null) throw new Error("Completed era cannot remain ready");
   const completedTechnologyIds = validateIds(value.completedTechnologyIds, "technology fact");
-  if (completedTechnologyIds.some((id) => id !== definition.transition.requiredTechnologyId)) throw new Error("SaveGame V8 contains an unknown technology");
+  const transitionTechnologyIds = new Set<string>(
+    civilizationTransitionTechnologyIds(definition)
+  );
+  if (completedTechnologyIds.some((id) => !transitionTechnologyIds.has(id))) throw new Error("SaveGame V8 contains an unknown technology");
   const grantedCapabilityIds = validateIds(value.grantedCapabilityIds, "capability grant");
   const activeObjectiveIds = validateIds(value.activeObjectiveIds, "objective grant");
-  if (grantedCapabilityIds.some((id) => !definition.transition.grantedCapabilityIds.some((approved) => approved === id)) || activeObjectiveIds.some((id) => !definition.transition.grantedObjectiveIds.some((approved) => approved === id))) throw new Error("SaveGame V8 contains an unapproved grant");
-  const complete = activeEraId === definition.transition.toEraId;
-  const completeGrants = grantedCapabilityIds.length === definition.transition.grantedCapabilityIds.length && activeObjectiveIds.length === definition.transition.grantedObjectiveIds.length;
-  if (complete !== completeGrants || (!complete && (grantedCapabilityIds.length !== 0 || activeObjectiveIds.length !== 0))) throw new Error("SaveGame V8 era grants do not match active era");
+  const approvedCapabilityIds = new Set<string>([
+    ...definition.transition.grantedCapabilityIds,
+    ...(definition.advancedTransitions ?? []).flatMap(
+      ({ commitGrants }) => commitGrants.capabilityIds
+    )
+  ]);
+  if (grantedCapabilityIds.some((id) => !approvedCapabilityIds.has(id)) || activeObjectiveIds.some((id) => !definition.transition.grantedObjectiveIds.some((approved) => approved === id))) throw new Error("SaveGame V8 contains an unapproved grant");
   return {
     activeEraId: activeEraId as EraId,
     readyEraId: readyEraId === null ? null : readyEraId as EraId,

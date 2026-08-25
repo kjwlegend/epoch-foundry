@@ -1,5 +1,6 @@
 import { SIMULATION_CONTENT } from "@fluxloom/content";
 import {
+  compileSimulationContent,
   ITEM_PROGRESS_MAX,
   Simulation,
   type BuildingOperatingState,
@@ -7,6 +8,7 @@ import {
   type SaveGame,
   type SavedBuildingRuntimeState
 } from "../src";
+import { deriveHubSpatialAuthority } from "../src/domain/hub-spatial-authority";
 
 const SCALE_SEED = 0x50_00_00;
 
@@ -64,6 +66,11 @@ function createGridFixture(
     SCALE_SEED,
     SIMULATION_CONTENT
   ).toSave();
+  const hubFootprintKeys = new Set(
+    deriveHubSpatialAuthority(
+      compileSimulationContent(SIMULATION_CONTENT)
+    ).footprint.map((position) => positionKey(position))
+  );
   const buildings: BuildingState[] = [];
   const buildingRuntime: SavedBuildingRuntimeState[] = [];
   let nextItemId = 1;
@@ -77,7 +84,7 @@ function createGridFixture(
         x: column - Math.floor(options.width / 2),
         y
       };
-      if (position.x === 0 && position.y === 0) continue;
+      if (hubFootprintKeys.has(positionKey(position))) continue;
       const hasItem =
         options.itemEveryOtherCell && column % 2 === 0;
       const operatingState: BuildingOperatingState = hasItem
@@ -119,4 +126,8 @@ function createGridFixture(
     expectedBuildings: buildings.length,
     expectedItems
   };
+}
+
+function positionKey(position: { readonly x: number; readonly y: number }): string {
+  return `${position.x},${position.y}`;
 }

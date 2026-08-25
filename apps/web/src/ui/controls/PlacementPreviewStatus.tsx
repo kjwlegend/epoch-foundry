@@ -3,6 +3,7 @@ import type {
 } from "../../application/runtime-view";
 import { useTranslation } from "../../localization/localization-context";
 import { MaterialResourceIcon } from "../v5/MaterialResourceIcon";
+import { formatResourceQuantity } from "../format-resource-quantity";
 
 interface PlacementPreviewStatusProps {
   readonly preview: RuntimePlacementPreview | null;
@@ -66,11 +67,11 @@ export function PlacementPreviewStatus({
                   label={t(line.nameKey)}
                   displaySize={18}
                 />
-                <span>{line.required}</span>
+                <span>{formatResourceQuantity(line.required)}</span>
                 <small>
                   {line.available.status === "available"
                     ? t("ui.v5.production.available", {
-                        count: line.available.value
+                        count: formatResourceQuantity(line.available.value)
                       })
                     : t("ui.v5.production.stock-unavailable")}
                 </small>

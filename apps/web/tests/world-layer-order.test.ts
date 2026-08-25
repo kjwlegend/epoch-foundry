@@ -10,6 +10,7 @@ describe("world lighting and headquarters receiving layer order", () => {
     const groundLighting = new Container({ label: "solar-ground-lighting" });
     const shadows = new Container({ label: "contact-shadow" });
     const gateBodies = new Container({ label: "gate-bodies" });
+    const fenceNetwork = new Container({ label: "fence-network" });
     const identities = new Container({ label: "building-identity" });
     const emissive = new Container({ label: "emissive-mask" });
     const flame = new Container({ label: "flame" });
@@ -20,6 +21,7 @@ describe("world lighting and headquarters receiving layer order", () => {
       groundLighting,
       shadows,
       gateBodies,
+      fenceNetwork,
       identities,
       emissive,
       flame,
@@ -30,6 +32,7 @@ describe("world lighting and headquarters receiving layer order", () => {
       "solar-ground-lighting",
       "contact-shadow",
       "gate-bodies",
+      "fence-network",
       "building-identity",
       "emissive-mask",
       "flame",

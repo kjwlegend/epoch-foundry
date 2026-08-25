@@ -36,8 +36,10 @@ export interface SaveManagementState {
   readonly slots: readonly SaveSlotSummary[];
   readonly protectedRecovery: ProtectedSaveRecovery | null;
   readonly activeFacts?: SaveFacts | null;
-  /** Per-slot validated projections; null means decode/query failed closed. */
+  /** Per-slot restore or stable catalog projection; null means unsafe bytes. */
   readonly slotFacts?: Readonly<Record<string, SaveFacts | null>>;
+  /** Full Runtime restore result, kept separate from catalog-only save facts. */
+  readonly slotLoadable?: Readonly<Record<string, boolean>>;
 }
 
 export interface SaveExportFile {
@@ -77,7 +79,9 @@ export function decodeSaveOperationError(
     isNamedError(error, "UnsupportedNewerSaveError") ||
       isNamedError(error, "UnsupportedNewerSaveGameV8Error") ||
       isNamedError(error, "UnsupportedNewerSaveGameV9Error") ||
-      isNamedError(error, "UnsupportedNewerSaveGameV10Error")
+      isNamedError(error, "UnsupportedNewerSaveGameV10Error") ||
+      isNamedError(error, "UnsupportedNewerSaveGameV11Error") ||
+      isNamedError(error, "UnsupportedNewerSaveGameV12Error")
       ? "unsupported-newer"
       : "unreadable"
   );

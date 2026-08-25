@@ -92,6 +92,38 @@ describe("GameSession save management", () => {
     expect(storage.snapshot()).toEqual({});
   });
 
+  it("opens the most recently saved populated slot for homepage continuation", async () => {
+    const storage = new MemoryStorage();
+    let now = "2026-08-19T00:00:00.000Z";
+    const repository = BrowserSaveRepository.fromStorage(storage, {
+      now: () => new Date(now),
+      createId: () => "slot.latest"
+    });
+    const original = new Simulation(undefined, SIMULATION_CONTENT);
+    await repository.writeActive(encodeSave(original.toSave()));
+
+    const latestSimulation = new Simulation(undefined, SIMULATION_CONTENT);
+    expect(
+      latestSimulation.placeBuilding("building.belt", { x: 2, y: 2 }, 1)
+    ).toMatchObject({ ok: true });
+    now = "2026-08-19T00:05:00.000Z";
+    const latest = await repository.createSlot(
+      "Latest",
+      encodeSave(latestSimulation.toSave())
+    );
+    await repository.setActiveSlot(DEFAULT_SLOT_ID);
+
+    const loaded = await GameSession.loadFromRepository(repository);
+    expect(loaded.session.simulation.snapshot().buildings).toHaveLength(0);
+
+    await loaded.session.openLatestSlot();
+
+    expect(loaded.session.saveManagement.activeSlotId).toBe(latest.id);
+    expect(
+      loaded.session.simulation.getBuilding({ x: 2, y: 2 })?.kind
+    ).toBe("belt");
+  });
+
   it("protects an empty canonical without falling back to its backup", async () => {
     const validBackup = encodeSave(
       new Simulation(undefined, SIMULATION_CONTENT).toSave()

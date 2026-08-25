@@ -57,6 +57,7 @@ export type {
   CivilizationSettlementDefinition,
   CivilizationSupplyDefinition
 } from "./domain/civilization-definition";
+export { civilizationEraChain } from "./domain/civilization-definition";
 export {
   advancedEraTransitionSnapshot,
   blockedEraQualificationSnapshot

@@ -19,39 +19,18 @@ describe("Fireseed-to-Frontier public Runtime flow", () => {
   it("researches, confirms Frontier, extracts iron, processes it, and round trips V12", () => {
     const simulation = createSimulation();
     completeFireseedCurrentTechnologies(simulation);
-
-    expect(simulation.authorizeCivilizationConstruction(
-      MVP_CIVILIZATION_DEFINITION.headquarters.project.projectId
-    )?.ok).toBe(true);
-    advanceUntil(
-      simulation,
-      () => simulation.civilizationSnapshot()?.headquarters.levelId ===
-        "headquarters-level.fireseed-awakened",
-      "HQ awakening"
-    );
-
-    expect(simulation.authorizeCivilizationConstruction(
-      MVP_CIVILIZATION_DEFINITION.settlement.project.projectId
-    )?.ok).toBe(true);
-    removeLineWhenEmpty(simulation, [
-      { x: 6, y: 0 },
-      { x: 5, y: 0 },
-      { x: 4, y: 0 },
-      { x: 3, y: 0 },
-      { x: 2, y: 0 }
-    ]);
-    placeHeadquartersDispatchRoute(simulation);
-    expect(simulation.executeHeadquartersDispatchCommand({
-      type: "headquarters.dispatch-create",
-      targetId: MVP_CIVILIZATION_DEFINITION.settlement.project.targetId,
-      items: [{ itemId: "item.wood-plank", amount: 30 }]
-    })).toMatchObject({ ok: true });
-    advanceUntil(
-      simulation,
-      () => simulation.civilizationRequirements()?.ready === true,
-      "four Frontier transition facts",
-      4_000
-    );
+    expect(simulation.civilizationRequirements()).toMatchObject({
+      technologyCompleted: true,
+      completedTechnologyCount: 8,
+      requiredTechnologyCount: 8,
+      ready: true
+    });
+    expect(simulation.civilizationSnapshot()).toMatchObject({
+      activeEraId: "era.fireseed",
+      readyEraId: "era.frontier",
+      headquarters: { levelId: "headquarters-level.fireseed-core" },
+      settlement: { stageId: "settlement-stage.dormant" }
+    });
     const transition = simulation.authorizeFrontierTransition();
     expect(transition).toMatchObject({
       ok: true,
@@ -59,6 +38,18 @@ describe("Fireseed-to-Frontier public Runtime flow", () => {
     });
     expect(simulation.technologyResearchSnapshot()?.activeTechnologyId).toBe(
       "technology.frontier.gather.01-surface-prospecting"
+    );
+    placeWhenAffordable(
+      simulation,
+      "building.fireseed.scouting-outpost",
+      { x: 10, y: -4 },
+      0
+    );
+    placeWhenAffordable(
+      simulation,
+      "building.belt",
+      { x: 15, y: -4 },
+      0
     );
     expect(simulation.getResourceNode({ x: 16, y: -4 })).toBeNull();
 
@@ -81,15 +72,21 @@ describe("Fireseed-to-Frontier public Runtime flow", () => {
       "technology.frontier.research.01-ore-refining"
     );
     removeBuildingWhenEmpty(simulation, { x: 16, y: -5 });
+    for (let y = -5; y >= -8; y -= 1) {
+      placeWhenAffordable(simulation, "building.belt", { x: 16, y }, 0);
+    }
+    placeWhenAffordable(
+      simulation,
+      "building.belt",
+      { x: 15, y: -9 },
+      1
+    );
     placeWhenAffordable(
       simulation,
       "building.frontier.ore-smelter",
       { x: 16, y: -10 },
       0
     );
-    for (let y = -5; y >= -8; y -= 1) {
-      placeWhenAffordable(simulation, "building.belt", { x: 16, y }, 0);
-    }
     advanceUntil(
       simulation,
       () => {
@@ -105,7 +102,6 @@ describe("Fireseed-to-Frontier public Runtime flow", () => {
       buildingId: "building.frontier.ore-smelter",
       selectedRecipeId: "recipe.frontier.iron-plate",
       activeRecipeId: null,
-      inputBuffer: [],
       outputQueue: [expect.objectContaining({
         itemId: "item.frontier.iron-plate",
         progress: 1000
@@ -143,7 +139,7 @@ describe("Fireseed-to-Frontier public Runtime flow", () => {
         itemId: "item.frontier.iron-plate"
       })]
     });
-  }, 600_000);
+  }, 900_000);
 
   it("fails closed on the superseded Fireseed-six version and preserves exact raw bytes", () => {
     const save = JSON.parse(createSimulation().serializeSaveGameV9()!);

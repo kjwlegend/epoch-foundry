@@ -1,0 +1,127 @@
+.first-session-tutorial {
+  position: fixed;
+  z-index: 35;
+  top: 112px;
+  left: 50px;
+  display: grid;
+  width: min(340px, calc(100vw - 100px));
+  gap: 9px;
+  padding: 14px 15px 13px;
+  border: 1px solid var(--v5-panel-border);
+  border-radius: 14px;
+  color: var(--v5-panel-ink);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.52), transparent 46%),
+    var(--v5-panel-raised);
+  box-shadow:
+    0 10px 26px rgba(75, 58, 42, 0.2),
+    inset 0 0 0 3px rgba(255, 248, 229, 0.74);
+  font-family: var(--v5-ui-font);
+  pointer-events: auto;
+}
+
+.first-session-tutorial__header,
+.first-session-tutorial__footer,
+.first-session-tutorial__hint {
+  display: flex;
+  align-items: center;
+}
+
+.first-session-tutorial__header {
+  gap: 7px;
+  color: #98600b;
+}
+
+.first-session-tutorial__mark {
+  font-size: 12px;
+}
+
+.first-session-tutorial__eyebrow {
+  font: 700 11px/1.2 var(--mono);
+  letter-spacing: 0.1em;
+}
+
+.first-session-tutorial__progress {
+  margin-left: auto;
+  color: var(--v5-panel-secondary);
+  font: 700 10px/1 var(--mono);
+}
+
+.first-session-tutorial__instruction {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 720;
+  line-height: 1.55;
+}
+
+.first-session-tutorial__hint {
+  align-items: flex-start;
+  gap: 7px;
+  margin: 0;
+  padding-top: 8px;
+  border-top: 1px solid rgba(156, 109, 48, 0.24);
+  color: var(--v5-panel-secondary);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.first-session-tutorial__hint strong {
+  flex: 0 0 auto;
+  color: #a56b13;
+}
+
+.first-session-tutorial__footer {
+  min-height: 34px;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.first-session-tutorial kbd {
+  min-width: 30px;
+  padding: 5px 7px;
+  border: 1px solid rgba(125, 88, 42, 0.42);
+  border-bottom-width: 3px;
+  border-radius: 7px;
+  color: #5c4024;
+  background: #fff9ea;
+  font: 800 12px/1 var(--mono);
+  text-align: center;
+}
+
+.first-session-tutorial button {
+  min-height: 34px;
+  padding: 0 13px;
+  border: 1px solid #b97816;
+  border-radius: 9px;
+  color: #fff9e9;
+  background: #d88a12;
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.35);
+  cursor: pointer;
+  font-weight: 750;
+}
+
+.first-session-tutorial button:hover {
+  background: #bd7210;
+}
+
+.first-session-tutorial button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@media (max-width: 920px) {
+  .first-session-tutorial {
+    top: 94px;
+    right: auto;
+    left: 50px;
+    width: min(420px, calc(100vw - 100px));
+    max-width: 420px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .first-session-tutorial,
+  .first-session-tutorial * {
+    transition: none !important;
+  }
+}

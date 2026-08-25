@@ -1,8 +1,4 @@
 import type { Direction } from "@fluxloom/sim";
-import type {
-  MvpEraTransitionPresentation,
-  MvpEraTransitionTerminalModel
-} from "../../application/civilization/mvp-era-transition";
 import type { RuntimeView } from "../../application/game-runtime";
 import {
   isOperationSelection,
@@ -13,21 +9,15 @@ import { useState } from "preact/hooks";
 import { useTranslation } from "../../localization/localization-context";
 import type { MessageKey } from "../../localization/messages";
 import {
-  buildingLabelKey,
-  constructionStatusKey,
-  itemLabelKey,
   type MvpCivilizationPanelInput,
-  type MvpConstructionAuthorization,
   type MvpCivilizationPanelModel
 } from "../hud/mvp-civilization-panel-model";
 import {
-  MvpCivilizationDetails,
-  MvpFailureDiagnostic,
-  MvpRequirementRow
-} from "../hud/MvpCivilizationDetails";
-import {
-  MvpEraTransitionOverlay as EraTransitionOverlay
-} from "../hud/MvpEraTransitionOverlay";
+  createCivilizationGuidanceModel,
+  type CivilizationGuidanceAction,
+  type CivilizationGuidanceModel,
+  type CivilizationTechnologyAnchor
+} from "../hud/civilization-guidance-model";
 import {
   createV5PlayModel,
   type V5ProductionMaterial
@@ -44,6 +34,9 @@ import type { CurrentResearchTrackerModel } from
   "../../application/technology/current-research-tracker-model";
 import { CurrentResearchTrackerList } from
   "../technology/CurrentResearchTracker";
+import type { TechnologyTreeNode } from
+  "../../application/technology/technology-tree-model";
+import { formatResourceQuantity } from "../format-resource-quantity";
 
 export interface V5PlayHudProps {
   readonly view: RuntimeView;
@@ -56,6 +49,7 @@ export interface V5PlayHudProps {
   readonly assetsOpen: boolean;
   readonly onOpenAssets: () => void;
   readonly technologyOpen: boolean;
+  readonly technologyNodes: readonly TechnologyTreeNode[];
   readonly currentResearch: readonly CurrentResearchTrackerModel[];
   readonly onOpenTechnology: (technologyId?: string | null) => void;
   readonly journalOpen: boolean;
@@ -71,21 +65,15 @@ export interface V5PlayHudProps {
   readonly onZoomOut: () => void;
   readonly onZoomIn: () => void;
   readonly onToggleAudioMuted: () => void;
-  readonly onAuthorizeHeadquartersConstruction?: (() => void) | undefined;
-  readonly onAuthorizeOutpostConstruction?: (() => void) | undefined;
-  readonly onAuthorizeTransition?: (() => void) | undefined;
   readonly onLocateWorldCell?:
     ((position: { readonly x: number; readonly y: number }) => void) | undefined;
   readonly onNavigateMinimap: (
     position: { readonly x: number; readonly y: number }
   ) => void;
-  readonly transition?: MvpEraTransitionPresentation | null;
-  readonly transitionTerminal?: MvpEraTransitionTerminalModel | null;
-  readonly onSkipTransition?: (() => void) | undefined;
   readonly reducedMotion: boolean;
 }
 
-type V5CivilizationVisibility = "compact" | "expanded" | "hidden";
+type V5CivilizationVisibility = "compact" | "expanded";
 
 export function V5PlayHud({
   view,
@@ -98,6 +86,7 @@ export function V5PlayHud({
   assetsOpen,
   onOpenAssets,
   technologyOpen,
+  technologyNodes = [],
   currentResearch,
   onOpenTechnology,
   journalOpen,
@@ -113,20 +102,19 @@ export function V5PlayHud({
   onZoomOut,
   onZoomIn,
   onToggleAudioMuted,
-  onAuthorizeHeadquartersConstruction,
-  onAuthorizeOutpostConstruction,
-  onAuthorizeTransition,
   onLocateWorldCell,
   onNavigateMinimap,
-  transition = null,
-  transitionTerminal = null,
-  onSkipTransition,
   reducedMotion
 }: V5PlayHudProps) {
   const t = useTranslation();
   const model = createV5PlayModel(
     view.headquartersStockpile,
     civilization
+  );
+  const civilizationGuidance = createCivilizationGuidanceModel(
+    civilization,
+    model.civilization,
+    technologyNodes
   );
   const [civilizationVisibility, setCivilizationVisibility] =
     useState<V5CivilizationVisibility>("compact");
@@ -208,7 +196,6 @@ export function V5PlayHud({
       />
       <V5ProductionStrip
         production={model.production}
-        eraLabelKey={model.civilization.currentEraLabelKey}
         expanded={productionExpanded}
         onToggle={() =>
           setProductionExpanded((current) => !current)
@@ -222,7 +209,6 @@ export function V5PlayHud({
       <aside
         id="v5-civilization-panel"
         class={`v5-civilization-hud is-${civilizationVisibility}`}
-        hidden={civilizationVisibility === "hidden"}
         aria-label={t("ui.v5.civilization.aria")}
         data-testid="v5-civilization-hud"
         data-visibility={civilizationVisibility}
@@ -241,8 +227,12 @@ export function V5PlayHud({
           <div class="v5-civilization-title">
             <span class="v5-era-symbol" aria-hidden="true">✣</span>
             <div>
-              <span class="v5-kicker">{t("ui.v5.civilization.kicker")}</span>
-              <h1>{t(model.civilization.currentEraLabelKey)}</h1>
+              <span class="v5-kicker">
+                {t("ui.v5.civilization.current-era", {
+                  era: t(model.civilization.currentEraLabelKey)
+                })}
+              </span>
+              <h1>{t(civilizationGuidance.titleKey)}</h1>
             </div>
           </div>
           <div class="v5-civilization-actions">
@@ -272,22 +262,19 @@ export function V5PlayHud({
                 {civilizationVisibility === "expanded" ? "⌃" : "⌄"}
               </span>
             </button>
-            <button
-              type="button"
-              class="v5-civilization-hide"
-              data-testid="v5-civilization-hide"
-              aria-label={t("ui.v5.civilization.hide")}
-              onClick={() => setCivilizationVisibility("hidden")}
-            >
-              <span aria-hidden="true">×</span>
-            </button>
           </div>
         </header>
 
         {civilizationVisibility === "compact" ? (
           <V5CivilizationCompactSummary
-            presentation={civilization}
-            model={model.civilization}
+            guidance={civilizationGuidance}
+            locale={view.locale}
+            onAction={(action) => executeCivilizationGuidanceAction(
+              action,
+              onOpenTechnology,
+              onOpenAssets,
+              onLocateWorldCell
+            )}
           />
         ) : (
           civilization.status === "unavailable" ? (
@@ -297,38 +284,21 @@ export function V5PlayHud({
             </section>
           ) : (
             <V5CivilizationContent
-              presentation={civilization}
               model={model.civilization}
-              onAuthorizeHeadquarters={onAuthorizeHeadquartersConstruction}
-              onAuthorizeOutpost={onAuthorizeOutpostConstruction}
-              onAuthorizeTransition={onAuthorizeTransition}
-              onLocateWorldCell={onLocateWorldCell}
+              guidance={civilizationGuidance}
+              locale={view.locale}
+              onOpenTechnology={onOpenTechnology}
+              onAction={(action) => executeCivilizationGuidanceAction(
+                action,
+                onOpenTechnology,
+                onOpenAssets,
+                onLocateWorldCell
+              )}
             />
           )
         )}
 
-        {civilizationVisibility === "expanded" && transition ? (
-          <EraTransitionOverlay
-            presentation={transition}
-            terminal={transitionTerminal}
-            onSkip={onSkipTransition}
-          />
-        ) : null}
       </aside>
-      {civilizationVisibility === "hidden" ? (
-        <button
-          type="button"
-          class="v5-civilization-reopen"
-          data-testid="v5-civilization-reopen"
-          aria-expanded={false}
-          aria-controls="v5-civilization-panel"
-          aria-label={t("ui.v5.civilization.reopen")}
-          onClick={() => setCivilizationVisibility("compact")}
-        >
-          <span aria-hidden="true">⌁</span>
-          <span>{t("ui.v5.civilization.reopen")}</span>
-        </button>
-      ) : null}
       </div>
       <CivilizationChronicleMinimap
         view={view.minimap}
@@ -481,12 +451,10 @@ function V5RuntimeState({
 
 function V5ProductionStrip({
   production,
-  eraLabelKey,
   expanded,
   onToggle
 }: {
   readonly production: readonly V5ProductionMaterial[];
-  readonly eraLabelKey: MessageKey;
   readonly expanded: boolean;
   readonly onToggle: () => void;
 }) {
@@ -510,7 +478,9 @@ function V5ProductionStrip({
         <span class="v5-kicker">{t("ui.v5.production.kicker")}</span>
         <span class="v5-production-compact-summary">
           {t("ui.v5.production.compact-summary", {
-            count: availableTotal ?? "—"
+            count: availableTotal === null
+              ? "—"
+              : formatResourceQuantity(availableTotal)
           })}
         </span>
         <button
@@ -542,10 +512,10 @@ function V5ProductionStrip({
             aria-label={material.available.status === "available"
               ? `${t(material.labelKey)} ${t(
                   "ui.v5.production.available",
-                  { count: material.available.value }
+                  { count: formatResourceQuantity(material.available.value) }
                 )}; ${t("ui.v5.production.reserved", {
                   count: material.reserved.status === "available"
-                    ? material.reserved.value
+                    ? formatResourceQuantity(material.reserved.value)
                     : "—"
                 })}`
               : `${t(material.labelKey)} ${t(
@@ -561,7 +531,7 @@ function V5ProductionStrip({
             <span class="v5-material-copy">
               <span class="v5-material-name">{t(material.labelKey)}</span>
               <strong>{material.available.status === "available"
-                ? material.available.value
+                ? formatResourceQuantity(material.available.value)
                 : "—"}</strong>
               <small class={material.reserved.status === "available" &&
                   material.reserved.value > 0
@@ -569,7 +539,7 @@ function V5ProductionStrip({
                     : undefined}>
                 {material.reserved.status === "available"
                   ? t("ui.v5.production.reserved", {
-                      count: material.reserved.value
+                      count: formatResourceQuantity(material.reserved.value)
                     })
                   : t("ui.v5.production.stock-unavailable")}
               </small>
@@ -580,98 +550,57 @@ function V5ProductionStrip({
           </article>
         ))}
       </div>
-      <div class="v5-production-era" aria-label={t(eraLabelKey)}>
-        <span class="v5-production-era-medallion" aria-hidden="true">✣</span>
-        <strong>{t(eraLabelKey)}</strong>
-      </div>
-      <span class="v5-production-output" aria-hidden="true">→</span>
-      <div class="v5-production-destination">
-        <span class="v5-destination-mark" aria-hidden="true">⌂</span>
-        <span>
-          <strong>{t("ui.v5.production.destination")}</strong>
-          <small>{t("ui.v5.production.destination-copy")}</small>
-        </span>
-      </div>
     </section>
   );
 }
 
 function V5CivilizationCompactSummary({
-  presentation,
-  model
+  guidance,
+  locale,
+  onAction
 }: {
-  readonly presentation: MvpCivilizationPanelInput;
-  readonly model: MvpCivilizationPanelModel;
+  readonly guidance: CivilizationGuidanceModel;
+  readonly locale: RuntimeView["locale"];
+  readonly onAction: (action: CivilizationGuidanceAction) => void;
 }) {
   const t = useTranslation();
-  if (presentation.status === "unavailable") {
-    return (
-      <section
-        class="v5-civilization-compact-summary"
-        data-testid="v5-civilization-compact-summary"
-        role="status"
-      >
-        <strong>{t("ui.v5.civilization.unavailable-title")}</strong>
-        <span>{t("ui.v5.civilization.unavailable-copy")}</span>
-      </section>
-    );
-  }
-  const statusLabel = model.authoritativeReady
-    ? t("ui.mvp.ready.title")
-    : model.firstUnmet
-      ? t(model.firstUnmet.labelKey)
-      : t("ui.v5.frontier.locked");
+  const firstAnchor = guidance.technologyAnchors.find(
+    ({ status }) => status !== "completed"
+  ) ?? guidance.technologyAnchors[0] ?? null;
   return (
     <section
       class="v5-civilization-compact-summary"
       data-testid="v5-civilization-compact-summary"
+      data-guidance-status={guidance.available ? "available" : "unavailable"}
     >
-      <div class="v5-compact-gate">
+      <div class="v5-compact-guidance">
         <span class="v5-compact-row-icon" aria-hidden="true">◉</span>
         <div>
-          <strong>{t("ui.mvp.eyebrow")}</strong>
-          <span>{t(buildingLabelKey(presentation.civilization.headquarters.buildingId))} · {t("ui.mvp.outpost-name")}</span>
+          <span>{t("ui.v5.civilization.current-task")}</span>
+          <strong>{t(guidance.taskKey)}</strong>
+          <small>{t(guidance.stateKey)}</small>
         </div>
       </div>
-      <div class="v5-compact-facts" aria-label={t("ui.v5.civilization.aria")}>
-        <span>
-          <i class="v5-compact-row-icon" aria-hidden="true">♧</i>
-          <span>
-            <small>{t("ui.v5.civilization.hq")}</small>
-            <strong>{t(buildingLabelKey(presentation.civilization.headquarters.buildingId))}</strong>
-          </span>
-        </span>
-        <span>
-          <i class="v5-compact-row-icon" aria-hidden="true">◎</i>
-          <span>
-            <small>{t("ui.v5.civilization.outpost")}</small>
-            <strong>{t("ui.mvp.outpost-name")}</strong>
-          </span>
-        </span>
-        <span>
-          <i class="v5-compact-row-icon" aria-hidden="true">⊗</i>
-          <span>
-            <small>{t("ui.v5.civilization.supply")}</small>
-            <strong>{t(itemLabelKey(presentation.civilization.settlement.supply.itemId))}</strong>
-          </span>
-        </span>
-      </div>
-      <div class="v5-compact-conditions">
-        <div class="v5-compact-conditions-heading">
-          <span class="v5-compact-row-icon" aria-hidden="true">⌃</span>
-          <strong>{t("ui.mvp.requirements")}</strong>
-        </div>
-        {model.requirements.slice(0, 1).map((requirement) => (
-          <div class="v5-compact-condition" key={requirement.id}>
-            <strong>{t(requirement.labelKey)}</strong>
-            {requirement.state === "complete" ? <span aria-label={t("ui.mvp.condition.complete")}>☑</span> : null}
-          </div>
-        ))}
-      </div>
-      <div class="v5-compact-progress">
-        <span>{statusLabel}</span>
-        <strong>{model.requirements.filter((requirement) => requirement.state === "complete").length} / {model.requirements.length}</strong>
-      </div>
+      {firstAnchor ? (
+        <p class="v5-compact-anchor" data-technology-id={firstAnchor.technologyId}>
+          <span>{civilizationAnchorLabel(firstAnchor, locale, t)}</span>
+          <strong>{t(`ui.v5.civilization.anchor.${firstAnchor.status}`)}</strong>
+        </p>
+      ) : null}
+      <button
+        type="button"
+        class="v5-civilization-primary-action"
+        disabled={guidance.primaryAction.kind === "unavailable"}
+        onClick={() => onAction(guidance.primaryAction)}
+        data-action-kind={guidance.primaryAction.kind}
+        data-focus-node-id={
+          guidance.primaryAction.kind === "technology"
+            ? guidance.primaryAction.technologyNodeId ?? undefined
+            : undefined
+        }
+      >
+        {t(guidance.primaryAction.labelKey)}
+      </button>
     </section>
   );
 }
@@ -925,20 +854,17 @@ function V5ActionGlyph({
 }
 
 function V5CivilizationContent({
-  presentation,
   model,
-  onAuthorizeHeadquarters,
-  onAuthorizeOutpost,
-  onAuthorizeTransition,
-  onLocateWorldCell
+  guidance,
+  locale,
+  onOpenTechnology,
+  onAction
 }: {
-  readonly presentation: Extract<MvpCivilizationPanelInput, { status: "available" }>;
   readonly model: MvpCivilizationPanelModel;
-  readonly onAuthorizeHeadquarters?: (() => void) | undefined;
-  readonly onAuthorizeOutpost?: (() => void) | undefined;
-  readonly onAuthorizeTransition?: (() => void) | undefined;
-  readonly onLocateWorldCell?:
-    ((position: { readonly x: number; readonly y: number }) => void) | undefined;
+  readonly guidance: CivilizationGuidanceModel;
+  readonly locale: RuntimeView["locale"];
+  readonly onOpenTechnology: (technologyId?: string | null) => void;
+  readonly onAction: (action: CivilizationGuidanceAction) => void;
 }) {
   const t = useTranslation();
   return (
@@ -954,158 +880,123 @@ function V5CivilizationContent({
         </p>
       ) : null}
 
-      <section class="v5-civilization-summary">
-        <div class="v5-civilization-summary-row">
-          <span>{t("ui.v5.civilization.hq")}</span>
-          <strong>{t(buildingLabelKey(presentation.civilization.headquarters.buildingId))}</strong>
-          <small>{projectStatusCopy(presentation.civilization.headquarters.projectStatus, t)}</small>
-        </div>
-        <div class="v5-civilization-summary-row">
-          <span>{t("ui.v5.civilization.outpost")}</span>
-          <strong>{t("ui.mvp.outpost-name")}</strong>
-          <small>{projectStatusCopy(presentation.civilization.settlement.projectStatus, t)}</small>
-        </div>
-        <div class="v5-civilization-summary-row is-supply">
-          <span>{t("ui.v5.civilization.supply")}</span>
-          <strong>{t(itemLabelKey(presentation.civilization.settlement.supply.itemId))}</strong>
-          <small>{supplyCopy(presentation.civilization.settlement.supply, t)}</small>
-        </div>
-      </section>
-
-      <section class="v5-condition-panel" data-condition-count={model.requirements.length}>
-        <div class="v5-section-heading">
-          <div>
-            <span class="v5-kicker">{t("ui.v5.conditions.kicker")}</span>
-            <h2>{t("ui.mvp.requirements")}</h2>
-          </div>
-          <span class="v5-condition-count">{model.requirements.length} / 4</span>
-        </div>
-        <ol class="v5-condition-list">
-          {model.requirements.map((requirement) => (
-            <MvpRequirementRow key={requirement.id} requirement={requirement} />
-          ))}
-        </ol>
-      </section>
-
-      {model.firstUnmet ? (
-        <section class="v5-first-unmet" data-testid="v5-first-unmet">
-          <span class="v5-kicker">{t("ui.mvp.first-condition")}</span>
-          <strong>{t(model.firstUnmet.labelKey)}</strong>
-          <span>{t(`ui.mvp.condition.${model.firstUnmet.state}`)}</span>
-        </section>
-      ) : null}
-
-      {model.firstFailure ? <MvpFailureDiagnostic failure={model.firstFailure} /> : null}
-
-      <section class="v5-next-action" data-testid="v5-next-action">
-        <span class="v5-kicker">{t("ui.mvp.next-action.label")}</span>
-        <strong>{t(model.nextAction.detailKey)}</strong>
-        <small>{t("ui.v5.next-action.authoritative")}</small>
-      </section>
-
-      <section class="v5-construction-panel" aria-labelledby="v5-construction-title">
-        <div class="v5-section-heading">
-          <div>
-            <span class="v5-kicker">{t("ui.v5.construction.kicker")}</span>
-            <h2 id="v5-construction-title">{t("ui.mvp.construction.title")}</h2>
-          </div>
-        </div>
-        <V5ConstructionControl
-          label={t("ui.mvp.headquarters")}
-          actionLabel={t("ui.mvp.construction.authorize-headquarters")}
-          authorization={model.construction.headquarters}
-          onAuthorize={onAuthorizeHeadquarters}
-        />
-        <V5ConstructionControl
-          label={t("ui.mvp.outpost")}
-          actionLabel={t("ui.mvp.construction.authorize-outpost")}
-          authorization={model.construction.outpost}
-          onAuthorize={onAuthorizeOutpost}
-        />
-      </section>
-
-      <section class={`v5-frontier-confirm${model.authoritativeReady ? " is-ready" : ""}`}>
-        <div>
-          <span class="v5-kicker">{t("ui.v5.frontier.kicker")}</span>
-          <strong>{model.authoritativeReady ? t("ui.mvp.ready.title") : t("ui.v5.frontier.locked")}</strong>
-        </div>
+      <section class="v5-civilization-guidance" data-testid="v5-next-action">
+        <span class="v5-kicker">{t("ui.v5.civilization.current-task")}</span>
+        <strong>{t(guidance.taskKey)}</strong>
+        <small>{t(guidance.stateKey)}</small>
         <button
           type="button"
-          disabled={!model.canAuthorizeTransition || onAuthorizeTransition === undefined}
-          onClick={onAuthorizeTransition}
-          data-testid="v5-frontier-confirm"
+          class="v5-civilization-primary-action"
+          disabled={guidance.primaryAction.kind === "unavailable"}
+          onClick={() => onAction(guidance.primaryAction)}
+          data-action-kind={guidance.primaryAction.kind}
+          data-focus-node-id={
+            guidance.primaryAction.kind === "technology"
+              ? guidance.primaryAction.technologyNodeId ?? undefined
+              : undefined
+          }
         >
-          {t("ui.mvp.confirm-transition")}
+          {t(guidance.primaryAction.labelKey)}
         </button>
       </section>
 
-      <MvpCivilizationDetails
-        presentation={presentation}
-        model={model}
-        onLocateWorldCell={onLocateWorldCell}
-      />
+      {guidance.technologyAnchors.length ? (
+      <section class="v5-civilization-anchors" aria-labelledby="v5-civilization-anchors-title">
+        <div class="v5-section-heading">
+          <div>
+            <span class="v5-kicker">{t("ui.v5.civilization.anchor-kicker")}</span>
+            <h2 id="v5-civilization-anchors-title">
+              {t("ui.v5.civilization.anchor-title")}
+            </h2>
+          </div>
+        </div>
+        <ol>
+          {guidance.technologyAnchors.map((anchor) => (
+            <li key={anchor.technologyId} data-anchor-status={anchor.status}>
+              <button
+                type="button"
+                onClick={() => onOpenTechnology(anchor.technologyId)}
+                data-technology-id={anchor.technologyId}
+              >
+                <span>{civilizationAnchorLabel(anchor, locale, t)}</span>
+                <strong>
+                  <span class="v5-civilization-status-glyph" aria-hidden="true">
+                    {civilizationStatusGlyph(anchor.status)}
+                  </span>
+                  {t(`ui.v5.civilization.anchor.${anchor.status}`)}
+                </strong>
+              </button>
+            </li>
+          ))}
+        </ol>
+      </section>
+      ) : null}
+
+      <section class="v5-civilization-qualifications" aria-labelledby="v5-civilization-qualifications-title">
+        <div class="v5-section-heading">
+          <div>
+            <span class="v5-kicker">{t("ui.v5.civilization.qualification-kicker")}</span>
+            <h2 id="v5-civilization-qualifications-title">
+              {t("ui.v5.civilization.qualification-title")}
+            </h2>
+          </div>
+        </div>
+        {guidance.qualificationStatuses.length ? (
+          <ul>
+            {guidance.qualificationStatuses.map((qualification) => (
+              <li key={qualification.id} data-status={qualification.status}>
+                <span aria-hidden="true">
+                  {qualification.status === "complete" ? "✓" :
+                    qualification.status === "pending" ? "◌" : "!"}
+                </span>
+                <strong>{t(qualification.labelKey)}</strong>
+                <small>{t(`ui.v5.civilization.qualification.${qualification.status}`)}</small>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p>{t("ui.v5.civilization.qualification.final-era")}</p>
+        )}
+      </section>
     </>
   );
 }
 
-function V5ConstructionControl({
-  label,
-  actionLabel,
-  authorization,
-  onAuthorize
-}: {
-  readonly label: string;
-  readonly actionLabel: string;
-  readonly authorization: MvpConstructionAuthorization;
-  readonly onAuthorize?: (() => void) | undefined;
-}) {
-  const t = useTranslation();
-  return (
-    <div class="v5-construction-row" data-construction-status={authorization.status}>
-      <div>
-        <strong>{label}</strong>
-        <small>{t(constructionStatusKey(authorization.status))}</small>
-      </div>
-      <button
-        type="button"
-        disabled={!authorization.canAuthorize || onAuthorize === undefined}
-        onClick={onAuthorize}
-      >
-        {actionLabel}
-      </button>
-    </div>
-  );
-}
-
-function projectStatusCopy(
-  status: string,
-  t: ReturnType<typeof useTranslation>
-): string {
-  return t(
-    status === "completed"
-      ? "ui.mvp.project.completed"
-      : status === "in-progress"
-        ? "ui.mvp.project.in-progress"
-        : "ui.mvp.project.unavailable"
-  );
-}
-
-function supplyCopy(
-  supply: Extract<MvpCivilizationPanelInput, { status: "available" }>["civilization"]["settlement"]["supply"],
-  t: ReturnType<typeof useTranslation>
-): string {
-  const rate = supply.currentPerMinute;
-  const target = supply.requiredPerMinute;
-  if (rate !== null && target !== null) {
-    return `${rate} / ${target} ${t("ui.mvp.unit.per-minute")}`;
+function executeCivilizationGuidanceAction(
+  action: CivilizationGuidanceAction,
+  onOpenTechnology: (technologyId?: string | null) => void,
+  onOpenAssets: () => void,
+  onLocateWorldCell?:
+    ((position: { readonly x: number; readonly y: number }) => void)
+): void {
+  if (action.kind === "technology") {
+    onOpenTechnology(action.technologyNodeId);
+  } else if (action.kind === "assets") {
+    onOpenAssets();
+  } else if (action.kind === "locate") {
+    onLocateWorldCell?.(action.position);
   }
-  return t(
-    supply.status === "qualified"
-      ? "ui.mvp.supply.qualified"
-      : supply.status === "in-progress"
-        ? "ui.mvp.supply.in-progress"
-        : "ui.mvp.supply.unavailable"
-  );
+}
+
+function civilizationAnchorLabel(
+  anchor: CivilizationTechnologyAnchor,
+  locale: RuntimeView["locale"],
+  t: ReturnType<typeof useTranslation>
+): string {
+  if (anchor.labelKey) return t(anchor.labelKey);
+  if (locale === "en" && anchor.labelEn) return anchor.labelEn;
+  return anchor.labelZhCN || anchor.technologyId;
+}
+
+function civilizationStatusGlyph(
+  status: CivilizationTechnologyAnchor["status"]
+): string {
+  if (status === "completed") return "✓";
+  if (status === "researching") return "◌";
+  if (status === "available") return "→";
+  if (status === "unrevealed") return "?";
+  if (status === "locked") return "◇";
+  return "!";
 }
 
 function directionLabel(

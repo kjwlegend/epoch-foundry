@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "v5-fireseed-palisade-fence-svg-v1",
+  "familyId": "v5-fireseed-palisade-fence-svg-v1",
+  "status": "runtime-approved",
+  "runtimeApproved": true,
+  "runtimePublication": true,
+  "runtimeIntegration": true,
+  "runtimeConsumer": "apps/web",
+  "failClosed": true,
+  "visualSource": "original-clean-room-svg",
+  "rasterAtlasFallback": false,
+  "buildingId": "building.fireseed.palisade-fence",
+  "topology": "four-neighbour-connection-mask",
+  "connectionOrder": [
+    "north",
+    "east",
+    "south",
+    "west"
+  ],
+  "svgRasterHintSize": [
+    112,
+    112
+  ],
+  "designContract": {
+    "worldCell": [
+      56,
+      56
+    ],
+    "renderSize": [
+      60,
+      60
+    ],
+    "edgeCrossSectionPixels": 18,
+    "boundaryOverlapPixels": 2,
+    "centerJointCoversAllTurns": true,
+    "bakedGameplayArrows": false,
+    "bakedSelectionState": false,
+    "bakedDamageState": false
+  },
+  "stableAssets": [
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.none",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "none",
+      "connectionMask": 0,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-none.svg",
+      "sha256": "163266e8c423a598ff5cecb31080a676c9fd156eaa39bffe547ff4e544cbe006",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.n",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "n",
+      "connectionMask": 1,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-n.svg",
+      "sha256": "00ad36d61d84b673f2a73ad5e7602db07b1eccba43d9fb7e6d815154f053559a",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.e",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "e",
+      "connectionMask": 2,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-e.svg",
+      "sha256": "cc89d2e22934d6d115e1ce68fcceaa4c995ee0a5007bdaf0ecb8fedfcad3e893",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.s",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "s",
+      "connectionMask": 4,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-s.svg",
+      "sha256": "d5188e47db72d7bc0ef480c488b50983cb60c59ae936abb261c4b485e4643f3d",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.w",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "w",
+      "connectionMask": 8,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-w.svg",
+      "sha256": "905c0e220d0d65068cfe76ceea5eed6bedf1c76a2de3a63cba17cb5058d81e8d",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.ns",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "ns",
+      "connectionMask": 5,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-ns.svg",
+      "sha256": "979f260028ba71cf48905f54f73d2d1dbe94c15f8ced1ccd393e3fcec1cdd5b9",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.ew",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "ew",
+      "connectionMask": 10,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-ew.svg",
+      "sha256": "5e39dcda8f3d9983029b3df4430c468399154e2187a7dbe5963419c5afe33c94",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.ne",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "ne",
+      "connectionMask": 3,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-ne.svg",
+      "sha256": "bafb4645fd046831b8aed4a4fa70a5f9a00f8b9acc7a5ea87acf2c0b579b91dc",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.es",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "es",
+      "connectionMask": 6,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-es.svg",
+      "sha256": "281760459b95350f185234684898346e06a82d00f52a10d932e4d3bcd5edaeef",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.sw",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "sw",
+      "connectionMask": 12,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-sw.svg",
+      "sha256": "ad6cb4caccf7368ea05068a2677f45751d15a13198e4f984321ae55f2d3008fd",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.wn",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "wn",
+      "connectionMask": 9,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-wn.svg",
+      "sha256": "edba4b31922af2219528f779f334504225d0e3982117e4538c763fd1e9865688",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.new",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "new",
+      "connectionMask": 11,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-new.svg",
+      "sha256": "c69c441021499715a80cd81ddad27b244733a0bfaf76413783b0f1b2e0ddd4e8",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.nes",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "nes",
+      "connectionMask": 7,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-nes.svg",
+      "sha256": "54dff2a2d371c58e927dd0eef3fbea7790dca9c0429629e38cb9497f7fc32983",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.esw",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "esw",
+      "connectionMask": 14,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-esw.svg",
+      "sha256": "3ae02228d696a1681bddba991f6ff964b1d1d27de590c577f5f67d9a81d3c2b5",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.nsw",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "nsw",
+      "connectionMask": 13,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-nsw.svg",
+      "sha256": "2c3f34387d09b2db80a4661cee5ba457ee2f356fca3f799588021c00428704ca",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    },
+    {
+      "stableAssetId": "asset.building.fireseed.palisade-fence.svg.nesw",
+      "buildingId": "building.fireseed.palisade-fence",
+      "edgeMask": "nesw",
+      "connectionMask": 15,
+      "file": "assets/generated/sprites/v5-fireseed-palisade-fence-svg-v1/palisade-fence-nesw.svg",
+      "sha256": "7c29bb90985dd363600d18f52b1eb606805df6622fed549f2f9806998588a985",
+      "logicalSize": [
+        56,
+        56
+      ],
+      "renderSize": [
+        60,
+        60
+      ],
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "boundaryOverlapPixels": 2
+    }
+  ]
+}

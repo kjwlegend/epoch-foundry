@@ -225,6 +225,15 @@ export function validateAndCompileSimulationContent(
         buildings,
         content.recipes
       );
+    } else if (
+      tutorial.completion.kind === "technology.completed" &&
+      !/^technology\.[a-z0-9]+(?:[.-][a-z0-9]+)*$/.test(
+        tutorial.completion.technologyId
+      )
+    ) {
+      throw new Error(
+        `${tutorial.id}.completion.technologyId is invalid`
+      );
     }
   }
 

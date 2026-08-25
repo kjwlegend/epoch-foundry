@@ -40,4 +40,14 @@ describe("extractor placement notices", () => {
       );
     }
   );
+
+  it("explains how to expand exploration before building in fog", () => {
+    expect(placementErrorNotice("unexplored-area")).toEqual({
+      key: "notice.placement.unexplored-area"
+    });
+    expect(translate("notice.placement.unexplored-area", "zh-CN"))
+      .toMatch(/迷雾|探索/);
+    expect(translate("notice.placement.unexplored-area", "en"))
+      .toMatch(/fog|explored/i);
+  });
 });

@@ -1,11 +1,18 @@
+import {
+  MVP_CIVILIZATION_DEFINITION,
+  TECHNOLOGY_PATH_CATALOG
+} from "@fluxloom/content";
 import type { TechnologyNodeSnapshot } from "@fluxloom/sim";
 import { describe, expect, it } from "vitest";
 import {
   type CurrentResearchSnapshot,
   formatResearchRemainingTicks,
+  projectCivilizationGuidanceTechnologyNodes,
   projectCurrentResearchTracker,
   projectCurrentResearchTrackers
 } from "../src/application/technology/current-research-tracker-model";
+import { parseTechnologyPathAuthority } from
+  "../src/application/technology/technology-path-authority";
 
 describe("current research tracker model", () => {
   it("formats only authoritative remaining ticks", () => {
@@ -115,6 +122,40 @@ describe("current research tracker model", () => {
       [active.technologyId, "researching", "00:40"],
       [queued.technologyId, "queued", "01:30"]
     ]);
+  });
+
+  it("projects only authoritative era-transition anchors for closed-tree guidance", () => {
+    const authority = parseTechnologyPathAuthority(TECHNOLOGY_PATH_CATALOG);
+    const technologyId =
+      MVP_CIVILIZATION_DEFINITION.transition.requiredTechnologyId;
+    const authorityNode = authority.nodes.find(
+      (node) => node.technologyId === technologyId
+    );
+    expect(authorityNode).toBeDefined();
+
+    const nodes = projectCivilizationGuidanceTechnologyNodes({
+      authority,
+      research: {
+        catalogVersion: "technology-research.test",
+        activeTechnologyId: null,
+        queueTechnologyIds: [],
+        completedTechnologyIds: [technologyId],
+        nodes: [technologyNode({
+          technologyId,
+          status: "completed",
+          researchState: "completed"
+        })]
+      }
+    });
+    const node = nodes.find((candidate) => candidate.id === technologyId);
+
+    expect(nodes.length).toBeLessThan(authority.nodes.length);
+    expect(node).toMatchObject({
+      id: technologyId,
+      labelZhCN: authorityNode?.labelZhCN,
+      status: "completed",
+      statusReason: "objective-completed"
+    });
   });
 
   it("fails closed for timing drift and cost drift", () => {

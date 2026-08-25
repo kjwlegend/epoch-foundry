@@ -21,9 +21,15 @@ import type {
   BuildCatalogEntryDefinition,
   BuildCatalogGroupDefinition
 } from "./build-catalog/build-catalog-model";
+import type {
+  AssetId,
+  LocalizationKey
+} from "./catalog/content-definition-model";
 
-export type LocalizationKey = `content.${string}`;
-export type AssetId = `asset.${string}`;
+export type {
+  AssetId,
+  LocalizationKey
+} from "./catalog/content-definition-model";
 
 export interface ItemDefinition {
   readonly id: ItemId;
@@ -113,6 +119,8 @@ export interface BuildingDefinition {
   readonly unlockEraId?: `era.${string}`;
   readonly directional?: boolean;
   readonly rotatable?: boolean;
+  /** Allows the Web build tool to place this building along an orthogonal drag path. */
+  readonly continuousPlacement?: "orthogonal-line";
   readonly buildCost?: readonly ItemStackDefinition[];
   readonly lightingCarrier?: PlaceableLightingCarrierDefinition;
   /** Square reveal radius around this building's anchor. */

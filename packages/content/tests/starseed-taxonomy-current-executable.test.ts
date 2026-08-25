@@ -27,7 +27,7 @@ import {
 } from "../src";
 
 const FINAL_VERSION =
-  "materials.8.3.0-fireseed-frontier-steam-electric-automation-planetary-starseed-fireseed-tech-costs";
+  "materials.8.4.0-fireseed-frontier-steam-electric-automation-planetary-starseed-headquarters-awakening";
 
 describe("Starseed current executable with technology taxonomy v3", () => {
   it("publishes only the exact CURRENT Starseed slice on the bumped tuple", () => {
@@ -47,7 +47,7 @@ describe("Starseed current executable with technology taxonomy v3", () => {
       worldGenerationVersion: 11
     });
     expect(TECHNOLOGY_RESEARCH_CATALOG.version).toBe(
-      "technology-path.current-executable.seven-era-taxonomy-v3-fireseed-cost-progression-speed-effects-v1"
+      "technology-path.current-executable.seven-era-taxonomy-v3-fireseed-cost-progression-speed-effects-outpost-early-v2"
     );
     expect(STARSEED_RESOURCE_NODES).toHaveLength(6);
     expect(STARSEED_ITEMS).toHaveLength(29);

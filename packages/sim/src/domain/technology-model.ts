@@ -119,6 +119,10 @@ export type TechnologyCommand =
       readonly technologyId: TechnologyId;
     }
   | {
+      readonly type: "technology.pause";
+      readonly technologyId: TechnologyId;
+    }
+  | {
       readonly type: "technology.queue";
       readonly technologyId: TechnologyId;
     }
@@ -154,6 +158,7 @@ export type TechnologyResearchNodeState =
 
 export type TechnologyPauseReason =
   | "awaiting-materials"
+  | "player-paused"
   | "player-switched"
   | "simulation-paused"
   | "stockpile-unavailable"
@@ -232,7 +237,7 @@ export type TechnologyEvent =
   | {
       readonly type: "technology.paused";
       readonly technologyId: TechnologyId;
-      readonly reason: "player-switched";
+      readonly reason: "player-paused" | "player-switched";
     }
   | {
       readonly type: "technology.cancelled";

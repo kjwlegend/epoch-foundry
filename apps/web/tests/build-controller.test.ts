@@ -27,7 +27,7 @@ describe("BuildController", () => {
     expect(controller.useTool({ x: -5, y: 0 })).toMatchObject({
       changed: true
     });
-    const extension = controller.extendBelt(
+    const extension = controller.extendContinuousPlacement(
       { x: -5, y: 0 },
       { x: -1, y: 0 }
     );
@@ -41,6 +41,20 @@ describe("BuildController", () => {
         (building) => building.kind === "belt"
       )
     ).toHaveLength(4);
+    expect(
+      simulation
+        .toSave()
+        .progression.tutorialFacts
+        .map((fact) => fact.type)
+    ).toContain("belt.dragged");
+
+    controller.rotateSelection({ x: -2, y: 0 });
+    expect(
+      simulation.toSave().progression.tutorialFacts
+    ).toContainEqual({
+      type: "building.rotated",
+      buildingId: "building.belt"
+    });
   });
 
   it("keeps a locked building selected while the simulation remains placement authority", () => {
@@ -81,7 +95,7 @@ describe("BuildController", () => {
       expect(controller.useTool({ x, y: 5 }).changed).toBe(true);
     }
 
-    const result = controller.extendBelt(
+    const result = controller.extendContinuousPlacement(
       { x: -3, y: 5 },
       { x: 2, y: 5 }
     );
@@ -92,6 +106,42 @@ describe("BuildController", () => {
       message: { key: "notice.placement.insufficient-stock" }
     });
     expect(simulation.getBuilding({ x: -2, y: 5 })).toBeNull();
+  });
+
+  it("drag-places an orthogonal palisade line without turning it into transport", () => {
+    const simulation = new Simulation(
+      9988,
+      contentWithUnlockedFence()
+    );
+    const controller = new BuildController(() => simulation);
+    controller.selectTool(
+      buildingSelection("building.fireseed.palisade-fence")
+    );
+
+    expect(controller.useTool({ x: 2, y: 2 })).toMatchObject({
+      changed: true
+    });
+    expect(controller.isContinuousPlacementSelection()).toBe(true);
+    expect(
+      controller.isContinuousPlacementBuilding({ x: 2, y: 2 })
+    ).toBe(true);
+
+    expect(
+      controller.extendContinuousPlacement(
+        { x: 2, y: 2 },
+        { x: 5, y: 2 }
+      )
+    ).toEqual({
+      lastCell: { x: 5, y: 2 },
+      changed: true,
+      message: { key: "notice.fence.extended" }
+    });
+    const fences = simulation.snapshot().buildings.filter(
+      ({ buildingId }) =>
+        buildingId === "building.fireseed.palisade-fence"
+    );
+    expect(fences).toHaveLength(4);
+    expect(fences.every(({ kind }) => kind === "passive")).toBe(true);
   });
 
   it("projects placement, reorientation, and demolition without mutating the simulation", () => {
@@ -285,7 +335,7 @@ describe("BuildController", () => {
       message: { key: "notice.placement.locked" }
     });
     expect(
-      controller.extendBelt(
+      controller.extendContinuousPlacement(
         { x: 2, y: 2 },
         { x: 5, y: 2 }
       )
@@ -317,4 +367,26 @@ function contentWithLockedBelt(): SimulationContent {
         : unlock
     )
   };
+}
+
+function contentWithUnlockedFence(): SimulationContent {
+  return {
+    ...SIMULATION_CONTENT,
+    buildings: SIMULATION_CONTENT.buildings.map((building) =>
+      building.id === "building.fireseed.palisade-fence"
+        ? withoutBuildCost(building)
+        : building
+    ),
+    initiallyUnlockedContentIds: [
+      ...SIMULATION_CONTENT.initiallyUnlockedContentIds,
+      "building.fireseed.palisade-fence"
+    ]
+  };
+}
+
+function withoutBuildCost(
+  building: SimulationContent["buildings"][number]
+): SimulationContent["buildings"][number] {
+  const { buildCost: _buildCost, ...definition } = building;
+  return definition;
 }

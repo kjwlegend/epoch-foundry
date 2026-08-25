@@ -2,9 +2,9 @@ import {
   validateTechnologyResearchCatalog,
   type TechnologyAuthorityTier,
   type TechnologyBranchId,
-  type TechnologyEraId,
   type TechnologyResearchCatalog
 } from "@fluxloom/sim";
+import { CURRENT_ERA_IDS } from "../catalog/era-registry";
 import type {
   TechnologyCatalogPublication,
   TechnologyPathCatalog,
@@ -20,15 +20,6 @@ import {
 
 const AUTHORITY_SHA256 =
   "914af0f563fe9b3d5d90d4e69c11ced5654112af5c6545c8f2a37b43100be45b";
-const ERA_IDS = [
-  "era.fireseed",
-  "era.frontier",
-  "era.steam",
-  "era.electric",
-  "era.automation",
-  "era.planetary",
-  "era.starseed"
-] as const satisfies readonly TechnologyEraId[];
 const BRANCH_IDS = [
   "gathering",
   "construction",
@@ -108,7 +99,8 @@ export function validateTechnologyPathCatalog(
     throw new Error("Technology path authority header is invalid");
   }
   if (
-    JSON.stringify(value.deterministicOrder.era) !== JSON.stringify(ERA_IDS) ||
+    JSON.stringify(value.deterministicOrder.era) !==
+      JSON.stringify(CURRENT_ERA_IDS) ||
     JSON.stringify(value.deterministicOrder.branch) !==
       JSON.stringify(isTaxonomyV3 ? TECHNOLOGY_BRANCH_IDS_V3 : BRANCH_IDS)
   ) {
@@ -278,7 +270,8 @@ function assertCurrentExecutable(
       ({ id }) => id === "technology.fireseed.build.03-timber-structure"
     );
     if (
-      JSON.stringify(basic?.grants.buildingIds) !== "[]" ||
+      JSON.stringify(basic?.grants.buildingIds) !==
+        JSON.stringify(["building.fireseed.scouting-outpost"]) ||
       JSON.stringify(basic?.grants.projectIds) !==
         JSON.stringify(["construction-project.headquarters.fireseed-awakening"]) ||
       JSON.stringify(build02?.grants.buildingIds) !==
@@ -291,7 +284,6 @@ function assertCurrentExecutable(
         JSON.stringify([
           "building.fireseed.campfire",
           "building.fireseed.palisade-fence",
-          "building.fireseed.scouting-outpost",
           "building.fireseed.torch",
           "building.logistics.four-phase-splitter"
         ])
@@ -336,7 +328,7 @@ function assertTaxonomyV3(nodes: readonly TechnologyPathNode[]): void {
       throw new Error("Technology taxonomy branch counts are invalid");
     }
   }
-  for (const eraId of ERA_IDS) {
+  for (const eraId of CURRENT_ERA_IDS) {
     const eraNodes = nodes.filter((node) => node.eraId === eraId);
     if (eraNodes.length !== (eraId === "era.fireseed" ? 21 : 28)) {
       throw new Error("Technology taxonomy era counts are invalid");

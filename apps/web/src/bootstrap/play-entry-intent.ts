@@ -4,7 +4,7 @@
  * and commits the URL intent after the runtime reports success.
  */
 export type PlayEntryIntent = {
-  readonly kind: "new";
+  readonly kind: "new" | "continue";
 };
 
 export const NEW_PLAY_SLOT_NAME = "New Workshop";
@@ -27,7 +27,10 @@ export function readPlayEntryIntent(
     return null;
   }
   const params = new URLSearchParams(location.search ?? "");
-  return params.get("intent") === "new" ? { kind: "new" } : null;
+  const intent = params.get("intent");
+  return intent === "new" || intent === "continue"
+    ? { kind: intent }
+    : null;
 }
 
 /**

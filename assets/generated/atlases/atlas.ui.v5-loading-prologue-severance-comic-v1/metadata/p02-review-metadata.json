@@ -1,0 +1,50 @@
+{
+  "altTextKey": "ui.loadingPrologue.severance.p02.alt",
+  "altTextZh": "跨星文明网络大部分已经暗下，仅余少数节点与连接发出微弱余辉。",
+  "cardId": "P02",
+  "cleanAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p02.clean",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p02-severance-clean-1920x1080.png",
+    "sha256": "0b5929db2c315ea0cb6abe8c6e0f5ec901b68fe521272902ad7ce076c82b1543"
+  },
+  "compositionIntent": "断链冷灰；节点与供应链逐一熄灭，没有战争或敌人。",
+  "englishComposite": {
+    "status": "unavailable-awaiting-approved-localization"
+  },
+  "narrationKey": "ui.loadingPrologue.severance.p02.narration",
+  "narrationSafeRectPx": [
+    120,
+    720,
+    1800,
+    960
+  ],
+  "narrationTextZhCN": "也记得它们一座一座，从星图上熄灭。",
+  "order": 2,
+  "pixelSize": [
+    1920,
+    1080
+  ],
+  "reviewCopy": {
+    "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p02-severance-review-zh-cn-1920x1080.png",
+    "sha256": "d2267ab94797c48b2e6e38fefb35d7d4329ef72f6453f4255c6d52edf58de519"
+  },
+  "runtimeAccessibility": {
+    "domTextRequired": true,
+    "imageTextMustNotBeSoleAccessibleSource": true
+  },
+  "source": {
+    "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p02-severance-original.png",
+    "sha256": "bd3d92cb722c8827001927e25df919b220a10c56e2da1a415bbcf502d194ae43",
+    "sourceImageId": "exec-d48fbc6c-a0ba-4c97-bde1-8c8d76013c3e"
+  },
+  "typography": {
+    "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+    "generatedBy": "deterministic-local-layout",
+    "notImageGenText": true
+  },
+  "zhCompositeAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p02.zh-cn",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p02-severance-zh-cn-1920x1080.png",
+    "sha256": "d2267ab94797c48b2e6e38fefb35d7d4329ef72f6453f4255c6d52edf58de519"
+  }
+}

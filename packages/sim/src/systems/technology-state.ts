@@ -22,7 +22,6 @@ export function createTechnologyResearchState(
 ): TechnologyResearchState {
   const catalog = validateTechnologyResearchCatalog(catalogValue);
   const completed = [...(options.completedTechnologyIds ?? [])].sort(compareAscii);
-  const completedSet = new Set(completed);
   const byId = new Map(catalog.definitions.map((definition) => [definition.id, definition]));
   const contributions = completed.map((technologyId) => {
     const definition = byId.get(technologyId);
@@ -34,12 +33,9 @@ export function createTechnologyResearchState(
       items: Object.freeze(definition.materialCosts.map((stack) => ({ ...stack })))
     });
   });
-  const selectedTechnologyId = completedSet.has(catalog.initialSelectedTechnologyId)
-    ? null
-    : catalog.initialSelectedTechnologyId;
   return validateTechnologyResearchState(
     {
-      selectedTechnologyId,
+      selectedTechnologyId: null,
       contributions,
       completedTechnologyIds: completed,
       acceptedDeliveryIds: [],

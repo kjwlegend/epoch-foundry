@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { CONTENT_CATALOG, MVP_SCENARIO } from "../src";
+import { Simulation } from "@fluxloom/sim";
+import {
+  CONTENT_CATALOG,
+  MVP_SCENARIO,
+  MVP_SIMULATION_CIVILIZATION_BRIDGE_OPTIONS,
+  MVP_SIMULATION_CONTENT
+} from "../src";
 
 describe("Fireseed fog and perimeter Content", () => {
   it("publishes a combat catalog category without restoring Fireseed combat technology", () => {
@@ -25,9 +31,10 @@ describe("Fireseed fog and perimeter Content", () => {
 
     expect(outpost).toMatchObject({
       assetSetId: "asset.building.fireseed.scouting-outpost",
+      unlockTechnologyId: "technology.fireseed.basic-construction",
       footprint: [{ right: 0, back: 0 }],
       behavior: "passive.infrastructure",
-      explorationRevealRadiusCells: 2,
+      explorationRevealRadiusCells: 5,
       buildCost: [
         { itemId: "item.wood-plank", amount: 6 },
         { itemId: "item.fireseed.fiber-grass", amount: 4 }
@@ -37,9 +44,38 @@ describe("Fireseed fog and perimeter Content", () => {
       assetSetId: "asset.building.fireseed.palisade-fence",
       footprint: [{ right: 0, back: 0 }],
       behavior: "passive.infrastructure",
+      continuousPlacement: "orthogonal-line",
       buildCost: [{ itemId: "item.wood", amount: 2 }]
     });
     expect(MVP_SCENARIO.version).toBe(9);
+  });
+
+  it("rejects placement whose footprint is still covered by fog", () => {
+    const simulation = new Simulation(
+      9988,
+      MVP_SIMULATION_CONTENT,
+      MVP_SIMULATION_CIVILIZATION_BRIDGE_OPTIONS
+    );
+
+    expect(simulation.checkBuildingPlacement(
+      "building.belt",
+      { x: 11, y: 0 },
+      1
+    )).toEqual({
+      ok: false,
+      reason: "unexplored-area",
+      details: { position: { x: 11, y: 0 } }
+    });
+    expect(simulation.placeBuilding(
+      "building.belt",
+      { x: 11, y: 0 },
+      1
+    )).toEqual({
+      ok: false,
+      reason: "unexplored-area",
+      details: { position: { x: 11, y: 0 } }
+    });
+    expect(simulation.getBuilding({ x: 11, y: 0 })).toBeNull();
   });
 });
 

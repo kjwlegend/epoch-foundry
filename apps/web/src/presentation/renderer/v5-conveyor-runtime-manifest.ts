@@ -67,7 +67,7 @@ export async function loadV5ConveyorRuntimeAssets(
   const manifestUrl = options.manifestUrl ?? V5_CONVEYOR_RUNTIME_MANIFEST_URL;
   const fetchImpl = options.fetchImpl ?? fetch;
   const density = options.density ?? preferredDensity();
-  const response = await fetchImpl(manifestUrl, { cache: "no-store" });
+  const response = await fetchImpl(manifestUrl, { cache: "default" });
   if (!response.ok) {
     throw new Error(`conveyor manifest request returned ${response.status}`);
   }
@@ -219,7 +219,7 @@ async function loadSvgTexture(
 ): Promise<Texture> {
   const assetUrl = resolveV5RuntimeAssetUrl(file, manifestUrl);
   const response = await fetchImpl(assetUrl, {
-    cache: "no-store"
+    cache: "default"
   });
   if (!response.ok) {
     throw new Error(`conveyor SVG request returned ${response.status}: ${file}`);
@@ -237,7 +237,9 @@ async function loadSvgTexture(
     // The public .svg suffix is intentional: Pixi chooses its SVG texture
     // decoder from the real URL. A hash-verified Blob URL has no extension and
     // would incorrectly bypass that decoder.
-    return await Assets.load<Texture>({ src: assetUrl, parser: "svg" });
+    const texture = await Assets.load<Texture>({ src: assetUrl, parser: "svg" });
+    texture.source.label = assetUrl;
+    return texture;
   } catch (error) {
     throw new Error(`conveyor SVG load failed: ${file}`, { cause: error });
   }

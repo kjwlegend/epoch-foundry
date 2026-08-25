@@ -1,0 +1,50 @@
+{
+  "altTextKey": "ui.loadingPrologue.severance.p04.alt",
+  "altTextZh": "一艘装载档案舱与琥珀色火种核心的播种舰，从安静的轨道构造环驶向群星。",
+  "cardId": "P04",
+  "cleanAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p04.clean",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p04-seedship-launch-clean-1920x1080.png",
+    "sha256": "161f614cd67e1d269802a40291a1ceb5f552cfe1d1cbb9031a0df42616bacf7a"
+  },
+  "compositionIntent": "星种是有计划的文明播种舰，不是逃生舱、导弹或坠毁载具。",
+  "englishComposite": {
+    "status": "unavailable-awaiting-approved-localization"
+  },
+  "narrationKey": "ui.loadingPrologue.severance.p04.narration",
+  "narrationSafeRectPx": [
+    120,
+    720,
+    1800,
+    960
+  ],
+  "narrationTextZhCN": "文明没有选择逃亡，而是选择再次开始。",
+  "order": 4,
+  "pixelSize": [
+    1920,
+    1080
+  ],
+  "reviewCopy": {
+    "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p04-seedship-launch-review-zh-cn-1920x1080.png",
+    "sha256": "77cd1e3ae50391fcc8d68353cc49f540b91365779adf81e5e23a38c254272434"
+  },
+  "runtimeAccessibility": {
+    "domTextRequired": true,
+    "imageTextMustNotBeSoleAccessibleSource": true
+  },
+  "source": {
+    "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p04-seedship-launch-original.png",
+    "sha256": "100802173d7074cde18d1afe1ceeed1bce3f407467d85795788e3a747459af80",
+    "sourceImageId": "exec-5fa45fea-8b01-4369-ae95-b7e4da387c92"
+  },
+  "typography": {
+    "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+    "generatedBy": "deterministic-local-layout",
+    "notImageGenText": true
+  },
+  "zhCompositeAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p04.zh-cn",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p04-seedship-launch-zh-cn-1920x1080.png",
+    "sha256": "77cd1e3ae50391fcc8d68353cc49f540b91365779adf81e5e23a38c254272434"
+  }
+}

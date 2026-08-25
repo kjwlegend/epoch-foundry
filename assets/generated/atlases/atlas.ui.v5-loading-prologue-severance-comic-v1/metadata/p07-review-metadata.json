@@ -1,0 +1,50 @@
+{
+  "altTextKey": "ui.loadingPrologue.severance.p07.alt",
+  "altTextZh": "自然矿石经过早期采集装置、短传送带与陶石加工炉，成为第一批规整材料。",
+  "cardId": "P07",
+  "cleanAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p07.clean",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p07-first-production-line-clean-1920x1080.png",
+    "sha256": "26a3f46c265cb36bc4d9891c4e99756adb25c857125e8737267f129956db1f0c"
+  },
+  "compositionIntent": "自然资源、采集、连续运输与第一份加工材料形成真实因果链。",
+  "englishComposite": {
+    "status": "unavailable-awaiting-approved-localization"
+  },
+  "narrationKey": "ui.loadingPrologue.severance.p07.narration",
+  "narrationSafeRectPx": [
+    120,
+    720,
+    1800,
+    960
+  ],
+  "narrationTextZhCN": "我知道如何制造星舰，但必须先取得第一块材料。",
+  "order": 7,
+  "pixelSize": [
+    1920,
+    1080
+  ],
+  "reviewCopy": {
+    "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p07-first-production-line-review-zh-cn-1920x1080.png",
+    "sha256": "c9526a0f345b31f4474162b435b72ab17548e21159bcf84b79516c398f84400a"
+  },
+  "runtimeAccessibility": {
+    "domTextRequired": true,
+    "imageTextMustNotBeSoleAccessibleSource": true
+  },
+  "source": {
+    "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p07-first-production-line-original.png",
+    "sha256": "e501401906ae45d99c27eb26e9c3a5c53564a0a15416accb5e78f6c1a147494b",
+    "sourceImageId": "exec-2fd08632-b2da-43b7-9c4c-cbc98040651b"
+  },
+  "typography": {
+    "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+    "generatedBy": "deterministic-local-layout",
+    "notImageGenText": true
+  },
+  "zhCompositeAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p07.zh-cn",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p07-first-production-line-zh-cn-1920x1080.png",
+    "sha256": "c9526a0f345b31f4474162b435b72ab17548e21159bcf84b79516c398f84400a"
+  }
+}

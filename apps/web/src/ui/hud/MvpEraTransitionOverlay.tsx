@@ -30,11 +30,16 @@ export function MvpEraTransitionOverlay({
           from: t(eraLabelKey(presentation.fromEraId)),
           to: t(eraLabelKey(presentation.toEraId))
         });
+  const fromEra = t(eraLabelKey(presentation.fromEraId));
+  const toEra = t(eraLabelKey(presentation.toEraId));
 
   return (
-    <div
+    <section
       class={`mvp-era-transition-overlay is-${presentation.mode}`}
-      role="status"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="mvp-era-transition-title"
+      aria-describedby="mvp-era-transition-description"
       aria-live="polite"
       data-testid="mvp-era-transition"
       data-transition-mode={presentation.mode}
@@ -43,21 +48,28 @@ export function MvpEraTransitionOverlay({
       data-active-era-id={terminal?.activeEraId ?? undefined}
       data-reason-code={terminal?.reasonCode ?? undefined}
     >
-      <div class="mvp-era-transition-copy">
-        <p class="eyebrow">{t("ui.mvp.transition.eyebrow")}</p>
-        <strong>{title}</strong>
-        <p>{copy}</p>
+      <div class="mvp-era-transition-stage" aria-hidden="true">
+        <span class="mvp-era-transition-era is-origin">{fromEra}</span>
+        <span class="mvp-era-transition-core">✣</span>
+        <span class="mvp-era-transition-era is-destination">{toEra}</span>
       </div>
-      {presentation.canSkip && onSkip && (
-        <button
-          type="button"
-          class="mvp-era-transition-skip"
-          onClick={onSkip}
-        >
-          {t("ui.mvp.transition.skip")}
-        </button>
-      )}
-    </div>
+      <div class="mvp-era-transition-panel">
+        <div class="mvp-era-transition-copy">
+          <p class="eyebrow">{t("ui.mvp.transition.eyebrow")}</p>
+          <h2 id="mvp-era-transition-title">{title}</h2>
+          <p id="mvp-era-transition-description">{copy}</p>
+        </div>
+        {presentation.canSkip && onSkip && (
+          <button
+            type="button"
+            class="mvp-era-transition-skip"
+            onClick={onSkip}
+          >
+            {t("ui.mvp.transition.skip")}
+          </button>
+        )}
+      </div>
+    </section>
   );
 }
 

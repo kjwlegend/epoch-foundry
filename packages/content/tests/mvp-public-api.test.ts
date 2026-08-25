@@ -10,6 +10,7 @@ import {
   MVP_SIMULATION_CIVILIZATION_BRIDGE_OPTIONS,
   MVP_SIMULATION_CONTENT,
   MVP_TECHNOLOGY,
+  FIRESEED_CURRENT_TECHNOLOGY_IDS,
   SIMULATION_CONTENT,
   validateMvpCivilizationComposition,
   validateMvpContentAndScenario
@@ -25,7 +26,14 @@ describe("MVP civilization Content public API", () => {
     ]);
     expect(MVP_CIVILIZATION_DEFINITION.headquarters.project).toMatchObject({
       targetId: "supply-target.headquarters.mvp-core-01",
-      cost: [{ itemId: "item.wood-plank", amount: 4 }],
+      cost: [
+        { itemId: "item.wood", amount: 1_000 },
+        { itemId: "item.fireseed.fiber-grass", amount: 1_000 },
+        { itemId: "item.fireseed.river-clay", amount: 1_000 },
+        { itemId: "item.fireseed.flint", amount: 1_000 },
+        { itemId: "item.fireseed.moss-gel", amount: 1_000 },
+        { itemId: "item.fireseed.salt-crystal", amount: 1_000 }
+      ],
       completionTicks: 60
     });
     expect(MVP_CIVILIZATION_DEFINITION.settlement.project).toMatchObject({
@@ -41,7 +49,14 @@ describe("MVP civilization Content public API", () => {
       qualificationTicks: 200,
       graceTicks: 80
     });
-    expect(MVP_FRONTIER_FACTS).toHaveLength(4);
+    expect(MVP_CIVILIZATION_DEFINITION.transition.requiredTechnologyIds)
+      .toEqual(FIRESEED_CURRENT_TECHNOLOGY_IDS);
+    expect(MVP_FRONTIER_FACTS).toEqual(
+      FIRESEED_CURRENT_TECHNOLOGY_IDS.map((technologyId) => ({
+        kind: "technology.completed",
+        technologyId
+      }))
+    );
     expect(MVP_FRONTIER_ERA_METADATA.requiresPlayerConfirmation).toBe(true);
     expect(MVP_DECLARED_STABLE_IDS).toContain(
       "capability.frontier.outpost-operations"

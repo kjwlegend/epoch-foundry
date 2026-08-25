@@ -31,6 +31,7 @@ import type { RuntimeCivilizationView } from "../../application/runtime-view";
 import { InspectionLocatorBar } from "./InspectionLocatorBar";
 import { LocalFlowDiagnostic } from "./LocalFlowDiagnostic";
 import { SplitterFlowDiagnostic } from "./SplitterFlowDiagnostic";
+import { formatResourceQuantity } from "../format-resource-quantity";
 import type {
   SplitterFlowDiagnostic as SplitterFlowDiagnosticModel
 } from "../../application/inspection/splitter-flow-model";
@@ -396,7 +397,7 @@ export function BuildingInspector({
             >
               <MaterialGlyph itemId={recipeInput.itemId} />
               <strong>
-                {itemName(recipeInput.itemId, locale)} ×{recipeInput.amount}
+                {itemName(recipeInput.itemId, locale)} ×{formatResourceQuantity(recipeInput.amount)}
               </strong>
               <span>→</span>
               <em>
@@ -407,7 +408,7 @@ export function BuildingInspector({
               <span>→</span>
               <MaterialGlyph itemId={recipeOutput.itemId} />
               <strong>
-                {itemName(recipeOutput.itemId, locale)} ×{recipeOutput.amount}
+                {itemName(recipeOutput.itemId, locale)} ×{formatResourceQuantity(recipeOutput.amount)}
               </strong>
             </div>
           )}
@@ -607,10 +608,10 @@ function HeadquartersFacts({
             <dt>{itemName(balance.itemId, locale)}</dt>
             <dd data-stockpile-item-id={balance.itemId}>
               {t("ui.inspector.stockpile-balance", {
-                available: balance.available,
-                reserved: balance.reserved,
-                onHand: balance.onHand,
-                delivered: balance.cumulativeDelivered
+                available: formatResourceQuantity(balance.available),
+                reserved: formatResourceQuantity(balance.reserved),
+                onHand: formatResourceQuantity(balance.onHand),
+                delivered: formatResourceQuantity(balance.cumulativeDelivered)
               })}
             </dd>
           </Fragment>
@@ -802,7 +803,9 @@ function stackSummary(
   return stacks.length === 0
     ? "—"
     : stacks
-        .map((stack) => `${civilizationItemLabel(stack.itemId, t)} ×${stack.amount}`)
+        .map((stack) =>
+          `${civilizationItemLabel(stack.itemId, t)} ×${formatResourceQuantity(stack.amount)}`
+        )
         .join(" · ");
 }
 

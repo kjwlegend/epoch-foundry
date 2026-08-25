@@ -6,21 +6,72 @@ import {
 import { ADVANCED_ERA_CONTENT_MESSAGES } from "./advanced-era-content-messages";
 import { FRONTIER_CONTENT_MESSAGES } from "./frontier-content-messages";
 
-const materialTutorialZh = Object.fromEntries(
-  [
-    ["choose-extractor", "选择采集器，并辨认不同轮廓的资源点。"],
-    ["place-extractor", "在木材或铁矿资源点上放置采集器。"],
-    ["deliver-wood", "用运输轨把木材送入研究核心。"],
-    ["research-wood", "持续交付 6 个木材，完成第一项材料科技。"],
-    ["explore", "向外扩张，寻找铜矿、煤层与金矿。"]
-  ].flatMap(([id, instruction]) => [
-    [`content.tutorial.material.${id}.instruction`, instruction],
-    [`content.tutorial.material.${id}.hint-1`, "先观察资源图案和功能名称。"],
-    [`content.tutorial.material.${id}.hint-2`, "采集器必须直接放在资源点上。"],
-    [`content.tutorial.material.${id}.hint-3`, "运输轨箭头需要连续朝向研究核心。"],
-    [`content.tutorial.material.${id}.hint-4`, "检查最近的机器，修正断路或堵塞。"]
-  ])
-);
+const materialTutorialIds = [
+  "open-build-catalog",
+  "choose-extractor",
+  "place-extractor",
+  "place-belt",
+  "drag-belt",
+  "rotate-building",
+  "deliver-wood",
+  "open-assets",
+  "open-technology",
+  "research-wood",
+  "explore"
+] as const;
+
+const materialTutorialZh: Readonly<Record<string, string>> = {
+  ...Object.fromEntries(materialTutorialIds.flatMap((id) => [
+    [`content.tutorial.material.${id}.hint-1`, "按当前步骤完成一次真实操作即可继续。"],
+    [`content.tutorial.material.${id}.hint-2`, "观察高亮按钮、格位预览和状态提示。"],
+    [`content.tutorial.material.${id}.hint-3`, "如果线路没有运行，检查建筑方向和相邻连接。"],
+    [`content.tutorial.material.${id}.hint-4`, "打开检查工具，确认最近建筑或资源点的状态。"]
+  ])),
+  "content.tutorial.material.open-build-catalog.instruction":
+    "把资源采集后送回大本营。先按 B 打开建造目录。",
+  "content.tutorial.material.open-build-catalog.hint-1":
+    "主操作栏左侧的锤子按钮也能打开建造目录。",
+  "content.tutorial.material.choose-extractor.instruction":
+    "选择基础采集器，准备建立第一处采集点。",
+  "content.tutorial.material.choose-extractor.hint-1":
+    "在采集分类中选择基础采集器。",
+  "content.tutorial.material.place-extractor.instruction":
+    "把基础采集器放在一个已发现的资源点上。",
+  "content.tutorial.material.place-extractor.hint-1":
+    "采集器必须覆盖资源点，绿色预览表示可以放置。",
+  "content.tutorial.material.place-belt.instruction":
+    "打开建造目录，进入“物流”分类选择运输轨（传送带），在采集器出口旁放下第一段；也可以直接按 1 快速选择。",
+  "content.tutorial.material.place-belt.hint-1":
+    "目录路径是“物流 → 运输”；数字键 1 会直接选择运输轨，箭头表示物资移动方向。",
+  "content.tutorial.material.drag-belt.instruction":
+    "按住并拖动运输轨，快速铺出连续线路。",
+  "content.tutorial.material.drag-belt.hint-1":
+    "从已有运输轨开始拖向大本营，线路会连续延伸。",
+  "content.tutorial.material.rotate-building.instruction":
+    "选中运输轨，按 R 调整箭头方向。采集器也可用 R 旋转。",
+  "content.tutorial.material.rotate-building.hint-1":
+    "让采集器出口和运输轨箭头朝向下一格。",
+  "content.tutorial.material.deliver-wood.instruction":
+    "让运输轨连续指向大本营，送达第一份木材。",
+  "content.tutorial.material.deliver-wood.hint-1":
+    "如果木材停住，检查每一段运输轨的箭头和出口。",
+  "content.tutorial.material.open-assets.instruction":
+    "按 A 打开文明物资库，查看库存、产线与资源状态。",
+  "content.tutorial.material.open-assets.hint-1":
+    "文明物资库会区分库存、预留和累计交付。",
+  "content.tutorial.material.open-technology.instruction":
+    "按 T 打开科技树，查看火种时代的研究路线。",
+  "content.tutorial.material.open-technology.hint-1":
+    "科技需要大本营库存中的真实物资和研究时间。",
+  "content.tutorial.material.research-wood.instruction":
+    "选择并完成第一项科技：生境辨识。",
+  "content.tutorial.material.research-wood.hint-1":
+    "先选择生境辨识；缺少的木材和纤维草会从大本营库存预留。",
+  "content.tutorial.material.research-wood.hint-2":
+    "研究只在模拟运行时推进，暂停游戏也会暂停研究。",
+  "content.tutorial.material.explore.instruction":
+    "第一条补给线已经建立，继续探索并扩张你的工厂。"
+};
 
 export const CONTENT_MESSAGES_ZH_CN: Readonly<
   Record<string, string>

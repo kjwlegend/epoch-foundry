@@ -1,0 +1,50 @@
+{
+  "altTextKey": "ui.loadingPrologue.severance.p03.alt",
+  "altTextZh": "完整工程蓝图陈列在档案室，窗外的矿井、工厂和运输设施却全部沉默。",
+  "cardId": "P03",
+  "cleanAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p03.clean",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p03-blueprints-silent-industry-clean-1920x1080.png",
+    "sha256": "5cbdc8e210fc3542792ed7291c1c6fafc043e93f796a4da4fcf00aede79bba7a"
+  },
+  "compositionIntent": "档案与蓝图完整，工业系统静止。",
+  "englishComposite": {
+    "status": "unavailable-awaiting-approved-localization"
+  },
+  "narrationKey": "ui.loadingPrologue.severance.p03.narration",
+  "narrationSafeRectPx": [
+    120,
+    720,
+    1800,
+    960
+  ],
+  "narrationTextZhCN": "知识没有消失。消失的是把蓝图变成现实的能力。",
+  "order": 3,
+  "pixelSize": [
+    1920,
+    1080
+  ],
+  "reviewCopy": {
+    "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p03-blueprints-silent-industry-review-zh-cn-1920x1080.png",
+    "sha256": "b52f751ce068465cb9f03cbb3d82e902b328a17cd93bc67d25ca072cbf9799c1"
+  },
+  "runtimeAccessibility": {
+    "domTextRequired": true,
+    "imageTextMustNotBeSoleAccessibleSource": true
+  },
+  "source": {
+    "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p03-blueprints-silent-industry-original.png",
+    "sha256": "37f38e36a43c50e407446c4369bf41aa019da71f037143101590bdb7d8f055da",
+    "sourceImageId": "exec-d6a72e5d-a2d3-4123-be01-cbce6e83f077"
+  },
+  "typography": {
+    "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+    "generatedBy": "deterministic-local-layout",
+    "notImageGenText": true
+  },
+  "zhCompositeAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p03.zh-cn",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p03-blueprints-silent-industry-zh-cn-1920x1080.png",
+    "sha256": "b52f751ce068465cb9f03cbb3d82e902b328a17cd93bc67d25ca072cbf9799c1"
+  }
+}

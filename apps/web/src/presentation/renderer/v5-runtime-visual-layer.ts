@@ -7,6 +7,9 @@ import {
   type ResourceNodeSnapshot,
   type SimulationWorldSnapshot
 } from "@fluxloom/sim";
+import type {
+  RuntimeEraId
+} from "../../application/civilization/era-id";
 import { Container, Sprite } from "pixi.js";
 import { CELL_SIZE } from "../camera/world-camera";
 import type {
@@ -23,6 +26,20 @@ import {
   buildingSpatialRenderModel,
   type BuildingRenderCatalog
 } from "./building-spatial-render-model";
+import { SpritePool } from "./sprite-pool";
+import {
+  PALISADE_FENCE_BUILDING_ID
+} from "./palisade-fence-topology";
+import type {
+  BuildPreview
+} from "../../application/controllers/build-tool-model";
+import type {
+  V5PalisadeFenceRuntimeAssetSet
+} from "./v5-palisade-fence-runtime-manifest";
+import {
+  resolveHeadquartersEraVisual,
+  type HeadquartersEraVisualResolution
+} from "./headquarters-era-visual";
 
 const OUTPOST_SETTLEMENT_ID = "settlement.mvp.outpost-01";
 const OUTPOST_STAGE_ID = "settlement-stage.outpost";
@@ -34,11 +51,18 @@ export class V5RuntimeVisualLayer {
   readonly shadowContainer = new Container();
   readonly identityContainer = new Container();
   readonly emissiveContainer = new Container();
+  readonly placementPreviewContainer = new Container();
   private lastOutpostIdentity: V5OutpostIdentity | null = null;
+  private lastHeadquartersVisualResolution = resolveHeadquartersEraVisual(
+    null,
+    new Map()
+  );
+  private readonly sprites = new SpritePool();
 
   constructor(
     private readonly assetSet: V5RuntimeVisualAssetSet,
     private readonly conveyorAssets: V5ConveyorRuntimeAssetSet | null,
+    private readonly palisadeFenceAssets: V5PalisadeFenceRuntimeAssetSet,
     private readonly currentPlayerVisuals: CurrentPlayerVisualAssets,
     private readonly catalog: BuildingRenderCatalog
   ) {
@@ -46,6 +70,7 @@ export class V5RuntimeVisualLayer {
     this.routeContainer.label = "v5-ground-routes";
     this.identityContainer.label = "v5-identity-body";
     this.emissiveContainer.label = "v5-emissive-mask";
+    this.placementPreviewContainer.label = "v5-building-placement-ghost";
   }
 
   drawGround(
@@ -54,8 +79,7 @@ export class V5RuntimeVisualLayer {
     resourceNodes: readonly ResourceNodeSnapshot[],
     topology: ReadonlyMap<string, BeltTopologySegment>
   ): void {
-    clearContainer(this.groundContainer);
-    clearContainer(this.routeContainer);
+    this.clearGround();
     const coverage = expand(visible, 1);
     for (let y = coverage.minY; y <= coverage.maxY; y += 1) {
       for (let x = coverage.minX; x <= coverage.maxX; x += 1) {
@@ -66,7 +90,7 @@ export class V5RuntimeVisualLayer {
           "surface"
         );
         this.groundContainer.addChild(
-          spriteFor(asset, { x, y }, 1, 0)
+          spriteFor(this.sprites, asset, { x, y }, 1, 0)
         );
       }
     }
@@ -88,34 +112,41 @@ export class V5RuntimeVisualLayer {
           "surface"
         );
         this.routeContainer.addChild(
-          spriteFor(asset, position, 0.92, directionAngle(road.direction))
+          spriteFor(this.sprites, asset, position, 0.92, directionAngle(road.direction))
         );
       }
     }
   }
 
+  clearGround(): void {
+    clearContainer(this.groundContainer, this.sprites);
+    clearContainer(this.routeContainer, this.sprites);
+  }
+
   drawStructures(
     buildings: readonly BuildingSnapshot[],
-    visualVariant: "A" | "B",
+    headquartersEraId: RuntimeEraId | null,
     resourceNodes: readonly ResourceNodeSnapshot[],
     topology: ReadonlyMap<string, BeltTopologySegment>,
     civilizationSnapshot: CivilizationSnapshot | null = null
   ): void {
-    clearContainer(this.shadowContainer);
-    clearContainer(this.identityContainer);
-    clearContainer(this.emissiveContainer);
+    clearContainer(this.shadowContainer, this.sprites);
+    clearContainer(this.identityContainer, this.sprites);
+    clearContainer(this.emissiveContainer, this.sprites);
     for (const node of resourceNodes) {
       const visual = this.currentPlayerVisuals.resourceNodes.get(node.resourceNodeId);
       if (!visual) {
         throw new Error(`current player visual registry lacks resource node ${node.resourceNodeId}`);
       }
       const nodeIdentity = resourceNodeIdentityFor(
+        this.sprites,
         visual.body,
         node.resourceNodeId,
         node.position,
         RESOURCE_NODE_IDENTITY_VISUAL_SCALE
       );
       const nodeShadow = resourceNodeIdentityFor(
+        this.sprites,
         visual.contactShadow,
         node.resourceNodeId,
         node.position,
@@ -137,6 +168,7 @@ export class V5RuntimeVisualLayer {
         if (!body) continue;
         this.identityContainer.addChild(
           spriteFor(
+            this.sprites,
             body,
             building.position,
             1,
@@ -145,6 +177,12 @@ export class V5RuntimeVisualLayer {
         );
         continue;
       }
+      // The connected SVG family is the sole world and placement identity for
+      // fences. The older raster remains catalog-only.
+      if (building.buildingId === PALISADE_FENCE_BUILDING_ID) continue;
+      // HQ identity is era-aware and is drawn once below from the authoritative
+      // civilization visual variant, even if a snapshot happens to include it.
+      if (building.buildingId === "building.hub") continue;
       const identity = this.currentPlayerVisuals.buildingsById.get(building.buildingId);
       if (!identity) {
         throw new Error(`current player visual registry lacks building ${building.buildingId}`);
@@ -157,8 +195,9 @@ export class V5RuntimeVisualLayer {
         building.buildingId,
         identity.body.logicalSize
       );
-      const body = spriteFor(identity.body, center, 1, angle, visualScale);
+      const body = spriteFor(this.sprites, identity.body, center, 1, angle, visualScale);
       const shadow = spriteFor(
+        this.sprites,
         identity.contactShadow,
         center,
         1,
@@ -171,6 +210,7 @@ export class V5RuntimeVisualLayer {
       this.identityContainer.addChild(body);
       if (identity.emissive) {
         const emissive = spriteFor(
+          this.sprites,
           identity.emissive,
           center,
           1,
@@ -182,7 +222,7 @@ export class V5RuntimeVisualLayer {
       }
     }
     this.drawOutpost(civilizationSnapshot);
-    this.drawHeadquarters(buildings);
+    this.drawHeadquarters(headquartersEraId);
     this.lastOutpostIdentity = outpostIdentity(civilizationSnapshot);
   }
 
@@ -195,26 +235,121 @@ export class V5RuntimeVisualLayer {
     );
   }
 
-  drawHeadquarters(buildings: readonly BuildingSnapshot[]): void {
-    if (buildings.some(({ buildingId }) => buildingId === "building.hub")) return;
-    const identity = this.currentPlayerVisuals.buildingsById.get("building.hub");
-    if (!identity) throw new Error("current player visual registry lacks building building.hub");
-    const body = spriteFor(identity.body, HUB_POSITION, 1, 0);
-    const shadow = spriteFor(identity.contactShadow, HUB_POSITION, 1, 0);
-    body.label = "v5-building-building.hub-body";
-    shadow.label = "v5-building-building.hub-contact-shadow";
+  drawHeadquarters(headquartersEraId: RuntimeEraId | null): void {
+    const resolution = resolveHeadquartersEraVisual(
+      headquartersEraId,
+      this.currentPlayerVisuals.headquartersByEraId
+    );
+    this.lastHeadquartersVisualResolution = resolution;
+    const { visual: identity } = resolution;
+    if (!identity) return;
+    const body = spriteFor(this.sprites, identity.body, HUB_POSITION, 1, 0);
+    const shadow = spriteFor(this.sprites, identity.contactShadow, HUB_POSITION, 1, 0);
+    const labelSuffix = resolution.resolvedEraId;
+    body.label = `v5-building-building.hub-${labelSuffix}-body`;
+    shadow.label = `v5-building-building.hub-${labelSuffix}-contact-shadow`;
     this.shadowContainer.addChild(shadow);
     this.identityContainer.addChild(body);
     if (identity.emissive) {
-      const emissive = spriteFor(identity.emissive, HUB_POSITION, 1, 0);
-      emissive.label = "v5-building-building.hub-emissive";
+      const emissive = spriteFor(this.sprites, identity.emissive, HUB_POSITION, 1, 0);
+      emissive.label = `v5-building-building.hub-${labelSuffix}-emissive`;
       this.emissiveContainer.addChild(emissive);
     }
+  }
+
+  headquartersVisualStatus(): HeadquartersEraVisualResolution {
+    return this.lastHeadquartersVisualResolution;
   }
 
   hasCoveredBuilding(building: BuildingSnapshot): boolean {
     return building.kind === "belt" ||
       this.currentPlayerVisuals.buildingsById.has(building.buildingId);
+  }
+
+  drawBuildingPlacementPreview(
+    preview: BuildPreview | null,
+    direction: Direction
+  ): void {
+    clearContainer(this.placementPreviewContainer, this.sprites);
+    if (
+      !preview ||
+      preview.mode !== "place" ||
+      preview.runtimeKind === "belt"
+    ) {
+      return;
+    }
+
+    if (preview.buildingId === PALISADE_FENCE_BUILDING_ID) {
+      const asset = this.palisadeFenceAssets.resolve(0);
+      if (!asset) {
+        throw new Error("published palisade fence SVG lacks isolated preview");
+      }
+      const sprite = this.sprites.acquire(asset.texture);
+      sprite.texture.source.scaleMode = "linear";
+      sprite.anchor.set(asset.anchor[0], asset.anchor[1]);
+      sprite.position.set(
+        preview.spatial.anchor.x * CELL_SIZE,
+        preview.spatial.anchor.y * CELL_SIZE
+      );
+      sprite.width = asset.renderSize[0];
+      sprite.height = asset.renderSize[1];
+      sprite.alpha = preview.allowed ? 0.58 : 0.38;
+      if (!preview.allowed) sprite.tint = 0xff_7a_66;
+      sprite.label = "palisade-fence-svg-preview";
+      this.placementPreviewContainer.addChild(sprite);
+      return;
+    }
+
+    const identity = this.currentPlayerVisuals.buildingsById.get(
+      preview.buildingId
+    );
+    if (!identity) {
+      throw new Error(
+        `current player visual registry lacks building ${preview.buildingId}`
+      );
+    }
+    const center = preview.spatial.footprint.length > 0
+      ? footprintCenter(preview.spatial.footprint)
+      : preview.spatial.anchor;
+    const angle = buildingIdentityAngle({
+      buildingId: preview.buildingId,
+      direction
+    });
+    const visualScale = buildingIdentityVisualScale(
+      preview.buildingId,
+      identity.body.logicalSize
+    );
+    const shadow = spriteFor(
+      this.sprites,
+      identity.contactShadow,
+      center,
+      preview.allowed ? 0.22 : 0.12,
+      angle,
+      visualScale
+    );
+    const body = spriteFor(
+      this.sprites,
+      identity.body,
+      center,
+      preview.allowed ? 0.58 : 0.38,
+      angle,
+      visualScale
+    );
+    if (!preview.allowed) {
+      body.tint = 0xff_7a_66;
+    }
+    shadow.label = `v5-building-${preview.buildingId}-preview-shadow`;
+    body.label = `v5-building-${preview.buildingId}-preview-body`;
+    this.placementPreviewContainer.addChild(shadow, body);
+  }
+
+  destroy(): void {
+    this.clearGround();
+    clearContainer(this.shadowContainer, this.sprites);
+    clearContainer(this.identityContainer, this.sprites);
+    clearContainer(this.emissiveContainer, this.sprites);
+    clearContainer(this.placementPreviewContainer, this.sprites);
+    this.sprites.destroy();
   }
 
   private drawOutpost(
@@ -224,12 +359,14 @@ export class V5RuntimeVisualLayer {
     if (!identity) return;
     const visual = this.currentPlayerVisuals.buildingsById.get(OUTPOST_SETTLEMENT_ID);
     if (!visual) throw new Error(`current player visual registry lacks building ${OUTPOST_SETTLEMENT_ID}`);
-    const body = spriteFor(visual.body, identity.position, 1, 0);
-    const shadow = spriteFor(visual.contactShadow, identity.position, 1, 0);
+    const body = spriteFor(this.sprites, visual.body, identity.position, 1, 0);
+    const shadow = spriteFor(this.sprites, visual.contactShadow, identity.position, 1, 0);
     this.shadowContainer.addChild(shadow);
     this.identityContainer.addChild(body);
     if (visual.emissive) {
-      this.emissiveContainer.addChild(spriteFor(visual.emissive, identity.position, 1, 0));
+      this.emissiveContainer.addChild(
+        spriteFor(this.sprites, visual.emissive, identity.position, 1, 0)
+      );
     }
   }
 
@@ -249,6 +386,18 @@ export class V5RuntimeVisualLayer {
       );
     }
     return exact;
+  }
+
+  private findAsset(
+    assetId: string,
+    variant: string,
+    pass: V5RuntimeVisualPass,
+    topology: string | null = null,
+    attachmentVariant: string | null = null
+  ): V5RuntimeVisualAsset | null {
+    return this.assetSet.assets.get(
+      v5VisualAssetKey(assetId, variant, pass, topology, attachmentVariant)
+    ) ?? null;
   }
 
   private requireTopologyAsset(
@@ -326,13 +475,14 @@ function footprintCenter(footprint: readonly GridPosition[]): GridPosition {
 }
 
 function spriteFor(
+  pool: SpritePool,
   asset: Pick<V5RuntimeVisualAsset, "texture" | "logicalSize" | "anchor">,
   position: GridPosition,
   alpha: number,
   angle: number,
   visualScale = 1
 ): Sprite {
-  const sprite = new Sprite(asset.texture);
+  const sprite = pool.acquire(asset.texture);
   // Published V5 bodies are authored as pixel art. Keep the atlas sampler
   // nearest so DPR/zoom changes do not introduce a linear-filter blur.
   sprite.texture.source.scaleMode = "nearest";
@@ -355,6 +505,7 @@ function spriteFor(
  * resource badge to the world.
  */
 function resourceNodeIdentityFor(
+  pool: SpritePool,
   body: Pick<V5RuntimeVisualAsset, "texture" | "logicalSize" | "anchor">,
   resourceNodeId: ResourceNodeSnapshot["resourceNodeId"],
   position: GridPosition,
@@ -366,7 +517,7 @@ function resourceNodeIdentityFor(
     : resourceNodeId;
   wrapper.label = `v5-resource-node-${nodeLabel}`;
   wrapper.position.set(position.x * CELL_SIZE, position.y * CELL_SIZE);
-  wrapper.addChild(spriteFor(body, { x: 0, y: 0 }, 1, 0, visualScale));
+  wrapper.addChild(spriteFor(pool, body, { x: 0, y: 0 }, 1, 0, visualScale));
   return wrapper;
 }
 
@@ -379,8 +530,17 @@ function groundVariant(seed: number, x: number, y: number): string {
   return ["base-01", "base-02", "wear-01", "wear-02"][value % 4] ?? "base-01";
 }
 
-function clearContainer(container: Container): void {
-  for (const child of container.removeChildren()) child.destroy();
+function clearContainer(container: Container, pool: SpritePool): void {
+  for (const child of container.removeChildren()) {
+    if (child instanceof Sprite) {
+      pool.release(child);
+      continue;
+    }
+    if (child instanceof Container) {
+      clearContainer(child, pool);
+    }
+    child.destroy();
+  }
 }
 
 function contains(cells: VisibleCells, position: GridPosition): boolean {

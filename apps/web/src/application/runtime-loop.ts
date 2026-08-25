@@ -7,6 +7,9 @@ interface RuntimeLoopActions {
   readonly save: () => Promise<void>;
 }
 
+export const MAX_RUNTIME_BENCHMARK_PHASE_SAMPLES = 4_096;
+export const MAX_RUNTIME_BENCHMARK_SPIKES = 512;
+
 export class RuntimeLoop {
   private readonly autosave = new AutosaveCoordinator();
   private frameId = 0;
@@ -44,6 +47,11 @@ export class RuntimeLoop {
   }
 
   stop(): void {
+    // A prepared runtime has not installed listeners, started autosave, or
+    // entered the frame loop. Destroying that preparation must be a pure
+    // cleanup and must not manufacture a "final" save before the player has
+    // explicitly entered the world.
+    if (this.stopped) return;
     this.requestFinalLifecycleSave();
     this.stopped = true;
     this.autosave.stop();
@@ -57,6 +65,10 @@ export class RuntimeLoop {
     if (typeof window !== "undefined") {
       window.removeEventListener("pagehide", this.onPageHide);
     }
+  }
+
+  requestLifecycleSave(): void {
+    this.autosave.requestLifecycleSave(this.actions.save);
   }
 
   private readonly frame = (time: number): void => {
@@ -144,13 +156,39 @@ function measureBenchmarkPhase(
     action();
   } finally {
     const duration = performance.now() - started;
-    samples.push(duration);
+    recordBoundedBenchmarkSample(
+      samples,
+      duration,
+      MAX_RUNTIME_BENCHMARK_PHASE_SAMPLES
+    );
     if (duration > 25) {
-      benchmark?.phaseSpikes?.push({
-        name,
-        startedAt: started,
-        duration
-      });
+      const spikes = benchmark?.phaseSpikes;
+      if (spikes) {
+        recordBoundedBenchmarkSample(
+          spikes,
+          { name, startedAt: started, duration },
+          MAX_RUNTIME_BENCHMARK_SPIKES
+        );
+      }
     }
   }
+}
+
+/**
+ * Benchmark instrumentation must not become the leak it is trying to find.
+ * Trim in chunks so sustained 60 fps sampling stays bounded without paying
+ * for an Array shift on every frame after the cap is reached.
+ */
+export function recordBoundedBenchmarkSample<T>(
+  samples: T[],
+  sample: T,
+  maximumSamples: number
+): void {
+  if (!Number.isSafeInteger(maximumSamples) || maximumSamples < 2) {
+    throw new Error("maximumSamples must be a safe integer greater than one");
+  }
+  if (samples.length >= maximumSamples) {
+    samples.splice(0, Math.ceil(maximumSamples / 2));
+  }
+  samples.push(sample);
 }

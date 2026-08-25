@@ -43,6 +43,7 @@ describe("SaveGame V12 timed technology authority", () => {
   it("starts after funding without a free tick and grants only on the last tick", () => {
     const simulation = createSimulation(17);
     placeBridgeWoodAndConverterRoutes(simulation);
+    selectBasicConstruction(simulation);
     advanceUntil(
       simulation,
       () => node(simulation, BASIC).researchState === "researching",
@@ -91,6 +92,7 @@ describe("SaveGame V12 timed technology authority", () => {
   it("queues without reserving, switches without loss, and cancel releases reserve", () => {
     const simulation = createSimulation(23);
     placeBridgeWoodAndConverterRoutes(simulation);
+    selectBasicConstruction(simulation);
     expect(simulation.executeTechnologyCommand({
       type: "technology.queue",
       technologyId: SECOND
@@ -142,6 +144,7 @@ describe("SaveGame V12 timed technology authority", () => {
   it("activates the queue head after completion without advancing it", () => {
     const simulation = createSimulation(29);
     placeBridgeWoodAndConverterRoutes(simulation);
+    selectBasicConstruction(simulation);
     expect(simulation.executeTechnologyCommand({
       type: "technology.queue",
       technologyId: SECOND
@@ -169,6 +172,7 @@ describe("SaveGame V12 timed technology authority", () => {
   it("round trips V12 and deterministically continues without restore events", () => {
     const simulation = createSimulation(31);
     placeBridgeWoodAndConverterRoutes(simulation);
+    selectBasicConstruction(simulation);
     advanceUntil(
       simulation,
       () => node(simulation, BASIC).researchState === "researching",
@@ -211,6 +215,7 @@ describe("SaveGame V12 timed technology authority", () => {
 
   it("migrates V11 at elapsed zero without minting or replaying events", () => {
     const simulation = createSimulation(47);
+    selectBasicConstruction(simulation);
     const rawV11 = simulation.serializeSaveGameV11()!;
     const migrated = decodeOrMigrateSaveGameV12(
       rawV11,
@@ -242,7 +247,9 @@ describe("SaveGame V12 timed technology authority", () => {
   });
 
   it("chains persisted V9/V10/V11 selection into the V12 active timer", () => {
-    const rawV9 = createSimulation(49).serializeSaveGameV9()!;
+    const simulation = createSimulation(49);
+    selectBasicConstruction(simulation);
+    const rawV9 = simulation.serializeSaveGameV9()!;
     expect(JSON.parse(rawV9).technologyResearch.selectedTechnologyId).toBe(BASIC);
     const migratedV10 = decodeOrMigrateSaveGameV10(
       rawV9,
@@ -297,6 +304,7 @@ describe("SaveGame V12 timed technology authority", () => {
 
   it("rejects duration drift and retains exact raw bytes", () => {
     const simulation = createSimulation(53);
+    selectBasicConstruction(simulation);
     const corrupted = JSON.parse(simulation.serializeSaveGameV12()!);
     corrupted.technologyResearchTiming.runs[0].durationTicksAtStart += 1;
     const raw = JSON.stringify(corrupted);
@@ -330,6 +338,13 @@ function node(simulation: Simulation, technologyId: typeof BASIC | typeof SECOND
   return simulation.technologyResearchSnapshot()!.nodes.find(
     (candidate) => candidate.technologyId === technologyId
   )!;
+}
+
+function selectBasicConstruction(simulation: Simulation): void {
+  expect(simulation.executeTechnologyCommand({
+    type: "technology.select",
+    technologyId: BASIC
+  })).toMatchObject({ ok: true });
 }
 
 function definition(

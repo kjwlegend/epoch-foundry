@@ -47,7 +47,7 @@ export interface BuildActionResult {
   readonly message: RuntimeNotice | null;
 }
 
-export interface BeltExtensionResult extends BuildActionResult {
+export interface ContinuousPlacementResult extends BuildActionResult {
   readonly lastCell: GridPosition;
 }
 
@@ -112,6 +112,12 @@ export class BuildController {
     this.selectedDirectionValue = rotateClockwise(
       this.selectedDirectionValue
     );
+    if (this.selectedToolValue.type === "building") {
+      this.getSimulation().recordTutorialAction({
+        type: "building.rotated",
+        buildingId: this.selectedToolValue.buildingId
+      });
+    }
     if (hovered) {
       this.getSimulation().setDirection(
         hovered,
@@ -253,26 +259,51 @@ export class BuildController {
         };
   }
 
-  extendBelt(
+  extendContinuousPlacement(
     start: GridPosition,
     target: GridPosition
-  ): BeltExtensionResult {
+  ): ContinuousPlacementResult {
     const simulation = this.getSimulation();
-    const beltBuildingId = this.selectedBeltBuildingId();
-    if (!beltBuildingId) {
+    const buildingId = this.selectedContinuousPlacementBuildingId();
+    if (!buildingId) {
       return {
         lastCell: start,
         changed: false,
         message: null
       };
     }
-    if (!simulation.isContentUnlocked(beltBuildingId)) {
+    if (!simulation.isContentUnlocked(buildingId)) {
       return {
         lastCell: start,
         changed: false,
         message: placementErrorNotice("locked")
       };
     }
+    const definition = buildingDefinition(buildingId, this.catalog);
+    return definition?.runtimeKind === "belt"
+      ? this.extendBeltLine(start, target, buildingId)
+      : this.extendPassiveLine(start, target, buildingId);
+  }
+
+  isContinuousPlacementBuilding(position: GridPosition): boolean {
+    const selectedId = this.selectedContinuousPlacementBuildingId();
+    return selectedId !== null &&
+      this.getSimulation().getBuilding(position)?.buildingId === selectedId;
+  }
+
+  isContinuousPlacementSelection(): boolean {
+    return this.selectedContinuousPlacementBuildingId() !== null;
+  }
+
+  private extendBeltLine(
+    start: GridPosition,
+    target: GridPosition,
+    beltBuildingId: Extract<
+      ToolSelection,
+      { type: "building" }
+    >["buildingId"]
+  ): ContinuousPlacementResult {
+    const simulation = this.getSimulation();
     let current = start;
     let safety = 0;
     let changed = false;
@@ -324,6 +355,13 @@ export class BuildController {
       current = next;
     }
 
+    if (changed) {
+      simulation.recordTutorialAction({
+        type: "belt.dragged",
+        buildingId: beltBuildingId
+      });
+    }
+
     return {
       lastCell: current,
       changed,
@@ -339,12 +377,65 @@ export class BuildController {
     };
   }
 
-  isBelt(position: GridPosition): boolean {
-    return this.getSimulation().getBuilding(position)?.kind === "belt";
-  }
+  private extendPassiveLine(
+    start: GridPosition,
+    target: GridPosition,
+    buildingId: Extract<
+      ToolSelection,
+      { type: "building" }
+    >["buildingId"]
+  ): ContinuousPlacementResult {
+    const simulation = this.getSimulation();
+    let current = start;
+    let safety = 0;
+    let changed = false;
+    let stoppedAtObstacle = false;
+    let stoppedReason: PlacementFailureReason | null = null;
 
-  isBeltSelection(): boolean {
-    return this.selectedBeltBuildingId() !== null;
+    while (!sameCell(current, target) && safety < 128) {
+      if (simulation.getBuilding(current)?.buildingId !== buildingId) break;
+      safety += 1;
+      const dx = target.x - current.x;
+      const dy = target.y - current.y;
+      const stepX = Math.abs(dx) >= Math.abs(dy) ? Math.sign(dx) : 0;
+      const stepY = stepX === 0 ? Math.sign(dy) : 0;
+      const next = {
+        x: current.x + stepX,
+        y: current.y + stepY
+      };
+      const direction = directionFromDelta(stepX, stepY);
+      if (direction === null) break;
+      const existing = simulation.getBuilding(next);
+      if (!existing) {
+        const placement = simulation.placeBuilding(
+          buildingId,
+          next,
+          direction
+        );
+        if (!placement.ok) {
+          stoppedReason = placement.reason;
+          break;
+        }
+        changed = true;
+      } else if (existing.buildingId !== buildingId) {
+        stoppedAtObstacle = true;
+        break;
+      }
+      this.selectedDirectionValue = direction;
+      current = next;
+    }
+
+    return {
+      lastCell: current,
+      changed,
+      message: stoppedReason
+        ? placementErrorNotice(stoppedReason)
+        : stoppedAtObstacle
+          ? notice("notice.fence.obstacle")
+          : changed
+            ? notice("notice.fence.extended")
+            : null
+    };
   }
 
   private demolitionTargets(
@@ -382,14 +473,14 @@ export class BuildController {
       );
   }
 
-  private selectedBeltBuildingId():
+  private selectedContinuousPlacementBuildingId():
     | Extract<ToolSelection, { type: "building" }>["buildingId"]
     | null {
     if (this.selectedToolValue.type !== "building") return null;
     return buildingDefinition(
       this.selectedToolValue.buildingId,
       this.catalog
-    )?.runtimeKind === "belt"
+    )?.continuousPlacement === "orthogonal-line"
       ? this.selectedToolValue.buildingId
       : null;
   }

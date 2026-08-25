@@ -186,7 +186,7 @@ function nodeSnapshot(
       "available",
       null,
       paused ? "paused" : "queued",
-      paused ? "player-switched" : null,
+      paused ? "player-paused" : null,
       legacyConsumedCosts,
       missingCosts,
       common

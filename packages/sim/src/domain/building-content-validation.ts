@@ -203,7 +203,9 @@ export function validateTutorialAction(
   const actionType = value.type as string;
   if (
     actionType === "building.selected" ||
-    actionType === "building.inspected"
+    actionType === "building.inspected" ||
+    actionType === "building.rotated" ||
+    actionType === "belt.dragged"
   ) {
     if (typeof value.buildingId !== "string") {
       throw new Error(
@@ -215,6 +217,18 @@ export function validateTutorialAction(
       value.buildingId as BuildingDefinitionId,
       `${tutorialId}.completion.fact.buildingId`
     );
+    return;
+  }
+  if (actionType === "panel.opened") {
+    if (
+      value.panelId !== "build-catalog" &&
+      value.panelId !== "assets" &&
+      value.panelId !== "technology"
+    ) {
+      throw new Error(
+        `${tutorialId}.completion.fact.panelId is invalid`
+      );
+    }
     return;
   }
   if (actionType === "recipe.inspected") {

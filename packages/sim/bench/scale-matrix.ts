@@ -46,9 +46,10 @@ const results = createScaleScenarioFixtures().map((fixture) => {
           : building.item !== null
   ).length;
   const durations = durationStatistics(samples);
+  const accountedItems = itemCount + snapshot.delivered;
   const integrityPassed =
     snapshot.buildings.length === fixture.expectedBuildings &&
-    itemCount === fixture.expectedItems;
+    accountedItems === fixture.expectedItems;
   const averageBudgetMs =
     fixture.id === "sim-50k-cells"
       ? CELL_SCENARIO_AVERAGE_BUDGET_MS
@@ -65,6 +66,8 @@ const results = createScaleScenarioFixtures().map((fixture) => {
     sampleTicks: SAMPLE_TICKS,
     buildings: snapshot.buildings.length,
     items: itemCount,
+    deliveredItems: snapshot.delivered,
+    accountedItems,
     loadAndValidateMs: round(loadMs),
     tick: durations,
     snapshotMs: round(snapshotMs),

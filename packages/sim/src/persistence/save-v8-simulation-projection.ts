@@ -1,6 +1,10 @@
 import type { CivilizationDefinitionPort } from "../domain/civilization-definition";
 import type { CivilizationState } from "../domain/civilization-model";
-import type { SimulationContent, BuildingState } from "../domain/simulation-model";
+import {
+  DELIVERY_RATE_WINDOW_TICKS,
+  type BuildingState,
+  type SimulationContent
+} from "../domain/simulation-model";
 import { isBufferedTuner } from "../domain/buffered-processor-state";
 import type { SaveGameV7 } from "./save-schema";
 import {
@@ -37,10 +41,10 @@ export function decodeSimulationSaveGameV8(
   serialized: string,
   definition: CivilizationDefinitionPort,
   content: SimulationContent,
-  mapping: ObjectiveTechnologyMappingPort
+  mapping: ObjectiveTechnologyMappingPort | null
 ): SimulationSaveV8Projection {
   const decoded = decodeSaveGameV8State(serialized, definition, content);
-  if (!mappingIsSatisfied(
+  if (mapping && !mappingIsSatisfied(
     decoded.civilizationState,
     mapping,
     new Set(decoded.save.progression.completedObjectiveIds)
@@ -72,7 +76,10 @@ function cloneV7(
     buildingRuntime: value.buildingRuntime.map((runtime) => ({
       ...runtime,
       position: { ...runtime.position },
-      outputTicks: [...runtime.outputTicks]
+      outputTicks: runtime.outputTicks.filter(
+        (outputTick) =>
+          outputTick > value.tick - DELIVERY_RATE_WINDOW_TICKS
+      )
     })),
     progression: {
       ...value.progression,

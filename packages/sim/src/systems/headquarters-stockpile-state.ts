@@ -383,16 +383,6 @@ export class HeadquartersStockpileAuthority {
     const missingItems = missingFromState(state, cost);
     if (missingItems.length > 0) return { ok: false, missingItems };
     const reservationId = reservationIdFromOrdinal(state.nextReservationOrdinal++);
-    const purpose: HeadquartersReservationPurpose = { kind: "building-placement", buildingId, position: { ...position } };
-    state.reservations.push({
-      reservationId,
-      createdTick: tick,
-      purpose,
-      requiredItems: cost,
-      reservedItems: cost,
-      legacyConsumedItems: [],
-      status: "completed"
-    });
     const events: HeadquartersStockpileEvent[] = [];
     for (const { itemId, amount } of cost) {
       state.onHandByItem[itemId] = (state.onHandByItem[itemId] ?? 0) - amount;
@@ -401,8 +391,12 @@ export class HeadquartersStockpileAuthority {
         { type: "headquarters.stockpile-reserved", reservationId, itemId, amount },
         { type: "headquarters.stockpile-consumed", reservationId, itemId, amount }
       );
-      appendJournal(state, tick, "reserved", itemId, amount, reservationId);
-      appendJournal(state, tick, "consumed", itemId, amount, reservationId);
+      // Placement payments are atomic and never become a long-lived
+      // reservation. Keep their item ledger entries without a dangling
+      // reservation reference; the domain event still carries the transaction
+      // ID for same-tick correlation.
+      appendJournal(state, tick, "reserved", itemId, amount, null);
+      appendJournal(state, tick, "consumed", itemId, amount, null);
     }
     events.push({
       type: "building.cost-consumed",
@@ -685,9 +679,9 @@ function allocateReservations(state: MutableStockpileState, tick: number, events
   const ordered = state.reservations
     .filter((reservation) => reservation.status === "funding")
     .sort((first, second) => first.createdTick - second.createdTick || compareAscii(first.reservationId, second.reservationId));
+  const reservedByItem = reservedTotals(state.reservations);
   for (const reservation of ordered) {
     const missing = subtractStacks(reservation.requiredItems, [...reservation.reservedItems, ...reservation.legacyConsumedItems]);
-    const reservedByItem = reservedTotals(state.reservations);
     const additions: SimItemStackDefinition[] = [];
     for (const requirement of missing) {
       const available = (state.onHandByItem[requirement.itemId] ?? 0) - (reservedByItem[requirement.itemId] ?? 0);

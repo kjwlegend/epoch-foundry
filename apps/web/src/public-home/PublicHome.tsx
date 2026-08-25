@@ -16,7 +16,7 @@ export function PublicNotFound() {
       <p>这个公开入口没有对应页面。返回首页，或进入游戏。</p>
       <div class="public-route-not-found__actions">
         <a href="/">返回首页</a>
-        <a href="/play?intent=new">试玩 Demo</a>
+        <a href="/play?intent=continue">试玩 Demo</a>
       </div>
     </main>
   );

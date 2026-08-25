@@ -69,13 +69,22 @@ export function validateTutorialAction(
   }
   if (
     action.type === "building.selected" ||
-    action.type === "building.inspected"
+    action.type === "building.inspected" ||
+    action.type === "building.rotated" ||
+    action.type === "belt.dragged"
   ) {
     return (
       findSimBuildingDefinition(
         compiledContent,
         action.buildingId
       ) !== null
+    );
+  }
+  if (action.type === "panel.opened") {
+    return (
+      action.panelId === "build-catalog" ||
+      action.panelId === "assets" ||
+      action.panelId === "technology"
     );
   }
   return false;

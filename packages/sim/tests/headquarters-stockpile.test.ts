@@ -124,6 +124,28 @@ describe("headquarters stockpile authority", () => {
     });
   });
 
+  it("does not retain terminal placement reservations as build history grows", () => {
+    const stockpile = new HeadquartersStockpileAuthority([WOOD]);
+    stockpile.receive(WOOD, 2_000, 1);
+
+    for (let index = 0; index < 2_000; index += 1) {
+      expect(stockpile.payForBuilding(
+        "building.processor.material-converter",
+        { x: index, y: 12 },
+        [{ itemId: WOOD, amount: 1 }],
+        2
+      )).toMatchObject({ ok: true, value: { funding: "stockpile" } });
+    }
+
+    expect(stockpile.reservations()).toEqual([]);
+    expect(stockpile.snapshot().items[0]).toMatchObject({
+      onHand: 0,
+      available: 0,
+      reserved: 0,
+      consumed: 2_000
+    });
+  });
+
   it("prevents double spending and releases only active reserved stock", () => {
     const stockpile = new HeadquartersStockpileAuthority([WOOD]);
     stockpile.receive(WOOD, 6, 1);
@@ -290,6 +312,12 @@ describe("headquarters stockpile authority", () => {
     expect(simulation.authorizeCivilizationConstruction(
       CIVILIZATION_BRIDGE_DEFINITION.settlement.project.projectId
     )?.ok).toBe(true);
+    expect(simulation.headquartersReservationSnapshots().some(
+      (reservation) =>
+        reservation.purpose.kind === "civilization-project" &&
+        reservation.purpose.projectId ===
+          CIVILIZATION_BRIDGE_DEFINITION.settlement.project.projectId
+    )).toBe(false);
     expect(() => simulation.tickSteps(1)).not.toThrow();
   });
 });

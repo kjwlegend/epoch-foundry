@@ -273,7 +273,8 @@ export function runTransferStage(
     reason: TransferRejectionReason | null,
     candidate?: TransportDeliveryCandidate
   ) => boolean | void,
-  topology: TransportTopology
+  topology: TransportTopology,
+  sourceIndexes?: readonly number[]
 ): readonly SplitterTransferStageResult[] {
   if (
     topology.targetIndexBySource.length !==
@@ -286,29 +287,24 @@ export function runTransferStage(
     throw new Error("Transport topology size is stale");
   }
   const receiverOpen = topology.receiverOpen;
-  const eligibleFourPhaseItemIds = orderedBuildings.map((building) => {
-    if (!building || building.kind !== "splitter-four-phase") return null;
-    return new Set(
-      [building.inputLeftItem, building.inputRightItem]
-        .filter((item): item is ItemState =>
-          item !== null && item.progress >= ITEM_PROGRESS_MAX
-        )
-        .map((item) => item.id)
+  const sources = sourceIndexes ?? orderedBuildings.keys();
+  if (sourceIndexes) {
+    initializeWriteSetReceivers(
+      sourceIndexes,
+      topology,
+      orderedBuildings,
+      receiverOpen
     );
-  });
-  for (let index = 0; index < orderedBuildings.length; index += 1) {
-    const building = orderedBuildings[index];
-    receiverOpen[index] =
-      building && isReceiverOpen(building) ? 1 : 0;
+  } else {
+    for (const index of orderedBuildings.keys()) {
+      const building = orderedBuildings[index];
+      receiverOpen[index] = building && isReceiverOpen(building) ? 1 : 0;
+    }
   }
 
   let splitterResults: SplitterTransferStageResult[] | null =
     null;
-  for (
-    let sourceIndex = 0;
-    sourceIndex < orderedBuildings.length;
-    sourceIndex += 1
-  ) {
+  for (const sourceIndex of sources) {
     const source = orderedBuildings[sourceIndex];
     if (!source) continue;
     if (source.kind === "splitter-four-phase") {
@@ -327,7 +323,13 @@ export function runTransferStage(
         receiverOpen,
         compiledContent,
         onOutcome,
-        eligibleFourPhaseItemIds[sourceIndex] ?? new Set()
+        new Set(
+          [source.inputLeftItem, source.inputRightItem]
+            .filter((item): item is ItemState =>
+              item !== null && item.progress >= ITEM_PROGRESS_MAX
+            )
+            .map((item) => item.id)
+        )
       );
       if (result) (splitterResults ??= []).push(result);
       continue;
@@ -422,6 +424,27 @@ export function runTransferStage(
     );
   }
   return splitterResults ?? NO_SPLITTER_RESULTS;
+}
+
+function initializeWriteSetReceivers(
+  sourceIndexes: readonly number[],
+  topology: TransportTopology,
+  orderedBuildings: readonly BuildingState[],
+  receiverOpen: Uint8Array
+): void {
+  const initialize = (index: number): void => {
+    if (index < 0) return;
+    const building = orderedBuildings[index];
+    receiverOpen[index] = building && isReceiverOpen(building) ? 1 : 0;
+  };
+  for (const sourceIndex of sourceIndexes) {
+    const targetIndex = topology.targetIndexBySource[sourceIndex] ?? NO_TARGET;
+    initialize(targetIndex);
+    const splitterTargets = topology.splitterTargetsBySource[sourceIndex];
+    if (!splitterTargets) continue;
+    initialize(splitterTargets.left.targetIndex);
+    initialize(splitterTargets.right.targetIndex);
+  }
 }
 
 function routeSplitterItem(

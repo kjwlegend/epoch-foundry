@@ -1,0 +1,41 @@
+{
+  "checks": {
+    "ag02GameplayStoryReviewAccepted": true,
+    "cardCount8": true,
+    "cleanCount8": true,
+    "commanderVisualHashReviewAccepted": true,
+    "controlledChineseTypography": true,
+    "englishNotGuessed": true,
+    "imagegenSourcesArchivedInWorkspace": true,
+    "manifestCardMappingComplete": true,
+    "pixelBytesUnchangedDuringPromotion": true,
+    "pixelSize1920x1080": true,
+    "reviewOnlyCleared": true,
+    "runtimeIntegrationEvidenceVerified": true,
+    "runtimePublicationApproved": true,
+    "sourceHashParity": true,
+    "zhCompositeCount8": true
+  },
+  "familyId": "v5-loading-prologue-severance-comic-v1",
+  "integrationEvidence": {
+    "consumedManifestSha256": "7d00208e1ae79c2fe5e3912d99ab062226c556e42c384c6665fcfe72c3d13853",
+    "copyAuthoritySha256": "d4e645bfb47c9897dc4241931fa92b45c96049b310b6d95929851b8f6f0cc441",
+    "focusedTests": "6 files / 16 tests PASS",
+    "playwright": "5 / 5 PASS",
+    "runtimeScreenshot1920x1080Sha256": "6c279b72c128925eb1cc5a7df5514adbb6e45b679f0bc450901761628182297c",
+    "statusSyncFocusedTests": "5 files / 10 tests PASS",
+    "viteBuild": "PASS",
+    "webTypecheck": "PASS"
+  },
+  "manualVisualReview": {
+    "P04NotEscapeOrCrash": "PASS",
+    "P08LongTermGoalNotRuntimeClaim": "PASS",
+    "continuousNarrativeArc": "PASS",
+    "noBakedLoadingControlsOrLogo": "PASS",
+    "noRecognizableExternalIP": "PASS",
+    "runtimeP08At1920x1080": "PASS",
+    "textReadableAndUncroppedAt1920x1080": "PASS"
+  },
+  "notes": [],
+  "verdict": "PASS"
+}

@@ -155,7 +155,7 @@ describe("world input keyboard isolation", () => {
     expect(actions.useKeyboardTool).toHaveBeenCalledOnce();
   });
 
-  it("consumes Space when its hold is used for pointer panning", () => {
+  it("coalesces pointer panning into the runtime animation frame", () => {
     const { controller, actions, canvas, renderer } =
       createController({
         type: "building",
@@ -177,13 +177,19 @@ describe("world input keyboard isolation", () => {
       clientX: 132,
       clientY: 144
     });
+    pointerMove(controller, {
+      pointerId: 1,
+      clientX: 150,
+      clientY: 160
+    });
     pointerUp(controller, {
       pointerId: 1
     });
     keyUp(controller, "Space");
 
     expect(renderer.panByScreen).toHaveBeenCalledWith(32, 24);
-    expect(actions.render).toHaveBeenCalledOnce();
+    expect(renderer.panByScreen).toHaveBeenLastCalledWith(18, 16);
+    expect(renderer.panByScreen).toHaveBeenCalledTimes(2);
     expect(actions.useKeyboardTool).not.toHaveBeenCalled();
   });
 
@@ -202,7 +208,6 @@ describe("world input keyboard isolation", () => {
     });
 
     expect(renderer.panByScreen).toHaveBeenCalledWith(-56, 0);
-    expect(actions.render).toHaveBeenCalledOnce();
     expect(actions.moveKeyboardCursor).not.toHaveBeenCalled();
     expect(preventDefault).toHaveBeenCalledOnce();
   });
@@ -224,6 +229,38 @@ describe("world input keyboard isolation", () => {
     expect(actions.useTool).toHaveBeenCalledWith(
       rawCell,
       resourceAnchor
+    );
+  });
+
+  it("drags any declared continuous building through the shared line tool", () => {
+    const { controller, actions, renderer } = createController({
+      type: "building",
+      buildingId: "building.fireseed.palisade-fence"
+    });
+    const start = { x: 2, y: 3 };
+    const end = { x: 6, y: 3 };
+    actions.isContinuousPlacementSelection.mockReturnValue(true);
+    actions.isContinuousPlacementBuilding.mockReturnValue(true);
+    renderer.screenToGrid
+      .mockReturnValueOnce(start)
+      .mockReturnValueOnce(end);
+
+    pointerDown(controller, {
+      pointerId: 1,
+      clientX: 100,
+      clientY: 120,
+      button: 0
+    });
+    pointerMove(controller, {
+      pointerId: 1,
+      clientX: 180,
+      clientY: 120
+    });
+
+    expect(actions.useTool).toHaveBeenCalledWith(start, null);
+    expect(actions.extendContinuousPlacement).toHaveBeenCalledWith(
+      start,
+      end
     );
   });
 
@@ -319,6 +356,9 @@ function createController(
     readonly setDemolishAreaSelection: ReturnType<typeof vi.fn>;
     readonly useDemolishArea: ReturnType<typeof vi.fn>;
     readonly clearDemolishAreaSelection: ReturnType<typeof vi.fn>;
+    readonly isContinuousPlacementSelection: ReturnType<typeof vi.fn>;
+    readonly isContinuousPlacementBuilding: ReturnType<typeof vi.fn>;
+    readonly extendContinuousPlacement: ReturnType<typeof vi.fn>;
   };
 } {
   const actions = {
@@ -332,7 +372,7 @@ function createController(
             }
           : null
     ),
-    isBeltSelection: vi.fn(() => false),
+    isContinuousPlacementSelection: vi.fn(() => false),
     setHovered: vi.fn(),
     moveKeyboardCursor: vi.fn(),
     useKeyboardTool: vi.fn(),
@@ -340,11 +380,10 @@ function createController(
     setDemolishAreaSelection: vi.fn(),
     useDemolishArea: vi.fn(),
     clearDemolishAreaSelection: vi.fn(),
-    extendBelt: vi.fn(
+    extendContinuousPlacement: vi.fn(
       (_start: GridPosition, target: GridPosition) => target
     ),
-    isBelt: vi.fn(() => false),
-    render: vi.fn(),
+    isContinuousPlacementBuilding: vi.fn(() => false),
     save: vi.fn(),
     selectTool: vi.fn(),
     rotateSelection: vi.fn(),

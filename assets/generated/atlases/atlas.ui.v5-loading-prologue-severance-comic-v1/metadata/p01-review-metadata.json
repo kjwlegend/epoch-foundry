@@ -1,0 +1,50 @@
+{
+  "altTextKey": "ui.loadingPrologue.severance.p01.alt",
+  "altTextZh": "群星之间，无数城市与轨道节点同时亮起，组成跨越多个世界的文明网络。",
+  "cardId": "P01",
+  "cleanAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p01.clean",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p01-old-civilization-network-clean-1920x1080.png",
+    "sha256": "c1b03008af9cc0590c7ff85e2422225653024fa5cc0067f4ea4751a0d0890f74"
+  },
+  "compositionIntent": "旧文明冷白辉煌；群星网络同时点亮。",
+  "englishComposite": {
+    "status": "unavailable-awaiting-approved-localization"
+  },
+  "narrationKey": "ui.loadingPrologue.severance.p01.narration",
+  "narrationSafeRectPx": [
+    120,
+    720,
+    1800,
+    960
+  ],
+  "narrationTextZhCN": "我记得一万座城市同时亮起。",
+  "order": 1,
+  "pixelSize": [
+    1920,
+    1080
+  ],
+  "reviewCopy": {
+    "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p01-old-civilization-network-review-zh-cn-1920x1080.png",
+    "sha256": "1b2358a9540922a27f47c2ac042279db860fff33f85a586bc2c2f23a0aeafa88"
+  },
+  "runtimeAccessibility": {
+    "domTextRequired": true,
+    "imageTextMustNotBeSoleAccessibleSource": true
+  },
+  "source": {
+    "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p01-old-civilization-network-original.png",
+    "sha256": "e99ba23320db81003dca4c13de16066e56b5da485385b86c7e806967df210e7a",
+    "sourceImageId": "exec-b7f732ab-3fca-4454-944a-dade67c8f626"
+  },
+  "typography": {
+    "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+    "generatedBy": "deterministic-local-layout",
+    "notImageGenText": true
+  },
+  "zhCompositeAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p01.zh-cn",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p01-old-civilization-network-zh-cn-1920x1080.png",
+    "sha256": "1b2358a9540922a27f47c2ac042279db860fff33f85a586bc2c2f23a0aeafa88"
+  }
+}

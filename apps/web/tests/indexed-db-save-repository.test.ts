@@ -3,6 +3,35 @@ import { IndexedDbSaveRepository } from "../src/application/session/indexed-db-s
 import { DeterministicIndexedDbFactory } from "./support/fake-indexed-db";
 
 describe("IndexedDbSaveRepository validated slot transaction", () => {
+  it("lists slots by most recent successful save first", async () => {
+    const factory = new DeterministicIndexedDbFactory();
+    let now = "2026-08-19T00:00:00.000Z";
+    const ids = ["slot.idb-second", "slot.idb-third"];
+    const repository = await IndexedDbSaveRepository.create(
+      factory as unknown as IDBFactory,
+      null,
+      {
+        now: () => new Date(now),
+        createId: () => ids.shift() ?? "slot.idb-unexpected"
+      }
+    );
+
+    await repository.writeActive("default");
+    now = "2026-08-19T00:01:00.000Z";
+    const second = await repository.createSlot("Second", "second");
+    now = "2026-08-19T00:02:00.000Z";
+    const third = await repository.createSlot("Third", "third");
+    now = "2026-08-19T00:03:00.000Z";
+    await repository.writeSlot(second.id, "second-newest");
+
+    expect(repository.listSlots().map((slot) => slot.id)).toEqual([
+      second.id,
+      third.id,
+      "slot.default"
+    ]);
+    repository.close();
+  });
+
   it("keeps active metadata unchanged until exact read-back validation then activates", async () => {
     const factory = new DeterministicIndexedDbFactory();
     const repository = await repositoryFor(factory, "slot.idb-success");

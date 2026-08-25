@@ -12,10 +12,6 @@ export function completeFireseedCurrentTechnologies(
   );
   completeTechnologyFromHeadquarters(
     simulation,
-    "technology.fireseed.gather.03-forestry"
-  );
-  completeTechnologyFromHeadquarters(
-    simulation,
     "technology.fireseed.basic-construction"
   );
 
@@ -30,6 +26,11 @@ export function completeFireseedCurrentTechnologies(
   for (let x = -4; x <= -2; x += 1) {
     placeWhenAffordable(simulation, "building.belt", { x, y: 1 }, 1);
   }
+
+  completeTechnologyFromHeadquarters(
+    simulation,
+    "technology.fireseed.gather.03-forestry"
+  );
 
   completeTechnologyFromHeadquarters(
     simulation,

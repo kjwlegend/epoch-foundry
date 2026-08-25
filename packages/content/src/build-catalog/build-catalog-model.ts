@@ -4,7 +4,7 @@ import type {
 import type {
   AssetId,
   LocalizationKey
-} from "../content-model";
+} from "../catalog/content-definition-model";
 
 export type BuildCatalogCategoryId =
   `build-category.${string}`;

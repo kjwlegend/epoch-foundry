@@ -3,6 +3,7 @@ import type {
   BuildingSnapshot,
   BridgeDeliveryDiagnostic,
   CivilizationCommandResult,
+  CivilizationAdvancedEraTransitionSnapshot,
   CivilizationEventEnvelope,
   CivilizationRequirementsSnapshot,
   CivilizationSnapshot,
@@ -77,6 +78,8 @@ export interface RuntimeCivilizationView {
   readonly scenario: RuntimeCivilizationScenario | null;
   readonly snapshot: CivilizationSnapshot | null;
   readonly requirements: CivilizationRequirementsSnapshot | null;
+  /** Public qualification for the active post-Frontier era, when one exists. */
+  readonly advancedTransition: CivilizationAdvancedEraTransitionSnapshot | null;
   readonly events: readonly CivilizationEventEnvelope[];
   readonly bridgeDiagnostics: readonly BridgeDeliveryDiagnostic[];
   readonly firstFailure: RuntimeCivilizationFailure | null;

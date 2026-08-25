@@ -3,6 +3,17 @@ import type { TutorialStepDefinition } from "../content-model";
 export const MATERIAL_FIRST_SESSION:
   readonly TutorialStepDefinition[] = [
     step(
+      "tutorial.material.open-build-catalog",
+      "hub",
+      {
+        kind: "tutorial.fact",
+        fact: {
+          type: "panel.opened",
+          panelId: "build-catalog"
+        }
+      }
+    ),
+    step(
       "tutorial.material.choose-extractor",
       "resource",
       {
@@ -23,16 +34,69 @@ export const MATERIAL_FIRST_SESSION:
       }
     ),
     step(
+      "tutorial.material.place-belt",
+      "extractor",
+      {
+        kind: "building.count",
+        buildingId: "building.belt",
+        amount: 1
+      }
+    ),
+    step(
+      "tutorial.material.drag-belt",
+      "extractor",
+      {
+        kind: "tutorial.fact",
+        fact: {
+          type: "belt.dragged",
+          buildingId: "building.belt"
+        }
+      }
+    ),
+    step(
+      "tutorial.material.rotate-building",
+      "extractor",
+      {
+        kind: "tutorial.fact",
+        fact: {
+          type: "building.rotated",
+          buildingId: "building.belt"
+        }
+      }
+    ),
+    step(
       "tutorial.material.deliver-wood",
       "hub",
       { kind: "delivery.total", itemId: "item.wood", amount: 1 }
     ),
     step(
+      "tutorial.material.open-assets",
+      "hub",
+      {
+        kind: "tutorial.fact",
+        fact: {
+          type: "panel.opened",
+          panelId: "assets"
+        }
+      }
+    ),
+    step(
+      "tutorial.material.open-technology",
+      "hub",
+      {
+        kind: "tutorial.fact",
+        fact: {
+          type: "panel.opened",
+          panelId: "technology"
+        }
+      }
+    ),
+    step(
       "tutorial.material.research-wood",
       "hub",
       {
-        kind: "objective.completed",
-        objectiveId: "objective.research.wood"
+        kind: "technology.completed",
+        technologyId: "technology.fireseed.gather.01-habitat-reading"
       }
     ),
     step(

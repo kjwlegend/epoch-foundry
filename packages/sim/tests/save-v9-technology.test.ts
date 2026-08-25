@@ -66,7 +66,7 @@ describe("SaveGame V9 technology boundary", () => {
     expect(migrated.protectedRawBytes).toBe(rawV8);
     expect(migrated.save.technologyCatalogVersion).toBe(CATALOG.version);
     expect(migrated.save.technologyResearch).toMatchObject({
-      selectedTechnologyId: BASIC,
+      selectedTechnologyId: null,
       completedTechnologyIds: [],
       contributions: []
     });
@@ -145,7 +145,7 @@ function createV8() {
     BRIDGE_SIMULATION_CONTENT,
     createBridgeOptions()
   );
-  expect(createTechnologyResearchState(CATALOG).selectedTechnologyId).toBe(BASIC);
+  expect(createTechnologyResearchState(CATALOG).selectedTechnologyId).toBeNull();
   const save = simulation.toSaveGameV8();
   if (!save) throw new Error("V8 bridge save is unavailable");
   return save;

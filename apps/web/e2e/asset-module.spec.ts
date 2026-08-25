@@ -95,14 +95,9 @@ test("Asset module is a truthful 1920 workbench with independent pause", async (
     .evaluateAll((buttons) => buttons.map((button) =>
       button.getBoundingClientRect().height));
   expect(interactiveTaxonomyHeights.length).toBeGreaterThan(0);
-  expect(Math.min(...interactiveTaxonomyHeights)).toBeGreaterThanOrEqual(32);
-  expect(Math.max(...interactiveTaxonomyHeights)).toBeLessThanOrEqual(36);
-  const unavailableTaxonomyHeights = await taxonomy
-    .locator("button:disabled")
-    .evaluateAll((buttons) => buttons.map((button) =>
-      button.getBoundingClientRect().height));
-  expect(unavailableTaxonomyHeights.length).toBeGreaterThan(0);
-  expect(Math.max(...unavailableTaxonomyHeights)).toBeLessThanOrEqual(28);
+  expect(Math.min(...interactiveTaxonomyHeights)).toBeGreaterThanOrEqual(28);
+  expect(Math.max(...interactiveTaxonomyHeights)).toBeLessThanOrEqual(32);
+  await expect(taxonomy.locator("button:disabled")).toHaveCount(0);
   await taxonomy.evaluate((element) => {
     element.scrollTop = element.scrollHeight;
     element.dispatchEvent(new Event("scroll"));
@@ -113,6 +108,10 @@ test("Asset module is a truthful 1920 workbench with independent pause", async (
     );
   await expect(taxonomy.getByText("星种时代", { exact: true })).toBeVisible();
   await taxonomy.evaluate((element) => { element.scrollTop = 0; });
+  const fireseedTaxonomy = taxonomy.getByRole("treeitem", { name: /火种时代/ });
+  await fireseedTaxonomy.click();
+  await expect(fireseedTaxonomy).toHaveAttribute("aria-selected", "true");
+  await taxonomy.getByRole("treeitem", { name: /^全部/ }).click();
 
   for (const itemId of [
     "item.wood", "item.coal", "item.iron-ore", "item.copper-ore", "item.gold-ore"
@@ -183,6 +182,11 @@ test("Asset module is a truthful 1920 workbench with independent pause", async (
   await dialog.getByLabel("排序").selectOption("inventory");
   await dialog.getByRole("button", { name: "列表", exact: true }).click();
   await expect(list).toHaveClass(/is-grid/);
+  const firstGridCard = dialog.locator(".asset-grid-card").first();
+  await expect(firstGridCard).toBeVisible();
+  await expect(firstGridCard).toContainText("当前库存");
+  await expect(firstGridCard).toContainText("总部交付/分");
+  await expect(dialog.locator(".asset-column-header")).toBeHidden();
   await dialog.getByRole("button", { name: "网格", exact: true }).click();
   await expect(list).toHaveClass(/is-list/);
   await dialog.locator("#asset-search-input").fill("item.wood");

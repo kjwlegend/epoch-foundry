@@ -1,5 +1,11 @@
-import { Assets, Rectangle, Texture } from "pixi.js";
+import { Assets, Cache, Rectangle, Texture } from "pixi.js";
+import {
+  CURRENT_ERA_PRESENTATION_REGISTRY_V1
+} from "@fluxloom/content";
 import type { ItemId, ResourceNodeId } from "@fluxloom/sim";
+import type {
+  RuntimeEraId
+} from "../../application/civilization/era-id";
 import {
   resolveV5RuntimeAssetUrl,
   sha256
@@ -670,6 +676,8 @@ export interface CurrentPlayerVisualAssets {
   readonly smallIconsByItemId: ReadonlyMap<ItemId, CurrentSmallIconVisual>;
   readonly worldItemsByItemId: ReadonlyMap<ItemId, CurrentWorldItemVisual>;
   readonly buildingsById: ReadonlyMap<string, CurrentBuildingIdentityVisual>;
+  /** Explicit publication binding; never inferred from filenames or IDs. */
+  readonly headquartersByEraId: ReadonlyMap<RuntimeEraId, CurrentBuildingIdentityVisual>;
   readonly buildingCompactIconsByBuildingId: ReadonlyMap<string, CurrentBuildingCompactIconVisual>;
 }
 
@@ -727,6 +735,10 @@ export function loadCurrentPlayerVisualAssets(
     currentPlayerVisualPromise = loadPlayerVisualAssets(options);
   }
   return currentPlayerVisualPromise;
+}
+
+export function resetCurrentPlayerVisualAssetsCache(): void {
+  currentPlayerVisualPromise = null;
 }
 
 
@@ -2000,6 +2012,12 @@ async function loadPlayerVisualAssets(
         CURRENT_STARSEED_BUILDING_IDS.length) {
     throw new Error("current player visuals are incomplete");
   }
+  const headquartersByEraId = bindPublishedHeadquartersVisuals(
+    registry,
+    buildingManifest,
+    buildingFrameData.worldFrames,
+    buildingsById
+  );
   return {
     density,
     registryId: "v5-current-player-visuals-v1",
@@ -2009,8 +2027,60 @@ async function loadPlayerVisualAssets(
     smallIconsByItemId,
     worldItemsByItemId,
     buildingsById,
+    headquartersByEraId,
     buildingCompactIconsByBuildingId
   };
+}
+
+export function bindPublishedHeadquartersVisuals(
+  registry: Awaited<ReturnType<typeof loadCurrentPlayerVisualRegistry>>,
+  buildingManifest: ReturnType<typeof parseBuildingManifest>,
+  buildingFrames: readonly BuildingWorldFrameData[],
+  buildingsById: ReadonlyMap<string, CurrentBuildingIdentityVisual>
+): ReadonlyMap<RuntimeEraId, CurrentBuildingIdentityVisual> {
+  const result = new Map<RuntimeEraId, CurrentBuildingIdentityVisual>();
+  for (const contract of CURRENT_ERA_PRESENTATION_REGISTRY_V1.entries) {
+    if (contract.availability === "unavailable") continue;
+    const headquarters = contract.headquarters;
+    if (
+      headquarters.currentPlayerRegistry.manifest.sha256 !==
+        V5_CURRENT_PLAYER_VISUALS_REGISTRY_SHA256 ||
+      headquarters.manifest.path !== registry.buildingManifestPath ||
+      headquarters.manifest.sha256 !== BUILDING_MANIFEST_SHA256 ||
+      headquarters.frameData.path !== buildingManifest.frameData.path ||
+      headquarters.frameData.sha256 !== buildingManifest.frameData.sha256
+    ) {
+      throw new Error(
+        `headquarters presentation publication drift for ${contract.eraId}`
+      );
+    }
+    const frame = buildingFrames.find(
+      ({ buildingId }) => buildingId === contract.headquartersBuildingDefinitionId
+    );
+    const visual = buildingsById.get(contract.headquartersBuildingDefinitionId);
+    if (
+      !frame ||
+      !visual ||
+      frame.stableAssetId !== headquarters.contentAssetSetId ||
+      !samePresentationPair(frame.footprint, headquarters.footprint) ||
+      !samePresentationPair(frame.logicalSize, headquarters.logicalSize) ||
+      !samePresentationPair(frame.anchor, headquarters.anchor) ||
+      visual.assetId !== headquarters.contentAssetSetId
+    ) {
+      throw new Error(
+        `headquarters presentation frame drift for ${contract.eraId}`
+      );
+    }
+    result.set(contract.eraId, visual);
+  }
+  return result;
+}
+
+function samePresentationPair(
+  left: readonly [number, number],
+  right: readonly [number, number]
+): boolean {
+  return left[0] === right[0] && left[1] === right[1];
 }
 
 async function loadPlanetaryPublishedVisuals(
@@ -4339,7 +4409,11 @@ async function loadAtlas(
     URL.revokeObjectURL(blobUrl);
     throw new Error(`${label} decode failed`, { cause: error });
   }
+  texture.source.label = blobUrl;
   if (texture.width !== reference.size[0] || texture.height !== reference.size[1]) {
+    Cache.remove(blobUrl);
+    texture.destroy(true);
+    URL.revokeObjectURL(blobUrl);
     throw new Error(`${label} dimensions are invalid`);
   }
   texture.source.scaleMode = "nearest";
@@ -4352,7 +4426,7 @@ async function fetchVerified(
   fetchImpl: typeof fetch,
   label: string
 ): Promise<Uint8Array> {
-  const response = await fetchImpl(url, { cache: "no-store" });
+  const response = await fetchImpl(url, { cache: "default" });
   if (!response.ok) throw new Error(`${label} request returned ${response.status}`);
   const bytes = new Uint8Array(await response.arrayBuffer());
   const actual = await sha256(bytes);

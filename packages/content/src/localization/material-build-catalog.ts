@@ -23,7 +23,7 @@ export const MATERIAL_BUILD_CATALOG_MESSAGES = {
       "建立观察点，揭开以建筑为中心的 5×5 区域迷雾。",
     "content.building.fireseed.palisade-fence.name": "围栏",
     "content.building.fireseed.palisade-fence.description":
-      "用木桩标定边界的火种时代防护设施。",
+      "拖动可连续建造；与上下左右相邻的围栏会自动衔接，形成连续防线。",
     "content.building.logistics.three-phase-splitter.name": "三相分流器",
     "content.building.logistics.three-phase-splitter.description":
       "一条供给在两个出口间轮换；一侧堵塞时，另一侧继续输送。",
@@ -58,7 +58,7 @@ export const MATERIAL_BUILD_CATALOG_MESSAGES = {
       "Establishes an observation point that reveals a 5×5 area around it.",
     "content.building.fireseed.palisade-fence.name": "Palisade fence",
     "content.building.fireseed.palisade-fence.description":
-      "A Fireseed-era wooden boundary and defensive structure.",
+      "Drag to build a continuous line. Orthogonally adjacent fences connect automatically into one defensive perimeter.",
     "content.building.logistics.three-phase-splitter.name":
       "Three-phase splitter",
     "content.building.logistics.three-phase-splitter.description":

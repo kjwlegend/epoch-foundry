@@ -1,4 +1,8 @@
-import type { CivilizationDefinitionPort } from "../domain/civilization-definition";
+import {
+  civilizationTransitionTechnologyIds,
+  usesTechnologyOnlyEraQualification,
+  type CivilizationDefinitionPort
+} from "../domain/civilization-definition";
 import type {
   CivilizationCommandFailureReason,
   CivilizationEvent,
@@ -80,7 +84,12 @@ export function hasAllEraRequirements(
   definition: CivilizationDefinitionPort
 ): boolean {
   const transition = definition.transition;
-  return state.completedTechnologyIds.includes(transition.requiredTechnologyId) &&
+  const technologiesCompleted = civilizationTransitionTechnologyIds(definition)
+    .every((technologyId) => state.completedTechnologyIds.includes(technologyId));
+  if (usesTechnologyOnlyEraQualification(definition)) {
+    return technologiesCompleted;
+  }
+  return technologiesCompleted &&
     state.headquarters.levelId === transition.requiredHeadquartersLevelId &&
     state.settlement.stageId === transition.requiredSettlementStageId &&
     isSupplyQualified(state, definition);

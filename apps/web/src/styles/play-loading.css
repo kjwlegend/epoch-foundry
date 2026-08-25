@@ -1,0 +1,639 @@
+.play-loading-screen {
+  position: absolute;
+  z-index: 1200;
+  inset: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(30rem, 0.95fr);
+  align-items: center;
+  gap: clamp(3rem, 7vw, 9rem);
+  overflow: hidden;
+  padding: clamp(2rem, 6vw, 7rem);
+  color: #392b20;
+  background:
+    radial-gradient(circle at 18% 48%, rgba(225, 151, 34, 0.24), transparent 28%),
+    radial-gradient(circle at 82% 26%, rgba(81, 143, 137, 0.18), transparent 32%),
+    linear-gradient(125deg, #f9f0db 0%, #f3e3bf 50%, #e5c993 100%);
+}
+
+.play-loading-grid {
+  position: absolute;
+  inset: 0;
+  opacity: 0.34;
+  background-image:
+    linear-gradient(rgba(93, 70, 42, 0.13) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(93, 70, 42, 0.13) 1px, transparent 1px);
+  background-size: 4rem 4rem;
+  mask-image: linear-gradient(90deg, #000, transparent 74%);
+  pointer-events: none;
+}
+
+.play-loading-story,
+.play-loading-progress-panel {
+  position: relative;
+  z-index: 2;
+}
+
+.play-loading-story {
+  max-width: 48rem;
+}
+
+.play-loading-eyebrow,
+.play-loading-stage-heading small {
+  margin: 0;
+  color: #a66513;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.play-loading-story h1 {
+  max-width: 12ch;
+  margin: 0.7rem 0 1rem;
+  font-family: var(--font-display, inherit);
+  font-size: clamp(3rem, 6vw, 6.7rem);
+  line-height: 0.94;
+  letter-spacing: -0.055em;
+}
+
+.play-loading-lead {
+  max-width: 35rem;
+  margin: 0;
+  color: #6b5847;
+  font-size: clamp(1rem, 1.4vw, 1.35rem);
+  line-height: 1.7;
+}
+
+.play-loading-story blockquote {
+  max-width: 38rem;
+  margin: clamp(2rem, 5vh, 4.5rem) 0 0;
+  padding: 1.1rem 1.4rem;
+  border-left: 0.25rem solid #c78317;
+  color: #5d4733;
+  background: rgba(255, 251, 241, 0.54);
+  box-shadow: 0 1.25rem 3rem rgba(72, 49, 26, 0.08);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.play-loading-progress-panel {
+  width: min(100%, 42rem);
+  justify-self: end;
+  padding: clamp(1.5rem, 3vw, 2.7rem);
+  border: 1px solid rgba(126, 89, 43, 0.36);
+  border-radius: 1.5rem;
+  background: rgba(255, 251, 242, 0.76);
+  box-shadow:
+    0 2rem 5rem rgba(62, 40, 18, 0.16),
+    inset 0 0 0 0.3rem rgba(255, 255, 255, 0.34);
+  backdrop-filter: blur(1rem);
+}
+
+.play-loading-stage-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.play-loading-stage-heading div {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.play-loading-stage-heading strong {
+  font-size: clamp(1.25rem, 2vw, 1.85rem);
+}
+
+.play-loading-stage-heading output {
+  color: #a66513;
+  font: 800 clamp(1.5rem, 3vw, 2.6rem) / 1 var(--font-mono, monospace);
+}
+
+.play-loading-progress-track {
+  position: relative;
+  height: 0.75rem;
+  margin: 1.5rem 0 1.75rem;
+  overflow: hidden;
+  border: 1px solid rgba(111, 77, 40, 0.34);
+  border-radius: 999px;
+  background: rgba(101, 76, 48, 0.14);
+}
+
+.play-loading-progress-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  min-width: 0.45rem;
+  border-radius: inherit;
+  background:
+    linear-gradient(90deg, #b86c10, #eda31d 58%, #f6ce63);
+  box-shadow: 0 0 1.2rem rgba(229, 150, 25, 0.56);
+  transition: width 360ms cubic-bezier(0.2, 0.75, 0.25, 1);
+}
+
+.play-loading-progress-fill[data-indeterminate="true"] {
+  width: 34%;
+  animation: play-loading-indeterminate 1.5s ease-in-out infinite;
+}
+
+.play-loading-progress-fill[data-indeterminate="false"] {
+  width: 100%;
+}
+
+.play-loading-progress-fill::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.6), transparent 70%);
+  animation: play-loading-sheen 1.8s linear infinite;
+}
+
+.play-loading-stages {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.play-loading-stages li {
+  display: grid;
+  grid-template-columns: 1.75rem 1fr;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 2.7rem;
+  padding: 0.4rem 0.65rem;
+  border-radius: 0.75rem;
+  color: #8a7967;
+  transition: color 180ms ease, background 180ms ease;
+}
+
+.play-loading-stages li > span {
+  display: grid;
+  width: 1.65rem;
+  height: 1.65rem;
+  place-items: center;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.play-loading-stages li[data-state="active"] {
+  color: #603b12;
+  background: rgba(217, 146, 27, 0.13);
+  font-weight: 800;
+}
+
+.play-loading-stages li[data-state="active"] > span {
+  color: #fff8e7;
+  border-color: #c57b12;
+  background: #c57b12;
+  box-shadow: 0 0 0 0.35rem rgba(197, 123, 18, 0.13);
+}
+
+.play-loading-stages li[data-state="complete"] {
+  color: #39705f;
+}
+
+.play-loading-note {
+  margin: 1.5rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(112, 79, 43, 0.18);
+  color: #7a6857;
+  font-size: 0.83rem;
+  line-height: 1.55;
+}
+
+.play-loading-error {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  padding: 0.9rem;
+  border: 1px solid #a94832;
+  border-radius: 0.7rem;
+  color: #6f2118;
+  background: #fff0e8;
+}
+
+.play-loading-error button {
+  justify-self: start;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid currentColor;
+  border-radius: 0.55rem;
+  color: inherit;
+  background: #fff8f1;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.play-loading-orbit {
+  position: absolute;
+  top: -9rem;
+  right: -5rem;
+  width: min(40vw, 38rem);
+  aspect-ratio: 1;
+  border: 1px solid rgba(115, 79, 38, 0.18);
+  border-radius: 50%;
+  animation: play-loading-orbit 28s linear infinite;
+}
+
+.play-loading-orbit::before,
+.play-loading-orbit::after {
+  position: absolute;
+  border: 1px solid rgba(115, 79, 38, 0.18);
+  border-radius: 50%;
+  content: "";
+}
+
+.play-loading-orbit::before { inset: 18%; }
+.play-loading-orbit::after { inset: 38%; }
+
+.play-loading-orbit span {
+  position: absolute;
+  width: 0.72rem;
+  height: 0.72rem;
+  border: 0.15rem solid #fff4d5;
+  border-radius: 50%;
+  background: #c57b12;
+  box-shadow: 0 0 1rem rgba(197, 123, 18, 0.5);
+}
+
+.play-loading-orbit span:nth-child(1) { top: 6%; left: 48%; }
+.play-loading-orbit span:nth-child(2) { right: 14%; bottom: 24%; }
+.play-loading-orbit span:nth-child(3) { bottom: 8%; left: 28%; }
+
+.loading-prologue {
+  position: absolute;
+  z-index: 1250;
+  inset: 0;
+  overflow: hidden;
+  color: #fff8e9;
+  background: #17120d;
+  outline: none;
+}
+
+.loading-prologue::after {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: #130f0b;
+  content: "";
+  pointer-events: none;
+  animation: loading-prologue-curtain 760ms ease-out both;
+}
+
+.loading-prologue-art,
+.loading-prologue-shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.loading-prologue-art {
+  object-fit: cover;
+  will-change: opacity, transform, filter, clip-path;
+}
+
+.loading-prologue[data-scene-transition="awakening"]
+  .loading-prologue-art {
+  animation: loading-prologue-awakening 1.2s ease-out both;
+}
+
+.loading-prologue[data-scene-transition="severance"]
+  .loading-prologue-art {
+  animation: loading-prologue-severance 1.05s cubic-bezier(.22,.72,.2,1) both;
+}
+
+.loading-prologue[data-scene-transition="memory"]
+  .loading-prologue-art {
+  animation: loading-prologue-memory 1.15s ease-out both;
+}
+
+.loading-prologue[data-scene-transition="launch"]
+  .loading-prologue-art {
+  animation: loading-prologue-launch 1.2s cubic-bezier(.18,.76,.2,1) both;
+}
+
+.loading-prologue[data-scene-transition="resolve"]
+  .loading-prologue-art {
+  animation: loading-prologue-resolve 1.1s ease-out both;
+}
+
+.loading-prologue[data-scene-transition="arrival"]
+  .loading-prologue-art {
+  animation: loading-prologue-arrival 1.25s ease-out both;
+}
+
+.loading-prologue[data-scene-transition="assembly"]
+  .loading-prologue-art {
+  animation: loading-prologue-assembly 1.1s cubic-bezier(.2,.74,.22,1) both;
+}
+
+.loading-prologue[data-scene-transition="horizon"]
+  .loading-prologue-art {
+  animation: loading-prologue-horizon 1.45s ease-out both;
+}
+
+.loading-prologue-shade {
+  background:
+    linear-gradient(180deg, rgba(14, 10, 6, 0.5), transparent 28%),
+    linear-gradient(0deg, rgba(14, 9, 5, 0.88), transparent 46%);
+  pointer-events: none;
+}
+
+.loading-prologue-header,
+.loading-prologue-narration,
+.loading-prologue-status,
+.loading-prologue-controls {
+  position: absolute;
+  z-index: 2;
+}
+
+.loading-prologue-header {
+  top: clamp(1.5rem, 4vh, 3.5rem);
+  right: clamp(4.5rem, 6.25vw, 7.5rem);
+  left: clamp(4.5rem, 6.25vw, 7.5rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: #f5d897;
+  letter-spacing: 0.16em;
+}
+
+.loading-prologue-header p { margin: 0; }
+.loading-prologue-header strong {
+  font: 800 0.9rem/1 var(--font-mono, monospace);
+}
+
+.loading-prologue-narration {
+  right: clamp(2rem, 8vw, 12rem);
+  bottom: clamp(5.6rem, 12vh, 8.5rem);
+  left: clamp(2rem, 8vw, 12rem);
+  display: grid;
+  gap: 1.35rem;
+  animation: loading-prologue-copy-reveal 820ms 220ms ease-out both;
+}
+
+.loading-prologue-copy {
+  display: grid;
+  max-width: min(66rem, calc(100vw - 32rem));
+  gap: 0.55rem;
+}
+
+.loading-prologue-copy h1,
+.loading-prologue-copy p {
+  margin: 0;
+  font-family: var(--font-display, inherit);
+  text-shadow: 0 0.16rem 1rem #000;
+}
+
+.loading-prologue-copy h1 {
+  color: #fff2c9;
+  font-size: clamp(2rem, 2.8vw, 3.25rem);
+  line-height: 1.12;
+  letter-spacing: 0.04em;
+}
+
+.loading-prologue-copy p {
+  font-size: clamp(1.35rem, 2.2vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.loading-prologue-line {
+  display: block;
+}
+
+.loading-prologue-clause {
+  white-space: nowrap;
+}
+
+.loading-prologue-pagination {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.loading-prologue-timeline {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  width: min(20rem, 42vw);
+  height: 0.18rem;
+  border-radius: 1rem;
+  background: rgba(255, 245, 218, 0.28);
+}
+
+.loading-prologue-timeline-fill {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: #e9a128;
+  transform: scaleX(var(--loading-prologue-progress-start));
+  transform-origin: left;
+  animation: loading-prologue-scene-progress
+    var(--loading-prologue-scene-duration) linear forwards;
+}
+
+.loading-prologue-timeline-fill[data-complete="true"] {
+  animation: none;
+  transform: scaleX(1);
+}
+
+.loading-prologue-pagination output {
+  margin-left: 0.65rem;
+  color: #ead8b4;
+  font: 700 0.78rem/1 var(--font-mono, monospace);
+}
+
+.loading-prologue-status {
+  top: clamp(5rem, 12vh, 8rem);
+  right: clamp(4.5rem, 6.25vw, 7.5rem);
+  display: grid;
+  min-width: min(22rem, calc(100vw - 3rem));
+  gap: 0.55rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid rgba(245, 216, 151, 0.35);
+  border-radius: 0.9rem;
+  background: rgba(16, 11, 7, 0.68);
+  backdrop-filter: blur(0.65rem);
+}
+
+.loading-prologue-status > div:not(.loading-prologue-error) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: #dcc9a7;
+  font-size: 0.78rem;
+}
+
+.loading-prologue-status strong { color: #fff4d3; }
+
+.loading-prologue-error {
+  display: grid;
+  gap: 0.65rem;
+  color: #ffd1c3;
+}
+
+.loading-prologue-error button,
+.loading-prologue-controls button {
+  min-height: 2.8rem;
+  padding: 0.65rem 1.2rem;
+  border: 1px solid rgba(245, 216, 151, 0.48);
+  border-radius: 0.75rem;
+  color: #fff6e1;
+  background: rgba(27, 18, 10, 0.72);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.loading-prologue-error button { justify-self: start; }
+
+.loading-prologue-controls {
+  right: clamp(4.5rem, 6.25vw, 7.5rem);
+  bottom: clamp(6rem, 12vh, 8rem);
+  display: flex;
+  gap: 0.75rem;
+}
+
+.loading-prologue-controls button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.loading-prologue-controls .loading-prologue-enter {
+  border-color: #f0b03f;
+  color: #2c1b08;
+  background: #e9a128;
+  box-shadow: 0 0.5rem 1.8rem rgba(0, 0, 0, 0.28);
+}
+
+@keyframes loading-prologue-curtain {
+  0% { opacity: 0.72; }
+  100% { opacity: 0; }
+}
+
+@keyframes loading-prologue-awakening {
+  0% { opacity: 0; transform: scale(1.055); filter: brightness(.6); }
+  100% { opacity: 1; transform: scale(1); filter: brightness(1); }
+}
+
+@keyframes loading-prologue-severance {
+  0% { opacity: .25; clip-path: inset(0 49%); filter: contrast(1.35); }
+  100% { opacity: 1; clip-path: inset(0); filter: contrast(1); }
+}
+
+@keyframes loading-prologue-memory {
+  0% { opacity: 0; transform: scale(1.025); filter: blur(.7rem) saturate(.55); }
+  100% { opacity: 1; transform: scale(1); filter: blur(0) saturate(1); }
+}
+
+@keyframes loading-prologue-launch {
+  0% { opacity: .15; transform: translateY(5%) scale(1.035); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes loading-prologue-resolve {
+  0% { opacity: 0; clip-path: polygon(0 0, 0 0, 0 100%, 0 100%); }
+  100% { opacity: 1; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }
+}
+
+@keyframes loading-prologue-arrival {
+  0% { opacity: .18; transform: scale(1.07); filter: brightness(.45) sepia(.35); }
+  100% { opacity: 1; transform: scale(1); filter: brightness(1) sepia(0); }
+}
+
+@keyframes loading-prologue-assembly {
+  0% { opacity: .15; transform: translateX(4%); filter: saturate(.6); }
+  100% { opacity: 1; transform: translateX(0); filter: saturate(1); }
+}
+
+@keyframes loading-prologue-horizon {
+  0% { opacity: .25; transform: scale(1.1); filter: brightness(.7); }
+  100% { opacity: 1; transform: scale(1); filter: brightness(1); }
+}
+
+@keyframes loading-prologue-copy-reveal {
+  0% { opacity: 0; transform: translateY(1.2rem); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes loading-prologue-scene-progress {
+  to { transform: scaleX(var(--loading-prologue-progress-end)); }
+}
+
+@keyframes play-loading-sheen {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+
+@keyframes play-loading-orbit {
+  to { transform: rotate(1turn); }
+}
+
+@keyframes play-loading-indeterminate {
+  from { transform: translateX(-115%); }
+  to { transform: translateX(300%); }
+}
+
+@media (max-width: 900px) {
+  .play-loading-screen {
+    grid-template-columns: 1fr;
+    align-content: center;
+    gap: 2rem;
+    padding: 1.25rem;
+  }
+
+  .play-loading-story h1 {
+    font-size: clamp(2.7rem, 13vw, 4.8rem);
+  }
+
+  .play-loading-story blockquote {
+    display: none;
+  }
+
+  .play-loading-progress-panel {
+    justify-self: stretch;
+  }
+
+  .loading-prologue-status {
+    top: 4.5rem;
+    right: 1rem;
+  }
+
+  .loading-prologue-narration {
+    right: 1.25rem;
+    bottom: 6rem;
+    left: 1.25rem;
+  }
+
+  .loading-prologue-copy {
+    max-width: calc(100vw - 2.5rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .play-loading-progress-fill,
+  .play-loading-stages li {
+    transition: none;
+  }
+
+  .play-loading-progress-fill::after,
+  .play-loading-progress-fill[data-indeterminate="true"],
+  .play-loading-orbit {
+    animation: none;
+  }
+
+  .loading-prologue * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}

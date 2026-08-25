@@ -39,6 +39,7 @@ import {
   CURRENT_SPECIALIZED_EXTRACTOR_BUILDING_IDS,
   CURRENT_SPLITTER_BUILDING_IDS,
   CURRENT_WORLD_ITEM_ASSET_IDS,
+  bindPublishedHeadquartersVisuals,
   parseAutomationNativeRoleFrameData,
   parseCurrentSplitterPublication,
   parseCurrentSpecializedExtractorPublication,
@@ -46,6 +47,61 @@ import {
 } from "../src/presentation/renderer/v5-current-player-visuals";
 
 describe("current player visual registry coverage", () => {
+  it("binds only the contract-approved Fireseed headquarters revision", () => {
+    const frameData = {
+      buildingId: "building.hub",
+      stableAssetId: "asset.building.facility.research-core",
+      footprint: [3, 3],
+      logicalSize: [168, 168],
+      anchor: [0.5, 0.5],
+      densities: {
+        "1x": { densityScale: 1, atlasRect: { x: 4, y: 180, w: 168, h: 168 } },
+        "2x": { densityScale: 2, atlasRect: { x: 8, y: 360, w: 336, h: 336 } }
+      }
+    } as const;
+    const textureFrame = {
+      logicalSize: [168, 168],
+      anchor: [0.5, 0.5]
+    } as const;
+    const visual = {
+      buildingId: "building.hub",
+      assetId: "asset.building.facility.research-core",
+      footprint: [3, 3],
+      body: textureFrame,
+      contactShadow: textureFrame,
+      emissive: textureFrame
+    } as never;
+    const registry = {
+      buildingManifestPath:
+        "assets/manifests/v5-fireseed-building-identities-v1.json"
+    } as Parameters<typeof bindPublishedHeadquartersVisuals>[0];
+    const manifest = {
+      frameData: {
+        path: "assets/generated/atlases/atlas.sprite.v5-fireseed-building-identities-v1/frame-data.json",
+        sha256: "fc4834aad6d318d7a7e5c817084e2f55b668cc4a91d120244de7b3263a7679b9"
+      }
+    } as Parameters<typeof bindPublishedHeadquartersVisuals>[1];
+
+    const bindings = bindPublishedHeadquartersVisuals(
+      registry,
+      manifest,
+      [frameData],
+      new Map([["building.hub", visual]])
+    );
+    expect([...bindings.keys()]).toEqual(["era.fireseed"]);
+    expect(bindings.get("era.fireseed")).toBe(visual);
+    expect(bindings.has("era.frontier")).toBe(false);
+    expect(() => bindPublishedHeadquartersVisuals(
+      registry,
+      {
+        ...manifest,
+        frameData: { ...manifest.frameData, sha256: "0".repeat(64) }
+      },
+      [frameData],
+      new Map([["building.hub", visual]])
+    )).toThrow("headquarters presentation publication drift for era.fireseed");
+  });
+
   it("routes Steam through Starseed through the single current-player registry", async () => {
     const fetchImpl = (async (input: RequestInfo | URL) => {
       const pathname = new URL(String(input), "http://localhost").pathname;

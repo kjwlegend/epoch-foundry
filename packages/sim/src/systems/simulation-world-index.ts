@@ -14,6 +14,7 @@ import {
   createTransportTopology,
   type TransportTopology
 } from "./transport-system";
+import type { TransportPhysicalReceiver } from "./bridge-physical-endpoints";
 
 /**
  * Owns deterministic, derived views over mutable world state.
@@ -23,8 +24,10 @@ import {
  */
 export class SimulationWorldIndex {
   private orderedBuildingsCache: BuildingState[] | null = null;
+  private orderedBuildingKeysCache: string[] | null = null;
   private orderedRuntimeCache: BuildingRuntimeState[] | null = null;
   private transportTopologyCache: TransportTopology | null = null;
+  private transportReceiverKey = "";
   private buildingCountsCache: BuildingCounts | null = null;
   private topologyVersionValue = 0;
   private readonly occupancy = new BuildingOccupancyIndex();
@@ -51,6 +54,15 @@ export class SimulationWorldIndex {
     return this.orderedBuildingsCache;
   }
 
+  orderedBuildingKeys(): readonly string[] {
+    if (!this.orderedBuildingKeysCache) {
+      this.orderedBuildingKeysCache = this.orderedBuildings().map(
+        (building) => positionKey(building.position)
+      );
+    }
+    return this.orderedBuildingKeysCache;
+  }
+
   orderedRuntime(): readonly BuildingRuntimeState[] {
     if (!this.orderedRuntimeCache) {
       const runtimeByPosition = this.buildingRuntime();
@@ -73,13 +85,23 @@ export class SimulationWorldIndex {
     return this.orderedRuntimeCache;
   }
 
-  transportTopology(): TransportTopology {
-    if (!this.transportTopologyCache) {
+  transportTopology(
+    receiverEndpoints: readonly TransportPhysicalReceiver[] = []
+  ): TransportTopology {
+    const receiverKey = receiverEndpoints.map((receiver) => [
+      receiver.position.x,
+      receiver.position.y,
+      receiver.endpoint.receiverDefinitionId,
+      receiver.endpoint.inputPortId
+    ].join(":" )).join("|");
+    if (!this.transportTopologyCache || this.transportReceiverKey !== receiverKey) {
       this.transportTopologyCache = createTransportTopology(
         this.orderedBuildings(),
         (position) => this.buildingAt(position),
-        compileSimulationContent(this.content)
+        compileSimulationContent(this.content),
+        receiverEndpoints
       );
+      this.transportReceiverKey = receiverKey;
     }
     return this.transportTopologyCache;
   }
@@ -175,14 +197,17 @@ export class SimulationWorldIndex {
 
   invalidateStructure(): void {
     this.orderedBuildingsCache = null;
+    this.orderedBuildingKeysCache = null;
     this.orderedRuntimeCache = null;
     this.transportTopologyCache = null;
+    this.transportReceiverKey = "";
     this.buildingCountsCache = null;
     this.topologyVersionValue += 1;
   }
 
   invalidateDirections(): void {
     this.transportTopologyCache = null;
+    this.transportReceiverKey = "";
     this.topologyVersionValue += 1;
   }
 }

@@ -3,6 +3,7 @@ import {
   DEFAULT_SLOT_ID,
   createDefaultIndex,
   isSlotId,
+  latestSavedFirst,
   normalizeSlotName,
   validateIndex,
   type SaveIndexV1,
@@ -74,7 +75,7 @@ export class BrowserSaveRepository implements SaveRepository {
   }
 
   listSlots(): readonly SaveSlotSummary[] {
-    return this.index.slots.map((slot) => {
+    return latestSavedFirst(this.index.slots).map((slot) => {
       const adapter = this.adapterFor(slot.id);
       return {
         ...slot,

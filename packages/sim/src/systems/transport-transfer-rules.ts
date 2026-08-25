@@ -252,6 +252,7 @@ export function acceptTransportInput(
   item: import("../domain/simulation-model").ItemState,
   compiledContent: CompiledSimulationContent
 ): void {
+  // Tick write-set items are double-buffered from committed state.
   item.progress = 0;
   if (target.kind === "tuner" && isBufferedTuner(target)) {
     target.inputBuffer.push(item);

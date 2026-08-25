@@ -156,6 +156,38 @@ export function physicalBuildingAt(
   return null;
 }
 
+/**
+ * Builds the per-tick physical occupancy lookup once. Transport topology and
+ * diagnostics can then resolve a target cell in O(1) instead of scanning and
+ * resolving every building footprint for every edge.
+ */
+export function createPhysicalBuildingIndex(
+  orderedBuildings: readonly BuildingState[],
+  compiledContent: CompiledSimulationContent
+): ReadonlyMap<string, BuildingState> {
+  const buildingByCell = new Map<string, BuildingState>();
+  for (const building of orderedBuildings) {
+    const definition = requireSimBuildingDefinition(
+      compiledContent,
+      building.buildingId,
+      "simulation-tick.physical-building-index"
+    );
+    for (const cell of resolveBuildingFootprint(
+      definition,
+      building.position,
+      building.direction
+    )) {
+      const key = positionKey(cell);
+      const existing = buildingByCell.get(key);
+      if (existing && existing !== building) {
+        throw new Error(`Physical building index overlaps at ${key}`);
+      }
+      buildingByCell.set(key, building);
+    }
+  }
+  return buildingByCell;
+}
+
 export function transportDeliveryCandidate(
   source: BuildingState,
   item: Readonly<{ readonly id: number; readonly itemId: ItemId }>,

@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-test("1440 桌面设置控制台可进入独立存档读取界面", async ({
+test("1440 桌面设置控制台在存档侧栏内管理本地工坊", async ({
   page
 }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
@@ -45,18 +45,16 @@ test("1440 桌面设置控制台可进入独立存档读取界面", async ({
   ).toBeEnabled();
 
   await page.keyboard.press("End");
-  const loadDialog = page.getByRole("dialog", { name: "读取存档" });
-  await expect(loadDialog).toBeVisible();
-  await expect(loadDialog.locator(".save-load-v3")).toHaveAttribute(
-    "data-assets",
-    "ready"
-  );
-  await expect(loadDialog.getByRole("heading", { name: "本地工坊" })).toBeVisible();
-  await expect(loadDialog.getByRole("listbox", { name: "本地工坊存档列表" })).toBeVisible();
-  const continueLabel = loadDialog.locator(".save-load-v3__primary-label");
+  await expect(dialog).toHaveAttribute("data-settings-category", "saves");
+  await expect(dialog.locator(".save-load-v3--embedded")).toBeVisible();
+  await expect(dialog.getByRole("heading", { name: "本地工坊", exact: true }))
+    .toBeVisible();
+  await expect(dialog.getByRole("listbox", { name: "本地工坊存档列表" })).toBeVisible();
+  const continueLabel = dialog.locator(".save-load-v3__primary-label");
   await expect(continueLabel).toHaveText("进入工坊");
   await expect(continueLabel).toHaveCSS("z-index", "1");
-  await expect(loadDialog).not.toContainText("恢复上一备份");
+  await expect(dialog.getByRole("button", { name: "恢复上一备份" })).toHaveCount(1);
+  await expect(dialog.locator(".save-load-v3__cta-row > button")).toHaveCount(5);
 });
 
 test("200% 有效视口将存档列表与详情改为单列且不产生横向滚动", async ({
@@ -67,11 +65,11 @@ test("200% 有效视口将存档列表与详情改为单列且不产生横向滚
   await page.getByRole("button", { name: "设置", exact: true }).click();
   await page.getByRole("tab", { name: "存档" }).click();
 
-  const dialog = page.getByRole("dialog", { name: "读取存档" });
+  const dialog = page.getByRole("dialog", { name: "设置与本地工坊" });
   const listPane = dialog.locator(".save-load-v3__list-pane");
   const detailPane = dialog.locator(".save-load-v3__details");
   await expect(dialog).toBeVisible();
-  await expect(dialog.locator(".save-load-v3")).toHaveAttribute("data-assets", "ready");
+  await expect(dialog.locator(".save-load-v3--embedded")).toBeVisible();
   const [dialogMetrics, listBox, detailBox] = await Promise.all([
     dialog.evaluate((element) => ({
       clientWidth: element.clientWidth,

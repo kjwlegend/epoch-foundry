@@ -1,4 +1,7 @@
-import type { CivilizationDefinitionPort } from "../domain/civilization-definition";
+import {
+  civilizationTransitionTechnologyIds,
+  type CivilizationDefinitionPort
+} from "../domain/civilization-definition";
 import type {
   CivilizationRequirementsSnapshot,
   CivilizationConstructionState,
@@ -16,10 +19,14 @@ export function projectRequirements(
   state: CivilizationState,
   definition: CivilizationDefinitionPort
 ): CivilizationRequirementsSnapshot {
+  const requiredTechnologyIds = civilizationTransitionTechnologyIds(definition);
+  const completedTechnologyCount = requiredTechnologyIds.filter((technologyId) =>
+    state.completedTechnologyIds.includes(technologyId)
+  ).length;
   return {
-    technologyCompleted: state.completedTechnologyIds.includes(
-      definition.transition.requiredTechnologyId
-    ),
+    technologyCompleted: completedTechnologyCount === requiredTechnologyIds.length,
+    completedTechnologyCount,
+    requiredTechnologyCount: requiredTechnologyIds.length,
     headquartersAwakened:
       state.headquarters.levelId === definition.transition.requiredHeadquartersLevelId,
     settlementOutpost:

@@ -94,11 +94,11 @@ export class RuntimeSaveActions {
     return outcome.file;
   }
 
-  import(serialized: string): void {
+  async import(serialized: string): Promise<SaveOperationOutcome> {
     this.beginOperation();
-    void this.controller
-      .import(serialized)
-      .then((outcome) => this.finishOperation(outcome));
+    const outcome = await this.controller.import(serialized);
+    this.finishOperation(outcome);
+    return outcome;
   }
 
   private beginOperation(): void {

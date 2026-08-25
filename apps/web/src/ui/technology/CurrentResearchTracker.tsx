@@ -9,6 +9,7 @@ import {
   MaterialResourceIcon,
   materialResourceToneForIcon
 } from "../v5/MaterialResourceIcon";
+import { formatResourceQuantity } from "../format-resource-quantity";
 
 interface CurrentResearchTrackerProps {
   readonly model: CurrentResearchTrackerModel;
@@ -72,13 +73,13 @@ export function CurrentResearchTracker({
                       key={cost.itemId}
                       aria-label={t("ui.research-tracker.cost-fact", {
                         name: cost.name,
-                        satisfied: cost.satisfied,
-                        required: cost.required,
-                        reserved: cost.reserved,
-                        missing: cost.missing
+                        satisfied: formatResourceQuantity(cost.satisfied),
+                        required: formatResourceQuantity(cost.required),
+                        reserved: formatResourceQuantity(cost.reserved),
+                        missing: formatResourceQuantity(cost.missing)
                       })}
                     >
-                      {cost.name} <b>{cost.satisfied}/{cost.required}</b>
+                      {cost.name} <b>{formatResourceQuantity(cost.satisfied)}/{formatResourceQuantity(cost.required)}</b>
                     </span>
                   ))}
                 </span>
@@ -133,10 +134,10 @@ export function CurrentResearchTracker({
                 key={cost.itemId}
                 aria-label={t("ui.research-tracker.cost-fact", {
                   name: cost.name,
-                  satisfied: cost.satisfied,
-                  required: cost.required,
-                  reserved: cost.reserved,
-                  missing: cost.missing
+                  satisfied: formatResourceQuantity(cost.satisfied),
+                  required: formatResourceQuantity(cost.required),
+                  reserved: formatResourceQuantity(cost.reserved),
+                  missing: formatResourceQuantity(cost.missing)
                 })}
               >
                 <MaterialResourceIcon
@@ -146,7 +147,7 @@ export function CurrentResearchTracker({
                   displaySize={22}
                 />
                 <small>{cost.name}</small>
-                <b>{cost.satisfied}/{cost.required}</b>
+                <b>{formatResourceQuantity(cost.satisfied)}/{formatResourceQuantity(cost.required)}</b>
               </span>
             ))}
           </div>

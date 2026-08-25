@@ -92,4 +92,32 @@ describe("MVP era transition presentation", () => {
       isTerminal: true
     });
   });
+
+  it.each([
+    ["era.fireseed", "era.frontier"],
+    ["era.frontier", "era.steam"],
+    ["era.steam", "era.electric"],
+    ["era.electric", "era.automation"],
+    ["era.automation", "era.planetary"],
+    ["era.planetary", "era.starseed"]
+  ] as const)("projects the authoritative %s to %s transition without an A/B branch", (
+    fromEraId,
+    toEraId
+  ) => {
+    const presentation = createMvpEraTransitionPresentation({
+      fromEraId,
+      toEraId,
+      startedAtMs: 20,
+      committed: true,
+      activeEraId: toEraId,
+      reasonCode: null
+    });
+
+    expect(presentation).toMatchObject({
+      fromEraId,
+      toEraId,
+      visualVariant: toEraId,
+      mode: "normal"
+    });
+  });
 });

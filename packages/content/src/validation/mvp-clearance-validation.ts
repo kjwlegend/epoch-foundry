@@ -4,10 +4,10 @@ import {
   type SimulationContent
 } from "@fluxloom/sim";
 import type {
-  MvpScenarioFixture,
-  MvpScenarioGeometry,
-  MvpScenarioValidationEvidence
-} from "../mvp/fireseed-frontier-mvp-scenario";
+  CurrentPlayerScenarioFixture as MvpScenarioFixture,
+  CurrentPlayerScenarioGeometry as MvpScenarioGeometry,
+  CurrentPlayerScenarioValidationEvidence as MvpScenarioValidationEvidence
+} from "../scenarios/current-player-scenario";
 import {
   assertPositionInside,
   positionKey,

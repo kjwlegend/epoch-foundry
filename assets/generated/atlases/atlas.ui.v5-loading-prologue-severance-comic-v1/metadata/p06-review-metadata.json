@@ -1,0 +1,50 @@
+{
+  "altTextKey": "ui.loadingPrologue.severance.p06.alt",
+  "altTextZh": "陌生行星的黎明中，一座很小的火种核心在河谷与自然资源之间独自苏醒。",
+  "cardId": "P06",
+  "cleanAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p06.clean",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/clean/p06-alien-dawn-clean-1920x1080.png",
+    "sha256": "dc2344e3169e9ca87e30f922cecdfe1743f39ec3f417cf04fa181bbd92d87a92"
+  },
+  "compositionIntent": "100×100世界尺度意象；最低功率火种核心在无现成工业的世界苏醒。",
+  "englishComposite": {
+    "status": "unavailable-awaiting-approved-localization"
+  },
+  "narrationKey": "ui.loadingPrologue.severance.p06.narration",
+  "narrationSafeRectPx": [
+    120,
+    720,
+    1800,
+    960
+  ],
+  "narrationTextZhCN": "我拥有全部蓝图，却只有一座火种核心。",
+  "order": 6,
+  "pixelSize": [
+    1920,
+    1080
+  ],
+  "reviewCopy": {
+    "path": "reference-assets/assets/source/concepts/v5-loading-prologue-severance-comic-v1/review/p06-alien-dawn-review-zh-cn-1920x1080.png",
+    "sha256": "23f2ad410860fd78c2d969ea15248835401e2956d636fc7e184e1babd2dd9a86"
+  },
+  "runtimeAccessibility": {
+    "domTextRequired": true,
+    "imageTextMustNotBeSoleAccessibleSource": true
+  },
+  "source": {
+    "path": "project-internal/assets-source/ui/v5-loading-prologue-severance-comic-v1/imagegen-source/p06-alien-dawn-original.png",
+    "sha256": "ceba2c2e605d1208274061927105136950da334ea49628a414b8fb19e96a478c",
+    "sourceImageId": "exec-6d1278c3-236e-4c7f-b7f5-1ec4d089a545"
+  },
+  "typography": {
+    "font": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+    "generatedBy": "deterministic-local-layout",
+    "notImageGenText": true
+  },
+  "zhCompositeAsset": {
+    "assetId": "asset.ui.loading-prologue.severance-comic.p06.zh-cn",
+    "path": "assets/generated/atlases/atlas.ui.v5-loading-prologue-severance-comic-v1/zh-cn/p06-alien-dawn-zh-cn-1920x1080.png",
+    "sha256": "23f2ad410860fd78c2d969ea15248835401e2956d636fc7e184e1babd2dd9a86"
+  }
+}

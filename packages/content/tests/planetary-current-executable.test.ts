@@ -40,7 +40,7 @@ describe("Planetary current executable integration", () => {
       "196feee3d360663f57ce085823d2797f159e6ffbe39647e95aed8a3e13524148"
     );
     expect(CONTENT_CATALOG.contentVersion).toBe(
-      "materials.8.3.0-fireseed-frontier-steam-electric-automation-planetary-starseed-fireseed-tech-costs"
+      "materials.8.4.0-fireseed-frontier-steam-electric-automation-planetary-starseed-headquarters-awakening"
     );
     expect(MVP_CIVILIZATION_DEFINITION).toMatchObject({
       scenarioId:
@@ -49,7 +49,7 @@ describe("Planetary current executable integration", () => {
       worldGenerationVersion: 11
     });
     expect(TECHNOLOGY_RESEARCH_CATALOG.version).toBe(
-      "technology-path.current-executable.seven-era-taxonomy-v3-fireseed-cost-progression-speed-effects-v1"
+      "technology-path.current-executable.seven-era-taxonomy-v3-fireseed-cost-progression-speed-effects-outpost-early-v2"
     );
     expect(PLANETARY_ITEMS).toHaveLength(27);
     expect(PLANETARY_RESOURCE_NODES).toHaveLength(6);

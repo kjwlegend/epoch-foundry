@@ -13,7 +13,10 @@ import {
   validateSaveGameV8,
   type ValidatedCivilizationState
 } from "../src";
+import type { CapabilityId } from "../src/domain/civilization-model";
+import type { CivilizationDefinitionPort } from "../src";
 import { CivilizationSimulation } from "../src/systems/civilization-simulation";
+import { createSimulationSaveGameV8 } from "../src/persistence/save-v8-simulation-projection";
 import { TEST_SIMULATION_CONTENT } from "./fixtures/test-simulation-content";
 import {
   createCivilization,
@@ -28,6 +31,37 @@ import {
 } from "./fixtures/civilization-definition";
 
 describe("SaveGame V8 domain boundary", () => {
+  it("drops expired diagnostic output ticks when projecting a current save", () => {
+    const civilization = createCivilization();
+    const simulation = new Simulation(
+      civilization.state().seed,
+      TEST_SIMULATION_CONTENT
+    );
+    expect(simulation.placeBuilding(
+      "building.belt",
+      { x: 1, y: 0 },
+      0
+    ).ok).toBe(true);
+    const base = simulation.toSave();
+    civilization.tickSteps(1_000);
+    const state = civilization.state();
+    const projected = createSimulationSaveGameV8(
+      {
+        ...base,
+        tick: state.tick,
+        buildingRuntime: base.buildingRuntime.map((runtime) => ({
+          ...runtime,
+          outputTicks: [600, 601, 999]
+        }))
+      },
+      state,
+      TEST_CIVILIZATION_DEFINITION,
+      TEST_SIMULATION_CONTENT
+    );
+
+    expect(projected.buildingRuntime[0]?.outputTicks).toEqual([601, 999]);
+  });
+
   it("protects V7 raw bytes exactly, including whitespace and key order", () => {
     const raw = ' \n { "z": 1, "schemaVersion": 7, "a": 2 } \n ';
     try {
@@ -91,6 +125,83 @@ describe("SaveGame V8 domain boundary", () => {
     expect(() => validateSaveGameV8({ ...frontier, grantedCapabilityIds: [] }, TEST_CIVILIZATION_DEFINITION, TEST_SIMULATION_CONTENT)).toThrow(InvalidSaveGameV8Error);
     expect(() => validateSaveGameV8({ ...fireseed, grantedCapabilityIds: ["capability.frontier.outpost-operations"] }, TEST_CIVILIZATION_DEFINITION, TEST_SIMULATION_CONTENT)).toThrow(InvalidSaveGameV8Error);
     expect(() => validateSaveGameV8({ ...frontier, grantedCapabilityIds: ["capability.frontier.outpost-operations", "capability.frontier.extra"] }, TEST_CIVILIZATION_DEFINITION, TEST_SIMULATION_CONTENT)).toThrow(InvalidSaveGameV8Error);
+  });
+
+  it("accepts every registered era in an ordered seven-era chain", () => {
+    const advancedEraIds = [
+      "steam",
+      "electric",
+      "automation",
+      "planetary",
+      "starseed"
+    ] as const;
+    let fromEraId = TEST_CIVILIZATION_DEFINITION.transition.toEraId;
+    const advancedTransitions: NonNullable<CivilizationDefinitionPort["advancedTransitions"]> =
+      advancedEraIds.map((eraSlug) => {
+        const toEraId = `era.${eraSlug}` as const;
+        const transition = {
+          transitionId: `era-transition.${fromEraId.slice(4)}-to-${eraSlug}-test` as const,
+          fromEraId,
+          toEraId,
+          automaticFacts: [
+            {
+              kind: "technology.completed" as const,
+              technologyId: `technology.${fromEraId.slice(4)}.test` as const
+            }
+          ],
+          commitGrants: {
+            buildingIds: [],
+            revealedResourceNodeIds: [],
+            initialSelectedTechnologyId: `technology.${eraSlug}.test` as const,
+            capabilityIds: [`capability.${eraSlug}.test`]
+          }
+        };
+        fromEraId = toEraId;
+        return transition;
+      });
+    const definition: CivilizationDefinitionPort = {
+      ...TEST_CIVILIZATION_DEFINITION,
+      advancedTransitions
+    };
+    validateCivilizationDefinition(definition);
+
+    const frontierSimulation = createCivilization();
+    prepareQualified(frontierSimulation);
+    expect(frontierSimulation.authorizeEraTransition().ok).toBe(true);
+    const frontier = createV8Save(frontierSimulation);
+    const reachedCapabilities: CapabilityId[] = [
+      ...TEST_CIVILIZATION_DEFINITION.transition.grantedCapabilityIds
+    ];
+
+    expect(validateSaveGameV8(frontier, definition, TEST_SIMULATION_CONTENT).activeEraId)
+      .toBe("era.frontier");
+    for (const transition of advancedTransitions) {
+      reachedCapabilities.push(
+        ...transition.commitGrants.capabilityIds.map((id) => id as CapabilityId)
+      );
+      const save = {
+        ...frontier,
+        activeEraId: transition.toEraId,
+        readyEraId: null,
+        grantedCapabilityIds: [...reachedCapabilities]
+      };
+      const validated = validateSaveGameV8(save, definition, TEST_SIMULATION_CONTENT);
+      expect(validated.activeEraId).toBe(transition.toEraId);
+      expect(decodeSaveGameV8State(
+        encodeSaveGameV8(validated, definition, TEST_SIMULATION_CONTENT),
+        definition,
+        TEST_SIMULATION_CONTENT
+      ).civilizationState.activeEraId).toBe(transition.toEraId);
+    }
+
+    expect(() => validateSaveGameV8({
+      ...frontier,
+      activeEraId: "era.unknown"
+    }, definition, TEST_SIMULATION_CONTENT)).toThrow(InvalidSaveGameV8Error);
+    expect(() => validateSaveGameV8({
+      ...frontier,
+      activeEraId: "era.steam"
+    }, definition, TEST_SIMULATION_CONTENT)).toThrow(InvalidSaveGameV8Error);
   });
 
   it("binds validated state to its definition and freezes an independent deep copy", () => {

@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  clipWorldRenderCoverage,
   expandedWorldRenderCoverage,
   WORLD_STRUCTURE_OVERSCAN_CELLS,
   worldCacheTextureResolution,
@@ -52,5 +53,26 @@ describe("world render coverage", () => {
       visible,
       WORLD_STRUCTURE_OVERSCAN_CELLS
     )).toEqual({ minX: -16, maxX: 16, minY: -11, maxY: 11 });
+  });
+
+  it("clips camera coverage to the authoritative finite world", () => {
+    const worldBounds = {
+      minX: -50,
+      maxX: 49,
+      minY: -50,
+      maxY: 49
+    };
+    expect(clipWorldRenderCoverage(
+      { minX: -55, maxX: -42, minY: 45, maxY: 55 },
+      worldBounds
+    )).toEqual({ minX: -50, maxX: -42, minY: 45, maxY: 49 });
+    expect(clipWorldRenderCoverage(
+      { minX: 60, maxX: 70, minY: -5, maxY: 5 },
+      worldBounds
+    )).toBeNull();
+    expect(clipWorldRenderCoverage(
+      { minX: -5, maxX: 5, minY: -5, maxY: 5 },
+      null
+    )).toBeNull();
   });
 });

@@ -5,6 +5,9 @@ import type {
   SimulationWorldSnapshot
 } from "@fluxloom/sim";
 import type {
+  RuntimeEraId
+} from "../../application/civilization/era-id";
+import type {
   ToolSelection
 } from "../../application/controllers/build-controller";
 import type {
@@ -37,6 +40,6 @@ export interface RenderFrame {
   readonly tutorialStepId: string;
   /** Authoritative civilization query used by identity-layer settlement visuals. */
   readonly civilizationSnapshot?: CivilizationSnapshot | null;
-  /** Presentation-only candidate variant; domain/era state never lives here. */
-  readonly visualVariant?: "A" | "B";
+  /** Authoritative civilization era used only to select a published HQ visual. */
+  readonly headquartersEraId?: RuntimeEraId | null;
 }

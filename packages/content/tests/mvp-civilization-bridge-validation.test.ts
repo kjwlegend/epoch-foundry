@@ -44,7 +44,7 @@ const INJECTED_SIMULATION_CONTENT_CASES: readonly [
 ];
 describe("MVP civilization bridge Content validator", () => {
   it("passes the Sim root validator and the Content composition entry", () => {
-    expect([MVP_CIVILIZATION_DEFINITION.contentVersion, MVP_CIVILIZATION_DEFINITION.rulesetVersion, MVP_CIVILIZATION_DEFINITION.scenarioVersion, MVP_SCENARIO.version]).toEqual(["materials.8.3.0-fireseed-frontier-steam-electric-automation-planetary-starseed-fireseed-tech-costs", "materials.8.3.0-fireseed-frontier-steam-electric-automation-planetary-starseed-fireseed-tech-costs", 9, 9]);
+    expect([MVP_CIVILIZATION_DEFINITION.contentVersion, MVP_CIVILIZATION_DEFINITION.rulesetVersion, MVP_CIVILIZATION_DEFINITION.scenarioVersion, MVP_SCENARIO.version]).toEqual(["materials.8.4.0-fireseed-frontier-steam-electric-automation-planetary-starseed-headquarters-awakening", "materials.8.4.0-fireseed-frontier-steam-electric-automation-planetary-starseed-headquarters-awakening", 9, 9]);
     expect(
       validateCivilizationLogisticsBridgeDefinition(
         MVP_CIVILIZATION_LOGISTICS_BRIDGE_DEFINITION,

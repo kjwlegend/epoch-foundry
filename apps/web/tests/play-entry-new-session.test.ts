@@ -8,8 +8,10 @@ import { NEW_PLAY_SLOT_NAME } from "../src/bootstrap/play-entry-intent";
 function fakeSession(available = true): {
   readonly session: PlayEntrySessionPort;
   readonly createSlot: ReturnType<typeof vi.fn>;
+  readonly openLatestSlot: ReturnType<typeof vi.fn>;
 } {
   const createSlot = vi.fn(async (_name: string) => undefined);
+  const openLatestSlot = vi.fn(async () => undefined);
   return {
     session: {
       saveManagement: {
@@ -20,9 +22,11 @@ function fakeSession(available = true): {
         slots: [],
         protectedRecovery: null
       },
-      createSlot
+      createSlot,
+      openLatestSlot
     } as PlayEntrySessionPort,
-    createSlot
+    createSlot,
+    openLatestSlot
   };
 }
 
@@ -54,6 +58,17 @@ describe("play intent=new session boundary", () => {
       applyPlayEntryIntent(ordinary.session, null)
     ).resolves.toBe(false);
     expect(ordinary.createSlot).not.toHaveBeenCalled();
+  });
+
+  it("continues the most recently saved local slot without creating one", async () => {
+    const candidate = fakeSession();
+
+    await expect(
+      applyPlayEntryIntent(candidate.session, { kind: "continue" })
+    ).resolves.toBe(true);
+
+    expect(candidate.openLatestSlot).toHaveBeenCalledOnce();
+    expect(candidate.createSlot).not.toHaveBeenCalled();
   });
 
   it("propagates create failure without publishing success", async () => {

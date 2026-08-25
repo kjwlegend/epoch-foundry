@@ -47,7 +47,7 @@ describe("Steam through Automation current executable integration", () => {
       "b3f1a7055fec8cb8a07d3b99e1c69c75359aca0ed3e87c45703bb6ce36759345"
     );
     expect(CONTENT_CATALOG.contentVersion).toBe(
-      "materials.8.3.0-fireseed-frontier-steam-electric-automation-planetary-starseed-fireseed-tech-costs"
+      "materials.8.4.0-fireseed-frontier-steam-electric-automation-planetary-starseed-headquarters-awakening"
     );
     expect(MVP_CIVILIZATION_DEFINITION).toMatchObject({
       scenarioId:
@@ -56,7 +56,7 @@ describe("Steam through Automation current executable integration", () => {
       worldGenerationVersion: 11
     });
     expect(TECHNOLOGY_RESEARCH_CATALOG.version).toBe(
-      "technology-path.current-executable.seven-era-taxonomy-v3-fireseed-cost-progression-speed-effects-v1"
+      "technology-path.current-executable.seven-era-taxonomy-v3-fireseed-cost-progression-speed-effects-outpost-early-v2"
     );
     expect(() => validateContentCatalog(CONTENT_CATALOG)).not.toThrow();
     expect(() =>

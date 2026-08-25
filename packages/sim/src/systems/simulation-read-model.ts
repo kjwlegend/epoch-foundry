@@ -67,6 +67,10 @@ export class SimulationReadModel {
     readonly bounds: GridBounds;
     readonly snapshot: SimulationWorldSnapshot;
   } | null = null;
+  private explorationCache: {
+    readonly topologyVersion: number;
+    readonly snapshot: ReturnType<typeof projectWorldExploration>;
+  } | null = null;
 
   constructor(
     private readonly readState: () => SimulationReadState,
@@ -108,11 +112,7 @@ export class SimulationReadModel {
       return null;
     }
     const state = this.readState();
-    const exploration = projectWorldExploration(
-      state.content.buildings,
-      this.worldIndex.orderedBuildings(),
-      this.scenarioBounds
-    );
+    const exploration = this.explorationSnapshot();
     if (!isWorldPositionRevealed(position, exploration)) return null;
     const resourceNodeId = resourceAt(
       position,
@@ -172,11 +172,7 @@ export class SimulationReadModel {
       return this.worldSnapshotCache.snapshot;
     }
     const state = this.readState();
-    const exploration = projectWorldExploration(
-      state.content.buildings,
-      this.worldIndex.orderedBuildings(),
-      this.scenarioBounds
-    );
+    const exploration = this.explorationSnapshot();
     const queryBounds = this.scenarioBounds
       ? intersectBounds(bounds, this.scenarioBounds)
       : bounds;
@@ -229,6 +225,23 @@ export class SimulationReadModel {
     this.snapshotCache = null;
     this.summarySnapshotCache = null;
     this.worldSnapshotCache = null;
+  }
+
+  explorationSnapshot(): ReturnType<typeof projectWorldExploration> {
+    if (this.explorationCache?.topologyVersion === this.worldIndex.topologyVersion) {
+      return this.explorationCache.snapshot;
+    }
+    const state = this.readState();
+    const snapshot = projectWorldExploration(
+      state.content.buildings,
+      this.worldIndex.orderedBuildings(),
+      this.scenarioBounds
+    );
+    this.explorationCache = {
+      topologyVersion: this.worldIndex.topologyVersion,
+      snapshot
+    };
+    return snapshot;
   }
 
   private resourceNodeVisible(
